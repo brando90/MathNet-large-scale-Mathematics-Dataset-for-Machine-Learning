@@ -2,6 +2,20 @@
 
 Welcome!
 
+## Citation
+
+```
+@misc{MathNet,
+  author = {Brando Miranda and Elahe Ahmadi and Erick Rod and Hairuo Guo and Theodoros Sechopoulos and Yasmin Siahpoosh and DaMarcus Patterson and Qianli Liao},
+  title = {MathNet: Large-scale Mathematics Dataset for Machine Learning},
+  year = 2017,
+  publisher = {GitHub},
+  url = {https://github.com/brando90/MathNet-large-scale-Mathematics-Dataset-for-Machine-Learning}
+}
+```
+
+Machine-readable metadata is in [`CITATION.cff`](CITATION.cff).
+
 To install the framework go to:
 
 https://github.com/brando90/eit_proj1/wiki/Installing-framework

@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it using the metadata from this file."
+title: "MathNet: Large-scale Mathematics Dataset for Machine Learning"
+authors:
+  - given-names: Brando
+    family-names: Miranda
+  - given-names: Elahe
+    family-names: Ahmadi
+  - given-names: Erick
+    family-names: Rod
+  - given-names: Hairuo
+    family-names: Guo
+  - given-names: Theodoros
+    family-names: Sechopoulos
+  - given-names: Yasmin
+    family-names: Siahpoosh
+  - given-names: DaMarcus
+    family-names: Patterson
+  - given-names: Qianli
+    family-names: Liao
+date-released: "2017-01-01"
+repository-code: "https://github.com/brando90/MathNet-large-scale-Mathematics-Dataset-for-Machine-Learning"
