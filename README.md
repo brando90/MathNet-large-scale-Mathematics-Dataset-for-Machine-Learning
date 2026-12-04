@@ -2,23 +2,9 @@
 
 MathNet is a 2017 generator of mathematics and physics question-answer pairs for machine learning. A question is a Python program. The program states one original problem, then regenerates it: new names, symbols, numbers, and wording, with the answer computed again by the same program. That split is the point of the project. A model can be scored on the original wording and on fresh regenerations of the same mathematics.
 
-Authors, in order: Brando Miranda, Elahe Ahmadi, Erick Rod, Hairuo Guo, Theodoros Sechopoulos, Yasmin Siahpoosh, DaMarcus Patterson, Qianli Liao.
+Authors, in order: Brando Miranda, Elahe Ahmadi, Erick Rod, Hairuo Guo, Theodoros Sechopoulos, Yasmin Siahpoosh, DaMarcus Patterson, Skylar Brooks, Qianli Liao.
 
-The 2017 release is the GitHub record cited below. It is not a frozen table of rows. The dataset is the set of generators in this repository.
-
-## Citation
-
-```
-@misc{MathNet,
-  author = {Brando Miranda and Elahe Ahmadi and Erick Rod and Hairuo Guo and Theodoros Sechopoulos and Yasmin Siahpoosh and DaMarcus Patterson and Qianli Liao},
-  title = {MathNet: Large-scale Mathematics Dataset for Machine Learning},
-  year = 2017,
-  publisher = {GitHub},
-  url = {https://github.com/brando90/MathNet-large-scale-Mathematics-Dataset-for-Machine-Learning}
-}
-```
-
-Machine-readable metadata is in [`CITATION.cff`](CITATION.cff).
+The 2017 release is the GitHub record cited at the end of this file. It is not a frozen table of rows. The dataset is the set of generators in this repository.
 
 ## How the generator works
 
@@ -125,3 +111,17 @@ The study in progress is a frontier-LLM evaluation of that split, an arXiv paper
 | `AGENTS.md`, `CLAUDE.md`, `.cursor/rules/` | Instructions for agents: experiments on `main`, no invented numbers |
 
 The trunk is `main`.
+
+## Citation
+
+```
+@misc{MathNet,
+  author = {Brando Miranda and Elahe Ahmadi and Erick Rod and Hairuo Guo and Theodoros Sechopoulos and Yasmin Siahpoosh and DaMarcus Patterson and Skylar Brooks and Qianli Liao},
+  title = {MathNet: Large-scale Mathematics Dataset for Machine Learning},
+  year = 2017,
+  publisher = {GitHub},
+  url = {https://github.com/brando90/MathNet-large-scale-Mathematics-Dataset-for-Machine-Learning}
+}
+```
+
+Machine-readable metadata is in [`CITATION.cff`](CITATION.cff).

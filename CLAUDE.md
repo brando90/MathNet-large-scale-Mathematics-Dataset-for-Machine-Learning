@@ -24,7 +24,7 @@ Shared state lives in `brando90/agent-sync`. Read `PRIORITIES.md` and your side'
 
 Run the frontier-LLM evaluation of MathNet before unrelated refactors, new generators, or documentation-only work.
 
-MathNet (2017) is a large-scale mathematics dataset generator for machine learning. Authors: Brando Miranda, Elahe Ahmadi, Erick Rod, Hairuo Guo, Theodoros Sechopoulos, Yasmin Siahpoosh, DaMarcus Patterson, Qianli Liao. Each question file is a program that regenerates one problem: new symbols, names, numbers, and wording, with the answer computed by the same program. The description instance (`debug=True`) is the original problem. The seeded regenerations are the functional variations. That split is the Putnam-AXIOM-style contamination measure.
+MathNet (2017) is a large-scale mathematics dataset generator for machine learning. Authors: Brando Miranda, Elahe Ahmadi, Erick Rod, Hairuo Guo, Theodoros Sechopoulos, Yasmin Siahpoosh, DaMarcus Patterson, Skylar Brooks, Qianli Liao. Each question file is a program that regenerates one problem: new symbols, names, numbers, and wording, with the answer computed by the same program. The description instance (`debug=True`) is the original problem. The seeded regenerations are the functional variations. That split is the Putnam-AXIOM-style contamination measure.
 
 The study to run is `experiments/01_frontier_llm_eval_start_04Dec2026/`. Its protocol is already committed. Scores are **results in progress** until a command in that folder prints them. Do not invent counts. The paper and the Stanford Digital Repository deposit use the measured table.
 
