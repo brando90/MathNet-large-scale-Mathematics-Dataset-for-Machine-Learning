@@ -47,7 +47,8 @@ class QA_constraint(QAGen):
         if self.debug:
             x, y, z = symbols('x y z')
         else:
-            x, y, z = self.get_symbols(3)
+            alt_coords = utils.get_alt_coords(3)
+            x, y, z = self.get_symbols(3, ' '.join(alt_coords))
         return x, y, z
 
     def init_qa_variables(self):

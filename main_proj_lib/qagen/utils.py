@@ -97,6 +97,21 @@ def get_classes(question):
 
     return classes
 
+def get_alt_coords(n):
+    '''
+    Returns a list of symbols to represent a coordinate system.
+    '''
+    alt_coords = []
+    symbols = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z']
+
+    symbol = random.choice(symbols)
+
+    for i in range(1, n+1):
+        char = symbol + '_' + str(i)
+        alt_coords.append(char)
+
+    return alt_coords
+
 def display_latex(q_str,a_str):
     '''
     Displays strings with latex if arguments are in latex format
