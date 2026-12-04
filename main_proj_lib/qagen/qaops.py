@@ -7,7 +7,6 @@ import sympy
 
 import pdb
 
-import qagen.utils
 from qagen.delayed_execution import *
 
 #ans = 'Mary had  x = 2 , y = 3 , z = 4 , goats, lambs, dogs  respectively. Each was decreased by d = 1 by the wolf named Gary.'
@@ -142,24 +141,65 @@ class QAOps:
         '''
         args_out = []
         for arg in args:
-            if isinstance(arg, sympy.Expr):
+            if isinstance(arg, (sympy.Basic, sympy.MatrixBase)):
                 args_out.append( self.sympy2text(arg) )
             else:
-                args_out.append( str(arg) )
+                as_int = self._integral_plain_number(arg)
+                args_out.append( as_int if as_int is not None else str(arg) )
         return args_out
+
+    def _integral_plain_number(self, arg):
+        '''
+        Return a decimal string when arg is an integer stored as a float.
+        Leave booleans and non-integral numbers alone.
+        '''
+        if isinstance(arg, bool):
+            return None
+        is_integer = getattr(arg, 'is_integer', None)
+        if not callable(is_integer):
+            return None
+        try:
+            if is_integer():
+                return str(int(arg))
+        except (TypeError, ValueError, OverflowError):
+            return None
+        return None
+
+    def _integers_not_floats(self, expr):
+        '''
+        Rewrite whole-number Float atoms as Integers so latex does not print 15.0.
+        '''
+        if not isinstance(expr, sympy.Basic):
+            return expr
+        floats = []
+        for number in expr.atoms(sympy.Float):
+            # Float.is_integer is often None even for 15.0. Compare to int instead.
+            try:
+                as_int = int(number)
+            except (TypeError, ValueError, OverflowError):
+                continue
+            # Float(15) == 15 is False in SymPy; equals() is the numerical check.
+            if number.equals(as_int) is True:
+                floats.append(number)
+        if not floats:
+            return expr
+        return expr.xreplace({number: sympy.Integer(int(number)) for number in floats})
 
     def sympy2text(self,sympy_var):
         '''
         Converts sympy expression to text.
+        Whole-number floats are printed as integers. Matrices use the same path.
         '''
-        # TODO: improve this!
+        if isinstance(sympy_var, sympy.MatrixBase):
+            expr = sympy_var.applyfunc(self._integers_not_floats)
+        else:
+            expr = self._integers_not_floats(sympy_var)
         if self.use_latex:
-            str_symp_var = sympy.latex(sympy_var)
+            str_symp_var = sympy.latex(expr)
             if self.latex_visualize:
                 str_symp_var = '$%s$' % (str_symp_var,)
         else:
-            #str_symp_var = srepr(sympy_var) #TODO why do we have this? it seems to make things be displayed weirdly
-            str_symp_var = str(sympy_var)
+            str_symp_var = str(expr)
         return str_symp_var
 
     ##
@@ -172,7 +212,12 @@ class QAOps:
         # TODO: we could eventually extend it to also have like x_1 x_2 x_3
         if symbols_str != None or symbols_list != None:
             if symbols_str != None:
-                symbols = sympy.symbols(symbols_str, integer=integer)
+                # Pass integer only when requested. integer=False is a different
+                # symbol from the default, which has no integer assumption.
+                if integer:
+                    symbols = sympy.symbols(symbols_str, integer=True)
+                else:
+                    symbols = sympy.symbols(symbols_str)
             else:
                 symbols = symbols_list
             if set(symbols).issubset(set(self.sympy_vars)):
@@ -184,7 +229,8 @@ class QAOps:
                 letters = list(string.ascii_letters)
             else:
                 letters = list(string.ascii_lowercase)
-            symbols = sympy.symbols(" ".join(letters), integer=integer)
+            joined = " ".join(letters)
+            symbols = sympy.symbols(joined, integer=True) if integer else sympy.symbols(joined)
         if set(symbols).issubset(self.sympy_vars):
             # TODO if this is true then library starts using x_1,x_2,...etc to avoid issue, note at this point
             # the user is relying on use so we can do whatever we want
@@ -192,12 +238,17 @@ class QAOps:
         choices_for_symbols = [x for x in symbols if x not in self.sympy_vars]#constrain possible symbols to those not yet assigned
         symbols = random.sample(choices_for_symbols, num) # Return a k length list of unique elements chosen from the population sequence.
         self.sympy_vars += symbols
+        # One name is a symbol, not a 1-tuple, so `x = get_symbols(1)` is usable in an expression.
+        if num == 1:
+            return symbols[0]
         return tuple(symbols)
 
     #TODO: Test cases for get_names
     def get_names(self, num, names_list=None, full_name=True):
         '''
-        Get n=num names from list of given names, or draw them randomly using Faker
+        Get n=num names from list of given names, or draw them randomly using Faker.
+
+        num > 1 returns a tuple. num == 1 returns the name string, not a 1-tuple.
         '''
         #
         if names_list == None: #if no given list, generate using faker
@@ -219,10 +270,12 @@ class QAOps:
             choices_for_names = [x for x in names_list if x not in self.names]#constrain possible symbols to those not yet assigned
             names = random.sample(choices_for_names, num) # Return a k length list of unique elements chosen from the population sequence.
             self.names += (names)
+        if num == 1:
+            return names[0]
         return tuple(names)
 
     def get_name(self):
-        return self.get_names(1)[0]
+        return self.get_names(1)
 
     def get_symbol(self):
         return self.get_symbols(1)
@@ -230,7 +283,7 @@ class QAOps:
     def register_qa_variables(self, variables):
         # add args to duplicate checker lists
         for var in variables:
-            if isinstance(var, sympy.Expr): #if its of Sympy type
+            if isinstance(var, (sympy.Basic, sympy.MatrixBase)):
                 self.sympy_vars.append(var)
             else:
                 self.names.append(var)

@@ -176,7 +176,8 @@ class Test_QAOps(unittest.TestCase):
         test1a, test1b = qag.get_names(2)
         test2a, test2b = qag.get_names(2, full_name=False)
         names_list = ['Harry', 'Dick', 'Bob']
-        test3 = qag.get_names(1, names_list=names_list)[0]
+        test3 = qag.get_names(1, names_list=names_list)
+        self.assertIsInstance(test3, str)
         self.assertNotEqual(test1a, test1b, msg='Names generated from list should not contain duplicates')
         self.assertTrue((' ' in test1a and ' ' in test1b), msg='If full_name flag is on, names should be full names')
         self.assertNotEqual(test2a, test2b, msg='Names generated from list should not contain duplicates')
@@ -202,6 +203,41 @@ class Test_QAOps(unittest.TestCase):
         self.assertTrue('Harry' in qag.names, msg='Registered names should be in qag.names')
         self.assertTrue(expr1 in qag.sympy_vars, msg='Registered expressions should be in sympy_vars')
         self.assertTrue(x in qag.sympy_vars, msg='Registered symbols should be in sympy_vars')
+
+    def test_get_symbols_one_is_not_a_tuple(self):
+        qag = utg.QA_unit_tester_example()
+        symbol = qag.get_symbols(1)
+        self.assertNotIsInstance(symbol, tuple)
+        self.assertTrue(symbol.is_Symbol)
+
+    def test_integral_floats_print_as_integers(self):
+        qag = utg.QA_unit_tester_example()
+        qag.generator_unit_test = False
+        x = symbols('x')
+        printed = qag.sympy2text(Eq(x, Float(15)))
+        self.assertNotIn('15.0', printed)
+        self.assertIn('15', printed)
+        self.assertEqual(qag.seqg('n =', 15.0), 'n = 15')
+
+    def test_matrix_prints(self):
+        qag = utg.QA_unit_tester_example()
+        qag.generator_unit_test = False
+        matrix = Matrix([[1, 2], [3, 4]])
+        printed = qag.seqg(matrix)
+        self.assertIn('1', printed)
+        self.assertNotIn('1.0', printed)
+
+    def test_resetting_seed_repeats_choice_and_perm(self):
+        qag = utg.QA_unit_tester_example()
+        qag.generator_unit_test = False
+        qag.debug = False
+        def once(seed):
+            qag._seed_all(seed)
+            return qag.choiceg('a', 'b', 'c'), qag.perg('a', 'b', 'c')
+        first = once(0)
+        self.assertEqual(first, once(0))
+        varied = any(once(seed) != first for seed in range(1, 40))
+        self.assertTrue(varied)
 
 if __name__ == '__main__':
     unittest.main()

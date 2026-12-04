@@ -58,7 +58,7 @@ class QA_constraint(QAGen):
         else:
             colleges = utils.get_colleges()
             Yale, MIT, Duke = self.get_names(3, names_list=colleges)
-            Sally = self.get_names(1)[0]
+            Sally = self.get_names(1)
         return Yale, MIT, Duke, Sally
 
     def init_qa_variables(self):

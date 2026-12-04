@@ -5,7 +5,6 @@ import string
 import re
 import importlib.util
 import inspect
-from qagen.qagen import *
 
 import matplotlib.pyplot as plt
 from matplotlib import rcParams
@@ -89,6 +88,7 @@ def make_strings_to_single_spaced(inp_string):
     return string_single_spaces
 
 def get_classes(question):
+    from qagen.qagen import QAGen
     file_spec = importlib.util.spec_from_file_location(question, question)
     file_module = importlib.util.module_from_spec(file_spec)
     file_spec.loader.exec_module(file_module)

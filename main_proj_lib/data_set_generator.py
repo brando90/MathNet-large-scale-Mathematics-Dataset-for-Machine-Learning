@@ -4,52 +4,69 @@ import glob
 from qagen.qagen import *
 from qagen import utils
 
+def _generate_one(qa, qa_format_type, seed, nb_questions, nb_answers):
+    if qa_format_type == 'many_to_many':
+        return qa.generate_many_to_many(nb_questions=nb_questions, nb_answers=nb_answers, seed=seed)
+    if qa_format_type == 'many_to_one':
+        return qa.generate_many_to_one(nb_questions=nb_questions, seed_output_format=seed)
+    if qa_format_type in ('mc', 'MC'):
+        return qa.generate_single_qa_MC(nb_answers_choices=nb_answers, seed=seed)
+    if qa_format_type in ('single', 'NL+Sympy'):
+        return qa.get_single_qa(seed=seed)
+    raise ValueError('Unknown qa_format_type: {}'.format(qa_format_type))
+
 def make_qa_to_data_set(path_to_qa, number_examples,qa_format_type, nb_questions=1, nb_answers=5):
     '''
     Generates a data set from a path to qa file.
     The type of q,a are generated according to the qa_format_type of qa's.
-    Generates at most number_examples examples.
-    The qa_format_type indicates if its a NL+Symy, vNL+vSymy, MC etc.
+    Generates at most number_examples distinct examples.
+    A question that throws, or that repeats a pair, is skipped. The loop stops
+    after five attempts per requested example so a low-variation question cannot
+    spin forever.
     '''
-     
-    # TODO The library should be careful of not generating repeated examples?
-    # also there should not be a infinit loop if it keeps trying to generate
-    # unique examples CHECK THIS.
     taxonomy_base = os.path.abspath('../math_taxonomy/')
     classes = utils.get_classes(os.path.join(taxonomy_base, path_to_qa))#get classes declared in file
-    qa = classes[0]
-    qa = qa()#make instance of class
+    if not classes:
+        return []
+    qa = classes[0]()
     dataset = []
-    for n in range(number_examples):
-        #try:
-            #generate qa based on format
-        if qa_format_type == 'many_to_many':
-            q, a = qa.generate_many_to_many(nb_questions=nb_questions, nb_answers=nb_answers, seed=n)
-        elif qa_format_type == 'many_to_one':
-            q, a = qa.generate_many_to_one(nb_questions=nb_questions, seed_output_format=n)
-        #except:
-            #print(str(qa) + 'skipped due to error')
-        dataset.append((q, a)) 
-    assert len(dataset) == len(set(dataset))
-    return dataset 
-    
+    seen = set()
+    attempts = 0
+    attempt_limit = max(number_examples, 1) * 5
+    while len(dataset) < number_examples and attempts < attempt_limit:
+        try:
+            pair = _generate_one(qa, qa_format_type, attempts, nb_questions, nb_answers)
+        except Exception:
+            attempts += 1
+            continue
+        key = repr(pair)
+        attempts += 1
+        if key in seen:
+            continue
+        seen.add(key)
+        dataset.append(pair)
+    return dataset
+
 
 def make_subject_to_data_set(path_to_folder,number_examples,qa_format_type, recursive=False, nb_questions=1, nb_answers=5):
-     
     '''
     Generates data sets from a path to a math subject.
     The type of q,a are generated according to the qa_format_type of qa's.
-    Generates at most number_examples examples. The library should be careful
-    of not generating repeated examples? CHECK THIS.
-    The qa_format_type indicates if its a NL+Symy, vNL+vSymy, MC etc.
+    Generates at most number_examples examples per question file.
+    One failing file does not discard the rest of the subject.
     '''
-    
     taxonomy_base = os.path.abspath('../math_taxonomy/')
-    folder_path = os.path.join(taxonomy_base, path_to_qa)
-    filenames = glob.iglob(folder_path+'*.py', recursive)
+    folder_path = os.path.join(taxonomy_base, path_to_folder)
+    pattern = '**/*.py' if recursive else '*.py'
+    filenames = glob.glob(os.path.join(folder_path, pattern), recursive=recursive)
     dataset = []
     for filename in filenames:
-        file_dataset = make_qa_to_data_set(filename, number_examples, qa_format_type)    
+        if os.path.basename(filename) == '__init__.py':
+            continue
+        try:
+            file_dataset = make_qa_to_data_set(filename, number_examples, qa_format_type, nb_questions, nb_answers)
+        except Exception:
+            continue
         dataset.append(file_dataset)
     return dataset
 

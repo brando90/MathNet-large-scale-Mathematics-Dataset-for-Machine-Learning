@@ -1,5 +1,9 @@
 import sympy as sym
-from sympy.core.numbers import igcd, igcdex
+try:
+    from sympy.core.numbers import igcd, igcdex
+except ImportError:  # SymPy >= 1.12 moved igcdex
+    from sympy.core.numbers import igcd
+    from sympy.core.intfunc import igcdex
 import random
 import numpy as np
 import pdb

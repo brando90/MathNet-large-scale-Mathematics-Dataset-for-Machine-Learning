@@ -57,6 +57,9 @@ class QAGen(QA,QAOps):
         # while there are duplicats keep trying to generate different
         tries = 0
         while tries < 30:
+            # Drop symbols remembered by the previous attempt. Otherwise a
+            # retry treats those names as already used and raises.
+            self.reset_variables_states()
             variables_consistent = self.init_consistent_qa_variables()
             self.register_qa_variables(variables_consistent)
             variables = self.init_qa_variables()
@@ -133,6 +136,14 @@ class QAGen(QA,QAOps):
             a_str = self.A(*variables,*variables_consistent)
             ans_list.append(a_str)
         return q_str, ans_list
+
+    def generate_many_to_one(self, nb_questions, seed=None, seed_output_format=None):
+        '''
+        Alias used by the dataset maker. `seed_output_format` is the seed.
+        '''
+        if seed is None:
+            seed = 0 if seed_output_format is None else seed_output_format
+        return self.generate_single_qa_many_to_one(nb_questions, seed)
 
     def generate_many_to_many(self,nb_questions,nb_answers,seed):
         '''

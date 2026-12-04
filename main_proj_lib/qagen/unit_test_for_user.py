@@ -18,13 +18,13 @@ def run_unit_test_for_user(qa_constructor,*args,user_defined_unit_test=None,**kw
     # TODO: is it possible to not have to add tests individually like this but
     # instead just have one single class with the test rather than having to make
     # multiple classes for each test?
-    test_suite.addTest( Test_author_and_description_and_keywords(qa_constructor,arg,kwargs) )
-    test_suite.addTest( Test_basic_user_test(qa_constructor,arg,kwargs) )
-    test_suite.addTest( Test_basic_uses_generators(qa_constructor,arg,kwargs) )
-    test_suite.addTest( Test_seed_all_provides_variation(qa_constructor,arg,kwargs) )
-    test_suite.addTest( Test_all_funcs_with_seed_are_deterministic(qa_constructor,arg,kwargs) )
-    test_suite.addTest( Test_user_does_not_set_latex_flag_in_Q_or_A(qa_constructor,arg,kwargs) )
-    test_suite.addTest( Test_user_has_random_np_faker_seeded(qa_constructor,arg,kwargs) )
+    test_suite.addTest( Test_author_and_description_and_keywords(qa_constructor,args,kwargs) )
+    test_suite.addTest( Test_basic_user_test(qa_constructor,args,kwargs) )
+    test_suite.addTest( Test_basic_uses_generators(qa_constructor,args,kwargs) )
+    test_suite.addTest( Test_seed_all_provides_variation(qa_constructor,args,kwargs) )
+    test_suite.addTest( Test_all_funcs_with_seed_are_deterministic(qa_constructor,args,kwargs) )
+    test_suite.addTest( Test_user_does_not_set_latex_flag_in_Q_or_A(qa_constructor,args,kwargs) )
+    test_suite.addTest( Test_user_has_random_np_faker_seeded(qa_constructor,args,kwargs) )
     runner.run(test_suite)
 
 class Test_author_and_description_and_keywords(unittest.TestCase):
