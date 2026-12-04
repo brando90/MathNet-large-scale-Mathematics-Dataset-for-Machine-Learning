@@ -181,12 +181,15 @@ class Test_user_does_not_set_latex_flag_in_Q_or_A(unittest.TestCase):
 
     def runTest (self):
         qagenerator = self.qa_constructor()
+        # QAOps initializes this to False. Q and A must leave it there.
+        self.assertFalse(qagenerator.latex_visualize)
         #
         seed = 0 # random.randint()
         original_latex_flag = qagenerator.use_latex
         q_original,a_original = qagenerator.get_single_qa(seed=seed)
         # the latex flag should still be as original
         self.assertEqual(original_latex_flag,qagenerator.use_latex)
+        self.assertFalse(qagenerator.latex_visualize)
         #
         qagenerator.use_latex = True
         seed = 1 # random.randint()
@@ -194,6 +197,7 @@ class Test_user_does_not_set_latex_flag_in_Q_or_A(unittest.TestCase):
         q_original,a_original = qagenerator.get_single_qa(seed=seed)
         # the latex flag should still be as original
         self.assertEqual(original_latex_flag,qagenerator.use_latex)
+        self.assertFalse(qagenerator.latex_visualize)
         #
         qagenerator.use_latex = False
         seed = 2 # random.randint()
@@ -201,6 +205,7 @@ class Test_user_does_not_set_latex_flag_in_Q_or_A(unittest.TestCase):
         q_original,a_original = qagenerator.get_single_qa(seed=seed)
         # the latex flag should still be as original
         self.assertEqual(original_latex_flag,qagenerator.use_latex)
+        self.assertFalse(qagenerator.latex_visualize)
 
 class Test_user_has_random_np_faker_seeded(unittest.TestCase):
     '''
@@ -238,7 +243,6 @@ class Test_user_has_random_np_faker_seeded(unittest.TestCase):
         # since the seeding function should work, it should act deterministically
         self.assertEqual(original_nameA1,original_nameA2)
         self.assertEqual(original_nameB1,original_nameB2)
-
 
 ###
 
