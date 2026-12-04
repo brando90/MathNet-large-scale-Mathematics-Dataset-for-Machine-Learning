@@ -2,7 +2,7 @@
 
 **Doc link:** <https://github.com/brando90/MathNet-large-scale-Mathematics-Dataset-for-Machine-Learning/blob/main/AGENTS.md>
 
-**TLDR:** Prioritize experiments on `main`. The current goal is a modern frontier-LLM evaluation of MathNet, an arXiv paper, and a Stanford Libraries deposit. `AGENTS.md` and `CLAUDE.md` are byte-identical.
+**TLDR:** Prioritize experiments on `main`. The current goal is a modern frontier-LLM evaluation of MathNet, an arXiv paper, and a Stanford Digital Repository deposit. `AGENTS.md` and `CLAUDE.md` are byte-identical.
 
 ## Start here
 
@@ -26,7 +26,7 @@ Run the frontier-LLM evaluation of MathNet before unrelated refactors, new gener
 
 MathNet (2017) is a large-scale mathematics dataset generator for machine learning. Authors: Brando Miranda, Elahe Ahmadi, Erick Rod, Hairuo Guo, Theodoros Sechopoulos, Yasmin Siahpoosh, DaMarcus Patterson, Qianli Liao. Each question file is a program that regenerates one problem: new symbols, names, numbers, and wording, with the answer computed by the same program. The description instance (`debug=True`) is the original problem. The seeded regenerations are the functional variations. That split is the Putnam-AXIOM-style contamination measure.
 
-The study to run is `experiments/01_frontier_llm_eval_start_04Dec2026/`. Its protocol is already committed. Scores are **results in progress** until a command in that folder prints them. Do not invent counts. The paper and the Stanford Libraries deposit use the measured table.
+The study to run is `experiments/01_frontier_llm_eval_start_04Dec2026/`. Its protocol is already committed. Scores are **results in progress** until a command in that folder prints them. Do not invent counts. The paper and the Stanford Digital Repository deposit use the measured table.
 
 ## Experiments on main
 

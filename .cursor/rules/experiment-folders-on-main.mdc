@@ -7,6 +7,6 @@ alwaysApply: true
 
 Follow `AGENTS.md`. New studies go in `experiments/NN_<setup_name>_start_<DDMonYYYY>/` on `main`. Lock `PROTOCOL.md` in its own commit before any result. Do not open a branch or a pull request as a substitute. Keep the protocol, code, logs, and `results.md` inside the study folder.
 
-The current study is `experiments/01_frontier_llm_eval_start_04Dec2026/`: frontier-LLM evaluation of MathNet (original problems versus functional regenerations), then an arXiv paper and a Stanford Libraries deposit. Scores stay `results in progress` until a run prints them.
+The current study is `experiments/01_frontier_llm_eval_start_04Dec2026/`: frontier-LLM evaluation of MathNet (original problems versus functional regenerations), then an arXiv paper and a Stanford Digital Repository deposit. Scores stay `results in progress` until a run prints them.
 
 Stage explicit paths. Do not commit credentials, virtualenvs, or generated dataset dumps.

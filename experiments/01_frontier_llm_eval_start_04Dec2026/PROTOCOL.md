@@ -25,4 +25,4 @@ This is the Putnam-AXIOM split: original problem versus functional variation. Th
 
 ## What is not in this protocol
 
-The model list, the sample size, and the judge prompt are not locked here. They go in this folder when the run is specified, still before the scores. The arXiv paper and the Stanford Libraries deposit use the measured table, not a placeholder.
+The model list, the sample size, and the judge prompt are not locked here. They go in this folder when the run is specified, still before the scores. The arXiv paper and the Stanford Digital Repository deposit use the measured table, not a placeholder.
