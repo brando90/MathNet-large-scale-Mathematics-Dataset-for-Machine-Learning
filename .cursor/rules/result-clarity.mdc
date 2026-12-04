@@ -1,0 +1,8 @@
+---
+description: Every reported number names its denominator, source file, and what was not run
+alwaysApply: true
+---
+
+# Result clarity
+
+State the attempted set, the numerator, the denominator, and the file that printed the number. Separate original problems from functionally varied regenerations. Do not report a score on the original wording as a score on the regenerations. The README table and `experiments/01_frontier_llm_eval_start_04Dec2026/results.md` say **results in progress** until a run fills them.

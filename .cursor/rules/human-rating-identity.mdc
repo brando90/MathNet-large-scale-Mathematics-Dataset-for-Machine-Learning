@@ -1,0 +1,8 @@
+---
+description: Human-rating sheets start with rater_name, rater_id
+alwaysApply: true
+---
+
+# Human-rating identity
+
+Follow the human-rating section in `AGENTS.md` (mirrored in `CLAUDE.md`). If this repo collects ratings, active sheets and CSVs start with `rater_name`, then `rater_id`. Use the collection in [trustworthy-theorem-judges experiment 09](https://github.com/brando90/trustworthy-theorem-judges/blob/main/experiments/09_prepare_packets_and_collect_human_ratings_start_28Sep2026/README.md). Do not invent scores. Keep consent records and sealed splits out of git.

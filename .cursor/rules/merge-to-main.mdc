@@ -1,0 +1,10 @@
+---
+description: Land verified work on main and do not leave branches behind
+alwaysApply: true
+---
+
+# Merge to `main`
+
+Commit and push verified work straight to `origin/main`. Never force-push `main`. If a non-`main` branch has unique work, inspect its diff, keep that work, merge it to `main`, and push. Do not delete a remote branch unless Brando asks.
+
+Before pushing: `cmp -s AGENTS.md CLAUDE.md`, `git diff --check`, and `PYTHONPATH=.:tests python3 tests/qaops_tests.py` from `main_proj_lib` when `qagen` changed.

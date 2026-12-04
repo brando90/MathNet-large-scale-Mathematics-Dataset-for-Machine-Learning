@@ -1,0 +1,8 @@
+---
+description: Do not import private prompts, keys, or scores
+alwaysApply: true
+---
+
+# Private material
+
+Do not copy private prompts, API keys, scores, or reports into this repo. The question generators already committed here are the benchmark text this study may ship.

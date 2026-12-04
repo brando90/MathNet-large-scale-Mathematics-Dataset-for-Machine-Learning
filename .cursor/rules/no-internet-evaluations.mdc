@@ -1,0 +1,8 @@
+---
+description: Evaluations run with no internet
+alwaysApply: true
+---
+
+# No internet for evaluations
+
+Follow the internet policy in `AGENTS.md` (mirrored in `CLAUDE.md`). Every evaluation run, solver agents and judge agents alike, has outside network access blocked at run time. Package installs happen before the run only. Generating questions with local SymPy is not an evaluation run. Every result states "no internet" or "internet (allowed hosts: ...)", or "not recorded". Exceptions are Brando's explicit choice, written next to the result.

@@ -1,0 +1,12 @@
+---
+description: Read AGENTS.md before editing this repository
+alwaysApply: true
+---
+
+# Repo rules
+
+Read `AGENTS.md` before working. `CLAUDE.md` is byte-identical.
+
+This is MathNet, the 2017 mathematics dataset generator. `origin` is `brando90/MathNet-large-scale-Mathematics-Dataset-for-Machine-Learning`. The trunk is `main`. Do not push other repositories from this checkout.
+
+Agent configuration patterns come from `brando90/agents-config`. Prioritize the frontier-LLM evaluation in `experiments/01_frontier_llm_eval_start_04Dec2026/` over unrelated refactors.

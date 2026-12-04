@@ -1,0 +1,12 @@
+---
+description: No fabricated numbers; lock the verdict rule before the run
+alwaysApply: true
+---
+
+# Research standards
+
+- Lock `PROTOCOL.md` before measured commands. A later change goes in a new versioned file.
+- Do not invent counts. Unmeasured items stay `not run` or `results in progress`.
+- Every accuracy names the model, the date, the numerator, the denominator, and the source file.
+- Say whether the item is the original wording or a functional regeneration.
+- Do not edit the 2017 BibTeX block in `README.md`.
