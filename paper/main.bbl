@@ -1,4 +1,4 @@
-\begin{thebibliography}{10}
+\begin{thebibliography}{11}
 \providecommand{\natexlab}[1]{#1}
 \providecommand{\url}[1]{\texttt{#1}}
 \expandafter\ifx\csname urlstyle\endcsname\relax
@@ -34,6 +34,12 @@ Hendrycks, D., Burns, C., Kadavath, S., Arora, A., Basart, S., Tang, E., Song, D
 Loshchilov, I. and Hutter, F.
 \newblock Decoupled weight decay regularization, 2017.
 \newblock arXiv:1711.05101.
+
+\bibitem[Miranda et~al.(2017)Miranda, Ahmadi, Rod, Guo, Sechopoulos, Siahpoosh, Patterson, Brooks, and Liao]{mathnet2017}
+Miranda, B., Ahmadi, E., Rod, E., Guo, H., Sechopoulos, T., Siahpoosh, Y., Patterson, D., Brooks, S., and Liao, Q.
+\newblock {MathNet}: Large-scale mathematics dataset for machine learning.
+\newblock GitHub repository, 2017.
+\newblock URL \url{https://github.com/brando90/MathNet-large-scale-Mathematics-Dataset-for-Machine-Learning}.
 
 \bibitem[Mirzadeh et~al.(2024)Mirzadeh, Alizadeh, Shahrokhi, Tuzel, Bengio, and Farajtabar]{mirzadeh2024}
 Mirzadeh, I., Alizadeh, K., Shahrokhi, H., Tuzel, O., Bengio, S., and Farajtabar, M.

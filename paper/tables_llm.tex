@@ -1,5 +1,5 @@
 \begin{table*}[t]
-\caption{Open-weight models answering MathNet problems (temperature 0, one sample, no internet). Accuracy in percent by a Qwen3-32B judge, with Wilson 95\% intervals; gap is original minus regeneration in points with a generator-level bootstrap interval. Models were stopped at 8,192 tokens (Llama-3.1-8B-Instruct: 2,048); Final line: answers with a final-answer line; Cut: answers stopped at the limit (both out of 1,078). Scores measure agreement with the generated reference answers.}
+\caption{Open-weight models answering MathNet problems (temperature 0, one sample, run offline). Accuracy in percent by a Qwen3-32B judge, with Wilson 95\% intervals; gap is original minus regeneration in points with a generator-level bootstrap interval. Models were stopped at 8,192 tokens (Llama-3.1-8B-Instruct: 2,048); Final line: answers with a final-answer line; Cut: answers stopped at the limit (both out of 1,078). Scores measure agreement with the generated reference answers. Source: experiments/01\_frontier\_llm\_eval\_start\_04Dec2026.}
 \label{tab:llm}
 \centering\footnotesize
 \begin{tabular}{lccccc}
@@ -15,7 +15,7 @@ Qwen3-8B & 52.0 [42.3, 61.7] & 24.9 [22.3, 27.7] & 27.1 [17.1, 36.7] & 412 & 622
 \end{tabular}
 \end{table*}
 \begin{table}[t]
-\caption{Post-hoc number-size control: original versus regenerations whose question numbers are all at most 10 in absolute value (30 originals, 251 regenerations, 30 generators). Gap in points with 95\% bootstrap interval over generators, and the gap among questions answered in both conditions (Qwen models only, a different subset; see text).}
+\caption{Post-hoc number-size control: original versus regenerations whose question numbers are all at most 10 in absolute value (30 originals, 251 regenerations, 30 generators). Gap in points with 95\% bootstrap interval over generators, and the gap among questions answered in both conditions (restricted to generators answered in both conditions; denominators as correct/answered, originals then regenerations: gpt-oss-120b 74/98 and 629/973; Llama-3.1-8B-Instruct 33/82 and 196/725; Qwen3.6-27B 25/27 and 163/176; Qwen3-14B 46/59 and 311/419; Qwen3-8B 35/44 and 213/300). Source: experiments/01\_frontier\_llm\_eval\_start\_04Dec2026, posthoc\_counts.md.}
 \label{tab:llmsize}
 \centering\footnotesize\setlength{\tabcolsep}{3pt}
 \begin{tabular}{lcc}

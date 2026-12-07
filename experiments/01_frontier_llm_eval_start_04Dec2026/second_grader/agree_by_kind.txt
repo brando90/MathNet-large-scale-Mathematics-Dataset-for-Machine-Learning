@@ -1,0 +1,2 @@
+regen rows 438 primary_only 11 second_only 28 disagree 39
+orig rows 62 primary_only 0 second_only 1 disagree 1
