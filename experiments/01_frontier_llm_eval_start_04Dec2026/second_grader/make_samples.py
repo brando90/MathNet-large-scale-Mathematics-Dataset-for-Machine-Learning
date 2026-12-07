@@ -1,5 +1,5 @@
 """Build second-grader samples for study 01 v2.1: 100 random answered rows per model (seed 0) with the extracted final answer and the tail of the visible response.
-Usage: python qa3_make.py GRADED_DIR OUT_DIR"""
+Usage: python make_samples.py GRADED_DIR OUT_DIR"""
 import json, random, glob, os, sys
 G, O = sys.argv[1], sys.argv[2]
 os.makedirs(O, exist_ok=True)

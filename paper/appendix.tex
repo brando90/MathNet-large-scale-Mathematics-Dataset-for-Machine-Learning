@@ -1,8 +1,10 @@
+\onecolumn
+\raggedbottom
 \appendix
 \section{Locked predictions and outcomes}
 \label{app:pred}
 Each study's protocol listed predictions before that study's runs (the census was preceded by a 30-seed pilot, Section~\ref{sec:rebuild}); the outcomes are copied from the \texttt{results.md} of the study. Study 01 predictions are those of its second protocol and are scored on the corrected v2.1 grading (Section~\ref{sec:llm}). Missed predictions are kept.
-\begin{table*}[h]
+\begin{table}[!htb]
 \caption{Predictions committed before results, with outcomes. P1 to P5 of Study 03 and P1 to P4 of Study 04 are lists of locked predictions; Study 01 P1 to P3 were locked in its second protocol.}
 \centering\footnotesize
 \begin{tabular}{p{0.05\linewidth}p{0.4\linewidth}p{0.45\linewidth}}
@@ -27,4 +29,24 @@ Study & Prediction & Outcome \\
 01 & Automatic number check agrees with the judge (registered as a check) & Agrees on only 52 to 88\% of rows (rows whose reference contains numbers; no threshold was predicted); not used for any headline number \\
 \bottomrule
 \end{tabular}
-\end{table*}
+\end{table}
+
+\clearpage
+\section{Artifact map}
+\label{app:artifacts}
+Paths are relative to \texttt{experiments/} in the repository (branch \texttt{main}); \texttt{03} and \texttt{04} abbreviate the folders of Studies 03 and 04. Per-row graded language-model files and dataset shards are not in the repository (Section~\ref{sec:limits}).
+Raw outputs are what a script reads; summaries are what the paper's table and figure scripts (\texttt{paper/make\_tables.py}, \texttt{paper/make\_figs.py}) read.
+\begin{center}\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.18\linewidth}>{\raggedright\arraybackslash}p{0.32\linewidth}>{\raggedright\arraybackslash}p{0.3\linewidth}>{\raggedright\arraybackslash}p{0.1\linewidth}}
+\toprule
+Paper item & Raw outputs & Summary and script & Raw in repository \\
+\midrule
+Table~\ref{tab:main}, Figure~\ref{fig:models} & \texttt{03/runs/*/results.json}, \texttt{log.txt}; baselines from \texttt{03/baselines.py} & \texttt{03/numbers.json} from \texttt{03/aggregate.py} & yes \\
+Tables~\ref{tab:scaling}, \ref{tab:contrast}, Figure~\ref{fig:contrast} & \texttt{04/runs/*/results.json}, \texttt{log.txt} (pooled with the Study 03 runs in one directory) & \texttt{03/numbers.json} from \texttt{03/aggregate.py}; \texttt{make build-summary} checks this & yes \\
+Table~\ref{tab:llm} & per-row graded files of the five models (v2.1) & \texttt{01/numbers.json} from \texttt{01/summarize.py} & no \\
+Table~\ref{tab:llmsize}, post-hoc controls and cut counts by kind (Section~\ref{sec:llm}) & the same graded files & \texttt{01/posthoc.json}, \texttt{01/posthoc\_counts.json}, \texttt{01/truncation\_by\_kind.md} from \texttt{01/posthoc.py}, \texttt{posthoc\_counts.py}, \texttt{truncation\_by\_kind.py} & no \\
+Second-grader agreement and disagreement by kind & files in \texttt{01/second\_grader/}: \texttt{sample\_*.jsonl} (100 answered rows per model), \texttt{out\_*.jsonl} (second-grader answers), \texttt{primary\_*.json} & \texttt{01/second\_grader/agree.json}, \texttt{agree\_by\_kind.txt} from \texttt{agree.py}, \texttt{agree\_by\_kind.py} & yes \\
+Generator census (Section~\ref{sec:rebuild}) & \texttt{02/census.json}, \texttt{02/sample200.jsonl}; dataset shards from \texttt{02/build\_dataset.py} & \texttt{02/census.md}, \texttt{02/manifest.json} from \texttt{02/summarize\_census.py} & census yes, shards no \\
+\bottomrule
+\end{tabular}
+\end{center}
