@@ -1,0 +1,821 @@
+{
+ "args": {
+  "data": "/lfs/skampere1/0/brando9/at3883/data",
+  "out": "/lfs/skampere1/0/brando9/at3883/runs/g17_alg_s0",
+  "model": "gru2017",
+  "scope": "algebra",
+  "n_train": 1000,
+  "d_model": 256,
+  "layers": 4,
+  "heads": 8,
+  "dropout": 0.1,
+  "lr": 0.0005,
+  "steps": 20000,
+  "warmup": 1000,
+  "bs": 128,
+  "epochs": 50,
+  "max_src": 1024,
+  "max_tgt": 1024,
+  "log_every": 200,
+  "seed": 0,
+  "orig_repeat": 0
+ },
+ "sizes": {
+  "train": 5572,
+  "val": 350,
+  "A_regen_seen_gen": 350,
+  "B_orig_seen_gen": 7,
+  "C_regen_heldout_gen": 50,
+  "D_orig_heldout_gen": 1
+ },
+ "n_params": null,
+ "train_sec": 17,
+ "log": [
+  {
+   "epoch": 1,
+   "train_mse": 0.013340342751779706,
+   "val_mse": 0.01230703480541706,
+   "sec": 1
+  },
+  {
+   "epoch": 2,
+   "train_mse": 0.012047756168448446,
+   "val_mse": 0.011933471076190472,
+   "sec": 1
+  },
+  {
+   "epoch": 3,
+   "train_mse": 0.011620132472534576,
+   "val_mse": 0.011570073664188385,
+   "sec": 1
+  },
+  {
+   "epoch": 4,
+   "train_mse": 0.011461548026509406,
+   "val_mse": 0.011595811694860458,
+   "sec": 1
+  },
+  {
+   "epoch": 5,
+   "train_mse": 0.011379348100761416,
+   "val_mse": 0.011382500641047955,
+   "sec": 2
+  },
+  {
+   "epoch": 6,
+   "train_mse": 0.011316364806891558,
+   "val_mse": 0.011271552182734013,
+   "sec": 2
+  },
+  {
+   "epoch": 7,
+   "train_mse": 0.011198476572672797,
+   "val_mse": 0.011209283024072647,
+   "sec": 2
+  },
+  {
+   "epoch": 8,
+   "train_mse": 0.011083633055253929,
+   "val_mse": 0.01109396107494831,
+   "sec": 3
+  },
+  {
+   "epoch": 9,
+   "train_mse": 0.011020431053682316,
+   "val_mse": 0.01100380439311266,
+   "sec": 3
+  },
+  {
+   "epoch": 10,
+   "train_mse": 0.010908249575759726,
+   "val_mse": 0.010918195359408855,
+   "sec": 3
+  },
+  {
+   "epoch": 11,
+   "train_mse": 0.010794684633864016,
+   "val_mse": 0.010905641131103039,
+   "sec": 4
+  },
+  {
+   "epoch": 12,
+   "train_mse": 0.010724937715096304,
+   "val_mse": 0.010696562938392162,
+   "sec": 4
+  },
+  {
+   "epoch": 13,
+   "train_mse": 0.010529262234362569,
+   "val_mse": 0.01056002452969551,
+   "sec": 4
+  },
+  {
+   "epoch": 14,
+   "train_mse": 0.010484393089688774,
+   "val_mse": 0.010456155985593796,
+   "sec": 5
+  },
+  {
+   "epoch": 15,
+   "train_mse": 0.010324748546521567,
+   "val_mse": 0.010321487672626972,
+   "sec": 5
+  },
+  {
+   "epoch": 16,
+   "train_mse": 0.010216258928896452,
+   "val_mse": 0.010223017074167728,
+   "sec": 5
+  },
+  {
+   "epoch": 17,
+   "train_mse": 0.010087180018895664,
+   "val_mse": 0.010112780146300793,
+   "sec": 6
+  },
+  {
+   "epoch": 18,
+   "train_mse": 0.009890490418135564,
+   "val_mse": 0.009911010041832924,
+   "sec": 6
+  },
+  {
+   "epoch": 19,
+   "train_mse": 0.009729136342459544,
+   "val_mse": 0.009759288281202316,
+   "sec": 6
+  },
+  {
+   "epoch": 20,
+   "train_mse": 0.009506246387926435,
+   "val_mse": 0.009449249133467674,
+   "sec": 6
+  },
+  {
+   "epoch": 21,
+   "train_mse": 0.009235714897861048,
+   "val_mse": 0.009221482090651989,
+   "sec": 7
+  },
+  {
+   "epoch": 22,
+   "train_mse": 0.008973671242391472,
+   "val_mse": 0.008932702243328094,
+   "sec": 7
+  },
+  {
+   "epoch": 23,
+   "train_mse": 0.008734771356050778,
+   "val_mse": 0.008721494115889072,
+   "sec": 7
+  },
+  {
+   "epoch": 24,
+   "train_mse": 0.008509754568300954,
+   "val_mse": 0.00846902932971716,
+   "sec": 8
+  },
+  {
+   "epoch": 25,
+   "train_mse": 0.0083505541844359,
+   "val_mse": 0.008370372466742992,
+   "sec": 8
+  },
+  {
+   "epoch": 26,
+   "train_mse": 0.008257774815327044,
+   "val_mse": 0.008288559503853321,
+   "sec": 8
+  },
+  {
+   "epoch": 27,
+   "train_mse": 0.008118438605307378,
+   "val_mse": 0.008167815394699574,
+   "sec": 9
+  },
+  {
+   "epoch": 28,
+   "train_mse": 0.007990785635745705,
+   "val_mse": 0.00801660493016243,
+   "sec": 9
+  },
+  {
+   "epoch": 29,
+   "train_mse": 0.00794602219518127,
+   "val_mse": 0.007919575087726116,
+   "sec": 9
+  },
+  {
+   "epoch": 30,
+   "train_mse": 0.007792161627520847,
+   "val_mse": 0.00799517147243023,
+   "sec": 10
+  },
+  {
+   "epoch": 31,
+   "train_mse": 0.007701117009504806,
+   "val_mse": 0.007668930105865002,
+   "sec": 10
+  },
+  {
+   "epoch": 32,
+   "train_mse": 0.007577751961396974,
+   "val_mse": 0.007641840260475874,
+   "sec": 10
+  },
+  {
+   "epoch": 33,
+   "train_mse": 0.007512790829542294,
+   "val_mse": 0.007559997495263815,
+   "sec": 10
+  },
+  {
+   "epoch": 34,
+   "train_mse": 0.007425756154585916,
+   "val_mse": 0.007534470409154892,
+   "sec": 11
+  },
+  {
+   "epoch": 35,
+   "train_mse": 0.007381674872038716,
+   "val_mse": 0.00745969545096159,
+   "sec": 11
+  },
+  {
+   "epoch": 36,
+   "train_mse": 0.007289591082221342,
+   "val_mse": 0.0074236285872757435,
+   "sec": 11
+  },
+  {
+   "epoch": 37,
+   "train_mse": 0.007159836710298973,
+   "val_mse": 0.007116095162928104,
+   "sec": 12
+  },
+  {
+   "epoch": 38,
+   "train_mse": 0.006983809743400153,
+   "val_mse": 0.007179431617259979,
+   "sec": 12
+  },
+  {
+   "epoch": 39,
+   "train_mse": 0.006881151594387398,
+   "val_mse": 0.006949485279619694,
+   "sec": 12
+  },
+  {
+   "epoch": 40,
+   "train_mse": 0.006801755815391393,
+   "val_mse": 0.006891499739140272,
+   "sec": 13
+  },
+  {
+   "epoch": 41,
+   "train_mse": 0.006726771220698557,
+   "val_mse": 0.006733974441885948,
+   "sec": 13
+  },
+  {
+   "epoch": 42,
+   "train_mse": 0.00667080642456257,
+   "val_mse": 0.0067167640663683414,
+   "sec": 13
+  },
+  {
+   "epoch": 43,
+   "train_mse": 0.006578120682455401,
+   "val_mse": 0.006544475443661213,
+   "sec": 14
+  },
+  {
+   "epoch": 44,
+   "train_mse": 0.006457393843552254,
+   "val_mse": 0.00651108892634511,
+   "sec": 14
+  },
+  {
+   "epoch": 45,
+   "train_mse": 0.006407895797364847,
+   "val_mse": 0.0067564258351922035,
+   "sec": 14
+  },
+  {
+   "epoch": 46,
+   "train_mse": 0.006352790070420876,
+   "val_mse": 0.006314467638731003,
+   "sec": 14
+  },
+  {
+   "epoch": 47,
+   "train_mse": 0.006437991996484957,
+   "val_mse": 0.007109210826456547,
+   "sec": 15
+  },
+  {
+   "epoch": 48,
+   "train_mse": 0.006477144205165868,
+   "val_mse": 0.006276553496718407,
+   "sec": 15
+  },
+  {
+   "epoch": 49,
+   "train_mse": 0.006309178300143058,
+   "val_mse": 0.006178237963467836,
+   "sec": 15
+  },
+  {
+   "epoch": 50,
+   "train_mse": 0.006040986075433076,
+   "val_mse": 0.006101086735725403,
+   "sec": 16
+  }
+ ],
+ "conditions": {
+  "A_regen_seen_gen": {
+   "n": 350,
+   "mean": {
+    "em": 0.0,
+    "skeleton": 0.0,
+    "close1pct": 0.0,
+    "char_sim": 0.6198155906092533,
+    "num_pos_acc": 0.05160675381263616
+   },
+   "per_gen": {
+    "mathematics/algebra/angle_2d_vectors": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/algebra/angle_3d_vectors": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/algebra/constraint_inequality_new_lib": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/algebra/geometric_series": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/algebra/perp_dot_product": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/algebra/simple_2d_dot_product": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/algebra/simple_multiply_set_variable": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    }
+   },
+   "examples": [
+    {
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "q": "Find the angle between the 2-d vectors v = (4, -1) and u = (-5, -4)",
+     "pred": "the angle between the 2-d vectors v = (-,, -) and u = (-,, -)) is  s...",
+     "target": "the angle between the 2-d vectors v = (4, -1) and u = (-5, -4) is 127.3"
+    },
+    {
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "q": "Find the angle between the 2-d vectors v = (-2, 4) and u = (-1, 1)",
+     "pred": "the angle between the 2-d vectors v = (-,  -) and u = (-,, -) is  s....",
+     "target": "the angle between the 2-d vectors v = (-2, 4) and u = (-1, 1) is 18.434"
+    },
+    {
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "q": "Find the angle between the 2-d vectors v = (-3, 0) and u = (-4, -2)",
+     "pred": "the angle between the 2-d vectors v = (-,, -) and u = (-,, -)) is  s...",
+     "target": "the angle between the 2-d vectors v = (-3, 0) and u = (-4, -2) is 26.56"
+    },
+    {
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "q": "Find the angle between the 2-d vectors v = (1, 2) and u = (0, 3)",
+     "pred": "the angle between the 2-d vectors v = (-, -) and u = (-, -) is  is ....",
+     "target": "the angle between the 2-d vectors v = (1, 2) and u = (0, 3) is 26.56505"
+    },
+    {
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "q": "Find the angle between the 2-d vectors v = (0, -3) and u = (2, -1)",
+     "pred": "the angle between the 2-d vectors v = (-,  )) and u = (-,  )) is  s. ..",
+     "target": "the angle between the 2-d vectors v = (0, -3) and u = (2, -1) is 63.434"
+    },
+    {
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "q": "Find the angle between the 2-d vectors v = (-4, 1) and u = (-2, 3)",
+     "pred": "the angle between the 2-d vectors v = (-,  -) and u = (-,, -) is  s....",
+     "target": "the angle between the 2-d vectors v = (-4, 1) and u = (-2, 3) is 42.273"
+    },
+    {
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "q": "Find the angle between the 2-d vectors v = (1, -3) and u = (3, -5)",
+     "pred": "the angle between the 2-d vectors v = (-,  )) and u = (-,  )) is 1s....",
+     "target": "the angle between the 2-d vectors v = (1, -3) and u = (3, -5) is 12.528"
+    },
+    {
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "q": "Find the angle between the 2-d vectors v = (-4, 0) and u = (-3, -1)",
+     "pred": "the angle between the 2-d vectors v = (-,, -) and u = (-,, -)) is  s...",
+     "target": "the angle between the 2-d vectors v = (-4, 0) and u = (-3, -1) is 18.43"
+    },
+    {
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "q": "Find the angle between the 2-d vectors v = (-3, -2) and u = (2, -1)",
+     "pred": "the angle between the 2-d vectors v = (-,, -)) and u = (-,, -) is  ....",
+     "target": "the angle between the 2-d vectors v = (-3, -2) and u = (2, -1) is 119.7"
+    },
+    {
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "q": "Find the angle between the 2-d vectors v = (2, -5) and u = (-1, -3)",
+     "pred": "the angle between the 2-d vectors v = (-,, -) and u = (-,, -)) is  s.. ",
+     "target": "the angle between the 2-d vectors v = (2, -5) and u = (-1, -3) is 40.23"
+    },
+    {
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "q": "Find the angle between the 2-d vectors v = (3, 4) and u = (0, -5)",
+     "pred": "the angle between the 2-d vectors v = (,, -) and u = (-,, -) is  s. ...",
+     "target": "the angle between the 2-d vectors v = (3, 4) and u = (0, -5) is 143.130"
+    },
+    {
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "q": "Find the angle between the 2-d vectors v = (2, -5) and u = (3, -1)",
+     "pred": "the angle between the 2-d vectors v = (-,  )) and u = (-,  )) is 1s. ..",
+     "target": "the angle between the 2-d vectors v = (2, -5) and u = (3, -1) is 49.763"
+    },
+    {
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "q": "Find the angle between the 2-d vectors v = (4, 0) and u = (-2, -4)",
+     "pred": "the angle between the 2-d vectors v = (-, -) and u = (-,, -)) is is.  1",
+     "target": "the angle between the 2-d vectors v = (4, 0) and u = (-2, -4) is 116.56"
+    },
+    {
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "q": "Find the angle between the 2-d vectors v = (-5, -3) and u = (0, -4)",
+     "pred": "the angle between the 2-d vectors v = (-,, -)) and u = (-,, -) is  ....",
+     "target": "the angle between the 2-d vectors v = (-5, -3) and u = (0, -4) is 59.03"
+    },
+    {
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "q": "Find the angle between the 2-d vectors v = (-1, 4) and u = (-5, -3)",
+     "pred": "the angle between the 2-d vectors v = (-,, -) and u = (-,, --) is  s...",
+     "target": "the angle between the 2-d vectors v = (-1, 4) and u = (-5, -3) is 106.9"
+    },
+    {
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "q": "Find the angle between the 2-d vectors v = (2, -5) and u = (3, 4)",
+     "pred": "the angle between the 2-d vectors v = (-,  )) and u = (-, -) is  s.....",
+     "target": "the angle between the 2-d vectors v = (2, -5) and u = (3, 4) is 121.328"
+    },
+    {
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "q": "Find the angle between the 2-d vectors v = (1, 3) and u = (4, 2)",
+     "pred": "the angle between the 2-d vectors v = (-, -) and u = (-, -) is  is ....",
+     "target": "the angle between the 2-d vectors v = (1, 3) and u = (4, 2) is 45.00000"
+    },
+    {
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "q": "Find the angle between the 2-d vectors v = (-4, 1) and u = (0, 4)",
+     "pred": "the angle between the 2-d vectors v = (-,  )) and u = (-, -) is  1.....",
+     "target": "the angle between the 2-d vectors v = (-4, 1) and u = (0, 4) is 75.9637"
+    },
+    {
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "q": "Find the angle between the 2-d vectors v = (0, 3) and u = (-2, 2)",
+     "pred": "the angle between the 2-d vectors v = (-, -) and u = (-,, -) is is. ...",
+     "target": "the angle between the 2-d vectors v = (0, 3) and u = (-2, 2) is 45.0000"
+    },
+    {
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "q": "Find the angle between the 2-d vectors v = (4, -5) and u = (-1, 2)",
+     "pred": "the angle between the 2-d vectors v = (-,  )) and u = (-,  )) is 1s. ..",
+     "target": "the angle between the 2-d vectors v = (4, -5) and u = (-1, 2) is 167.90"
+    },
+    {
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "q": "Find the angle between the 2-d vectors v = (2, 0) and u = (1, -1)",
+     "pred": "the angle between the 2-d vectors v = (-, -) and u = (-,, -) is is. ...",
+     "target": "the angle between the 2-d vectors v = (2, 0) and u = (1, -1) is 45.0000"
+    },
+    {
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "q": "Find the angle between the 2-d vectors v = (-2, -1) and u = (3, -3)",
+     "pred": "the angle between the 2-d vectors v = (-,, -)) and u = (-,, -) is  ....",
+     "target": "the angle between the 2-d vectors v = (-2, -1) and u = (3, -3) is 108.4"
+    },
+    {
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "q": "Find the angle between the 2-d vectors v = (-3, 4) and u = (-2, -1)",
+     "pred": "the angle between the 2-d vectors v = (-,, -) and u = (-,, -)) is  s...",
+     "target": "the angle between the 2-d vectors v = (-3, 4) and u = (-2, -1) is 79.69"
+    },
+    {
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "q": "Find the angle between the 2-d vectors v = (-1, 2) and u = (1, 4)",
+     "pred": "the angle between the 2-d vectors v = (-,  )) and u = (-, -) is  1.....",
+     "target": "the angle between the 2-d vectors v = (-1, 2) and u = (1, 4) is 40.6012"
+    },
+    {
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "q": "Find the angle between the 2-d vectors v = (-5, 2) and u = (4, -2)",
+     "pred": "the angle between the 2-d vectors v = (-,  -) and u = (-,, -) is  s....",
+     "target": "the angle between the 2-d vectors v = (-5, 2) and u = (4, -2) is 175.23"
+    }
+   ]
+  },
+  "B_orig_seen_gen": {
+   "n": 7,
+   "mean": {
+    "em": 0.0,
+    "skeleton": 0.0,
+    "close1pct": 0.0,
+    "char_sim": 0.4948203239953743,
+    "num_pos_acc": 0.06802721088435373
+   },
+   "per_gen": {
+    "mathematics/algebra/angle_2d_vectors": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/algebra/angle_3d_vectors": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/algebra/constraint_inequality_new_lib": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/algebra/geometric_series": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/algebra/perp_dot_product": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/algebra/simple_2d_dot_product": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/algebra/simple_multiply_set_variable": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    }
+   },
+   "examples": [
+    {
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "q": "Find the angle between the 2-d vectors v = (1, 2) and u = (-4, 3)",
+     "pred": "the angle between the 2-d vectors v = (-, -) and u = (-,, -) is is. ...",
+     "target": "the angle between the 2-d vectors v = (1, 2) and u = (-4, 3) is 79.6951"
+    },
+    {
+     "gen": "mathematics/algebra/angle_3d_vectors",
+     "q": "Find the angle between the 3-d vectors v = (1, 2, -4) and u = (3, -1, 5)",
+     "pred": "the angle between the 3-d vectors v = (-, -,  )) and u = (-, -,, i) is ",
+     "target": "the angle between the 3-d vectors v = (1, 2, -4) and u = (3, -1, 5) is "
+    },
+    {
+     "gen": "mathematics/algebra/constraint_inequality_new_lib",
+     "q": "Mary had  x = 2 , y = 3 , z = 4 , goats, lambs, dogs  respectively. Each was decreased by d = 1 by the wolf named Gary.",
+     "pred": "the wol   ene                                                          ",
+     "target": "mary has  - d + x = 1 , - d + y = 2 , - d + z = 3 , goats, lambs, dogs "
+    },
+    {
+     "gen": "mathematics/algebra/geometric_series",
+     "q": "The first three terms of a geometric sequence are 27, -9.0, and 3.0. Find the sum to infinity of the sequence.",
+     "pred": "the sum to infinity is - , ,, 1 1 555",
+     "target": "20.25"
+    },
+    {
+     "gen": "mathematics/algebra/perp_dot_product",
+     "q": "Are the 2-d vectors v = (1, 2) and u = (-4, 2) perpendicular to each other?",
+     "pred": "no the vectors v = (-, -) and u = (-,  )) are not perpen ieular to ear ",
+     "target": "yes the vectors v = (1, 2) and u = (-4, 2) are perpendicular to each ot"
+    },
+    {
+     "gen": "mathematics/algebra/simple_2d_dot_product",
+     "q": "Find the dot product of the 2-d vectors v = (1, 2) and u = (-4, 3)",
+     "pred": "the antle ddtte odu   f the 2-d vectors   = (-,, )) and     (,,  ) ",
+     "target": "2 is the dot product of the 2-d vectors v = (1, 2) and u = (-4, 3)"
+    },
+    {
+     "gen": "mathematics/algebra/simple_multiply_set_variable",
+     "q": "What's x if  x = b c b = a  when  a = 3 c = 2 ?",
+     "pred": "t e vafue ",
+     "target": "x = 6"
+    }
+   ]
+  },
+  "C_regen_heldout_gen": {
+   "n": 50,
+   "mean": {
+    "em": 0.0,
+    "skeleton": 0.0,
+    "close1pct": 0.0,
+    "char_sim": 0.5321609657947686,
+    "num_pos_acc": 0.002857142857142857
+   },
+   "per_gen": {
+    "mathematics/algebra/simple_3d_dot_product": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    }
+   },
+   "examples": [
+    {
+     "gen": "mathematics/algebra/simple_3d_dot_product",
+     "q": "Find the dot product of the 3-d vectors v = (-4, 2, 1) and u = (4, -3, -1)",
+     "pred": "the angle between the 3-d vectors v = (-,, --, -)) and u = (,, -, is is",
+     "target": "-23 is the dot product of the 3-d vectors v = (-4, 2, 1) and u = (4, -3"
+    },
+    {
+     "gen": "mathematics/algebra/simple_3d_dot_product",
+     "q": "Find the dot product of the 3-d vectors v = (1, -4, -2) and u = (0, 3, -1)",
+     "pred": "the angle between the 3-d vectors v = (-,, --, an) and u = (-, -, is i",
+     "target": "-10 is the dot product of the 3-d vectors v = (1, -4, -2) and u = (0, 3"
+    },
+    {
+     "gen": "mathematics/algebra/simple_3d_dot_product",
+     "q": "Find the dot product of the 3-d vectors v = (1, -5, -1) and u = (2, 3, -4)",
+     "pred": "the angle between the 3-d vectors v = (-,, --, an) and u = (-, -, is is",
+     "target": "-9 is the dot product of the 3-d vectors v = (1, -5, -1) and u = (2, 3,"
+    },
+    {
+     "gen": "mathematics/algebra/simple_3d_dot_product",
+     "q": "Find the dot product of the 3-d vectors v = (-3, 2, -5) and u = (3, -2, -4)",
+     "pred": "the angle between the 3-d vectors v = (-,, --, -)) and u = (-, -, is is",
+     "target": "7 is the dot product of the 3-d vectors v = (-3, 2, -5) and u = (3, -2,"
+    },
+    {
+     "gen": "mathematics/algebra/simple_3d_dot_product",
+     "q": "Find the dot product of the 3-d vectors v = (0, 2, -5) and u = (-4, -1, 1)",
+     "pred": "the angle between the 3-d vectors v = (-,, --, -)) and u = (-, -,  i) i",
+     "target": "-7 is the dot product of the 3-d vectors v = (0, 2, -5) and u = (-4, -1"
+    },
+    {
+     "gen": "mathematics/algebra/simple_3d_dot_product",
+     "q": "Find the dot product of the 3-d vectors v = (-3, 2, 3) and u = (0, 1, -2)",
+     "pred": "the angle between the 3-d vectors v = (-,, -)  n) and u , (,  s  s  ",
+     "target": "-4 is the dot product of the 3-d vectors v = (-3, 2, 3) and u = (0, 1, "
+    },
+    {
+     "gen": "mathematics/algebra/simple_3d_dot_product",
+     "q": "Find the dot product of the 3-d vectors v = (2, 0, -1) and u = (4, 1, 3)",
+     "pred": "the angle between the 3-d vectors v = (-,, -)  a) and   , (,  s  s",
+     "target": "5 is the dot product of the 3-d vectors v = (2, 0, -1) and u = (4, 1, 3"
+    },
+    {
+     "gen": "mathematics/algebra/simple_3d_dot_product",
+     "q": "Find the dot product of the 3-d vectors v = (-2, -1, -4) and u = (4, 0, 3)",
+     "pred": "the angle between the 3-d vectors v = (-,, --, an) and u = (-, -, is ",
+     "target": "-20 is the dot product of the 3-d vectors v = (-2, -1, -4) and u = (4, "
+    },
+    {
+     "gen": "mathematics/algebra/simple_3d_dot_product",
+     "q": "Find the dot product of the 3-d vectors v = (1, 2, 4) and u = (-5, 3, -4)",
+     "pred": "the angle between the 3-d vectors v = (-,, -,  -) and u = (-, -, is is ",
+     "target": "-15 is the dot product of the 3-d vectors v = (1, 2, 4) and u = (-5, 3,"
+    },
+    {
+     "gen": "mathematics/algebra/simple_3d_dot_product",
+     "q": "Find the dot product of the 3-d vectors v = (4, -1, -3) and u = (1, 2, 3)",
+     "pred": "the angle between the 3-d vectors v = (-,, --, an) and u = (-, -) is i",
+     "target": "-7 is the dot product of the 3-d vectors v = (4, -1, -3) and u = (1, 2,"
+    },
+    {
+     "gen": "mathematics/algebra/simple_3d_dot_product",
+     "q": "Find the dot product of the 3-d vectors v = (-4, -1, 3) and u = (-3, -5, -2)",
+     "pred": "the angle between t e 3-d vector  v = (,,, =  -  i            ",
+     "target": "11 is the dot product of the 3-d vectors v = (-4, -1, 3) and u = (-3, -"
+    },
+    {
+     "gen": "mathematics/algebra/simple_3d_dot_product",
+     "q": "Find the dot product of the 3-d vectors v = (1, -4, -1) and u = (0, 4, -3)",
+     "pred": "the angle between the 3-d vectors v = (-,, --, an) and u = (-, -, is i",
+     "target": "-13 is the dot product of the 3-d vectors v = (1, -4, -1) and u = (0, 4"
+    },
+    {
+     "gen": "mathematics/algebra/simple_3d_dot_product",
+     "q": "Find the dot product of the 3-d vectors v = (4, -2, -1) and u = (-3, 1, 0)",
+     "pred": "the angle between the 3-d vectors v = (-,, --, -n) and u = (-, -,  i) i",
+     "target": "-14 is the dot product of the 3-d vectors v = (4, -2, -1) and u = (-3, "
+    },
+    {
+     "gen": "mathematics/algebra/simple_3d_dot_product",
+     "q": "Find the dot product of the 3-d vectors v = (-1, 3, -4) and u = (1, -5, 4)",
+     "pred": "the angle between the 3-d vectors v = (-,, --, -)) and u = (-, -, is is",
+     "target": "-32 is the dot product of the 3-d vectors v = (-1, 3, -4) and u = (1, -"
+    },
+    {
+     "gen": "mathematics/algebra/simple_3d_dot_product",
+     "q": "Find the dot product of the 3-d vectors v = (0, 1, -4) and u = (2, -5, -1)",
+     "pred": "the angle between the 3-d vectors v = (-,, -,, -)) and u = (,, -, is is",
+     "target": "-1 is the dot product of the 3-d vectors v = (0, 1, -4) and u = (2, -5,"
+    },
+    {
+     "gen": "mathematics/algebra/simple_3d_dot_product",
+     "q": "Find the dot product of the 3-d vectors v = (4, -1, 0) and u = (-4, 2, -3)",
+     "pred": "the angle between the 3-d vectors v = (-,, --, -)) and u = (-, -, is  s",
+     "target": "-18 is the dot product of the 3-d vectors v = (4, -1, 0) and u = (-4, 2"
+    },
+    {
+     "gen": "mathematics/algebra/simple_3d_dot_product",
+     "q": "Find the dot product of the 3-d vectors v = (2, 3, 0) and u = (-4, 4, -1)",
+     "pred": "the angle between the 3-d vectors v = (-,, -,  -) and u = (-, -, is is ",
+     "target": "4 is the dot product of the 3-d vectors v = (2, 3, 0) and u = (-4, 4, -"
+    },
+    {
+     "gen": "mathematics/algebra/simple_3d_dot_product",
+     "q": "Find the dot product of the 3-d vectors v = (1, -2, 4) and u = (-5, -1, -3)",
+     "pred": "the angle between the 3-d vectors v = (-,, --, -)) and u = (-, -,  s  i",
+     "target": "-15 is the dot product of the 3-d vectors v = (1, -2, 4) and u = (-5, -"
+    },
+    {
+     "gen": "mathematics/algebra/simple_3d_dot_product",
+     "q": "Find the dot product of the 3-d vectors v = (3, -2, -4) and u = (1, 2, -3)",
+     "pred": "the angle between the 3-d vectors v = (-,, --, an) and u = (-, -) is i",
+     "target": "11 is the dot product of the 3-d vectors v = (3, -2, -4) and u = (1, 2,"
+    },
+    {
+     "gen": "mathematics/algebra/simple_3d_dot_product",
+     "q": "Find the dot product of the 3-d vectors v = (-2, 4, -1) and u = (1, 2, -3)",
+     "pred": "the angle between the 3-d vectors v = (-,, --, an) and u = (-, -) is i",
+     "target": "9 is the dot product of the 3-d vectors v = (-2, 4, -1) and u = (1, 2, "
+    },
+    {
+     "gen": "mathematics/algebra/simple_3d_dot_product",
+     "q": "Find the dot product of the 3-d vectors v = (-2, -3, -4) and u = (3, 4, 1)",
+     "pred": "the angle between the 3-d vectors v = (-,, --, an) and u = (-, -, is ",
+     "target": "-22 is the dot product of the 3-d vectors v = (-2, -3, -4) and u = (3, "
+    },
+    {
+     "gen": "mathematics/algebra/simple_3d_dot_product",
+     "q": "Find the dot product of the 3-d vectors v = (2, -2, 4) and u = (-5, -4, 0)",
+     "pred": "the angle between the 3-d vectors v = (-,, --, -)) and u = (-, -,  i) i",
+     "target": "-2 is the dot product of the 3-d vectors v = (2, -2, 4) and u = (-5, -4"
+    },
+    {
+     "gen": "mathematics/algebra/simple_3d_dot_product",
+     "q": "Find the dot product of the 3-d vectors v = (2, 4, -2) and u = (1, -4, -3)",
+     "pred": "the angle between the 3-d vectors v = (-,, --, -)) and u = (,, -, is is",
+     "target": "-8 is the dot product of the 3-d vectors v = (2, 4, -2) and u = (1, -4,"
+    },
+    {
+     "gen": "mathematics/algebra/simple_3d_dot_product",
+     "q": "Find the dot product of the 3-d vectors v = (-1, -4, 4) and u = (3, 2, 0)",
+     "pred": "the angle between the 3-d vectors v = (-,, --, an) and u = (,, -) is ",
+     "target": "-11 is the dot product of the 3-d vectors v = (-1, -4, 4) and u = (3, 2"
+    },
+    {
+     "gen": "mathematics/algebra/simple_3d_dot_product",
+     "q": "Find the dot product of the 3-d vectors v = (4, -1, 0) and u = (-4, 2, -2)",
+     "pred": "the angle between the 3-d vectors v = (-,, --, -)) and u = (-, -, is  s",
+     "target": "-18 is the dot product of the 3-d vectors v = (4, -1, 0) and u = (-4, 2"
+    }
+   ]
+  },
+  "D_orig_heldout_gen": {
+   "n": 1,
+   "mean": {
+    "em": 0.0,
+    "skeleton": 0.0,
+    "close1pct": 0.0,
+    "char_sim": 0.5211267605633803,
+    "num_pos_acc": 0.0
+   },
+   "per_gen": {
+    "mathematics/algebra/simple_3d_dot_product": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    }
+   },
+   "examples": [
+    {
+     "gen": "mathematics/algebra/simple_3d_dot_product",
+     "q": "Find the dot product of the 3-d vectors v = (1, 2, -4) and u = (3, -1, 5)",
+     "pred": "the angle between the 3-d vectors v = (-,, --, -)) and u = (,, -, is is",
+     "target": "-19 is the dot product of the 3-d vectors v = (1, 2, -4) and u = (3, -1"
+    }
+   ]
+  }
+ }
+}

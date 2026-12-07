@@ -1,0 +1,1925 @@
+{
+ "args": {
+  "data": "/lfs/skampere1/0/brando9/at3883/data",
+  "out": "/lfs/skampere1/0/brando9/at3883/runs/g17_all_s2",
+  "model": "gru2017",
+  "scope": "all",
+  "n_train": 1000,
+  "d_model": 256,
+  "layers": 4,
+  "heads": 8,
+  "dropout": 0.1,
+  "lr": 0.0005,
+  "steps": 20000,
+  "warmup": 1000,
+  "bs": 128,
+  "epochs": 50,
+  "max_src": 1024,
+  "max_tgt": 1024,
+  "log_every": 200,
+  "seed": 2,
+  "orig_repeat": 0
+ },
+ "sizes": {
+  "train": 64745,
+  "val": 4050,
+  "A_regen_seen_gen": 4050,
+  "B_orig_seen_gen": 81,
+  "C_regen_heldout_gen": 850,
+  "D_orig_heldout_gen": 17
+ },
+ "n_params": null,
+ "train_sec": 1605,
+ "log": [
+  {
+   "epoch": 1,
+   "train_mse": 0.012740096684592172,
+   "val_mse": 0.012303324862394804,
+   "sec": 53
+  },
+  {
+   "epoch": 2,
+   "train_mse": 0.012214950527985756,
+   "val_mse": 0.012179468277335903,
+   "sec": 116
+  },
+  {
+   "epoch": 3,
+   "train_mse": 0.012056373955154154,
+   "val_mse": 0.012011336943617574,
+   "sec": 173
+  },
+  {
+   "epoch": 4,
+   "train_mse": 0.011929869884966708,
+   "val_mse": 0.011894215642026177,
+   "sec": 223
+  },
+  {
+   "epoch": 5,
+   "train_mse": 0.011778104792138524,
+   "val_mse": 0.011684007124492416,
+   "sec": 286
+  },
+  {
+   "epoch": 6,
+   "train_mse": 0.011592943986440655,
+   "val_mse": 0.011507025022565582,
+   "sec": 343
+  },
+  {
+   "epoch": 7,
+   "train_mse": 0.011426391249068161,
+   "val_mse": 0.011396444464263357,
+   "sec": 405
+  },
+  {
+   "epoch": 8,
+   "train_mse": 0.011265661508070473,
+   "val_mse": 0.011201310852703488,
+   "sec": 466
+  },
+  {
+   "epoch": 9,
+   "train_mse": 0.011117489848892076,
+   "val_mse": 0.011065022597710292,
+   "sec": 522
+  },
+  {
+   "epoch": 10,
+   "train_mse": 0.010981877915059468,
+   "val_mse": 0.010958231369286408,
+   "sec": 587
+  },
+  {
+   "epoch": 11,
+   "train_mse": 0.010857662326332703,
+   "val_mse": 0.010828318152070781,
+   "sec": 643
+  },
+  {
+   "epoch": 12,
+   "train_mse": 0.010776671938251778,
+   "val_mse": 0.010754331061961475,
+   "sec": 699
+  },
+  {
+   "epoch": 13,
+   "train_mse": 0.010682284751519618,
+   "val_mse": 0.010655882622540733,
+   "sec": 757
+  },
+  {
+   "epoch": 14,
+   "train_mse": 0.01064379088133539,
+   "val_mse": 0.010918097258258014,
+   "sec": 810
+  },
+  {
+   "epoch": 15,
+   "train_mse": 0.010599185972102606,
+   "val_mse": 0.010537289188783846,
+   "sec": 860
+  },
+  {
+   "epoch": 16,
+   "train_mse": 0.0105075618458863,
+   "val_mse": 0.010495673617187106,
+   "sec": 888
+  },
+  {
+   "epoch": 17,
+   "train_mse": 0.010435645453587574,
+   "val_mse": 0.0104565029370564,
+   "sec": 914
+  },
+  {
+   "epoch": 18,
+   "train_mse": 0.010393846905767614,
+   "val_mse": 0.010390605356222318,
+   "sec": 936
+  },
+  {
+   "epoch": 19,
+   "train_mse": 0.010347054988008888,
+   "val_mse": 0.010446275378818865,
+   "sec": 956
+  },
+  {
+   "epoch": 20,
+   "train_mse": 0.010296119794569446,
+   "val_mse": 0.010352390766327765,
+   "sec": 985
+  },
+  {
+   "epoch": 21,
+   "train_mse": 0.01026463218796266,
+   "val_mse": 0.010355014035271273,
+   "sec": 1015
+  },
+  {
+   "epoch": 22,
+   "train_mse": 0.010251999539304092,
+   "val_mse": 0.01033781640369583,
+   "sec": 1043
+  },
+  {
+   "epoch": 23,
+   "train_mse": 0.010204193846118552,
+   "val_mse": 0.010221023629017082,
+   "sec": 1070
+  },
+  {
+   "epoch": 24,
+   "train_mse": 0.010160410590110226,
+   "val_mse": 0.010260201780424442,
+   "sec": 1093
+  },
+  {
+   "epoch": 25,
+   "train_mse": 0.01018528427813035,
+   "val_mse": 0.010204312647750348,
+   "sec": 1116
+  },
+  {
+   "epoch": 26,
+   "train_mse": 0.010144137967133652,
+   "val_mse": 0.010218144280399069,
+   "sec": 1144
+  },
+  {
+   "epoch": 27,
+   "train_mse": 0.010126543672537723,
+   "val_mse": 0.010219623979043078,
+   "sec": 1174
+  },
+  {
+   "epoch": 28,
+   "train_mse": 0.01009882836266679,
+   "val_mse": 0.010159488496957001,
+   "sec": 1203
+  },
+  {
+   "epoch": 29,
+   "train_mse": 0.010069087272555531,
+   "val_mse": 0.010137984399902232,
+   "sec": 1227
+  },
+  {
+   "epoch": 30,
+   "train_mse": 0.01003902971983895,
+   "val_mse": 0.010100933857906011,
+   "sec": 1251
+  },
+  {
+   "epoch": 31,
+   "train_mse": 0.010032970179109691,
+   "val_mse": 0.010146478285760055,
+   "sec": 1276
+  },
+  {
+   "epoch": 32,
+   "train_mse": 0.010020897614211016,
+   "val_mse": 0.01032958098721725,
+   "sec": 1307
+  },
+  {
+   "epoch": 33,
+   "train_mse": 0.010045691074771683,
+   "val_mse": 0.010049954533209036,
+   "sec": 1335
+  },
+  {
+   "epoch": 34,
+   "train_mse": 0.009993738095054609,
+   "val_mse": 0.01002736307496642,
+   "sec": 1364
+  },
+  {
+   "epoch": 35,
+   "train_mse": 0.009936810463249192,
+   "val_mse": 0.01006651785592606,
+   "sec": 1387
+  },
+  {
+   "epoch": 36,
+   "train_mse": 0.009927616995603308,
+   "val_mse": 0.009990614820501686,
+   "sec": 1408
+  },
+  {
+   "epoch": 37,
+   "train_mse": 0.00993406859594983,
+   "val_mse": 0.010075695271845217,
+   "sec": 1433
+  },
+  {
+   "epoch": 38,
+   "train_mse": 0.009936449249633994,
+   "val_mse": 0.010008042223843527,
+   "sec": 1460
+  },
+  {
+   "epoch": 39,
+   "train_mse": 0.009902921600727739,
+   "val_mse": 0.00993755113379455,
+   "sec": 1489
+  },
+  {
+   "epoch": 40,
+   "train_mse": 0.00984102554007397,
+   "val_mse": 0.009960596791847989,
+   "sec": 1519
+  },
+  {
+   "epoch": 41,
+   "train_mse": 0.009873030035729846,
+   "val_mse": 0.010106279705593616,
+   "sec": 1543
+  },
+  {
+   "epoch": 42,
+   "train_mse": 0.009908459117194913,
+   "val_mse": 0.01007528891671955,
+   "sec": 1564
+  },
+  {
+   "epoch": 43,
+   "train_mse": 0.009851955453445851,
+   "val_mse": 0.01007373027227543,
+   "sec": 1568
+  },
+  {
+   "epoch": 44,
+   "train_mse": 0.009814814984147102,
+   "val_mse": 0.00989988574643194,
+   "sec": 1572
+  },
+  {
+   "epoch": 45,
+   "train_mse": 0.009789850185966526,
+   "val_mse": 0.0099121850816372,
+   "sec": 1576
+  },
+  {
+   "epoch": 46,
+   "train_mse": 0.009772646819879369,
+   "val_mse": 0.00986858691100353,
+   "sec": 1581
+  },
+  {
+   "epoch": 47,
+   "train_mse": 0.009768753813884486,
+   "val_mse": 0.009849163759729744,
+   "sec": 1585
+  },
+  {
+   "epoch": 48,
+   "train_mse": 0.009756464220287694,
+   "val_mse": 0.009865435361862183,
+   "sec": 1589
+  },
+  {
+   "epoch": 49,
+   "train_mse": 0.009721177746137235,
+   "val_mse": 0.00984416223924469,
+   "sec": 1594
+  },
+  {
+   "epoch": 50,
+   "train_mse": 0.009768979796714415,
+   "val_mse": 0.009935738253004757,
+   "sec": 1598
+  }
+ ],
+ "conditions": {
+  "A_regen_seen_gen": {
+   "n": 4050,
+   "mean": {
+    "em": 0.012345679012345678,
+    "skeleton": 0.024691358024691357,
+    "close1pct": 0.0,
+    "char_sim": 0.40323557071979865,
+    "num_pos_acc": 0.0033618458773030852
+   },
+   "per_gen": {
+    "mathematics/algebra/angle_2d_vectors": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/algebra/angle_3d_vectors": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/algebra/constraint_inequality_new_lib": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/algebra/geometric_series": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/algebra/perp_dot_product": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/algebra/simple_2d_dot_product": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/algebra/simple_multiply_set_variable": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/linear_algebra/3x3_matrix_equation": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/linear_algebra/area_of_triangle_matrix": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/linear_algebra/inverse_3x3_matrix": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/linear_algebra/simple_matrix_equation": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/linear_algebra/simple_matrix_multiplication": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/multivariable_calculus/angle_between_two_planes": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/multivariable_calculus/area_triangle_cross_product": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/multivariable_calculus/complicated_partial_diff": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/multivariable_calculus/directional_derivative": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/multivariable_calculus/ellipsoid_tangent": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/multivariable_calculus/gradient_vector": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/multivariable_calculus/line_integral_density": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/multivariable_calculus/normal_vector_plane": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/multivariable_calculus/parametrized_arc_length": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/multivariable_calculus/perp_to_plane": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/multivariable_calculus/perp_two_vectors": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/multivariable_calculus/polar_integral": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/multivariable_calculus/second_order_taylor_approx": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/multivariable_calculus/simple_cross_product": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/multivariable_calculus/simple_double_integral": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/multivariable_calculus/simple_triple_integral": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/multivariable_calculus/triangle_in_plane": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/multivariable_calculus/unit_perp_two_vectors": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/multivariable_calculus/velocity_vector": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/probability/bayes_theorem": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/probability/conditional_probability": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/probability/dependent_probability": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/single_variable_calculus/integration_area": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/single_variable_calculus/simple_diff": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/single_variable_calculus/simple_integrate": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/classical_mechanics/Dynamics/min_time_slide": {
+     "n": 50,
+     "em": 50.0,
+     "skeleton": 50.0
+    },
+    "physics/classical_mechanics/Kinematics/calc_acceleration_circle": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/classical_mechanics/Kinematics/calc_angular_acceleration_circle": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/classical_mechanics/Kinematics/velocity_and_acceleration": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/classical_mechanics/Statics/Block_on_plane_NormalF": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/classical_mechanics/Statics/Block_on_plane_friction": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/classical_mechanics/Statics/Block_on_plane_max_sum_forces": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/classical_mechanics/Statics/Block_on_plane_max_theta": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/classical_mechanics/Statics/Hanging_mass": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/classical_mechanics/Statics/Hanging_mass_both_strings": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/classical_mechanics/Statics/Hanging_mass_opposite_string": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/classical_mechanics/Statics/Keeping_the_book_up_maximum": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/classical_mechanics/Statics/Keeping_the_book_up_minimum": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/classical_mechanics/Statics/velocity_and_acceleration": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/EM_problem_1": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 50.0
+    },
+    "physics/electricity_and_magnetism/KE_efield": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/b_field_coaxial_cable": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/b_field_coil": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/calc_terminal_v": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/current_flow": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/derive_potential_efield": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/differential_equation": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/e_field_coaxial_cable_numerical": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/e_field_rod_nonuniform_conductivity": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/enclosed_current": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/energy_flow_coaxial_cable": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/force_particle_infinite_plate": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/force_per_unit_length_wire": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/induced_current": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/induced_emf": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/lorentz_force": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/magnetic_field_sheet": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/magnetic_field_solenoid": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/magnetic_field_toroid": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/magnetic_field_wire": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/potential_difference_parallel_plates": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/potential_efield_kinetic_energy": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/power_flow_coaxial_cable": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/resistance_concentric_cylinders": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/resistance_conductor_numerical": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/resistance_of_conductor": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/resistance_rod_nonuniform_conductivity": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/resistance_rod_nonuniform_conductivity_numerical": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/zero_efield": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    }
+   },
+   "examples": [
+    {
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "q": "Find the angle between the 2-d vectors v = (4, -1) and u = (-5, -4)",
+     "pred": "the angle between the 2-d vectors v = (-, -2) and u = (--, -)) is 1....",
+     "target": "the angle between the 2-d vectors v = (4, -1) and u = (-5, -4) is 127.3"
+    },
+    {
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "q": "Find the angle between the 2-d vectors v = (-2, 4) and u = (-1, 1)",
+     "pred": "the angle between the 2-d vectors v = (-,, -) and u = (-,, -) is 10....",
+     "target": "the angle between the 2-d vectors v = (-2, 4) and u = (-1, 1) is 18.434"
+    },
+    {
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "q": "Find the angle between the 2-d vectors v = (-3, 0) and u = (-4, -2)",
+     "pred": "the angle between the 2-d vectors v = (-,, 2) and u = (--, -)) is -....",
+     "target": "the angle between the 2-d vectors v = (-3, 0) and u = (-4, -2) is 26.56"
+    },
+    {
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "q": "Find the angle between the 2-d vectors v = (1, 2) and u = (0, 3)",
+     "pred": "the angle between the 2-d vectors v = (-, -) and u = (-, -) is a0....00",
+     "target": "the angle between the 2-d vectors v = (1, 2) and u = (0, 3) is 26.56505"
+    },
+    {
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "q": "Find the angle between the 2-d vectors v = (0, -3) and u = (2, -1)",
+     "pred": "the angle between the 2-d vectors v = (-, -2) and u = (-, -)) is  0....",
+     "target": "the angle between the 2-d vectors v = (0, -3) and u = (2, -1) is 63.434"
+    },
+    {
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "q": "Find the angle between the 2-d vectors v = (-4, 1) and u = (-2, 3)",
+     "pred": "the angle between the 2-d vectors v = (-,, -) and u = (-,, -) is 10....",
+     "target": "the angle between the 2-d vectors v = (-4, 1) and u = (-2, 3) is 42.273"
+    },
+    {
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "q": "Find the angle between the 2-d vectors v = (1, -3) and u = (3, -5)",
+     "pred": "the angle between the 2-d vectors v = (-, -2) and u = (-, -)) is 1.....",
+     "target": "the angle between the 2-d vectors v = (1, -3) and u = (3, -5) is 12.528"
+    },
+    {
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "q": "Find the angle between the 2-d vectors v = (-4, 0) and u = (-3, -1)",
+     "pred": "the angle between the 2-d vectors v = (-,, -) and u = (--, -)) is 1....",
+     "target": "the angle between the 2-d vectors v = (-4, 0) and u = (-3, -1) is 18.43"
+    },
+    {
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "q": "Find the angle between the 2-d vectors v = (-3, -2) and u = (2, -1)",
+     "pred": "the angle between the 2-d vectors v = (-,, -2) and u = (-, -)) is  ....",
+     "target": "the angle between the 2-d vectors v = (-3, -2) and u = (2, -1) is 119.7"
+    },
+    {
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "q": "Find the angle between the 2-d vectors v = (2, -5) and u = (-1, -3)",
+     "pred": "the angle between the 2-d vectors v = (-, -2) and u = (--, -)) is 1....",
+     "target": "the angle between the 2-d vectors v = (2, -5) and u = (-1, -3) is 40.23"
+    },
+    {
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "q": "Find the angle between the 2-d vectors v = (3, 4) and u = (0, -5)",
+     "pred": "the angle between the 2-d vectors v = (,, -) and u = (-, -)) is 10...00",
+     "target": "the angle between the 2-d vectors v = (3, 4) and u = (0, -5) is 143.130"
+    },
+    {
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "q": "Find the angle between the 2-d vectors v = (2, -5) and u = (3, -1)",
+     "pred": "the angle between the 2-d vectors v = (-, -2) and u = (-, -)) is  0....",
+     "target": "the angle between the 2-d vectors v = (2, -5) and u = (3, -1) is 49.763"
+    },
+    {
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "q": "Find the angle between the 2-d vectors v = (4, 0) and u = (-2, -4)",
+     "pred": "the angle between the 2-d vectors v = (,, 2) and u = (-,, -)) is 10....",
+     "target": "the angle between the 2-d vectors v = (4, 0) and u = (-2, -4) is 116.56"
+    },
+    {
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "q": "Find the angle between the 2-d vectors v = (-5, -3) and u = (0, -4)",
+     "pred": "the angle between the 2-d vectors v = (-,, -2) and u = (-, -)) is  ....",
+     "target": "the angle between the 2-d vectors v = (-5, -3) and u = (0, -4) is 59.03"
+    },
+    {
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "q": "Find the angle between the 2-d vectors v = (-1, 4) and u = (-5, -3)",
+     "pred": "the angle between the 2-d vectors v = (-,, -) and u = (--, -)) is -....",
+     "target": "the angle between the 2-d vectors v = (-1, 4) and u = (-5, -3) is 106.9"
+    },
+    {
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "q": "Find the angle between the 2-d vectors v = (2, -5) and u = (3, 4)",
+     "pred": "the angle between the 2-d vectors v = (-, -2) and u = (-, -) is  0.....",
+     "target": "the angle between the 2-d vectors v = (2, -5) and u = (3, 4) is 121.328"
+    },
+    {
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "q": "Find the angle between the 2-d vectors v = (1, 3) and u = (4, 2)",
+     "pred": "the angle between the 2-d vectors v = (-, -) and u = (-, -) is a0....00",
+     "target": "the angle between the 2-d vectors v = (1, 3) and u = (4, 2) is 45.00000"
+    },
+    {
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "q": "Find the angle between the 2-d vectors v = (-4, 1) and u = (0, 4)",
+     "pred": "the angle between the 2-d vectors v = (-,, -) and u = (-, -) is -0.....",
+     "target": "the angle between the 2-d vectors v = (-4, 1) and u = (0, 4) is 75.9637"
+    },
+    {
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "q": "Find the angle between the 2-d vectors v = (0, 3) and u = (-2, 2)",
+     "pred": "the angle between the 2-d vectors v = (,, -) and u = (-,, -) is 10....0",
+     "target": "the angle between the 2-d vectors v = (0, 3) and u = (-2, 2) is 45.0000"
+    },
+    {
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "q": "Find the angle between the 2-d vectors v = (4, -5) and u = (-1, 2)",
+     "pred": "the angle between the 2-d vectors v = (-, -2) and u = (-,, -) is 10....",
+     "target": "the angle between the 2-d vectors v = (4, -5) and u = (-1, 2) is 167.90"
+    },
+    {
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "q": "Find the angle between the 2-d vectors v = (2, 0) and u = (1, -1)",
+     "pred": "the angle between the 2-d vectors v = (,, -) and u = (-, -)) is 10...00",
+     "target": "the angle between the 2-d vectors v = (2, 0) and u = (1, -1) is 45.0000"
+    },
+    {
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "q": "Find the angle between the 2-d vectors v = (-2, -1) and u = (3, -3)",
+     "pred": "the angle between the 2-d vectors v = (-,, -2) and u = (-, -)) is  ....",
+     "target": "the angle between the 2-d vectors v = (-2, -1) and u = (3, -3) is 108.4"
+    },
+    {
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "q": "Find the angle between the 2-d vectors v = (-3, 4) and u = (-2, -1)",
+     "pred": "the angle between the 2-d vectors v = (-,, -) and u = (--, -)) is -....",
+     "target": "the angle between the 2-d vectors v = (-3, 4) and u = (-2, -1) is 79.69"
+    },
+    {
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "q": "Find the angle between the 2-d vectors v = (-1, 2) and u = (1, 4)",
+     "pred": "the angle between the 2-d vectors v = (-,, -) and u = (-, -) is -0.....",
+     "target": "the angle between the 2-d vectors v = (-1, 2) and u = (1, 4) is 40.6012"
+    },
+    {
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "q": "Find the angle between the 2-d vectors v = (-5, 2) and u = (4, -2)",
+     "pred": "the angle between the 2-d vectors v = (-,, -) and u = (-, -)) is -0....",
+     "target": "the angle between the 2-d vectors v = (-5, 2) and u = (4, -2) is 175.23"
+    }
+   ]
+  },
+  "B_orig_seen_gen": {
+   "n": 81,
+   "mean": {
+    "em": 0.0,
+    "skeleton": 0.0,
+    "close1pct": 0.0,
+    "char_sim": 0.3479394905802394,
+    "num_pos_acc": 0.0023809523809523807
+   },
+   "per_gen": {
+    "mathematics/algebra/angle_2d_vectors": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/algebra/angle_3d_vectors": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/algebra/constraint_inequality_new_lib": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/algebra/geometric_series": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/algebra/perp_dot_product": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/algebra/simple_2d_dot_product": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/algebra/simple_multiply_set_variable": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/linear_algebra/3x3_matrix_equation": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/linear_algebra/area_of_triangle_matrix": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/linear_algebra/inverse_3x3_matrix": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/linear_algebra/simple_matrix_equation": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/linear_algebra/simple_matrix_multiplication": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/multivariable_calculus/angle_between_two_planes": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/multivariable_calculus/area_triangle_cross_product": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/multivariable_calculus/complicated_partial_diff": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/multivariable_calculus/directional_derivative": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/multivariable_calculus/ellipsoid_tangent": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/multivariable_calculus/gradient_vector": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/multivariable_calculus/line_integral_density": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/multivariable_calculus/normal_vector_plane": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/multivariable_calculus/parametrized_arc_length": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/multivariable_calculus/perp_to_plane": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/multivariable_calculus/perp_two_vectors": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/multivariable_calculus/polar_integral": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/multivariable_calculus/second_order_taylor_approx": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/multivariable_calculus/simple_cross_product": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/multivariable_calculus/simple_double_integral": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/multivariable_calculus/simple_triple_integral": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/multivariable_calculus/triangle_in_plane": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/multivariable_calculus/unit_perp_two_vectors": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/multivariable_calculus/velocity_vector": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/probability/bayes_theorem": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/probability/conditional_probability": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/probability/dependent_probability": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/single_variable_calculus/integration_area": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/single_variable_calculus/simple_diff": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/single_variable_calculus/simple_integrate": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/classical_mechanics/Dynamics/min_time_slide": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/classical_mechanics/Kinematics/calc_acceleration_circle": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/classical_mechanics/Kinematics/calc_angular_acceleration_circle": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/classical_mechanics/Kinematics/velocity_and_acceleration": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/classical_mechanics/Statics/Block_on_plane_NormalF": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/classical_mechanics/Statics/Block_on_plane_friction": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/classical_mechanics/Statics/Block_on_plane_max_sum_forces": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/classical_mechanics/Statics/Block_on_plane_max_theta": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/classical_mechanics/Statics/Hanging_mass": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/classical_mechanics/Statics/Hanging_mass_both_strings": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/classical_mechanics/Statics/Hanging_mass_opposite_string": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/classical_mechanics/Statics/Keeping_the_book_up_maximum": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/classical_mechanics/Statics/Keeping_the_book_up_minimum": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/classical_mechanics/Statics/velocity_and_acceleration": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/EM_problem_1": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/KE_efield": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/b_field_coaxial_cable": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/b_field_coil": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/calc_terminal_v": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/current_flow": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/derive_potential_efield": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/differential_equation": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/e_field_coaxial_cable_numerical": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/e_field_rod_nonuniform_conductivity": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/enclosed_current": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/energy_flow_coaxial_cable": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/force_particle_infinite_plate": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/force_per_unit_length_wire": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/induced_current": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/induced_emf": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/lorentz_force": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/magnetic_field_sheet": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/magnetic_field_solenoid": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/magnetic_field_toroid": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/magnetic_field_wire": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/potential_difference_parallel_plates": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/potential_efield_kinetic_energy": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/power_flow_coaxial_cable": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/resistance_concentric_cylinders": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/resistance_conductor_numerical": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/resistance_of_conductor": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/resistance_rod_nonuniform_conductivity": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/resistance_rod_nonuniform_conductivity_numerical": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/zero_efield": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    }
+   },
+   "examples": [
+    {
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "q": "Find the angle between the 2-d vectors v = (1, 2) and u = (-4, 3)",
+     "pred": "the angle between the 2-d vectors v = (,, -) and u = (-,, -) is 10....0",
+     "target": "the angle between the 2-d vectors v = (1, 2) and u = (-4, 3) is 79.6951"
+    },
+    {
+     "gen": "mathematics/algebra/angle_3d_vectors",
+     "q": "Find the angle between the 3-d vectors v = (1, 2, -4) and u = (3, -1, 5)",
+     "pred": "the angle between the 2-d vectors v = (-, -, -2) and u = (-, -,, -) is ",
+     "target": "the angle between the 3-d vectors v = (1, 2, -4) and u = (3, -1, 5) is "
+    },
+    {
+     "gen": "mathematics/algebra/constraint_inequality_new_lib",
+     "q": "Mary had  x = 2 , y = 3 , z = 4 , goats, lambs, dogs  respectively. Each was decreased by d = 1 by the wolf named Gary.",
+     "pred": "the eolf named                                                         ",
+     "target": "mary has  - d + x = 1 , - d + y = 2 , - d + z = 3 , goats, lambs, dogs "
+    },
+    {
+     "gen": "mathematics/algebra/geometric_series",
+     "q": "The first three terms of a geometric sequence are 27, -9.0, and 3.0. Find the sum to infinity of the sequence.",
+     "pred": "the sum to infinltt is tts is  tiis e dd.... ",
+     "target": "20.25"
+    },
+    {
+     "gen": "mathematics/algebra/perp_dot_product",
+     "q": "Are the 2-d vectors v = (1, 2) and u = (-4, 2) perpendicular to each other?",
+     "pred": "no the vectors v = (-   n                   e  ee  e ieeie ce te e  ecc",
+     "target": "yes the vectors v = (1, 2) and u = (-4, 2) are perpendicular to each ot"
+    },
+    {
+     "gen": "mathematics/algebra/simple_2d_dot_product",
+     "q": "Find the dot product of the 2-d vectors v = (1, 2) and u = (-4, 3)",
+     "pred": "-   is the dot rroduct of the --d vectors     (-,  ))ann     ((,,  )",
+     "target": "2 is the dot product of the 2-d vectors v = (1, 2) and u = (-4, 3)"
+    },
+    {
+     "gen": "mathematics/algebra/simple_multiply_set_variable",
+     "q": "What's x if  x = b c b = a  when  a = 3 c = 2 ?",
+     "pred": "the value o",
+     "target": "x = 6"
+    },
+    {
+     "gen": "mathematics/linear_algebra/3x3_matrix_equation",
+     "q": "Let A be the 3 x 3 matrix [[1, 3, 2], [2, 0, -1], [1, 1, 0]]. Let B be the 3 x 1 matrix [[1], [-2], [1]]. Find the matrix X if AX = B.",
+     "pred": "the maneiser     e ie    is   ",
+     "target": "the matrix x is[[-3.] [ 4.] [-4.]]."
+    },
+    {
+     "gen": "mathematics/linear_algebra/area_of_triangle_matrix",
+     "q": "Let the triangle T have vertices p = (1, 0), q = (0, 1), and r = (2, 3). Find the area of the triangle T using a matrix.",
+     "pred": "the angle eetteet e t e n  rn ioe   o,e -,     iici  e...",
+     "target": "the area of the triangle t is 2.0."
+    },
+    {
+     "gen": "mathematics/linear_algebra/inverse_3x3_matrix",
+     "q": "Let A be the 3 x 3 matrix [[1, 3, 5], [2, 7, 9], [3, 9, 7]]. Find B if B is the inverse of A.",
+     "pred": "tne . t   ae e  e  in                              ",
+     "target": "the inverse matrix of a is[[ 4.    -3.     1.   ] [-1.625  1.    -0.125"
+    },
+    {
+     "gen": "mathematics/linear_algebra/simple_matrix_equation",
+     "q": "Let a be the 2 x 2 matrix [[1, -3], [4, 3]]. Let b be the 2 x 2 matrix [[0, -8], [30, -17]]. Find the matrix x if ax = b.",
+     "pred": "the mat ict  i the .atric     i   is e       .  he  s th  he ",
+     "target": "the matrix x is[[ 6. -5.] [ 2.  1.]]."
+    },
+    {
+     "gen": "mathematics/linear_algebra/simple_matrix_multiplication",
+     "q": "Let a be the 2 x 2 matrix [[1, 2], [2, 0]]. Let b be the 2 x 2 matrix [[-1, 1], [3, 2]]. Find the product of the two matrices a x b.",
+     "pred": "the .at i t  f the .atrise    is  is            ..  .  ",
+     "target": "the product of the matrices a x b is[[ 5  5] [-2  2]]."
+    },
+    {
+     "gen": "mathematics/multivariable_calculus/angle_between_two_planes",
+     "q": "Let plane p be defined by the equation 3x + 2y + 6z = 8. Let plane q be defined by the equation 2x + 2y + -1z = 5. Find the angle between the two planes p and q.",
+     "pred": "the angle oetteen t t   i  pe i   i  ee ee  iss trr",
+     "target": "the angle between the two planes is acos(4/21)."
+    },
+    {
+     "gen": "mathematics/multivariable_calculus/area_triangle_cross_product",
+     "q": "Find the area of the triangle with vertices (2, 0, 0), (0, 2, 0), and (0, 0, 10) in the x, y, z coordinate plane.",
+     "pred": "the area of the triangle in the h  tr a plane is e . ss    lla..",
+     "target": "the area of the triangle in the x, y, z plane is 2.0*sqrt(51)."
+    },
+    {
+     "gen": "mathematics/multivariable_calculus/complicated_partial_diff",
+     "q": "Differentiate the expression with respect to y. x^{3} y^{4} + x y^{0.5} z + x y + z^{2}",
+     "pred": "(a **********      **********           e********te   s   ee t******te",
+     "target": "4 x{3} y{3} + \\frac{0.5 x z}{y{0.5}} + x is the derivative of x{3} "
+    },
+    {
+     "gen": "mathematics/multivariable_calculus/directional_derivative",
+     "q": "Find the directional derivative of x^{2} + x y + y^{2} in the (-0.6, 0.8) direction at the point (x,y)",
+     "pred": "t  .in t t              s  rerrre          ee eetttt         ",
+     "target": "- 0.4 x + y is the directional derivative of x{2} + x y + y{2} in the"
+    },
+    {
+     "gen": "mathematics/multivariable_calculus/ellipsoid_tangent",
+     "q": "Write the equation of the plane tangent to the ellipsoid 2x^2 + 4y^2 + z^2 = 45 at the point (2, -3, -1).",
+     "pred": "the euuation of the plane tan ent to the elliisoid is ett..o        00.",
+     "target": "the equation of the plane tangent to the ellipsoid is 8.0*x - 24.0*y - "
+    },
+    {
+     "gen": "mathematics/multivariable_calculus/gradient_vector",
+     "q": "Find the gradient vector for the function x^{0.5} y^{5} + x^{3} y^{2}",
+     "pred": "(4***********1    ***********   ***********    *********** ) is the ***",
+     "target": "(0.5*y**5/x**0.5 + 3*x**2*y**2, 5*x**0.5*y**4 + 2*x**3*y) is the gradie"
+    },
+    {
+     "gen": "mathematics/multivariable_calculus/line_integral_density",
+     "q": "Let C be the curve parametrized by (cos(t), sin(t)) from 0 to pi/2. The density of C at (x, y) is equal to x + y. What is the mass of the curve C using the parametrization with respect to t?",
+     "pred": "the mass of c is   st((s)***)***)       sss**(ss(())**     ss(((*******",
+     "target": "the mass of c is 2."
+    },
+    {
+     "gen": "mathematics/multivariable_calculus/normal_vector_plane",
+     "q": "Let P be the plane that goes through (1, 1, 1), (0, 0, 2), and (3, 0, 0) in the x, y, z coordinate plane. Find a vector normal to the plane P.",
+     "pred": "( poinal vector to i in the ,, p. t plane is (np.int6((( )   np int  ( ",
+     "target": "a normal vector to p in the x, y, z plane is (2, 1, 3)."
+    },
+    {
+     "gen": "mathematics/multivariable_calculus/parametrized_arc_length",
+     "q": "Let C be the curve parametrized by x(t), y(t) = (cost, sint) from 0 to pi. Find the arc length of C using an integral with respect to t.",
+     "pred": "the arc lensth o* c from (* ***      ssssssss(((*****   ss(((******    ",
+     "target": "the arc length of c from 0 to pi is pi."
+    },
+    {
+     "gen": "mathematics/multivariable_calculus/perp_to_plane",
+     "q": "Let a (1, 2, 3), b (3, 3, 5), and c (4, 8, 1) be points in space. Find a vector perpendicular to the plane determined by a, b, and c.",
+     "pred": "the con  oanee  i          e  i                           ",
+     "target": "a vector perpendicular to the plane is (-14, 10, 9)."
+    },
+    {
+     "gen": "mathematics/multivariable_calculus/perp_two_vectors",
+     "q": "Find a vector that is perpendicular to both vectors v = (3, 4, 5) and u = (2, 6, 7).",
+     "pred": "a peintr (erpendi npin to(oothe)e n..i t ((d    )       tt((   )))  ni",
+     "target": "a vector perpendicular to both vectors v and u is (-2, -11, 10)."
+    },
+    {
+     "gen": "mathematics/multivariable_calculus/polar_integral",
+     "q": "Let d be the disk of radius 10 around the origin. Consider the integral of the function 3 * (x^2 + y^2) over the area d. Evaluate this integral in polar coordinates.",
+     "pred": "the intee of the inte  al i   a   ooo  inetes ",
+     "target": "the value of the integral is 15000*pi."
+    },
+    {
+     "gen": "mathematics/multivariable_calculus/second_order_taylor_approx",
+     "q": "Find the second order Taylor expansion of the function x^{3} y^{4} around the point (x,y)",
+     "pred": "-{   {{ {{}                                                       ",
+     "target": "3 h{2} x y{4} + 12 h k x{2} y{3} + 3 h x{2} y{4} + 6 k{2} x{3} "
+    }
+   ]
+  },
+  "C_regen_heldout_gen": {
+   "n": 850,
+   "mean": {
+    "em": 0.0,
+    "skeleton": 0.0,
+    "close1pct": 0.0,
+    "char_sim": 0.23999208866760274,
+    "num_pos_acc": 0.0
+   },
+   "per_gen": {
+    "mathematics/algebra/simple_3d_dot_product": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/multivariable_calculus/airport_temperature": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/multivariable_calculus/equation_of_plane": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/multivariable_calculus/perp_vect": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/multivariable_calculus/simple_greens_theorem": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/multivariable_calculus/simple_partial_diff": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/multivariable_calculus/triangle_surface_integral": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/classical_mechanics/Dynamics/Exponential_force": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/classical_mechanics/Kinematics/calc_radius_circle": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/classical_mechanics/Kinematics/velocity_1D": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/bfield_plane": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/current_density": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/current_density_rod_nonuniform_conductivity": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/diff_eq_terminal_velocity": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/efield_nonuniform_spheres": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/electric_force_pointcharge": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/poynting_vector_coaxial_cable": {
+     "n": 50,
+     "em": 0.0,
+     "skeleton": 0.0
+    }
+   },
+   "examples": [
+    {
+     "gen": "mathematics/algebra/simple_3d_dot_product",
+     "q": "Find the dot product of the 3-d vectors v = (-4, 2, 1) and u = (4, -3, -1)",
+     "pred": "the anoss reot ct of the vec r e     (-      anrs     t.i        i *s  ",
+     "target": "-23 is the dot product of the 3-d vectors v = (-4, 2, 1) and u = (4, -3"
+    },
+    {
+     "gen": "mathematics/algebra/simple_3d_dot_product",
+     "q": "Find the dot product of the 3-d vectors v = (1, -4, -2) and u = (0, 3, -1)",
+     "pred": "the cnoss prod tt of the vec o s     d   voc o       .i   6ci*        i",
+     "target": "-10 is the dot product of the 3-d vectors v = (1, -4, -2) and u = (0, 3"
+    },
+    {
+     "gen": "mathematics/algebra/simple_3d_dot_product",
+     "q": "Find the dot product of the 3-d vectors v = (1, -5, -1) and u = (2, 3, -4)",
+     "pred": "the cnoss product of the vectors    nd   io i      in  6(i)))s    pintt",
+     "target": "-9 is the dot product of the 3-d vectors v = (1, -5, -1) and u = (2, 3,"
+    },
+    {
+     "gen": "mathematics/algebra/simple_3d_dot_product",
+     "q": "Find the dot product of the 3-d vectors v = (-3, 2, -5) and u = (3, -2, -4)",
+     "pred": "the cnoss peoduct of the vectors     dd  is  i     p.nn v c i) s    pin",
+     "target": "7 is the dot product of the 3-d vectors v = (-3, 2, -5) and u = (3, -2,"
+    },
+    {
+     "gen": "mathematics/algebra/simple_3d_dot_product",
+     "q": "Find the dot product of the 3-d vectors v = (0, 2, -5) and u = (-4, -1, 1)",
+     "pred": "the cross product of the vectors   and   is (np inttt((e )))    pinnt((",
+     "target": "-7 is the dot product of the 3-d vectors v = (0, 2, -5) and u = (-4, -1"
+    },
+    {
+     "gen": "mathematics/algebra/simple_3d_dot_product",
+     "q": "Find the dot product of the 3-d vectors v = (-3, 2, 3) and u = (0, 1, -2)",
+     "pred": "the anoss reot tt of the vec r ee    p-,      nnnoe      p.        ccis",
+     "target": "-4 is the dot product of the 3-d vectors v = (-3, 2, 3) and u = (0, 1, "
+    },
+    {
+     "gen": "mathematics/algebra/simple_3d_dot_product",
+     "q": "Find the dot product of the 3-d vectors v = (2, 0, -1) and u = (4, 1, 3)",
+     "pred": "the intss  couut  pf t   vee )      nn  ((e)            i))))          ",
+     "target": "5 is the dot product of the 3-d vectors v = (2, 0, -1) and u = (4, 1, 3"
+    },
+    {
+     "gen": "mathematics/algebra/simple_3d_dot_product",
+     "q": "Find the dot product of the 3-d vectors v = (-2, -1, -4) and u = (4, 0, 3)",
+     "pred": "the cross peot tt of the vecto s i p d   is  ao    p..n   v4v* t    . i",
+     "target": "-20 is the dot product of the 3-d vectors v = (-2, -1, -4) and u = (4, "
+    },
+    {
+     "gen": "mathematics/algebra/simple_3d_dot_product",
+     "q": "Find the dot product of the 3-d vectors v = (1, 2, 4) and u = (-5, 3, -4)",
+     "pred": "the cross orod ct of the vecnors     dd  teeie      p.nn t((())      pi",
+     "target": "-15 is the dot product of the 3-d vectors v = (1, 2, 4) and u = (-5, 3,"
+    },
+    {
+     "gen": "mathematics/algebra/simple_3d_dot_product",
+     "q": "Find the dot product of the 3-d vectors v = (4, -1, -3) and u = (1, 2, 3)",
+     "pred": "the inoss prou tt of the vec r      nd  c e e      .nn   ei))      pint",
+     "target": "-7 is the dot product of the 3-d vectors v = (4, -1, -3) and u = (1, 2,"
+    },
+    {
+     "gen": "mathematics/algebra/simple_3d_dot_product",
+     "q": "Find the dot product of the 3-d vectors v = (-4, -1, 3) and u = (-3, -5, -2)",
+     "pred": "the inots rrodutt  f t t vec r      nn   (eee       .nn  (((t**      pi",
+     "target": "11 is the dot product of the 3-d vectors v = (-4, -1, 3) and u = (-3, -"
+    },
+    {
+     "gen": "mathematics/algebra/simple_3d_dot_product",
+     "q": "Find the dot product of the 3-d vectors v = (1, -4, -1) and u = (0, 4, -3)",
+     "pred": "the cnoss prod tt of the vec o e     d   vecio       .n  c6cio       it",
+     "target": "-13 is the dot product of the 3-d vectors v = (1, -4, -1) and u = (0, 4"
+    },
+    {
+     "gen": "mathematics/algebra/simple_3d_dot_product",
+     "q": "Find the dot product of the 3-d vectors v = (4, -2, -1) and u = (-3, 1, 0)",
+     "pred": "the cross product of the vectors   and   is (np.inttt((e))))   p.intt((",
+     "target": "-14 is the dot product of the 3-d vectors v = (4, -2, -1) and u = (-3, "
+    },
+    {
+     "gen": "mathematics/algebra/simple_3d_dot_product",
+     "q": "Find the dot product of the 3-d vectors v = (-1, 3, -4) and u = (1, -5, 4)",
+     "pred": "the cross product of the vectors e and   is (np   t teneei)))     p.ntt",
+     "target": "-32 is the dot product of the 3-d vectors v = (-1, 3, -4) and u = (1, -"
+    },
+    {
+     "gen": "mathematics/algebra/simple_3d_dot_product",
+     "q": "Find the dot product of the 3-d vectors v = (0, 1, -4) and u = (2, -5, -1)",
+     "pred": "the iross product of the vectors   and   is (np i t eeee   s    pintt((",
+     "target": "-1 is the dot product of the 3-d vectors v = (0, 1, -4) and u = (2, -5,"
+    },
+    {
+     "gen": "mathematics/algebra/simple_3d_dot_product",
+     "q": "Find the dot product of the 3-d vectors v = (4, -1, 0) and u = (-4, 2, -3)",
+     "pred": "tne intss(erou t  pi t evvee))     .nn  eee))       n   ce)))       itt",
+     "target": "-18 is the dot product of the 3-d vectors v = (4, -1, 0) and u = (-4, 2"
+    },
+    {
+     "gen": "mathematics/algebra/simple_3d_dot_product",
+     "q": "Find the dot product of the 3-d vectors v = (2, 3, 0) and u = (-4, 4, -1)",
+     "pred": "the iross prod tt of the vectors    nd   te i         teei)       pint ",
+     "target": "4 is the dot product of the 3-d vectors v = (2, 3, 0) and u = (-4, 4, -"
+    },
+    {
+     "gen": "mathematics/algebra/simple_3d_dot_product",
+     "q": "Find the dot product of the 3-d vectors v = (1, -2, 4) and u = (-5, -1, -3)",
+     "pred": "the intss (roduc  of tte (ectors   ann   (s o       teee        p nttt(",
+     "target": "-15 is the dot product of the 3-d vectors v = (1, -2, 4) and u = (-5, -"
+    },
+    {
+     "gen": "mathematics/algebra/simple_3d_dot_product",
+     "q": "Find the dot product of the 3-d vectors v = (3, -2, -4) and u = (1, 2, -3)",
+     "pred": "the intss product of the vectors    nd   ie i          eei)))     p.itt",
+     "target": "11 is the dot product of the 3-d vectors v = (3, -2, -4) and u = (1, 2,"
+    },
+    {
+     "gen": "mathematics/algebra/simple_3d_dot_product",
+     "q": "Find the dot product of the 3-d vectors v = (-2, 4, -1) and u = (1, 2, -3)",
+     "pred": "the anoss reot tt of the v e v e     -,      anno) e    e-        ncis ",
+     "target": "9 is the dot product of the 3-d vectors v = (-2, 4, -1) and u = (1, 2, "
+    },
+    {
+     "gen": "mathematics/algebra/simple_3d_dot_product",
+     "q": "Find the dot product of the 3-d vectors v = (-2, -3, -4) and u = (3, 4, 1)",
+     "pred": "the cross reot ct of the vecto s   p dn  is  io    p.in   c i* s     .i",
+     "target": "-22 is the dot product of the 3-d vectors v = (-2, -3, -4) and u = (3, "
+    },
+    {
+     "gen": "mathematics/algebra/simple_3d_dot_product",
+     "q": "Find the dot product of the 3-d vectors v = (2, -2, 4) and u = (-5, -4, 0)",
+     "pred": "the intss (roduc  of tte (ectors   .in   (( )       t ee           ttt(",
+     "target": "-2 is the dot product of the 3-d vectors v = (2, -2, 4) and u = (-5, -4"
+    },
+    {
+     "gen": "mathematics/algebra/simple_3d_dot_product",
+     "q": "Find the dot product of the 3-d vectors v = (2, 4, -2) and u = (1, -4, -3)",
+     "pred": "the cross orod ct of the vectors   and   is     i   e ee )) s  n  ittt(",
+     "target": "-8 is the dot product of the 3-d vectors v = (2, 4, -2) and u = (1, -4,"
+    },
+    {
+     "gen": "mathematics/algebra/simple_3d_dot_product",
+     "q": "Find the dot product of the 3-d vectors v = (-1, -4, 4) and u = (3, 2, 0)",
+     "pred": "the ano s reod tt oe t e ane vs v       i    nnco       p.       n  s  ",
+     "target": "-11 is the dot product of the 3-d vectors v = (-1, -4, 4) and u = (3, 2"
+    },
+    {
+     "gen": "mathematics/algebra/simple_3d_dot_product",
+     "q": "Find the dot product of the 3-d vectors v = (4, -1, 0) and u = (-4, 2, -2)",
+     "pred": "tne intss(erou t  pi t evvee))     .nn  eee))       n   ce)))       itt",
+     "target": "-18 is the dot product of the 3-d vectors v = (4, -1, 0) and u = (-4, 2"
+    }
+   ]
+  },
+  "D_orig_heldout_gen": {
+   "n": 17,
+   "mean": {
+    "em": 0.0,
+    "skeleton": 0.0,
+    "close1pct": 0.0,
+    "char_sim": 0.25481925776246184,
+    "num_pos_acc": 0.0
+   },
+   "per_gen": {
+    "mathematics/algebra/simple_3d_dot_product": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/multivariable_calculus/airport_temperature": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/multivariable_calculus/equation_of_plane": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/multivariable_calculus/perp_vect": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/multivariable_calculus/simple_greens_theorem": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/multivariable_calculus/simple_partial_diff": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "mathematics/multivariable_calculus/triangle_surface_integral": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/classical_mechanics/Dynamics/Exponential_force": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/classical_mechanics/Kinematics/calc_radius_circle": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/classical_mechanics/Kinematics/velocity_1D": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/bfield_plane": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/current_density": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/current_density_rod_nonuniform_conductivity": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/diff_eq_terminal_velocity": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/efield_nonuniform_spheres": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/electric_force_pointcharge": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    },
+    "physics/electricity_and_magnetism/poynting_vector_coaxial_cable": {
+     "n": 1,
+     "em": 0.0,
+     "skeleton": 0.0
+    }
+   },
+   "examples": [
+    {
+     "gen": "mathematics/algebra/simple_3d_dot_product",
+     "q": "Find the dot product of the 3-d vectors v = (1, 2, -4) and u = (3, -1, 5)",
+     "pred": "the cross product of the vectors   and   is (np inttt((e))))     innt((",
+     "target": "-19 is the dot product of the 3-d vectors v = (1, 2, -4) and u = (3, -1"
+    },
+    {
+     "gen": "mathematics/multivariable_calculus/airport_temperature",
+     "q": "Suppose that the temperature in Celsius at the point (x, y) near an airport is given by f(x, y) = 1/180 * (7400 - 4x - 9y - (0.03)xy) with distances x and y measured in kilometers. Suppose that your aircraft takes off from this airport at the location p(200, 200) and heads northeast in the direction",
+     "pred": "the cori ooece     s          eee                       ",
+     "target": "you will observe initially a change of -0.100000000000000 degrees celsi"
+    },
+    {
+     "gen": "mathematics/multivariable_calculus/equation_of_plane",
+     "q": "Let P be the plane that goes through (1, 1, 1), (0, 0, 2), and (3, 0, 0) in the x, y, z coordinate plane. Find an equation for the plane P.",
+     "pred": "( poinal vector to i in the ,, p. t plane is (np.int6((( )   np int  ( ",
+     "target": "an equation for the plane p is 2*x + y + 3*z = 6."
+    },
+    {
+     "gen": "mathematics/multivariable_calculus/perp_vect",
+     "q": "Let the vectors u = (1, t, 2) and v = (t, 4, 4). What value of the parameter t makes these vectors orthogonal?",
+     "pred": "the foree aa co            ee  iei                        ",
+     "target": "the value of the parameter t is -1.6."
+    },
+    {
+     "gen": "mathematics/multivariable_calculus/simple_greens_theorem",
+     "q": "Let R be the rectangle [4, 11] x [5, 8]. Let the function f = y. Compute the line integral around the boundary of R of f with respect to x using Greens Theorem.",
+     "pred": "th  an r tn t    i e rrcthe liae n ii e ",
+     "target": "the value of the line integral with respect to x is -21."
+    },
+    {
+     "gen": "mathematics/multivariable_calculus/simple_partial_diff",
+     "q": "Differentiate the expression with respect to x. x^{2} + 3 x y + 1",
+     "pred": " a              i fereetitte  fith res e t  o   is    s res     ",
+     "target": "2 x + 3 y is the derivative of x{2} + 3 x y + 1 with respect to x"
+    },
+    {
+     "gen": "mathematics/multivariable_calculus/triangle_surface_integral",
+     "q": "Let S be the surface parametrized by (x, y, 10 - 5x - 5y) in the region x, y >= 0 and x + y > 2. Find the integral of the function x z over the surface S.",
+     "pred": "the cote  ane                                         ",
+     "target": "the value of the surface integral is 10*sqrt(51)/3"
+    },
+    {
+     "gen": "physics/classical_mechanics/Dynamics/Exponential_force",
+     "q": "A particle of mass m = 1 kg is subject to a force F(t) = me^(b*t). The initial position x0 = 0 and b = 1 (1/s) Find x(t).",
+     "pred": "the arra oo ent    i   i  t e   ee  i    s      nn ..",
+     "target": "x(t) = e-(b*t)/(b2) + t/b - 1/b2 "
+    },
+    {
+     "gen": "physics/classical_mechanics/Kinematics/calc_radius_circle",
+     "q": "A circle is rolling without slipping with  its axis has acceleration a  = 2 (m/s^2) . And, its angular acceleration is alpha = 1 (1/s^2) Find the radius R of the object.",
+     "pred": "the roren tne  s   e i     e         ",
+     "target": "2.0"
+    },
+    {
+     "gen": "physics/classical_mechanics/Kinematics/velocity_1D",
+     "q": "Find velocity of the object that moves from  x_{0} = 3 (m) to  x_{1} = 4 (m) in the time frame of  t_{0} = 1 (s) to  t_{1} = 2 (s).",
+     "pred": "(h ** *******        ****          e          ee  nii o   ",
+     "target": "the velocity is equal to 1 (m/s)."
+    },
+    {
+     "gen": "physics/electricity_and_magnetism/bfield_plane",
+     "q": "A very long straight wire is carrying a current of 10 \u00c5 directed in the -i direction. The wire is suspended a distance r above an infinite plane. The infinite plane has a thickness d. The infinite plane has a uniform current density j directed in the +i direction. What is the magnetic field outside ",
+     "pred": "the f r e is  he the inth   ir  a    t   ",
+     "target": "the magnetic field above the plate is b = 6.28318530717959 \\cdot 10{-7"
+    },
+    {
+     "gen": "physics/electricity_and_magnetism/current_density",
+     "q": "A particle of charge q and mass m travels in the -i direction with speed v. The particle travels at a distance r above an infinite plane. The infinite plane has a thickness d. The infinite plane has a uniform current density j directed in the +i direction. What current density j is required in order",
+     "pred": "the force id  of the nn he  at ta    s      e         s ",
+     "target": "the current density required so the the particle grazes the infinite pl"
+    },
+    {
+     "gen": "physics/electricity_and_magnetism/current_density_rod_nonuniform_conductivity",
+     "q": "A cylindrical glass rod is heated with a torch until it conducts enough current to cause a light bulb to glow. The rod has a length l = 0.02 m, a diameter d = 0.005 m, and its ends, plated with material of infinite conductivity, are connected to the rest of the circuit. When red hot, the rod's condu",
+     "pred": "the r sis  nce of  e  i                  e     e  e       ",
+     "target": "eq(j, 50929.5817894065*v/l) is the current density of the glass rod."
+    },
+    {
+     "gen": "physics/electricity_and_magnetism/diff_eq_terminal_velocity",
+     "q": "There are two conducting rails separated by a distance w. At one end there is a battery which can maintain an emf e. A bar of mass m is connected to the rails. The bar conducts current between the two rails and has resistance r. It moves along the rails in the \u27e8+i\u27e9 direction. There is a uniform magn",
+     "pred": "the varee ar   i   a  s  e    the earee   e t                          ",
+     "target": "the terminal velocity is u = \\frac{e}{b w}"
+    },
+    {
+     "gen": "physics/electricity_and_magnetism/efield_nonuniform_spheres",
+     "q": "A pair of concentric spheres consists of a solid sphere and a spherical shell. The solid sphere has a radius r_1 = a and carries a charge density \u03c1(r)= b(1\u2212(r/a)). b is a positive constant. r is the radial distance from the center of the sphere. The spherical shell has a radius r_2 = 2a and carries ",
+     "pred": "the cete  i    i  he ii e taet e i   e         ",
+     "target": "the electric field for r < r_1 is (-0.5*r**4 + 0.666666666666667*r**3)/"
+    },
+    {
+     "gen": "physics/electricity_and_magnetism/electric_force_pointcharge",
+     "q": "Find the magnitude and direction of the electric field due to a particle with a charge of q = 5 nC at a point that lies d = 2 m away.",
+     "pred": "the magnetic  oe the  ne    e the                        ",
+     "target": "the magnitude of the electric field is 11.235 n/c and it is directed to"
+    },
+    {
+     "gen": "physics/electricity_and_magnetism/poynting_vector_coaxial_cable",
+     "q": "A coaxial cable consists of two concentric long hollow cylinders of zero resistance. The inner cylinder has radius a, the outer cylinder has radius b, and the length of both cylinders is l, with l >> b. The cable transmits DC power from a battery to the circuit. The battery provides an emf e between",
+     "pred": "then l c ric he ld is ic field is     e  ee       i  e        i   e    ",
+     "target": "when r < a, the poynting vector is 0. when b < r, the poynting vector i"
+    }
+   ]
+  }
+ }
+}

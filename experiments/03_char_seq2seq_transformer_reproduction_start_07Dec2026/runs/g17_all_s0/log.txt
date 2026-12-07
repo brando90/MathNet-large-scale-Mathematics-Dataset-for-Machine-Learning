@@ -1,0 +1,5 @@
+sizes {'train': 64745, 'val': 4050, 'A_regen_seen_gen': 4050, 'B_orig_seen_gen': 81, 'C_regen_heldout_gen': 850, 'D_orig_heldout_gen': 17}
+A_regen_seen_gen 4050 {'em': 0.012098765432098766, 'skeleton': 0.012098765432098766, 'close1pct': 0.0, 'char_sim': 0.4191445438801513, 'num_pos_acc': 0.0034493979824275945}
+B_orig_seen_gen 81 {'em': 0.0, 'skeleton': 0.0, 'close1pct': 0.0, 'char_sim': 0.3887448284869359, 'num_pos_acc': 0.0047619047619047615}
+C_regen_heldout_gen 850 {'em': 0.0, 'skeleton': 0.0, 'close1pct': 0.0, 'char_sim': 0.245841918494101, 'num_pos_acc': 0.0}
+D_orig_heldout_gen 17 {'em': 0.0, 'skeleton': 0.0, 'close1pct': 0.0, 'char_sim': 0.24394002148303043, 'num_pos_acc': 0.0}
