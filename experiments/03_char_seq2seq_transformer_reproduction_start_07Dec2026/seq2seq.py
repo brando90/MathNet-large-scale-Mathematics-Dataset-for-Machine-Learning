@@ -253,8 +253,8 @@ def run_neural(args, sp, dev, rng):
     def predict(pairs):
         enc = [vocab.enc(q)[:maxs] for _, q, _ in pairs]; order = sorted(range(len(enc)), key=lambda i: len(enc[i])); res = [None] * len(enc)
         cap = min(maxt, max(len(t) for _, t in tr) + 20)  # decode no longer than the longest training answer
-        for i in range(0, len(order), 512):
-            ids = order[i:i + 512]
+        for i in range(0, len(order), 256):  # 512 ran out of memory when two runs share a GPU
+            ids = order[i:i + 256]
             s = pad([enc[j] for j in ids]).to(dev)
             with torch.autocast('cuda', dtype=torch.bfloat16):
                 out = m.greedy(s, cap).cpu().tolist()
