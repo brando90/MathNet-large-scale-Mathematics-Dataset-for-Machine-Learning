@@ -1,0 +1,245 @@
+[
+ {
+  "name": "g17_alg_s0",
+  "args": [
+   "--data",
+   "/lfs/skampere1/0/brando9/at3883/data",
+   "--model",
+   "gru2017",
+   "--scope",
+   "algebra",
+   "--epochs",
+   "50",
+   "--seed",
+   "0"
+  ]
+ },
+ {
+  "name": "g17_all_s0",
+  "args": [
+   "--data",
+   "/lfs/skampere1/0/brando9/at3883/data",
+   "--model",
+   "gru2017",
+   "--scope",
+   "all",
+   "--epochs",
+   "50",
+   "--seed",
+   "0"
+  ]
+ },
+ {
+  "name": "ga_s0",
+  "args": [
+   "--data",
+   "/lfs/skampere1/0/brando9/at3883/data",
+   "--model",
+   "gru_attn",
+   "--d_model",
+   "512",
+   "--layers",
+   "2",
+   "--steps",
+   "20000",
+   "--seed",
+   "0"
+  ]
+ },
+ {
+  "name": "tsmall_s0",
+  "args": [
+   "--data",
+   "/lfs/skampere1/0/brando9/at3883/data",
+   "--model",
+   "tfm",
+   "--d_model",
+   "256",
+   "--layers",
+   "4",
+   "--steps",
+   "20000",
+   "--seed",
+   "0"
+  ]
+ },
+ {
+  "name": "tbase_s0",
+  "args": [
+   "--data",
+   "/lfs/skampere1/0/brando9/at3883/data",
+   "--model",
+   "tfm",
+   "--d_model",
+   "512",
+   "--layers",
+   "6",
+   "--steps",
+   "30000",
+   "--seed",
+   "0"
+  ]
+ },
+ {
+  "name": "g17_alg_s1",
+  "args": [
+   "--data",
+   "/lfs/skampere1/0/brando9/at3883/data",
+   "--model",
+   "gru2017",
+   "--scope",
+   "algebra",
+   "--epochs",
+   "50",
+   "--seed",
+   "1"
+  ]
+ },
+ {
+  "name": "g17_all_s1",
+  "args": [
+   "--data",
+   "/lfs/skampere1/0/brando9/at3883/data",
+   "--model",
+   "gru2017",
+   "--scope",
+   "all",
+   "--epochs",
+   "50",
+   "--seed",
+   "1"
+  ]
+ },
+ {
+  "name": "ga_s1",
+  "args": [
+   "--data",
+   "/lfs/skampere1/0/brando9/at3883/data",
+   "--model",
+   "gru_attn",
+   "--d_model",
+   "512",
+   "--layers",
+   "2",
+   "--steps",
+   "20000",
+   "--seed",
+   "1"
+  ]
+ },
+ {
+  "name": "tsmall_s1",
+  "args": [
+   "--data",
+   "/lfs/skampere1/0/brando9/at3883/data",
+   "--model",
+   "tfm",
+   "--d_model",
+   "256",
+   "--layers",
+   "4",
+   "--steps",
+   "20000",
+   "--seed",
+   "1"
+  ]
+ },
+ {
+  "name": "tbase_s1",
+  "args": [
+   "--data",
+   "/lfs/skampere1/0/brando9/at3883/data",
+   "--model",
+   "tfm",
+   "--d_model",
+   "512",
+   "--layers",
+   "6",
+   "--steps",
+   "30000",
+   "--seed",
+   "1"
+  ]
+ },
+ {
+  "name": "g17_alg_s2",
+  "args": [
+   "--data",
+   "/lfs/skampere1/0/brando9/at3883/data",
+   "--model",
+   "gru2017",
+   "--scope",
+   "algebra",
+   "--epochs",
+   "50",
+   "--seed",
+   "2"
+  ]
+ },
+ {
+  "name": "g17_all_s2",
+  "args": [
+   "--data",
+   "/lfs/skampere1/0/brando9/at3883/data",
+   "--model",
+   "gru2017",
+   "--scope",
+   "all",
+   "--epochs",
+   "50",
+   "--seed",
+   "2"
+  ]
+ },
+ {
+  "name": "ga_s2",
+  "args": [
+   "--data",
+   "/lfs/skampere1/0/brando9/at3883/data",
+   "--model",
+   "gru_attn",
+   "--d_model",
+   "512",
+   "--layers",
+   "2",
+   "--steps",
+   "20000",
+   "--seed",
+   "2"
+  ]
+ },
+ {
+  "name": "tsmall_s2",
+  "args": [
+   "--data",
+   "/lfs/skampere1/0/brando9/at3883/data",
+   "--model",
+   "tfm",
+   "--d_model",
+   "256",
+   "--layers",
+   "4",
+   "--steps",
+   "20000",
+   "--seed",
+   "2"
+  ]
+ },
+ {
+  "name": "tbase_s2",
+  "args": [
+   "--data",
+   "/lfs/skampere1/0/brando9/at3883/data",
+   "--model",
+   "tfm",
+   "--d_model",
+   "512",
+   "--layers",
+   "6",
+   "--steps",
+   "30000",
+   "--seed",
+   "2"
+  ]
+ }
+]
