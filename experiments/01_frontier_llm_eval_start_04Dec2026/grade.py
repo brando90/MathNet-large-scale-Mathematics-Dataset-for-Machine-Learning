@@ -42,14 +42,14 @@ Is the model's final answer mathematically equal to the reference result? Number
 
 if __name__ == '__main__':
     ap = argparse.ArgumentParser()
-    ap.add_argument('--inp', required=True); ap.add_argument('--out', required=True); ap.add_argument('--judge', default='Qwen/Qwen3-32B')
+    ap.add_argument('--inp', required=True); ap.add_argument('--out', required=True); ap.add_argument('--judge', default='Qwen/Qwen3-32B'); ap.add_argument('--gpu_util', type=float, default=0.88); ap.add_argument('--tp', type=int, default=1)
     a = ap.parse_args()
     rows = [json.loads(l) for l in open(a.inp)]
     for r in rows:
         r['final'] = final_line(r['response']); r['auto_ok'] = auto_ok(r['final'], r['reference'])
     todo = [r for r in rows if r['final'] is not None]
     from vllm import LLM, SamplingParams
-    llm = LLM(a.judge, max_model_len=8192, gpu_memory_utilization=0.88, trust_remote_code=True)
+    llm = LLM(a.judge, max_model_len=8192, tensor_parallel_size=a.tp, gpu_memory_utilization=a.gpu_util, trust_remote_code=True)
     tok = llm.get_tokenizer()
     prompts = [tok.apply_chat_template([{'role': 'user', 'content': JUDGE.format(q=r['question'][:3000], r=r['reference'][:1500], f=r['final'])}], tokenize=False, add_generation_prompt=True, enable_thinking=False) for r in todo]
     outs = llm.generate(prompts, SamplingParams(temperature=0, max_tokens=8))
