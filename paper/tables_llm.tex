@@ -1,0 +1,32 @@
+\begin{table*}[t]
+\caption{Open-weight models answering MathNet problems (temperature 0, one sample, no internet). Accuracy in percent by a Qwen3-32B judge, with Wilson 95\% intervals; gap is original minus regeneration in points with a generator-level bootstrap interval. Thinking models were stopped at 8,192 tokens; Final line: answers with a final-answer line; Cut: answers stopped at the limit (both out of 1,078).}
+\label{tab:llm}
+\centering\footnotesize
+\begin{tabular}{lccccc}
+\toprule
+Model & Original ($n=98$) & Regenerations ($n=980$) & Gap & Final line & Cut \\
+\midrule
+gpt-oss-120b & 75.5 [66.1, 83.0] & 64.2 [61.1, 67.1] & 11.3 [3.9, 18.4] & 1071 & 4 \\
+Llama-3.1-8B-Instruct & 33.7 [25.1, 43.5] & 20.5 [18.1, 23.2] & 13.2 [5.4, 21.3] & 924 & 144 \\
+Qwen3.6-27B & 37.8 [28.8, 47.6] & 19.3 [16.9, 21.9] & 18.5 [11.1, 26.4] & 247 & 831 \\
+Qwen3-14B & 60.2 [50.3, 69.3] & 34.0 [31.1, 37.0] & 26.2 [17.3, 36.0] & 539 & 482 \\
+Qwen3-8B & 52.0 [42.3, 61.7] & 24.9 [22.3, 27.7] & 27.1 [17.1, 36.7] & 412 & 622 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+\begin{table}[t]
+\caption{Post-hoc number-size control: original versus regenerations whose question numbers are all at most 10 in absolute value (30 originals, 251 regenerations, 30 generators). Gap in points with 95\% bootstrap interval over generators, and the gap among answered questions only.}
+\label{tab:llmsize}
+\centering\small
+\begin{tabular}{lcc}
+\toprule
+Model & Gap, numbers $\le 10$ & Gap, answered only \\
+\midrule
+gpt-oss-120b & 9.2 [-2.1, 20.7] & 10.9 [3.4, 18.0] \\
+Llama-3.1-8B-Instruct & -5.8 [-19.0, 7.1] & 13.2 [3.4, 23.0] \\
+Qwen3.6-27B & 9.6 [-1.0, 20.9] & -0.0 [-9.3, 6.6] \\
+Qwen3-14B & 18.7 [3.3, 34.8] & 3.7 [-8.1, 15.3] \\
+Qwen3-8B & 18.1 [3.9, 33.1] & 8.5 [-4.0, 21.5] \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,100 @@
+{"id": "physics/classical_mechanics/Kinematics/velocity_and_acceleration#90", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/probability/conditional_probability#30", "verdict": "CORRECT", "extraction_ok": true, "note": "Question mixes Gary Freeman and Sally; judged against reference."}
+{"id": "physics/classical_mechanics/Dynamics/min_time_slide#80", "verdict": "CORRECT", "extraction_ok": true, "note": "Reference labels 45 as radians; units ignored as instructed."}
+{"id": "mathematics/linear_algebra/3x3_matrix_equation#0", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/algebra/simple_2d_dot_product#50", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/linear_algebra/simple_matrix_multiplication#60", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/algebra/perp_dot_product#40", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/airport_temperature#0", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/normal_vector_plane#20", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/classical_mechanics/Kinematics/velocity_and_acceleration#50", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/probability/dependent_probability#90", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/electricity_and_magnetism/resistance_of_conductor#10", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/linear_algebra/area_of_triangle_matrix#0", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/single_variable_calculus/simple_diff#30", "verdict": "CORRECT", "extraction_ok": true, "note": "Reference wording names x although differentiation is with respect to a."}
+{"id": "physics/electricity_and_magnetism/EM_problem_1#0", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/line_integral_density#100", "verdict": "INCORRECT", "extraction_ok": true, "note": "Reference has the opposite sign to the stated parametrized integral."}
+{"id": "physics/classical_mechanics/Kinematics/velocity_and_acceleration#0", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/simple_double_integral#100", "verdict": "CORRECT", "extraction_ok": true, "note": "Rectangle endpoints are reversed; result matches reference."}
+{"id": "mathematics/algebra/angle_2d_vectors#70", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/electricity_and_magnetism/efield_nonuniform_spheres#100", "verdict": "INCORRECT", "extraction_ok": true, "note": "Inner field differs from reference; reference appears to omit a factor of e in its linear term."}
+{"id": "physics/electricity_and_magnetism/calc_terminal_v#50", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/ellipsoid_tangent#80", "verdict": "CORRECT", "extraction_ok": true, "note": "Point is not on the stated ellipsoid; plane matches reference."}
+{"id": "physics/electricity_and_magnetism/potential_efield_kinetic_energy#80", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/electricity_and_magnetism/current_flow#100", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/classical_mechanics/Kinematics/calc_acceleration_circle#70", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/linear_algebra/inverse_3x3_matrix#0", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/gradient_vector#0", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/linear_algebra/inverse_3x3_matrix#60", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/unit_perp_two_vectors#100", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/electricity_and_magnetism/magnetic_field_wire#30", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/electricity_and_magnetism/efield_nonuniform_spheres#60", "verdict": "INCORRECT", "extraction_ok": true, "note": "Reference inner-field linear coefficient appears to omit a factor of j."}
+{"id": "mathematics/multivariable_calculus/parametrized_arc_length#10", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/electricity_and_magnetism/magnetic_field_wire#70", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/electricity_and_magnetism/KE_efield#0", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/electricity_and_magnetism/b_field_coaxial_cable#0", "verdict": "INCORRECT", "extraction_ok": true, "note": "Nonzero inner field differs from reference zero for hollow cylinder."}
+{"id": "physics/classical_mechanics/Kinematics/calc_acceleration_circle#40", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/electricity_and_magnetism/magnetic_field_wire#90", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/classical_mechanics/Kinematics/calc_angular_acceleration_circle#60", "verdict": "CORRECT", "extraction_ok": true, "note": "Question/reference mix linear and angular acceleration units."}
+{"id": "mathematics/multivariable_calculus/simple_triple_integral#40", "verdict": "INCORRECT", "extraction_ok": true, "note": "Reference nan denotes undefined integral; response claims negative infinity."}
+{"id": "physics/electricity_and_magnetism/induced_emf#50", "verdict": "INCORRECT", "extraction_ok": true, "note": "Response gives net emf including battery; reference gives induced emf only."}
+{"id": "mathematics/multivariable_calculus/polar_integral#60", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/electricity_and_magnetism/potential_efield_kinetic_energy#50", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/electricity_and_magnetism/magnetic_field_toroid#20", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/equation_of_plane#90", "verdict": "CORRECT", "extraction_ok": true, "note": "Coordinates renamed x,y,z in the question's stated order."}
+{"id": "mathematics/multivariable_calculus/line_integral_density#10", "verdict": "INCORRECT", "extraction_ok": true, "note": "Reference has opposite sign to the parametrized density integral."}
+{"id": "mathematics/algebra/simple_3d_dot_product#20", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/classical_mechanics/Statics/Hanging_mass_opposite_string#70", "verdict": "INCORRECT", "extraction_ok": true, "note": "Reference appears to give right-string tension; response gives left-string tension."}
+{"id": "physics/classical_mechanics/Dynamics/min_time_slide#30", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/classical_mechanics/Statics/Block_on_plane_max_theta#100", "verdict": "INCORRECT", "extraction_ok": true, "note": "Reference pi/2 differs from 45 degrees; signed horizontal components actually cancel."}
+{"id": "mathematics/algebra/perp_dot_product#10", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/linear_algebra/inverse_3x3_matrix#30", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/airport_temperature#20", "verdict": "CORRECT", "extraction_ok": true, "note": "Stated northeast direction conflicts with vector; vector-based result matches reference."}
+{"id": "mathematics/multivariable_calculus/velocity_vector#100", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/classical_mechanics/Statics/Hanging_mass#100", "verdict": "INCORRECT", "extraction_ok": true, "note": "Theta is unspecified; reference uses cosine and an unexplained numeric value."}
+{"id": "physics/classical_mechanics/Statics/Keeping_the_book_up_maximum#0", "verdict": "CORRECT", "extraction_ok": true, "note": "Reference corresponds to minimum supporting force despite question saying maximum."}
+{"id": "mathematics/algebra/simple_2d_dot_product#60", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/perp_two_vectors#100", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/classical_mechanics/Statics/Block_on_plane_NormalF#100", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/triangle_surface_integral#90", "verdict": "INCORRECT", "extraction_ok": true, "note": "Question region is unbounded and c is undefined; response differs from reference."}
+{"id": "physics/electricity_and_magnetism/diff_eq_terminal_velocity#30", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/simple_cross_product#80", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/algebra/angle_3d_vectors#0", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/classical_mechanics/Kinematics/velocity_1D#60", "verdict": "CORRECT", "extraction_ok": true, "note": "Time endpoints are reversed; signed displacement/time ratio matches reference."}
+{"id": "mathematics/multivariable_calculus/perp_two_vectors#60", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/electricity_and_magnetism/power_flow_coaxial_cable#80", "verdict": "INCORRECT", "extraction_ok": true, "note": "Response treats radial coordinate Y as permittivity and omits reference's zero-field regions."}
+{"id": "physics/electricity_and_magnetism/resistance_rod_nonuniform_conductivity_numerical#100", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/complicated_partial_diff#0", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/electricity_and_magnetism/zero_efield#90", "verdict": "INCORRECT", "extraction_ok": true, "note": "Reference w value disagrees with differentiating the supplied potential."}
+{"id": "mathematics/linear_algebra/simple_matrix_multiplication#90", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/gradient_vector#100", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/algebra/constraint_inequality_new_lib#30", "verdict": "CORRECT", "extraction_ok": true, "note": "Reference permutes animal labels; variable-wise remaining counts agree."}
+{"id": "physics/electricity_and_magnetism/resistance_of_conductor#0", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/electricity_and_magnetism/power_flow_coaxial_cable#100", "verdict": "INCORRECT", "extraction_ok": true, "note": "Response treats radial coordinate G as permittivity and differs from reference piecewise power."}
+{"id": "mathematics/multivariable_calculus/simple_partial_diff#100", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/algebra/perp_dot_product#100", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/classical_mechanics/Kinematics/calc_angular_acceleration_circle#100", "verdict": "CORRECT", "extraction_ok": true, "note": "Question/reference mix linear and angular acceleration units."}
+{"id": "mathematics/algebra/perp_dot_product#0", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/single_variable_calculus/simple_integrate#80", "verdict": "CORRECT", "extraction_ok": true, "note": "Reference wording says x although integration variable is i; additive constant is allowed."}
+{"id": "mathematics/multivariable_calculus/parametrized_arc_length#60", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/simple_cross_product#20", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/classical_mechanics/Statics/Keeping_the_book_up_maximum#70", "verdict": "CORRECT", "extraction_ok": true, "note": "Question asks maximum but supplied reference is minimum supporting force."}
+{"id": "mathematics/multivariable_calculus/triangle_surface_integral#20", "verdict": "INCORRECT", "extraction_ok": true, "note": "Stated region is unbounded, unlike the finite reference result."}
+{"id": "physics/electricity_and_magnetism/resistance_rod_nonuniform_conductivity#60", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/linear_algebra/inverse_3x3_matrix#70", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/perp_to_plane#10", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/perp_to_plane#80", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/probability/bayes_theorem#40", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/line_integral_density#60", "verdict": "INCORRECT", "extraction_ok": true, "note": "Reference has opposite sign to the stated parametrized density integral."}
+{"id": "physics/electricity_and_magnetism/diff_eq_terminal_velocity#90", "verdict": "CORRECT", "extraction_ok": true, "note": "Response uses omega for the battery emf w."}
+{"id": "physics/electricity_and_magnetism/current_flow#60", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/perp_to_plane#90", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/perp_vect#50", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/classical_mechanics/Statics/Keeping_the_book_up_minimum#0", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/electricity_and_magnetism/b_field_coaxial_cable#100", "verdict": "CORRECT", "extraction_ok": true, "note": "Question repeats the outside region; response matches all reference regions."}
+{"id": "physics/electricity_and_magnetism/potential_difference_parallel_plates#30", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/triangle_surface_integral#10", "verdict": "INCORRECT", "extraction_ok": true, "note": "Stated region is unbounded and n is undefined; response differs from reference."}
+{"id": "mathematics/linear_algebra/simple_matrix_multiplication#0", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/classical_mechanics/Statics/Block_on_plane_NormalF#30", "verdict": "CORRECT", "extraction_ok": true, "note": "Reference prose calls the normal force friction; numeric result matches."}
+{"id": "mathematics/single_variable_calculus/simple_diff#40", "verdict": "CORRECT", "extraction_ok": true, "note": "Reference wording says x although differentiation variable is o."}
+{"id": "physics/electricity_and_magnetism/bfield_plane#70", "verdict": "INCORRECT", "extraction_ok": false, "note": "Tail gives fields above and below; extraction omits below. Reference includes only slab field, while response adds wire field."}

@@ -1,0 +1,100 @@
+{"id": "mathematics/single_variable_calculus/simple_integrate#0", "verdict": "INCORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/magnetic_field_sheet#80", "verdict": "INCORRECT", "note": "Sheet orientation is unspecified; final field directions differ from reference."}
+{"id": "mathematics/algebra/perp_dot_product#40", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/probability/bayes_theorem#0", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/single_variable_calculus/simple_diff#90", "verdict": "CORRECT", "note": ""}
+{"id": "physics/classical_mechanics/Kinematics/velocity_1D#10", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/triangle_surface_integral#80", "verdict": "INCORRECT", "note": "Reference suspect: stated surface region is unbounded, so the finite integral is unjustified."}
+{"id": "mathematics/multivariable_calculus/ellipsoid_tangent#80", "verdict": "CORRECT", "note": "Reference suspect: the given point is not on the ellipsoid; no tangent plane there."}
+{"id": "physics/classical_mechanics/Kinematics/calc_angular_acceleration_circle#70", "verdict": "CORRECT", "note": "Question/reference interchange linear and angular acceleration symbols and units."}
+{"id": "mathematics/algebra/simple_3d_dot_product#20", "verdict": "CORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/potential_efield_kinetic_energy#100", "verdict": "INCORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/zero_efield#70", "verdict": "INCORRECT", "note": "Reference suspect: zero field requires j=0.0209704620, not 0.5445702363."}
+{"id": "mathematics/linear_algebra/inverse_3x3_matrix#60", "verdict": "CORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/resistance_concentric_cylinders#80", "verdict": "CORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/magnetic_field_wire#100", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/perp_two_vectors#10", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/simple_double_integral#50", "verdict": "INCORRECT", "note": "Reversed y bounds: reference is an oriented integral, not the integral over the geometric rectangle."}
+{"id": "mathematics/algebra/angle_2d_vectors#70", "verdict": "CORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/power_flow_coaxial_cable#70", "verdict": "INCORRECT", "note": "Final omits the reference factor 1/S and zero regions; reference conflates total power with regional flux."}
+{"id": "physics/electricity_and_magnetism/bfield_plane#100", "verdict": "INCORRECT", "note": "Reference suspect: the stated wire contribution to the magnetic field is omitted."}
+{"id": "mathematics/multivariable_calculus/complicated_partial_diff#0", "verdict": "INCORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/simple_triple_integral#20", "verdict": "INCORRECT", "note": "Reversed y bounds: reference is an oriented integral; the geometric-volume integral has the opposite sign."}
+{"id": "mathematics/multivariable_calculus/unit_perp_two_vectors#10", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/simple_partial_diff#20", "verdict": "CORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/efield_nonuniform_spheres#100", "verdict": "INCORRECT", "note": "Reference suspect: inner-field linear coefficient should be 4.8800332899, not 0.8905643270."}
+{"id": "mathematics/multivariable_calculus/line_integral_density#60", "verdict": "INCORRECT", "note": "Reference suspect: the density integral has the opposite sign."}
+{"id": "physics/electricity_and_magnetism/KE_efield#10", "verdict": "CORRECT", "note": ""}
+{"id": "physics/classical_mechanics/Statics/Block_on_plane_NormalF#100", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/linear_algebra/area_of_triangle_matrix#0", "verdict": "CORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/potential_efield_kinetic_energy#60", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/airport_temperature#50", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/linear_algebra/3x3_matrix_equation#0", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/line_integral_density#10", "verdict": "INCORRECT", "note": "Reference suspect: the density integral has the opposite sign."}
+{"id": "physics/electricity_and_magnetism/calc_terminal_v#60", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/equation_of_plane#90", "verdict": "CORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/diff_eq_terminal_velocity#60", "verdict": "CORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/lorentz_force#80", "verdict": "INCORRECT", "note": "Reference suspect: force direction -k is inconsistent with the usual rail geometry and motion along -j."}
+{"id": "physics/electricity_and_magnetism/induced_emf#0", "verdict": "INCORRECT", "note": "Final gives positive magnitude; reference gives signed negative emf. Loop orientation is unspecified."}
+{"id": "physics/classical_mechanics/Statics/Keeping_the_book_up_maximum#20", "verdict": "INCORRECT", "note": "Final numeric value contradicts its formula. Reference computes a minimum; no finite maximum here."}
+{"id": "physics/classical_mechanics/Statics/Block_on_plane_max_theta#40", "verdict": "CORRECT", "note": "Horizontal components cancel as vectors; for summed magnitudes 45 degrees is correct but reference has a factor error."}
+{"id": "physics/classical_mechanics/Kinematics/calc_radius_circle#60", "verdict": "CORRECT", "note": ""}
+{"id": "physics/classical_mechanics/Statics/Block_on_plane_max_theta#100", "verdict": "INCORRECT", "note": "Reference suspect: summed magnitudes maximize at pi/4, not pi/2; signed horizontal sum is zero."}
+{"id": "physics/electricity_and_magnetism/power_flow_coaxial_cable#50", "verdict": "INCORRECT", "note": "Final adds two equivalent power terms; reference also conflates total power with regional flux."}
+{"id": "mathematics/single_variable_calculus/simple_integrate#40", "verdict": "CORRECT", "note": ""}
+{"id": "physics/classical_mechanics/Statics/Block_on_plane_max_sum_forces#90", "verdict": "INCORRECT", "note": "Reference suspect: summed magnitudes peak at 35966 N at 45 degrees; signed sum is zero, not 57.28 N."}
+{"id": "physics/classical_mechanics/Statics/Block_on_plane_NormalF#70", "verdict": "CORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/differential_equation#0", "verdict": "INCORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/differential_equation#90", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/linear_algebra/inverse_3x3_matrix#30", "verdict": "INCORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/velocity_vector#20", "verdict": "INCORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/gradient_vector#0", "verdict": "CORRECT", "note": ""}
+{"id": "physics/classical_mechanics/Statics/Keeping_the_book_up_maximum#0", "verdict": "CORRECT", "note": "Reference suspect: 7.320508 N is the minimum; there is no finite maximum for these parameters."}
+{"id": "physics/electricity_and_magnetism/e_field_rod_nonuniform_conductivity#90", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/perp_two_vectors#50", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/algebra/simple_2d_dot_product#60", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/triangle_surface_integral#20", "verdict": "INCORRECT", "note": "Reference suspect: stated surface region is unbounded, so the finite integral is unjustified."}
+{"id": "mathematics/multivariable_calculus/simple_double_integral#100", "verdict": "CORRECT", "note": "Both coordinate intervals are reversed; interpreting the rectangle between endpoints gives the reference."}
+{"id": "physics/electricity_and_magnetism/EM_problem_1#20", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/algebra/angle_3d_vectors#0", "verdict": "CORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/magnetic_field_solenoid#50", "verdict": "INCORRECT", "note": ""}
+{"id": "mathematics/linear_algebra/inverse_3x3_matrix#0", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/parametrized_arc_length#10", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/airport_temperature#0", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/perp_to_plane#80", "verdict": "CORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/potential_efield_kinetic_energy#30", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/probability/conditional_probability#90", "verdict": "CORRECT", "note": "Question alternates Tanya Wilson and Sally; interpreted as one person."}
+{"id": "physics/classical_mechanics/Statics/Block_on_plane_max_theta#30", "verdict": "CORRECT", "note": "Horizontal components cancel as vectors; for summed magnitudes 45 degrees is correct but reference has a factor error."}
+{"id": "mathematics/multivariable_calculus/line_integral_density#50", "verdict": "CORRECT", "note": "Reference uses decreasing parameter limits as an oriented integral; scalar mass uses orientation-independent ds."}
+{"id": "mathematics/algebra/constraint_inequality_new_lib#30", "verdict": "CORRECT", "note": "Reference animal labels are permuted; its algebraic residuals agree with the final values."}
+{"id": "physics/classical_mechanics/Statics/Hanging_mass_opposite_string#0", "verdict": "INCORRECT", "note": "Reference suspect: the left-string tension is 5*sqrt(3), while 5 N is the right-string tension."}
+{"id": "physics/electricity_and_magnetism/lorentz_force#0", "verdict": "INCORRECT", "note": "Reference suspect: magnetic force should be along the rails (i direction), not k."}
+{"id": "mathematics/multivariable_calculus/simple_partial_diff#30", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/algebra/perp_dot_product#100", "verdict": "CORRECT", "note": ""}
+{"id": "physics/classical_mechanics/Kinematics/velocity_1D#60", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/probability/conditional_probability#60", "verdict": "CORRECT", "note": "Question alternates Kathy Nunez and Sally; interpreted as one person."}
+{"id": "physics/electricity_and_magnetism/poynting_vector_coaxial_cable#20", "verdict": "INCORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/perp_vect#100", "verdict": "CORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/electric_force_pointcharge#20", "verdict": "INCORRECT", "note": "Reference suspect: the electric field of the positive charge points away, not toward it."}
+{"id": "mathematics/single_variable_calculus/integration_area#0", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/triangle_surface_integral#10", "verdict": "INCORRECT", "note": "Reference suspect: stated surface region is unbounded, so the finite integral is unjustified."}
+{"id": "physics/electricity_and_magnetism/differential_equation#100", "verdict": "CORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/b_field_coil#60", "verdict": "INCORRECT", "note": "Numeric answer differs from reference by approximately 1.95%, beyond the 1% tolerance."}
+{"id": "physics/classical_mechanics/Kinematics/calc_angular_acceleration_circle#100", "verdict": "CORRECT", "note": "Question/reference interchange linear and angular acceleration symbols and units."}
+{"id": "mathematics/probability/dependent_probability#0", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/line_integral_density#70", "verdict": "INCORRECT", "note": "Reference suspect: the density integral has the opposite sign."}
+{"id": "physics/electricity_and_magnetism/diff_eq_terminal_velocity#10", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/perp_to_plane#60", "verdict": "CORRECT", "note": ""}
+{"id": "physics/classical_mechanics/Kinematics/calc_acceleration_circle#0", "verdict": "CORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/induced_current#0", "verdict": "INCORRECT", "note": ""}
+{"id": "physics/classical_mechanics/Statics/Keeping_the_book_up_maximum#30", "verdict": "CORRECT", "note": "Reference suspect: 7.776697 N is the minimum; there is no finite maximum for these parameters."}
+{"id": "physics/classical_mechanics/Statics/Keeping_the_book_up_minimum#70", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/probability/bayes_theorem#60", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/triangle_in_plane#50", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/linear_algebra/simple_matrix_multiplication#60", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/probability/conditional_probability#20", "verdict": "CORRECT", "note": "Question alternates Nicole Lee and Sally; interpreted as one person."}
+{"id": "physics/electricity_and_magnetism/current_density_rod_nonuniform_conductivity#90", "verdict": "INCORRECT", "note": "Reference suspect: current-density coefficient should be 12*p=4.0164e-7, not 1723.4997067."}
+{"id": "mathematics/linear_algebra/simple_matrix_multiplication#0", "verdict": "CORRECT", "note": ""}
+{"id": "physics/classical_mechanics/Statics/Hanging_mass_both_strings#10", "verdict": "INCORRECT", "note": "Question supplies no numerical theta; reference gives unsupported numbers and inconsistent left/right labels."}
+{"id": "mathematics/multivariable_calculus/velocity_vector#100", "verdict": "INCORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/resistance_rod_nonuniform_conductivity_numerical#80", "verdict": "CORRECT", "note": ""}

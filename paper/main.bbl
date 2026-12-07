@@ -1,0 +1,58 @@
+\begin{thebibliography}{10}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Bahdanau et~al.(2014)Bahdanau, Cho, and Bengio]{bahdanau2015}
+Bahdanau, D., Cho, K., and Bengio, Y.
+\newblock Neural machine translation by jointly learning to align and translate, 2014.
+\newblock arXiv:1409.0473.
+
+\bibitem[Cho et~al.(2014)Cho, van Merrienboer, Gulcehre, Bahdanau, Bougares, Schwenk, and Bengio]{cho2014}
+Cho, K., van Merrienboer, B., Gulcehre, C., Bahdanau, D., Bougares, F., Schwenk, H., and Bengio, Y.
+\newblock Learning phrase representations using rnn encoder-decoder for statistical machine translation, 2014.
+\newblock arXiv:1406.1078.
+
+\bibitem[Cobbe et~al.(2021)Cobbe, Kosaraju, Bavarian, Chen, Jun, Kaiser, Plappert, Tworek, Hilton, Nakano, Hesse, and Schulman]{cobbe2021}
+Cobbe, K., Kosaraju, V., Bavarian, M., Chen, M., Jun, H., Kaiser, L., Plappert, M., Tworek, J., Hilton, J., Nakano, R., Hesse, C., and Schulman, J.
+\newblock Training verifiers to solve math word problems, 2021.
+\newblock arXiv:2110.14168.
+
+\bibitem[Gulati et~al.(2025)Gulati, Miranda, Chen, Xia, Fronsdal, Dumont, Obbad, and Koyejo]{putnamaxiom2025}
+Gulati, A., Miranda, B., Chen, E., Xia, E., Fronsdal, K., Dumont, B., Obbad, E., and Koyejo, S.
+\newblock Putnam-axiom: A functional and static benchmark for measuring higher level mathematical reasoning in llms, 2025.
+\newblock arXiv:2508.08292.
+
+\bibitem[Hendrycks et~al.(2021)Hendrycks, Burns, Kadavath, Arora, Basart, Tang, Song, and Steinhardt]{hendrycks2021}
+Hendrycks, D., Burns, C., Kadavath, S., Arora, A., Basart, S., Tang, E., Song, D., and Steinhardt, J.
+\newblock Measuring mathematical problem solving with the math dataset, 2021.
+\newblock arXiv:2103.03874.
+
+\bibitem[Loshchilov \& Hutter(2017)Loshchilov and Hutter]{loshchilov2019}
+Loshchilov, I. and Hutter, F.
+\newblock Decoupled weight decay regularization, 2017.
+\newblock arXiv:1711.05101.
+
+\bibitem[Mirzadeh et~al.(2024)Mirzadeh, Alizadeh, Shahrokhi, Tuzel, Bengio, and Farajtabar]{mirzadeh2024}
+Mirzadeh, I., Alizadeh, K., Shahrokhi, H., Tuzel, O., Bengio, S., and Farajtabar, M.
+\newblock Gsm-symbolic: Understanding the limitations of mathematical reasoning in large language models, 2024.
+\newblock arXiv:2410.05229.
+
+\bibitem[Saxton et~al.(2019)Saxton, Grefenstette, Hill, and Kohli]{saxton2019}
+Saxton, D., Grefenstette, E., Hill, F., and Kohli, P.
+\newblock Analysing mathematical reasoning abilities of neural models, 2019.
+\newblock arXiv:1904.01557.
+
+\bibitem[Sutskever et~al.(2014)Sutskever, Vinyals, and Le]{sutskever2014}
+Sutskever, I., Vinyals, O., and Le, Q.~V.
+\newblock Sequence to sequence learning with neural networks, 2014.
+\newblock arXiv:1409.3215.
+
+\bibitem[Vaswani et~al.(2017)Vaswani, Shazeer, Parmar, Uszkoreit, Jones, Gomez, Kaiser, and Polosukhin]{vaswani2017}
+Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A.~N., Kaiser, L., and Polosukhin, I.
+\newblock Attention is all you need, 2017.
+\newblock arXiv:1706.03762.
+
+\end{thebibliography}

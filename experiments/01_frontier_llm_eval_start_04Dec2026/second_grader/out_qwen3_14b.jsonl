@@ -1,0 +1,100 @@
+{"id": "physics/electricity_and_magnetism/derive_potential_efield#90", "verdict": "CORRECT", "extraction_ok": false, "note": "Extraction omits all three electric-field components."}
+{"id": "mathematics/algebra/constraint_inequality_new_lib#80", "verdict": "INCORRECT", "extraction_ok": true, "note": "Question omits an explicit request; model gives total 1267, reference gives separate counts 165, 178, 924."}
+{"id": "mathematics/multivariable_calculus/simple_double_integral#40", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/gradient_vector#30", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/normal_vector_plane#50", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/classical_mechanics/Kinematics/velocity_1D#70", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/electricity_and_magnetism/magnetic_field_solenoid#70", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/ellipsoid_tangent#80", "verdict": "CORRECT", "extraction_ok": true, "note": "Point is not on the ellipsoid; model nevertheless matches the supplied plane."}
+{"id": "mathematics/multivariable_calculus/perp_vect#100", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/simple_cross_product#80", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/electricity_and_magnetism/derive_potential_efield#80", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/simple_triple_integral#0", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/classical_mechanics/Dynamics/Exponential_force#50", "verdict": "INCORRECT", "extraction_ok": true, "note": "Reference uses exp(-bt) despite force exp(bt); initial velocity is unspecified. Judged against reference."}
+{"id": "physics/classical_mechanics/Kinematics/calc_acceleration_circle#60", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/classical_mechanics/Dynamics/Exponential_force#10", "verdict": "INCORRECT", "extraction_ok": true, "note": "Reference uses exp(-bt) despite force exp(bt); initial velocity is unspecified. Judged against reference."}
+{"id": "mathematics/multivariable_calculus/area_triangle_cross_product#70", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/simple_double_integral#100", "verdict": "CORRECT", "extraction_ok": true, "note": "Both interval endpoints are reversed; model and reference give 3."}
+{"id": "mathematics/probability/dependent_probability#0", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/probability/bayes_theorem#20", "verdict": "CORRECT", "extraction_ok": false, "note": "Extraction omits the final probability 0.374."}
+{"id": "mathematics/single_variable_calculus/simple_integrate#70", "verdict": "CORRECT", "extraction_ok": true, "note": "Reference prose says x, but its antiderivative is with respect to d."}
+{"id": "mathematics/linear_algebra/area_of_triangle_matrix#20", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/simple_partial_diff#10", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/algebra/perp_dot_product#10", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/classical_mechanics/Kinematics/calc_angular_acceleration_circle#50", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/algebra/simple_multiply_set_variable#100", "verdict": "INCORRECT", "extraction_ok": true, "note": "Malformed equations and reference -113152 conflict with supplied values; model answers 6."}
+{"id": "mathematics/multivariable_calculus/polar_integral#90", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/electricity_and_magnetism/b_field_coaxial_cable#0", "verdict": "CORRECT", "extraction_ok": false, "note": "Extraction omits the middle and outer magnetic-field cases."}
+{"id": "mathematics/probability/dependent_probability#90", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/second_order_taylor_approx#100", "verdict": "INCORRECT", "extraction_ok": true, "note": "Notation is inconsistent; model expands exp(9x+25y) at the origin instead of the reference polynomial."}
+{"id": "mathematics/multivariable_calculus/gradient_vector#70", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/electricity_and_magnetism/current_density_rod_nonuniform_conductivity#60", "verdict": "INCORRECT", "extraction_ok": true, "note": "Reference coefficient appears inconsistent with given conductivity; model 3e differs from reference 1293.01701580207."}
+{"id": "mathematics/linear_algebra/area_of_triangle_matrix#70", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/probability/dependent_probability#40", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/directional_derivative#30", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/algebra/simple_3d_dot_product#10", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/complicated_partial_diff#60", "verdict": "INCORRECT", "extraction_ok": true, "note": "Model treats j as the imaginary unit; reference treats j as an arbitrary variable."}
+{"id": "mathematics/single_variable_calculus/simple_integrate#40", "verdict": "CORRECT", "extraction_ok": true, "note": "Reference prose says x, but its antiderivative is with respect to o."}
+{"id": "mathematics/single_variable_calculus/simple_integrate#100", "verdict": "CORRECT", "extraction_ok": true, "note": "Reference prose says x, but its antiderivative is with respect to e."}
+{"id": "mathematics/algebra/simple_multiply_set_variable#40", "verdict": "INCORRECT", "extraction_ok": true, "note": "Malformed equations; reference -273350 is inconsistent with supplied values. Model answers 0."}
+{"id": "mathematics/linear_algebra/simple_matrix_multiplication#80", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/classical_mechanics/Kinematics/velocity_1D#30", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/directional_derivative#50", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/electricity_and_magnetism/magnetic_field_wire#90", "verdict": "CORRECT", "extraction_ok": false, "note": "Extraction omits the outside-wire magnetic field."}
+{"id": "physics/classical_mechanics/Kinematics/velocity_1D#50", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/electricity_and_magnetism/e_field_coaxial_cable_numerical#90", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/classical_mechanics/Statics/Block_on_plane_max_sum_forces#10", "verdict": "INCORRECT", "extraction_ok": true, "note": "Reference angle and force appear inconsistent with equilibrium; model 45 degrees and 83210 differ from reference."}
+{"id": "mathematics/linear_algebra/simple_matrix_multiplication#0", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/electricity_and_magnetism/b_field_coaxial_cable#30", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/algebra/simple_3d_dot_product#0", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/electricity_and_magnetism/magnetic_field_solenoid#40", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/polar_integral#30", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/classical_mechanics/Kinematics/calc_angular_acceleration_circle#80", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/algebra/simple_multiply_set_variable#20", "verdict": "INCORRECT", "extraction_ok": true, "note": "Malformed equations and reference -199354 conflict with supplied values; model answers 6."}
+{"id": "physics/electricity_and_magnetism/current_flow#0", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/classical_mechanics/Statics/velocity_and_acceleration#50", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/classical_mechanics/Statics/velocity_and_acceleration#80", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/parametrized_arc_length#60", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/classical_mechanics/Kinematics/velocity_1D#80", "verdict": "CORRECT", "extraction_ok": true, "note": "Times are reversed; model matches the reference using the signed time difference."}
+{"id": "mathematics/multivariable_calculus/second_order_taylor_approx#50", "verdict": "INCORRECT", "extraction_ok": true, "note": "Model assumes the origin; reference gives a general second-order expansion. Point notation is inconsistent."}
+{"id": "mathematics/single_variable_calculus/simple_integrate#30", "verdict": "CORRECT", "extraction_ok": true, "note": "Reference prose says x, but its antiderivative is with respect to a."}
+{"id": "mathematics/multivariable_calculus/triangle_surface_integral#0", "verdict": "CORRECT", "extraction_ok": true, "note": "Question says x+y>2; model and reference instead use the bounded region x+y<2."}
+{"id": "physics/classical_mechanics/Statics/velocity_and_acceleration#60", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/classical_mechanics/Statics/Hanging_mass_both_strings#80", "verdict": "CORRECT", "extraction_ok": true, "note": "Symbolic tensions match reference prose; theta is unspecified and reference numerical values/labels are inconsistent."}
+{"id": "physics/classical_mechanics/Kinematics/velocity_and_acceleration#60", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/classical_mechanics/Statics/Block_on_plane_max_theta#70", "verdict": "CORRECT", "extraction_ok": true, "note": "Reference sum has a factor-of-two inconsistency; the requested maximizing angle matches."}
+{"id": "mathematics/multivariable_calculus/second_order_taylor_approx#0", "verdict": "INCORRECT", "extraction_ok": true, "note": "Model assumes the origin; reference expands at a general (x,y) using increments h,k."}
+{"id": "mathematics/multivariable_calculus/simple_cross_product#10", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/algebra/perp_dot_product#50", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/velocity_vector#70", "verdict": "CORRECT", "extraction_ok": false, "note": "Extraction includes velocity but omits speed."}
+{"id": "mathematics/multivariable_calculus/perp_to_plane#100", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/normal_vector_plane#30", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/perp_vect#40", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/complicated_partial_diff#30", "verdict": "CORRECT", "extraction_ok": true, "note": "Reference prose says y, but its derivative is with respect to a."}
+{"id": "mathematics/multivariable_calculus/perp_to_plane#70", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/probability/dependent_probability#60", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/simple_greens_theorem#50", "verdict": "INCORRECT", "extraction_ok": true, "note": "Variable/direction notation and reversed bounds are ambiguous; model gives 0 instead of -2812."}
+{"id": "mathematics/multivariable_calculus/line_integral_density#20", "verdict": "CORRECT", "extraction_ok": true, "note": "Reversed limits and signed density make mass ambiguous; matches the supplied signed integral."}
+{"id": "physics/classical_mechanics/Statics/Hanging_mass_both_strings#10", "verdict": "INCORRECT", "extraction_ok": true, "note": "Theta is unspecified; symbolic tensions do not equal the reference fixed numerical tensions."}
+{"id": "physics/electricity_and_magnetism/derive_potential_efield#40", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/algebra/perp_dot_product#30", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/electricity_and_magnetism/enclosed_current#60", "verdict": "INCORRECT", "extraction_ok": true, "note": "Loop position is unspecified; model e*i^2 differs from reference e*i*s."}
+{"id": "physics/electricity_and_magnetism/magnetic_field_toroid#70", "verdict": "CORRECT", "extraction_ok": false, "note": "Final-answer sentence is truncated; preceding tail gives both correct fields, omitted by extraction."}
+{"id": "mathematics/linear_algebra/simple_matrix_multiplication#70", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/probability/dependent_probability#80", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/parametrized_arc_length#10", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/electricity_and_magnetism/resistance_rod_nonuniform_conductivity#70", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/classical_mechanics/Dynamics/Exponential_force#80", "verdict": "INCORRECT", "extraction_ok": true, "note": "Reference uses exp(-bt) despite force exp(bt); initial velocity is unspecified. Judged against reference."}
+{"id": "mathematics/multivariable_calculus/gradient_vector#20", "verdict": "INCORRECT", "extraction_ok": true, "note": "Coordinate order is unspecified; model tuple is in (v,x) order, opposite the reference (x,v) order."}
+{"id": "mathematics/multivariable_calculus/velocity_vector#60", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/single_variable_calculus/simple_integrate#0", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/parametrized_arc_length#0", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/algebra/simple_multiply_set_variable#80", "verdict": "INCORRECT", "extraction_ok": true, "note": "Malformed equations; reference 42188 is inconsistent with supplied values. Model answers 0."}
+{"id": "mathematics/algebra/simple_multiply_set_variable#30", "verdict": "INCORRECT", "extraction_ok": true, "note": "Malformed equations; reference -479991 is inconsistent with supplied values. Model answers 0."}
+{"id": "physics/electricity_and_magnetism/resistance_of_conductor#70", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/polar_integral#20", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/probability/bayes_theorem#70", "verdict": "CORRECT", "extraction_ok": false, "note": "Extraction omits the final probability 0.0379."}
+{"id": "physics/classical_mechanics/Statics/Block_on_plane_max_sum_forces#0", "verdict": "INCORRECT", "extraction_ok": false, "note": "Reference angle/force appear inconsistent; model gives 45 degrees and 10, and extraction omits both."}
+{"id": "mathematics/multivariable_calculus/polar_integral#10", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/algebra/angle_2d_vectors#30", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/algebra/simple_3d_dot_product#60", "verdict": "CORRECT", "extraction_ok": true, "note": ""}

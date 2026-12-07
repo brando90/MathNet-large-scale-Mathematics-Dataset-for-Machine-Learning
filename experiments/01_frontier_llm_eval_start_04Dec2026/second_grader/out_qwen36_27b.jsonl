@@ -1,0 +1,100 @@
+{"id": "mathematics/algebra/angle_2d_vectors#20", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/algebra/simple_multiply_set_variable#0", "verdict": "INCORRECT", "extraction_ok": true, "note": "Ambiguous equation spacing; model gives 1.5 versus reference 6."}
+{"id": "physics/classical_mechanics/Kinematics/calc_radius_circle#110", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/linear_algebra/simple_matrix_multiplication#30", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/algebra/simple_3d_dot_product#70", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/classical_mechanics/Kinematics/velocity_1D#50", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/classical_mechanics/Statics/Block_on_plane_NormalF#10", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/classical_mechanics/Kinematics/velocity_and_acceleration#80", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/algebra/simple_2d_dot_product#80", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/probability/conditional_probability#0", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/algebra/simple_multiply_set_variable#50", "verdict": "INCORRECT", "extraction_ok": true, "note": "Ambiguous equation spacing; reference 358848 appears inconsistent with given values."}
+{"id": "mathematics/linear_algebra/area_of_triangle_matrix#90", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/complicated_partial_diff#50", "verdict": "CORRECT", "extraction_ok": true, "note": "Reference prose names y; expression matches differentiation with respect to i."}
+{"id": "mathematics/multivariable_calculus/simple_partial_diff#80", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/complicated_partial_diff#20", "verdict": "CORRECT", "extraction_ok": true, "note": "Reference prose names y; expression matches differentiation with respect to v."}
+{"id": "mathematics/algebra/simple_3d_dot_product#90", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/linear_algebra/area_of_triangle_matrix#40", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/algebra/simple_3d_dot_product#10", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/probability/dependent_probability#40", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/simple_cross_product#50", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/simple_partial_diff#60", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/algebra/simple_3d_dot_product#40", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/normal_vector_plane#50", "verdict": "CORRECT", "extraction_ok": true, "note": "Normal vector is a nonzero scalar multiple of reference."}
+{"id": "mathematics/multivariable_calculus/simple_double_integral#0", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/area_triangle_cross_product#30", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/normal_vector_plane#10", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/complicated_partial_diff#60", "verdict": "CORRECT", "extraction_ok": true, "note": "Reference prose names y; expression matches differentiation with respect to s."}
+{"id": "mathematics/algebra/simple_2d_dot_product#90", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/equation_of_plane#0", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/perp_vect#100", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/single_variable_calculus/simple_integrate#0", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/probability/conditional_probability#100", "verdict": "CORRECT", "extraction_ok": true, "note": "Question mixes Jared and Sally; numerical answer matches reference."}
+{"id": "physics/electricity_and_magnetism/e_field_coaxial_cable_numerical#10", "verdict": "INCORRECT", "extraction_ok": true, "note": "Question has inconsistent radius inequalities; model computes displacement rather than reference electric field."}
+{"id": "mathematics/linear_algebra/area_of_triangle_matrix#20", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/electricity_and_magnetism/resistance_concentric_cylinders#10", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/single_variable_calculus/simple_diff#40", "verdict": "CORRECT", "extraction_ok": true, "note": "Reference prose names x; expression matches differentiation with respect to o."}
+{"id": "mathematics/single_variable_calculus/simple_integrate#100", "verdict": "CORRECT", "extraction_ok": true, "note": "Reference prose names x; antiderivative matches requested variable e."}
+{"id": "physics/classical_mechanics/Dynamics/min_time_slide#10", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/algebra/simple_multiply_set_variable#60", "verdict": "INCORRECT", "extraction_ok": true, "note": "Ambiguous equation spacing; reference -70755 appears inconsistent with given values."}
+{"id": "mathematics/linear_algebra/area_of_triangle_matrix#0", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/algebra/constraint_inequality_new_lib#50", "verdict": "CORRECT", "extraction_ok": true, "note": "Reference animal labels are misordered; variable-based counts match."}
+{"id": "mathematics/multivariable_calculus/perp_to_plane#0", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/probability/dependent_probability#50", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/algebra/perp_dot_product#100", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/algebra/simple_multiply_set_variable#40", "verdict": "INCORRECT", "extraction_ok": true, "note": "Ambiguous equation spacing; reference -273350 appears inconsistent with given values."}
+{"id": "mathematics/single_variable_calculus/simple_diff#0", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/classical_mechanics/Kinematics/velocity_and_acceleration#20", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/classical_mechanics/Kinematics/calc_radius_circle#0", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/algebra/simple_3d_dot_product#20", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/algebra/angle_3d_vectors#60", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/classical_mechanics/Kinematics/velocity_and_acceleration#10", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/classical_mechanics/Statics/velocity_and_acceleration#60", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/algebra/perp_dot_product#90", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/algebra/simple_2d_dot_product#10", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/probability/conditional_probability#20", "verdict": "CORRECT", "extraction_ok": true, "note": "Question mixes Nicole and Sally; numerical answer matches reference."}
+{"id": "mathematics/single_variable_calculus/simple_diff#10", "verdict": "CORRECT", "extraction_ok": true, "note": "Reference prose names x; expression matches differentiation with respect to s."}
+{"id": "mathematics/probability/conditional_probability#80", "verdict": "CORRECT", "extraction_ok": true, "note": "Question mixes Michelle and Sally; numerical answer matches reference."}
+{"id": "physics/classical_mechanics/Kinematics/velocity_and_acceleration#50", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/algebra/geometric_series#0", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/parametrized_arc_length#80", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/perp_vect#70", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/classical_mechanics/Kinematics/velocity_1D#10", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/simple_partial_diff#100", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/simple_double_integral#100", "verdict": "CORRECT", "extraction_ok": true, "note": "Rectangle bounds are reversed in both coordinates; computed value matches reference."}
+{"id": "mathematics/multivariable_calculus/complicated_partial_diff#70", "verdict": "CORRECT", "extraction_ok": true, "note": "Reference prose names y; expression matches differentiation with respect to j."}
+{"id": "mathematics/single_variable_calculus/simple_diff#50", "verdict": "CORRECT", "extraction_ok": true, "note": "Reference prose names x; expression matches differentiation with respect to p."}
+{"id": "mathematics/probability/bayes_theorem#30", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/complicated_partial_diff#100", "verdict": "CORRECT", "extraction_ok": true, "note": "Reference prose names y; expression matches differentiation with respect to o."}
+{"id": "mathematics/algebra/perp_dot_product#60", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/unit_perp_two_vectors#0", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/classical_mechanics/Kinematics/velocity_1D#40", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/probability/bayes_theorem#10", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/classical_mechanics/Statics/velocity_and_acceleration#100", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/classical_mechanics/Kinematics/calc_angular_acceleration_circle#70", "verdict": "CORRECT", "extraction_ok": true, "note": "Question/reference mix acceleration symbols and units; numerical ratio matches."}
+{"id": "mathematics/algebra/angle_2d_vectors#100", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/normal_vector_plane#0", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/single_variable_calculus/simple_diff#100", "verdict": "CORRECT", "extraction_ok": true, "note": "Reference prose names x; expression matches differentiation with respect to e."}
+{"id": "mathematics/algebra/constraint_inequality_new_lib#30", "verdict": "CORRECT", "extraction_ok": true, "note": "Reference animal labels are misordered; variable-based counts match."}
+{"id": "mathematics/algebra/simple_3d_dot_product#80", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/probability/conditional_probability#90", "verdict": "CORRECT", "extraction_ok": true, "note": "Question mixes Tanya and Sally; numerical answer matches reference."}
+{"id": "physics/classical_mechanics/Statics/Block_on_plane_friction#50", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/area_triangle_cross_product#60", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/normal_vector_plane#60", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/line_integral_density#0", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/classical_mechanics/Kinematics/velocity_and_acceleration#70", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/single_variable_calculus/simple_integrate#40", "verdict": "CORRECT", "extraction_ok": true, "note": "Reference prose names x; antiderivative matches requested variable o."}
+{"id": "mathematics/multivariable_calculus/simple_double_integral#40", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/area_triangle_cross_product#50", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/probability/conditional_probability#70", "verdict": "INCORRECT", "extraction_ok": true, "note": "Question mixes Benjamin and Sally; final answer is indeterminate versus numerical reference."}
+{"id": "mathematics/linear_algebra/area_of_triangle_matrix#30", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/classical_mechanics/Statics/Block_on_plane_friction#40", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/probability/bayes_theorem#40", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/algebra/angle_3d_vectors#0", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/classical_mechanics/Statics/velocity_and_acceleration#80", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/multivariable_calculus/perp_vect#0", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "physics/classical_mechanics/Kinematics/velocity_1D#0", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/algebra/constraint_inequality_new_lib#40", "verdict": "CORRECT", "extraction_ok": true, "note": "Reference animal labels are misordered; variable-based counts match."}
+{"id": "mathematics/algebra/angle_3d_vectors#80", "verdict": "CORRECT", "extraction_ok": true, "note": ""}
+{"id": "mathematics/algebra/simple_multiply_set_variable#10", "verdict": "INCORRECT", "extraction_ok": true, "note": "Ambiguous equation spacing; reference 43061 appears inconsistent with given values."}
+{"id": "mathematics/multivariable_calculus/normal_vector_plane#80", "verdict": "CORRECT", "extraction_ok": true, "note": ""}

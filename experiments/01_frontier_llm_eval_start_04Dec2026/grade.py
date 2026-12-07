@@ -1,4 +1,4 @@
-"""Study 01 v2 grading. Step 1 (CPU): extract the final-answer line and the automatic number check.
+"""Study 01 v2.1 grading (v2.0 took the text after the FIRST `Final answer:` in the response, first line only, which for thinking models was usually a quote of the prompt inside the thinking, and ignored </think>; see results.md). Step 1 (CPU): extract the final-answer line and the automatic number check.
 Step 2 (GPU, vllm): the primary judge, Qwen/Qwen3-32B at temperature 0.
 Usage: python grade.py --inp SOLVED.jsonl --out GRADED.jsonl [--judge Qwen/Qwen3-32B]
 """
@@ -6,14 +6,26 @@ import argparse, json, os, re, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '03_char_seq2seq_transformer_reproduction_start_07Dec2026'))
 import common
 
-FA = re.compile(r'final answer\s*:\s*(.*)', re.I | re.S)
+FA = re.compile(r'final answer\s*:?\**\s*:?', re.I)
 
 
-def final_line(resp):
+PLACEHOLDER = re.compile(r'^[\W_]*(?:<\s*answer\s*>)?[\W_]*$', re.I)
+
+
+def final_line(resp, finish='stop'):
+    """v2.1 rule (7 Dec 2026): the text after the last `Final answer:` of the visible answer (to the first blank line, at most 600 characters).
+    Thinking models: only text after the last </think> counts; a response cut at the token limit before </think> has no answer
+    (a `Final answer:` inside the thinking is the model quoting the prompt). A line with no content (for example `<answer>`) is no answer."""
+    if '</think>' in resp:
+        resp = resp.rsplit('</think>', 1)[1]
+    elif finish == 'length':
+        return None
     m = list(FA.finditer(resp))
     if not m:
         return None
-    return m[-1].group(1).strip().split('\n')[0].strip()[:600]
+    rest = resp[m[-1].end():].strip().lstrip('*').strip()
+    line = rest.split('\n\n')[0].strip()[:600]
+    return None if PLACEHOLDER.match(line) else line
 
 
 def auto_ok(fin, ref):
@@ -46,7 +58,7 @@ if __name__ == '__main__':
     a = ap.parse_args()
     rows = [json.loads(l) for l in open(a.inp)]
     for r in rows:
-        r['final'] = final_line(r['response']); r['auto_ok'] = auto_ok(r['final'], r['reference'])
+        r['final'] = final_line(r['response'], r.get('finish', 'stop')); r['auto_ok'] = auto_ok(r['final'], r['reference'])
     todo = [r for r in rows if r['final'] is not None]
     from vllm import LLM, SamplingParams
     llm = LLM(a.judge, max_model_len=8192, tensor_parallel_size=a.tp, gpu_memory_utilization=a.gpu_util, trust_remote_code=True)

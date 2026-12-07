@@ -1,0 +1,100 @@
+{"id": "physics/classical_mechanics/Dynamics/min_time_slide#20", "verdict": "CORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/e_field_coaxial_cable_numerical#90", "verdict": "INCORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/potential_efield_kinetic_energy#70", "verdict": "INCORRECT", "note": ""}
+{"id": "mathematics/probability/conditional_probability#40", "verdict": "INCORRECT", "note": "Question mixes Levi and Sally; reference assumes they are the same person."}
+{"id": "physics/classical_mechanics/Statics/Block_on_plane_friction#70", "verdict": "INCORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/simple_greens_theorem#70", "verdict": "INCORRECT", "note": ""}
+{"id": "physics/classical_mechanics/Statics/Block_on_plane_friction#0", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/probability/bayes_theorem#30", "verdict": "CORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/magnetic_field_wire#90", "verdict": "INCORRECT", "note": ""}
+{"id": "mathematics/algebra/perp_dot_product#100", "verdict": "CORRECT", "note": ""}
+{"id": "physics/classical_mechanics/Statics/Keeping_the_book_up_minimum#10", "verdict": "INCORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/unit_perp_two_vectors#0", "verdict": "INCORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/magnetic_field_sheet#20", "verdict": "INCORRECT", "note": "Sheet plane and the above/below axis are unspecified, so field directions are ambiguous."}
+{"id": "physics/electricity_and_magnetism/zero_efield#90", "verdict": "INCORRECT", "note": "Reference suspect: w should be -153600/6436343, not 0.6796176979; graded against reference."}
+{"id": "mathematics/algebra/simple_2d_dot_product#40", "verdict": "INCORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/diff_eq_terminal_velocity#0", "verdict": "INCORRECT", "note": ""}
+{"id": "physics/classical_mechanics/Statics/Hanging_mass#0", "verdict": "INCORRECT", "note": "Reference suspect: the stated string has tension mg*sin(theta)=5, not 8.660254."}
+{"id": "physics/electricity_and_magnetism/magnetic_field_wire#60", "verdict": "INCORRECT", "note": ""}
+{"id": "mathematics/linear_algebra/simple_matrix_multiplication#0", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/probability/dependent_probability#100", "verdict": "INCORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/perp_vect#30", "verdict": "INCORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/perp_vect#60", "verdict": "INCORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/perp_vect#20", "verdict": "INCORRECT", "note": ""}
+{"id": "physics/classical_mechanics/Statics/Block_on_plane_max_theta#90", "verdict": "INCORRECT", "note": "Ambiguous sum: signed horizontal components cancel; 45 degrees maximizes the sum of magnitudes."}
+{"id": "physics/classical_mechanics/Kinematics/calc_acceleration_circle#110", "verdict": "INCORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/simple_partial_diff#30", "verdict": "INCORRECT", "note": ""}
+{"id": "mathematics/algebra/angle_3d_vectors#60", "verdict": "INCORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/normal_vector_plane#30", "verdict": "INCORRECT", "note": ""}
+{"id": "physics/classical_mechanics/Statics/Hanging_mass_opposite_string#20", "verdict": "INCORRECT", "note": "Theta is missing; opposite-string tension should be mg*cos(theta), not mg*sin(theta)."}
+{"id": "physics/classical_mechanics/Statics/Block_on_plane_max_theta#10", "verdict": "INCORRECT", "note": "Reference suspect: signed horizontal sum is zero; sum of magnitudes peaks at pi/4, not pi/2."}
+{"id": "physics/classical_mechanics/Statics/Hanging_mass#90", "verdict": "INCORRECT", "note": "Theta is missing; the stated string has tension mg*sin(theta), not mg*cos(theta)."}
+{"id": "physics/electricity_and_magnetism/resistance_of_conductor#90", "verdict": "INCORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/efield_nonuniform_spheres#60", "verdict": "INCORRECT", "note": "Reference suspect: inner field should be (3.3867816669*r - 0.8250660443*r^2)/epsilon_0."}
+{"id": "mathematics/multivariable_calculus/gradient_vector#30", "verdict": "INCORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/parametrized_arc_length#30", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/simple_partial_diff#70", "verdict": "INCORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/electric_force_pointcharge#60", "verdict": "INCORRECT", "note": "Reference suspect: magnitude is positive (~1.0241), and the field points toward the negative charge."}
+{"id": "mathematics/multivariable_calculus/complicated_partial_diff#90", "verdict": "CORRECT", "note": ""}
+{"id": "physics/classical_mechanics/Kinematics/velocity_and_acceleration#50", "verdict": "INCORRECT", "note": ""}
+{"id": "physics/classical_mechanics/Statics/velocity_and_acceleration#60", "verdict": "INCORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/normal_vector_plane#100", "verdict": "INCORRECT", "note": ""}
+{"id": "mathematics/single_variable_calculus/simple_integrate#10", "verdict": "INCORRECT", "note": ""}
+{"id": "physics/classical_mechanics/Kinematics/velocity_and_acceleration#90", "verdict": "INCORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/polar_integral#90", "verdict": "INCORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/second_order_taylor_approx#30", "verdict": "INCORRECT", "note": "Expansion-center notation is inconsistent: question says (x,y), reference expands at (a,t)."}
+{"id": "mathematics/algebra/simple_multiply_set_variable#60", "verdict": "INCORRECT", "note": "Reference suspect: interpreting the equations as e=s and j=e*i gives 6, not -70755."}
+{"id": "mathematics/single_variable_calculus/simple_integrate#50", "verdict": "INCORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/potential_efield_kinetic_energy#60", "verdict": "INCORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/velocity_vector#20", "verdict": "INCORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/complicated_partial_diff#50", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/simple_partial_diff#0", "verdict": "INCORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/gradient_vector#80", "verdict": "INCORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/gradient_vector#50", "verdict": "INCORRECT", "note": "Reference gradient uses (p,i) component order, reversed from the usual (i,p); order unspecified."}
+{"id": "physics/electricity_and_magnetism/KE_efield#0", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/probability/dependent_probability#40", "verdict": "INCORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/simple_triple_integral#0", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/algebra/simple_multiply_set_variable#10", "verdict": "INCORRECT", "note": "Reference suspect: s=n*p with n=b=3 gives 6, not 43061."}
+{"id": "mathematics/algebra/constraint_inequality_new_lib#80", "verdict": "INCORRECT", "note": "Reference animal labels are permuted: guinea pigs=178, calves=924, sheep=165."}
+{"id": "mathematics/linear_algebra/area_of_triangle_matrix#40", "verdict": "CORRECT", "note": ""}
+{"id": "physics/classical_mechanics/Kinematics/calc_radius_circle#90", "verdict": "INCORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/complicated_partial_diff#70", "verdict": "INCORRECT", "note": ""}
+{"id": "physics/classical_mechanics/Kinematics/velocity_1D#0", "verdict": "INCORRECT", "note": ""}
+{"id": "physics/classical_mechanics/Statics/Hanging_mass_opposite_string#80", "verdict": "INCORRECT", "note": "Theta is missing; opposite-string tension should be mg*cos(theta), not mg*sin(theta)."}
+{"id": "physics/classical_mechanics/Kinematics/calc_acceleration_circle#100", "verdict": "INCORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/derive_potential_efield#80", "verdict": "INCORRECT", "note": ""}
+{"id": "physics/classical_mechanics/Kinematics/velocity_and_acceleration#80", "verdict": "INCORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/induced_current#40", "verdict": "INCORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/gradient_vector#0", "verdict": "INCORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/resistance_concentric_cylinders#70", "verdict": "INCORRECT", "note": ""}
+{"id": "physics/classical_mechanics/Kinematics/calc_acceleration_circle#60", "verdict": "CORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/resistance_concentric_cylinders#90", "verdict": "INCORRECT", "note": ""}
+{"id": "mathematics/algebra/perp_dot_product#90", "verdict": "INCORRECT", "note": ""}
+{"id": "mathematics/probability/dependent_probability#90", "verdict": "INCORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/equation_of_plane#0", "verdict": "INCORRECT", "note": ""}
+{"id": "mathematics/linear_algebra/simple_matrix_equation#0", "verdict": "INCORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/simple_cross_product#30", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/simple_partial_diff#20", "verdict": "INCORRECT", "note": ""}
+{"id": "mathematics/probability/dependent_probability#70", "verdict": "INCORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/polar_integral#50", "verdict": "INCORRECT", "note": ""}
+{"id": "physics/classical_mechanics/Statics/Block_on_plane_friction#80", "verdict": "INCORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/velocity_vector#0", "verdict": "INCORRECT", "note": ""}
+{"id": "mathematics/algebra/simple_2d_dot_product#90", "verdict": "INCORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/resistance_concentric_cylinders#100", "verdict": "INCORRECT", "note": "Lists variables without giving the resistance."}
+{"id": "mathematics/probability/dependent_probability#10", "verdict": "INCORRECT", "note": ""}
+{"id": "mathematics/algebra/simple_multiply_set_variable#50", "verdict": "INCORRECT", "note": "Reference suspect: l=i=3 and p=l*u with u=2 give 6, not 358848."}
+{"id": "physics/electricity_and_magnetism/b_field_coil#20", "verdict": "INCORRECT", "note": ""}
+{"id": "mathematics/algebra/simple_3d_dot_product#60", "verdict": "INCORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/b_field_coil#50", "verdict": "INCORRECT", "note": ""}
+{"id": "mathematics/single_variable_calculus/simple_diff#40", "verdict": "INCORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/magnetic_field_solenoid#30", "verdict": "INCORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/polar_integral#80", "verdict": "INCORRECT", "note": ""}
+{"id": "physics/classical_mechanics/Statics/Hanging_mass_both_strings#0", "verdict": "INCORRECT", "note": "Reference prose reverses string labels: right tension=5, left tension=8.660254; equation labels agree."}
+{"id": "mathematics/algebra/simple_2d_dot_product#30", "verdict": "INCORRECT", "note": ""}
+{"id": "mathematics/algebra/simple_3d_dot_product#20", "verdict": "INCORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/simple_greens_theorem#80", "verdict": "INCORRECT", "note": "Reversed interval [66,-90] is ambiguous; positive orientation of the geometric rectangle gives -2028."}
+{"id": "physics/classical_mechanics/Statics/Hanging_mass_opposite_string#50", "verdict": "INCORRECT", "note": "Theta is missing; opposite-string tension should be mg*cos(theta), not mg*sin(theta)."}
+{"id": "mathematics/multivariable_calculus/perp_two_vectors#70", "verdict": "INCORRECT", "note": ""}
+{"id": "mathematics/linear_algebra/area_of_triangle_matrix#0", "verdict": "INCORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/resistance_conductor_numerical#20", "verdict": "INCORRECT", "note": ""}
+{"id": "mathematics/probability/conditional_probability#50", "verdict": "CORRECT", "note": "Question mixes Hannah and Sally; reference assumes they are the same person."}

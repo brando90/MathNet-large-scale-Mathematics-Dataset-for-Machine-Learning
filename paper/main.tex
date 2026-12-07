@@ -1,0 +1,44 @@
+\documentclass{article}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\newcommand{\theHalgorithm}{\arabic{algorithm}}
+\usepackage[preprint]{icml2026}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{mathtools}
+\usepackage{amsthm}
+
+\icmltitlerunning{MathNet: Generator-based Mathematics Problems, Revisited with Transformers}
+
+\begin{document}
+
+\twocolumn[
+  \icmltitle{MathNet: A Generator-based Mathematics Dataset for Machine Learning,\\
+    Revisited with Transformers}
+
+  \begin{icmlauthorlist}
+    \icmlauthor{Brando Miranda}{su}
+    \icmlauthor{Elahe Ahmadi}{aff}
+    \icmlauthor{Erick Rod}{aff}
+    \icmlauthor{Hairuo Guo}{aff}
+    \icmlauthor{Theodoros Sechopoulos}{aff}
+    \icmlauthor{Yasmin Siahpoosh}{aff}
+    \icmlauthor{DaMarcus Patterson}{aff}
+    \icmlauthor{Skylar Brooks}{aff}
+    \icmlauthor{Qianli Liao}{aff}
+  \end{icmlauthorlist}
+  \icmlaffiliation{su}{Stanford University}
+  \icmlaffiliation{aff}{Affiliation to be confirmed}
+  \icmlcorrespondingauthor{Brando Miranda}{brando9@stanford.edu}
+  \icmlkeywords{mathematics, dataset, program generators, sequence-to-sequence, Transformers, contamination}
+  \vskip 0.3in
+]
+\printAffiliationsAndNotice{}
+
+\input{body}
+
+\bibliography{refs}
+\bibliographystyle{icml2026}
+\end{document}

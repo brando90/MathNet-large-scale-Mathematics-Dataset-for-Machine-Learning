@@ -1,0 +1,100 @@
+{"id": "physics/classical_mechanics/Dynamics/min_time_slide#60", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/algebra/perp_dot_product#80", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/simple_cross_product#40", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/simple_greens_theorem#0", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/algebra/simple_2d_dot_product#0", "verdict": "CORRECT", "note": ""}
+{"id": "physics/classical_mechanics/Statics/Block_on_plane_max_sum_forces#20", "verdict": "INCORRECT", "note": "Reference force appears wrong: net horizontal force is zero; summed magnitudes peak at mg = 90782.3 N."}
+{"id": "mathematics/algebra/simple_2d_dot_product#10", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/polar_integral#40", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/linear_algebra/simple_matrix_multiplication#50", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/single_variable_calculus/simple_integrate#70", "verdict": "INCORRECT", "note": ""}
+{"id": "physics/classical_mechanics/Statics/Hanging_mass#80", "verdict": "INCORRECT", "note": "Theta is unspecified; left-string tension should be mg*sin(theta), not the reference mg*cos(theta)."}
+{"id": "mathematics/multivariable_calculus/simple_cross_product#20", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/gradient_vector#70", "verdict": "CORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/b_field_coaxial_cable#70", "verdict": "CORRECT", "note": "Question duplicates the exterior interval and omits the middle interval."}
+{"id": "mathematics/algebra/simple_2d_dot_product#20", "verdict": "CORRECT", "note": ""}
+{"id": "physics/classical_mechanics/Kinematics/velocity_and_acceleration#100", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/linear_algebra/simple_matrix_equation#10", "verdict": "CORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/derive_potential_efield#80", "verdict": "INCORRECT", "note": "Final gives only the i-component; the reference also requires m- and r-components."}
+{"id": "mathematics/single_variable_calculus/simple_integrate#30", "verdict": "INCORRECT", "note": ""}
+{"id": "mathematics/algebra/simple_multiply_set_variable#40", "verdict": "INCORRECT", "note": "Malformed assignment wording; interpreting q=s and o=b*q gives 6, not -273350."}
+{"id": "physics/electricity_and_magnetism/magnetic_field_toroid#50", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/probability/dependent_probability#20", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/parametrized_arc_length#30", "verdict": "CORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/magnetic_field_solenoid#50", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/second_order_taylor_approx#0", "verdict": "INCORRECT", "note": ""}
+{"id": "mathematics/single_variable_calculus/simple_diff#10", "verdict": "CORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/force_particle_infinite_plate#30", "verdict": "INCORRECT", "note": "Reference direction appears reversed: antiparallel sheet current and particle motion give force away from the plane."}
+{"id": "mathematics/linear_algebra/simple_matrix_multiplication#60", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/complicated_partial_diff#90", "verdict": "CORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/potential_efield_kinetic_energy#20", "verdict": "INCORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/e_field_coaxial_cable_numerical#90", "verdict": "INCORRECT", "note": "Question mixes r,a,b with O,n,T for the same radial quantities."}
+{"id": "physics/classical_mechanics/Kinematics/velocity_1D#20", "verdict": "CORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/derive_potential_efield#20", "verdict": "CORRECT", "note": ""}
+{"id": "physics/classical_mechanics/Kinematics/calc_angular_acceleration_circle#20", "verdict": "CORRECT", "note": ""}
+{"id": "physics/classical_mechanics/Statics/Block_on_plane_NormalF#0", "verdict": "INCORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/derive_potential_efield#40", "verdict": "CORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/zero_efield#30", "verdict": "INCORRECT", "note": "Reference appears wrong: e=-2/9 gives c=-94/243, not 0.16843038421330378."}
+{"id": "mathematics/multivariable_calculus/second_order_taylor_approx#50", "verdict": "INCORRECT", "note": "Expansion point uses x,y although the function uses i,p."}
+{"id": "mathematics/algebra/constraint_inequality_new_lib#20", "verdict": "INCORRECT", "note": "No explicit question; reference also swaps cats/horses labels. Final is the sum, not the separate counts."}
+{"id": "physics/electricity_and_magnetism/derive_potential_efield#0", "verdict": "INCORRECT", "note": ""}
+{"id": "mathematics/linear_algebra/simple_matrix_multiplication#10", "verdict": "CORRECT", "note": ""}
+{"id": "physics/classical_mechanics/Statics/velocity_and_acceleration#50", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/algebra/simple_multiply_set_variable#80", "verdict": "INCORRECT", "note": "Malformed assignment wording; interpreting r=m and i=r*w gives 6, not 42188."}
+{"id": "mathematics/linear_algebra/simple_matrix_multiplication#30", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/single_variable_calculus/simple_integrate#80", "verdict": "CORRECT", "note": ""}
+{"id": "physics/classical_mechanics/Kinematics/velocity_1D#50", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/perp_to_plane#100", "verdict": "CORRECT", "note": ""}
+{"id": "physics/classical_mechanics/Kinematics/velocity_and_acceleration#90", "verdict": "CORRECT", "note": ""}
+{"id": "physics/classical_mechanics/Dynamics/Exponential_force#40", "verdict": "INCORRECT", "note": "Reference exponential sign contradicts F=m*exp(bt); initial velocity is also unspecified."}
+{"id": "mathematics/multivariable_calculus/velocity_vector#30", "verdict": "CORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/resistance_concentric_cylinders#90", "verdict": "CORRECT", "note": ""}
+{"id": "physics/classical_mechanics/Kinematics/calc_acceleration_circle#80", "verdict": "CORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/magnetic_field_solenoid#100", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/complicated_partial_diff#60", "verdict": "INCORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/power_flow_coaxial_cable#40", "verdict": "INCORRECT", "note": "Question/reference mix total power with radial regions; I^2*R omits the reference zero-region cases."}
+{"id": "mathematics/multivariable_calculus/velocity_vector#80", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/single_variable_calculus/simple_diff#40", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/second_order_taylor_approx#20", "verdict": "INCORRECT", "note": "Expansion point uses x,y although the function uses v,x."}
+{"id": "physics/classical_mechanics/Statics/Hanging_mass#30", "verdict": "INCORRECT", "note": "Theta is unspecified; left-string tension should be mg*sin(theta), not the reference mg*cos(theta)."}
+{"id": "physics/classical_mechanics/Statics/Keeping_the_book_up_maximum#50", "verdict": "CORRECT", "note": "Reference computes the minimum force; with this friction coefficient there is no finite maximum."}
+{"id": "mathematics/multivariable_calculus/simple_partial_diff#30", "verdict": "CORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/enclosed_current#40", "verdict": "INCORRECT", "note": "Loop position/orientation is unspecified; the reference counts only the sheet current."}
+{"id": "mathematics/multivariable_calculus/directional_derivative#0", "verdict": "INCORRECT", "note": ""}
+{"id": "physics/classical_mechanics/Kinematics/calc_angular_acceleration_circle#30", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/algebra/constraint_inequality_new_lib#0", "verdict": "CORRECT", "note": "Question omits an explicit request; interpreted as asking for the remaining counts."}
+{"id": "mathematics/multivariable_calculus/complicated_partial_diff#30", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/velocity_vector#10", "verdict": "CORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/e_field_coaxial_cable_numerical#0", "verdict": "INCORRECT", "note": "Final supplies only the inner-region field; other requested regions are missing."}
+{"id": "physics/classical_mechanics/Kinematics/calc_radius_circle#80", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/single_variable_calculus/simple_diff#20", "verdict": "CORRECT", "note": ""}
+{"id": "physics/classical_mechanics/Statics/velocity_and_acceleration#10", "verdict": "CORRECT", "note": ""}
+{"id": "physics/classical_mechanics/Statics/velocity_and_acceleration#80", "verdict": "CORRECT", "note": ""}
+{"id": "physics/classical_mechanics/Dynamics/min_time_slide#30", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/algebra/angle_2d_vectors#40", "verdict": "INCORRECT", "note": ""}
+{"id": "physics/classical_mechanics/Statics/Hanging_mass_opposite_string#90", "verdict": "INCORRECT", "note": "Theta is unspecified; right-string tension should be mg*cos(theta), not the reference mg*sin(theta)."}
+{"id": "mathematics/multivariable_calculus/simple_cross_product#0", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/ellipsoid_tangent#80", "verdict": "CORRECT", "note": "Given point is not on the ellipsoid: its left-hand side is 836909, not 66; no tangent there."}
+{"id": "mathematics/algebra/perp_dot_product#60", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/linear_algebra/simple_matrix_multiplication#40", "verdict": "INCORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/magnetic_field_solenoid#90", "verdict": "CORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/enclosed_current#60", "verdict": "INCORRECT", "note": "Loop position/orientation is unspecified; the reference counts only the sheet current."}
+{"id": "mathematics/algebra/simple_multiply_set_variable#100", "verdict": "INCORRECT", "note": "Malformed assignment wording; interpreting y=o and e=f*y gives 6, not -113152."}
+{"id": "physics/electricity_and_magnetism/magnetic_field_toroid#30", "verdict": "INCORRECT", "note": ""}
+{"id": "mathematics/probability/dependent_probability#50", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/second_order_taylor_approx#90", "verdict": "CORRECT", "note": "Taylor forms match after renaming the base point and increments; reference point notation is inconsistent."}
+{"id": "mathematics/multivariable_calculus/equation_of_plane#80", "verdict": "CORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/force_particle_infinite_plate#40", "verdict": "INCORRECT", "note": "Reference direction appears reversed: antiparallel sheet current and particle motion give force away from the plane."}
+{"id": "physics/electricity_and_magnetism/b_field_coaxial_cable#10", "verdict": "INCORRECT", "note": "Question repeats the exterior interval and omits the annulus; final also reverses the cylinder radii."}
+{"id": "mathematics/single_variable_calculus/simple_diff#0", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/single_variable_calculus/simple_diff#70", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/simple_cross_product#100", "verdict": "INCORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/magnetic_field_wire#0", "verdict": "INCORRECT", "note": ""}
+{"id": "mathematics/algebra/perp_dot_product#100", "verdict": "CORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/b_field_coil#0", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/algebra/constraint_inequality_new_lib#10", "verdict": "INCORRECT", "note": "No explicit question; reference swaps cows/hen labels: cows should be 250 and hens 110."}
+{"id": "physics/electricity_and_magnetism/force_particle_infinite_plate#80", "verdict": "CORRECT", "note": "Matches reference, but its direction appears reversed: antiparallel currents give force away from the plane."}
+{"id": "physics/electricity_and_magnetism/electric_force_pointcharge#0", "verdict": "INCORRECT", "note": "Reference direction is wrong for positive charge: the electric field points away from the particle."}
+{"id": "physics/electricity_and_magnetism/potential_efield_kinetic_energy#80", "verdict": "INCORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/simple_cross_product#70", "verdict": "INCORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/zero_efield#60", "verdict": "INCORRECT", "note": "Final is incomplete; reference also appears wrong: z=3937021/1542294, approximately 2.552705, with s arbitrary."}

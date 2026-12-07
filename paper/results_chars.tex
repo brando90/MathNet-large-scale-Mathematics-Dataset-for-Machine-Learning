@@ -1,0 +1,29 @@
+\section{Results: character-level models}
+\label{sec:chars}
+Table~\ref{tab:main} gives the main results. We state the headline plainly: on regenerations the models have not seen, \textbf{no model reproduces the answer string}. Exact match is 2.9\% [0.9, 5.8] for the GRU with attention, 0.7--0.8\% for the two Transformers, 1.2\% for the 2017 GRU on all generators and 0.0\% on the algebra generators of the original pilot; copying the question gets 0.0\%. The answers are long strings that restate the question and print floating-point numbers to about 15 digits: the median answer has 94 characters and 62\% of answers exceed the 72-character window of the 2017 model, so exact match is a very hard target for a character model.
+
+\paragraph{What is learned.} The models learn the shape of the answer and some of its digits. Skeleton match (the answer with every number masked) is 27.6\% [21.1, 34.3] for the GRU with attention, 20.3\% [14.5, 26.6] for T-base and 18.4\% [12.8, 24.7] for T-small, against 19.5\% [13.4, 25.6] for a lookup table that returns the most common answer skeleton for the question skeleton and 2.0\% or less for the 2017 GRU. Within-1\% match on every number is 13.3\% for the GRU with attention and 7.5\% for both Transformers. Figure~\ref{fig:models} shows the three scores. Transformers are not better than the recurrent model with attention under the training budgets we used (20,000 steps for the small models, 30,000 for T-base), while the 2017 GRU, with its one-hot output and mean squared error, is far behind on skeleton match (2.0\% or less), within-1\% match (0.0\%) and the share of number positions reproduced (0.3--4.4\% against 22--33\%), and indistinguishable on exact match, where everything is near zero (Table~\ref{tab:main}). We did not tune learning rates or train longer, so this is a statement about this budget, not about the best possible character-level model.
+
+\paragraph{Unseen generators.} Nothing transfers: on regenerations of held-out generators (condition C) exact match and skeleton match are 0.0\% for every model, and the same holds for the 17 held-out originals (D). Within-1\% match is 2.0\% for the GRU with attention on C. The model that has not seen a generator cannot produce its answer template.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{fig_models.pdf}
+  \caption{Exact match, skeleton match and within-1\% match on regenerations of seen generators (condition A), mean over three seeds; whiskers are 95\% bootstrap intervals over generators (none for within-1\%).}
+  \label{fig:models}
+\end{figure}
+
+\input{tables}
+
+\paragraph{Data and width.} Between 10 and about 800 training regenerations per generator, exact match on A is 0.5, 0.6, 0.8, 0.8 and 0.7\% (Table~\ref{tab:scaling}); width 128, 256 and 512 give 0.5, 0.7 and 0.7\%. All intervals overlap, so at this scale neither data nor width moves exact match. We had predicted monotone gains with data and missed.
+
+\section{Results: the contamination contrast}
+\label{sec:contrast}
+The Putnam-AXIOM question is whether accuracy on an original problem exceeds accuracy on its variations because the model has seen the original. In a controlled setting we know the answer by construction. We add each seen generator's original problem to the training set once, 20 times and 100 times (Table~\ref{tab:contrast}, Figure~\ref{fig:contrast}). With 100 copies exact match on the original rises to 91.8\% [86.4, 96.3] (81 originals, three seeds) while exact match on regenerations of the same generators does not move (0.8\% against 0.7\%). With 20 copies it is 20.6\% [13.6, 28.4]; with a single copy there is no rise (0.4\%). The model recalls what it saw and does not carry that recall over to new instances of the same problem, which is the signature that a gap between original and regeneration is meant to detect.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{fig_contrast.pdf}
+  \caption{Exact match on the original problem (trained on) and on regenerations of seen generators against the number of copies of the original in the training set; T-small, three seeds, 95\% bootstrap intervals over generators.}
+  \label{fig:contrast}
+\end{figure}

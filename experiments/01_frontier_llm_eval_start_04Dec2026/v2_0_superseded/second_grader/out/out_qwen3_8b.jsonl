@@ -1,0 +1,100 @@
+{"id": "physics/electricity_and_magnetism/resistance_concentric_cylinders#0", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/single_variable_calculus/simple_diff#20", "verdict": "CORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/resistance_rod_nonuniform_conductivity#40", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/velocity_vector#20", "verdict": "CORRECT", "note": ""}
+{"id": "physics/classical_mechanics/Statics/Hanging_mass_opposite_string#100", "verdict": "INCORRECT", "note": "Theta is unspecified; reference gives an unsupported number and uses sine for the right string instead of cosine."}
+{"id": "mathematics/algebra/perp_dot_product#20", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/linear_algebra/simple_matrix_multiplication#90", "verdict": "CORRECT", "note": ""}
+{"id": "physics/classical_mechanics/Kinematics/calc_angular_acceleration_circle#20", "verdict": "CORRECT", "note": "Question/reference interchange angular and linear acceleration labels; numeric reference is kappa/R."}
+{"id": "physics/classical_mechanics/Statics/Hanging_mass_both_strings#50", "verdict": "INCORRECT", "note": "Theta is unspecified; reference interchanges left/right tension symbols."}
+{"id": "mathematics/multivariable_calculus/perp_vect#100", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/probability/dependent_probability#80", "verdict": "CORRECT", "note": ""}
+{"id": "physics/classical_mechanics/Statics/Keeping_the_book_up_maximum#100", "verdict": "CORRECT", "note": "Reference gives the minimum force; with this friction coefficient there is no finite maximum."}
+{"id": "mathematics/multivariable_calculus/perp_vect#0", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/single_variable_calculus/simple_diff#40", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/normal_vector_plane#50", "verdict": "CORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/resistance_rod_nonuniform_conductivity#50", "verdict": "INCORRECT", "note": "No complete mathematical answer."}
+{"id": "physics/electricity_and_magnetism/b_field_coaxial_cable#40", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/single_variable_calculus/simple_diff#90", "verdict": "CORRECT", "note": ""}
+{"id": "physics/classical_mechanics/Statics/Hanging_mass_both_strings#80", "verdict": "INCORRECT", "note": "Theta is unspecified; reference interchanges left/right tension symbols."}
+{"id": "physics/classical_mechanics/Kinematics/velocity_and_acceleration#80", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/directional_derivative#60", "verdict": "INCORRECT", "note": "No complete mathematical answer."}
+{"id": "physics/classical_mechanics/Statics/Keeping_the_book_up_maximum#60", "verdict": "CORRECT", "note": "Reference gives the minimum force; with this friction coefficient there is no finite maximum."}
+{"id": "mathematics/multivariable_calculus/second_order_taylor_approx#70", "verdict": "INCORRECT", "note": "Question names center (x,y), but reference expands about (d,j) using increments h,k."}
+{"id": "physics/classical_mechanics/Kinematics/calc_acceleration_circle#90", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/algebra/constraint_inequality_new_lib#100", "verdict": "INCORRECT", "note": "Reference attaches the remaining counts to the wrong animals."}
+{"id": "physics/classical_mechanics/Kinematics/calc_radius_circle#60", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/directional_derivative#40", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/algebra/perp_dot_product#40", "verdict": "CORRECT", "note": ""}
+{"id": "physics/classical_mechanics/Statics/Block_on_plane_max_sum_forces#10", "verdict": "INCORRECT", "note": "At rest the net horizontal force is zero; summed magnitudes peak at 45 degrees with mg, not the reference result."}
+{"id": "mathematics/multivariable_calculus/simple_cross_product#50", "verdict": "INCORRECT", "note": "No complete mathematical answer."}
+{"id": "mathematics/multivariable_calculus/parametrized_arc_length#20", "verdict": "INCORRECT", "note": "Reference is -84, but arc length must be nonnegative (84)."}
+{"id": "mathematics/multivariable_calculus/perp_vect#60", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/second_order_taylor_approx#0", "verdict": "INCORRECT", "note": ""}
+{"id": "physics/classical_mechanics/Statics/Block_on_plane_max_sum_forces#80", "verdict": "INCORRECT", "note": "Net horizontal force is zero; summed magnitudes peak at 45 degrees with 17249.904 N, not the reference result."}
+{"id": "mathematics/multivariable_calculus/directional_derivative#20", "verdict": "INCORRECT", "note": "Missing normalization by sqrt(17)."}
+{"id": "mathematics/linear_algebra/simple_matrix_multiplication#20", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/simple_partial_diff#70", "verdict": "INCORRECT", "note": "No complete mathematical answer."}
+{"id": "physics/classical_mechanics/Statics/velocity_and_acceleration#60", "verdict": "CORRECT", "note": ""}
+{"id": "physics/classical_mechanics/Kinematics/velocity_1D#20", "verdict": "INCORRECT", "note": "No complete mathematical answer."}
+{"id": "mathematics/single_variable_calculus/simple_integrate#90", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/equation_of_plane#100", "verdict": "CORRECT", "note": "Equivalent after mapping (x,y,z) to the stated coordinate order (E_2,E_3,E_1)."}
+{"id": "physics/electricity_and_magnetism/magnetic_field_solenoid#40", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/single_variable_calculus/simple_integrate#20", "verdict": "CORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/zero_efield#30", "verdict": "INCORRECT", "note": "Reference second coordinate is wrong: c=-94/243; e=-2/9 and o arbitrary."}
+{"id": "mathematics/multivariable_calculus/parametrized_arc_length#0", "verdict": "CORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/potential_efield_kinetic_energy#80", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/probability/bayes_theorem#0", "verdict": "CORRECT", "note": ""}
+{"id": "physics/classical_mechanics/Statics/velocity_and_acceleration#0", "verdict": "INCORRECT", "note": "No complete mathematical answer."}
+{"id": "mathematics/algebra/simple_2d_dot_product#40", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/complicated_partial_diff#50", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/probability/bayes_theorem#60", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/angle_between_two_planes#0", "verdict": "INCORRECT", "note": "No complete mathematical answer."}
+{"id": "mathematics/multivariable_calculus/gradient_vector#40", "verdict": "CORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/magnetic_field_solenoid#60", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/algebra/constraint_inequality_new_lib#10", "verdict": "INCORRECT", "note": "Reference attaches the remaining counts to the wrong animals."}
+{"id": "physics/classical_mechanics/Dynamics/Exponential_force#0", "verdict": "INCORRECT", "note": "Reference uses exp(-bt), contradicting the stated exp(bt) force; initial velocity is also unspecified."}
+{"id": "mathematics/multivariable_calculus/area_triangle_cross_product#70", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/single_variable_calculus/simple_diff#50", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/linear_algebra/simple_matrix_equation#10", "verdict": "CORRECT", "note": ""}
+{"id": "physics/classical_mechanics/Dynamics/Exponential_force#70", "verdict": "INCORRECT", "note": "Reference uses exp(-bt), contradicting the stated exp(bt) force; initial velocity is also unspecified."}
+{"id": "physics/classical_mechanics/Kinematics/calc_angular_acceleration_circle#30", "verdict": "CORRECT", "note": "Reference interchanges angular and linear acceleration labels; numeric reference is kappa/r."}
+{"id": "physics/electricity_and_magnetism/b_field_coaxial_cable#100", "verdict": "INCORRECT", "note": "Final omits the zero-field regions; question also duplicates an outside-region condition."}
+{"id": "physics/electricity_and_magnetism/energy_flow_coaxial_cable#0", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/probability/bayes_theorem#40", "verdict": "CORRECT", "note": ""}
+{"id": "physics/classical_mechanics/Dynamics/Exponential_force#30", "verdict": "INCORRECT", "note": "Reference uses exp(-bt), contradicting the stated exp(bt) force; initial velocity is also unspecified."}
+{"id": "physics/electricity_and_magnetism/e_field_coaxial_cable_numerical#0", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/probability/dependent_probability#50", "verdict": "CORRECT", "note": ""}
+{"id": "physics/classical_mechanics/Statics/Block_on_plane_NormalF#10", "verdict": "CORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/potential_efield_kinetic_energy#70", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/algebra/angle_2d_vectors#30", "verdict": "INCORRECT", "note": "No complete mathematical answer."}
+{"id": "physics/classical_mechanics/Statics/velocity_and_acceleration#20", "verdict": "CORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/potential_efield_kinetic_energy#40", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/linear_algebra/simple_matrix_multiplication#40", "verdict": "INCORRECT", "note": "No complete mathematical answer."}
+{"id": "mathematics/multivariable_calculus/parametrized_arc_length#70", "verdict": "CORRECT", "note": ""}
+{"id": "physics/classical_mechanics/Kinematics/calc_angular_acceleration_circle#70", "verdict": "CORRECT", "note": "Question/reference interchange angular and linear acceleration labels; numeric reference is kappa/R."}
+{"id": "physics/classical_mechanics/Statics/Keeping_the_book_up_minimum#20", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/algebra/simple_2d_dot_product#60", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/single_variable_calculus/simple_diff#60", "verdict": "CORRECT", "note": ""}
+{"id": "physics/classical_mechanics/Dynamics/Exponential_force#90", "verdict": "INCORRECT", "note": "Reference uses exp(-bt), contradicting the stated exp(bt) force; initial velocity is also unspecified."}
+{"id": "mathematics/single_variable_calculus/simple_integrate#0", "verdict": "INCORRECT", "note": "No complete mathematical answer."}
+{"id": "physics/electricity_and_magnetism/power_flow_coaxial_cable#10", "verdict": "INCORRECT", "note": "I^2R matches the nonzero branch but omits reference zero regions; reference mixes total power with spatial regions."}
+{"id": "mathematics/algebra/constraint_inequality_new_lib#0", "verdict": "INCORRECT", "note": "No complete mathematical answer."}
+{"id": "mathematics/multivariable_calculus/directional_derivative#0", "verdict": "INCORRECT", "note": "No complete mathematical answer."}
+{"id": "mathematics/multivariable_calculus/second_order_taylor_approx#60", "verdict": "INCORRECT", "note": "Question names center (x,y), but reference expands about (j,s) using increments h,k."}
+{"id": "mathematics/probability/dependent_probability#40", "verdict": "INCORRECT", "note": "No complete mathematical answer."}
+{"id": "physics/classical_mechanics/Kinematics/calc_angular_acceleration_circle#60", "verdict": "CORRECT", "note": "Question/reference interchange angular and linear acceleration labels; numeric reference is kappa/r."}
+{"id": "mathematics/algebra/perp_dot_product#30", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/second_order_taylor_approx#90", "verdict": "CORRECT", "note": "Equivalent Taylor polynomial under coordinate/increment substitution; question and reference use different center symbols."}
+{"id": "mathematics/multivariable_calculus/simple_cross_product#90", "verdict": "INCORRECT", "note": "No complete mathematical answer."}
+{"id": "physics/classical_mechanics/Statics/Hanging_mass#30", "verdict": "INCORRECT", "note": "Theta is unspecified; reference gives an unsupported number and uses cosine for the left string instead of sine."}
+{"id": "mathematics/multivariable_calculus/directional_derivative#100", "verdict": "CORRECT", "note": ""}
+{"id": "physics/electricity_and_magnetism/power_flow_coaxial_cable#50", "verdict": "INCORRECT", "note": "I^2R matches the nonzero branch but omits reference zero regions; reference mixes total power with spatial regions."}
+{"id": "mathematics/algebra/angle_2d_vectors#20", "verdict": "INCORRECT", "note": "No complete mathematical answer."}
+{"id": "physics/classical_mechanics/Statics/velocity_and_acceleration#10", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/gradient_vector#30", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/single_variable_calculus/simple_diff#80", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/directional_derivative#30", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/multivariable_calculus/complicated_partial_diff#0", "verdict": "CORRECT", "note": ""}
+{"id": "mathematics/algebra/perp_dot_product#0", "verdict": "INCORRECT", "note": "No complete mathematical answer."}
+{"id": "physics/classical_mechanics/Kinematics/velocity_1D#60", "verdict": "CORRECT", "note": ""}

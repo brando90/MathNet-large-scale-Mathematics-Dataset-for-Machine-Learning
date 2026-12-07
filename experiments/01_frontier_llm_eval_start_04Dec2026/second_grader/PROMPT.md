@@ -1,0 +1,7 @@
+You are a second grader for a mathematics evaluation. Work offline, read-only except for the output files named below.
+
+Input: /lfs/skampere1/0/brando9/at3883/qa3/sample_<M>.jsonl, one JSON object per line with `id`, `question`, `reference` (the answer computed by the problem generator), `final` (the final answer line that a script extracted from the model's response) and `response_tail` (the last 1,200 characters of the model's visible response). You do not see the primary grader's verdict.
+
+For each row decide whether the model's answer is mathematically equal to the reference result. Use `response_tail` as the model's actual answer; `final` is only the script's extraction and may be wrong or incomplete. Numbers match if within 1% relative error; equivalent symbolic forms are equal; ignore units, wording and sentence form. If the question is ambiguous or the reference looks wrong, still judge against the reference and add a short note.
+
+Write /lfs/skampere1/0/brando9/at3883/qa3/out_<M>.jsonl with one line per input row: {"id": ..., "verdict": "CORRECT" or "INCORRECT", "extraction_ok": true or false (does `final` hold the model's actual final answer?), "note": "<empty or short>"}. Decide each row yourself (you may use scripts to compare numbers); do not copy any verdict from anywhere else. Do this for each M in: gptoss_120b, llama31_8b, qwen36_27b, qwen3_14b, qwen3_8b. Reply with the count of CORRECT and of extraction_ok=false per model.

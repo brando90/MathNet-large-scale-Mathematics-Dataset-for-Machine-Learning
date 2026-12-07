@@ -1,0 +1,51 @@
+\begin{table*}[t]
+\caption{Character-level models on MathNet, mean over three seeds (single run for the two baselines). Exact match (EM) and skeleton match (Skel.) in percent with 95\% bootstrap intervals over generators; within-1\% and number-position accuracy are means. A: regenerations of seen generators ($n=4{,}050$ per run); B: original problems of seen generators ($n=81$); C: regenerations of held-out generators ($n=850$). Held-out originals (D, $n=17$) are 0 for every model. The 2017-algebra row has $n=350/7/50$.}
+\label{tab:main}
+\centering\small
+\begin{tabular}{lcccccc}
+\toprule
+Model & EM (A) & Skel. (A) & Within 1\% (A) & Num. pos. (A) & EM (B) & EM, Skel. (C) \\
+\midrule
+Copy the question & 0.0 [0.0, 0.0] & 0.0 [0.0, 0.0] & 0.0 & 6.1 & 0.0 [0.0, 0.0] & 0.0, 0.0 \\
+Skeleton lookup & 0.3 [0.0, 0.9] & 19.5 [13.4, 25.6] & 0.0 & 0.0 & 0.0 [0.0, 0.0] & 0.0, 0.0 \\
+2017 GRU, algebra & 0.0 [0.0, 0.0] & 0.0 [0.0, 0.0] & 0.0 & 4.4 & 0.0 [0.0, 0.0] & 0.0, 0.0 \\
+2017 GRU, all & 1.2 [0.0, 3.7] & 2.0 [0.0, 5.3] & 0.0 & 0.3 & 0.0 [0.0, 0.0] & 0.0, 0.0 \\
+GRU + attention & 2.9 [0.9, 5.8] & 27.6 [21.1, 34.3] & 13.3 & 32.7 & 0.4 [0.0, 1.2] & 0.0, 0.0 \\
+T-small & 0.7 [0.2, 1.4] & 18.4 [12.8, 24.7] & 7.5 & 23.5 & 1.2 [0.0, 3.7] & 0.0, 0.0 \\
+T-base & 0.8 [0.1, 1.7] & 20.3 [14.5, 26.6] & 7.5 & 22.7 & 1.2 [0.0, 3.7] & 0.0, 0.0 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+\begin{table}[t]
+\caption{Exact match (\%) of T-small on regenerations of seen generators (A) against the number of training regenerations per generator (3 seeds, 95\% interval over generators), and width (T-small, one seed at 128 and 512).}
+\label{tab:scaling}
+\centering\small
+\begin{tabular}{lc}
+\toprule
+Setting & EM (A) \\
+\midrule
+10 per generator & 0.5 [0.1, 1.1] \\
+30 & 0.6 [0.1, 1.3] \\
+100 & 0.8 [0.2, 1.6] \\
+300 & 0.8 [0.2, 1.7] \\
+about 800 (all) & 0.7 [0.2, 1.4] \\
+width 128 (all data) & 0.5 [0.0, 1.2] \\
+width 512 (all data) & 0.7 [0.2, 1.5] \\
+\bottomrule
+\end{tabular}
+\end{table}
+\begin{table}[t]
+\caption{Contamination contrast. Copies of each seen generator\textquoteright s original problem added to the training set; exact match (\%) on the original (B, trained on when copies $>0$) and on regenerations (A). 3 seeds, 95\% interval over generators.}
+\label{tab:contrast}
+\centering\small
+\begin{tabular}{lcc}
+\toprule
+Copies & EM on original (B) & EM on regenerations (A) \\
+\midrule
+0 & 1.2 [0.0, 3.7] & 0.7 [0.2, 1.4] \\
+1 & 0.4 [0.0, 1.2] & 0.7 [0.1, 1.5] \\
+20 & 20.6 [13.6, 28.4] & 0.8 [0.2, 1.5] \\
+100 & 91.8 [86.4, 96.3] & 0.8 [0.2, 1.6] \\
+\bottomrule
+\end{tabular}
+\end{table}

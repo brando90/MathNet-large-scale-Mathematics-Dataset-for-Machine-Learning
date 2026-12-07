@@ -1,0 +1,47 @@
+{
+ "gptoss_120b": {
+  "n": 100,
+  "agree": 90,
+  "primary_correct": 67,
+  "second_correct": 65,
+  "kappa": 0.7772828507795101,
+  "primary_only": 6,
+  "second_only": 4
+ },
+ "llama31_8b": {
+  "n": 100,
+  "agree": 88,
+  "primary_correct": 22,
+  "second_correct": 26,
+  "kappa": 0.6717724288840262,
+  "primary_only": 4,
+  "second_only": 8
+ },
+ "qwen36_27b": {
+  "n": 100,
+  "agree": 84,
+  "primary_correct": 30,
+  "second_correct": 14,
+  "kappa": 0.5505617977528089,
+  "primary_only": 16,
+  "second_only": 0
+ },
+ "qwen3_14b": {
+  "n": 100,
+  "agree": 92,
+  "primary_correct": 65,
+  "second_correct": 61,
+  "kappa": 0.828693790149893,
+  "primary_only": 6,
+  "second_only": 2
+ },
+ "qwen3_8b": {
+  "n": 100,
+  "agree": 92,
+  "primary_correct": 63,
+  "second_correct": 63,
+  "kappa": 0.8283998283998285,
+  "primary_only": 4,
+  "second_only": 4
+ }
+}
