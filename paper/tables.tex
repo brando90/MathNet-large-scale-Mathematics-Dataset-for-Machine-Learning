@@ -1,5 +1,5 @@
 \begin{table*}[t]
-\caption{Character-level models on MathNet, mean over three seeds (single run for the two baselines). Exact match (EM) and skeleton match (Skel.) in percent with 95\% bootstrap intervals over generators; within-1\% and number-position accuracy are means. A: regenerations of seen generators ($n=4{,}050$ per run); B: original problems of seen generators ($n=81$); C: regenerations of held-out generators ($n=850$). Held-out originals (D, $n=17$) are 0 for every model. The 2017-algebra row has $n=350/7/50$.}
+\caption{Character-level models on MathNet, mean over three seeds (single run for the two baselines). Exact match (EM) and skeleton match (Skel.) in percent with 95\% bootstrap intervals over generators; within-1\% and number-position accuracy are means. A: regenerations of seen generators ($n=4{,}050$ per run); B: original problems of seen generators ($n=81$); C: regenerations of held-out generators ($n=850$). Held-out originals (D, $n=17$) have zero exact match and zero skeleton match for every model (the GRU with attention has nonzero within-1\% match on D, 3.9\%). The algebra-only 2017 GRU row has $n=350/7/50/1$ for A/B/C/D and uses seven seen and one held-out generator. For the 2017 GRU rows all metrics are computed on the transformed target (lowercased, alphabet-restricted, 72 positions); other rows use the full answer, so the rows do not isolate architecture.}
 \label{tab:main}
 \centering\small
 \begin{tabular}{lcccccc}
@@ -17,7 +17,7 @@ T-base & 0.8 [0.1, 1.7] & 20.3 [14.5, 26.6] & 7.5 & 22.7 & 1.2 [0.0, 3.7] & 0.0,
 \end{tabular}
 \end{table*}
 \begin{table}[t]
-\caption{Exact match (\%) of T-small on regenerations of seen generators (A) against the number of training regenerations per generator (3 seeds, 95\% interval over generators), and width (T-small, one seed at 128 and 512).}
+\caption{Exact match (\%) of T-small on regenerations of seen generators (A) against the number of training regenerations per generator (3 seeds, 95\% interval over generators), and width (T-small). The row "about 800 (all)" is the width-256 default, a three-seed mean; widths 128 and 512 use seed 0 only, so the width comparison mixes one and three seeds (width 256, seed 0: 0.8).}
 \label{tab:scaling}
 \centering\small
 \begin{tabular}{lc}

@@ -1,0 +1,29 @@
+\appendix
+\section{Locked predictions and outcomes}
+\label{app:pred}
+Each study's protocol listed predictions before any run; the outcomes are copied from the \texttt{results.md} of the study. Missed predictions are kept.
+\begin{table*}[h]
+\caption{Predictions committed before results, with outcomes. P1 to P5 of Study 03 and P1 to P4 of Study 04 are lists of locked predictions; Study 01 P1 to P3 were locked in its second protocol.}
+\centering\footnotesize
+\begin{tabular}{p{0.05\linewidth}p{0.4\linewidth}p{0.45\linewidth}}
+\toprule
+Study & Prediction & Outcome \\
+\midrule
+02 & 90 to 110 usable generators & Hit: 98 \\
+02 & At least 90\% of usable reach 1{,}000 regenerations & Hit: 98 of 98 \\
+02 & At least 95\% of originals reproducible & Hit: 98 of 98 \\
+03 & G17 exact match below 2\% on A & Hit: 0.0\% (algebra), 1.2\% (all) \\
+03 & Order T-base $\ge$ T-small $>$ GA $>$ G17; T-base EM 5 to 50\%, skeleton $\ge$ 70\% & Missed: GA is the best neural model (2.9\% EM); T-base EM 0.8\%, skeleton 20.3\% \\
+03 & C: EM below 2\% and skeleton below 30\% for every model & Hit: 0.0\% and 0.0\% \\
+03 & T-base EM on B at least 5 points above A & Missed: 1.2\% against 0.8\% \\
+03 & T-base within-1\% at least 10 points above EM on A & Missed: 7.5\% against 0.8\% (6.7 points) \\
+04 & EM on A non-decreasing in training regenerations per generator, and all data at least twice the 100-per-generator value & Missed: 0.5, 0.6, 0.8, 0.8, 0.7\% \\
+04 & Width 512 not worse than 128 by more than 2 points & Hit: 0.7\% against 0.5\% (mixed seeds, see Table~\ref{tab:scaling}) \\
+04 & 100 copies give B EM $\ge$ 90\% with A changing by less than 2 points; one copy raises B by less than 20 points & Hit: 91.8\% on B; A 0.8\% against 0.7\%; one copy 0.4\% against 1.2\% \\
+04 & C EM below 2\% in every run & Hit: 0.0\% \\
+01 & Regeneration accuracy 30 to 85\% for the 8B to 27B models; simple generators easier than multi-step & Mostly missed: Qwen3-8B 24.9\%, Llama-3.1-8B 20.5\%, Qwen3.6-27B 19.3\% (a floor); Qwen3-14B 34.0\% hit; the complexity comparison was not run \\
+01 & Gap within $\pm 8$ points for every model & Missed: $+11.3$ to $+27.1$ \\
+01 & gpt-oss-120b best on regenerations & Hit: 64.2\%, next best 34.0\% \\
+\bottomrule
+\end{tabular}
+\end{table*}

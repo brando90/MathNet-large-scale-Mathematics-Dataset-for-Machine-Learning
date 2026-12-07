@@ -1,0 +1,122 @@
+{
+ "openai/gpt-oss-120b": {
+  "answered": {
+   "orig": [
+    74,
+    98
+   ],
+   "regen": [
+    629,
+    973
+   ],
+   "generators": 98
+  },
+  "size10": {
+   "orig": [
+    22,
+    30
+   ],
+   "regen": [
+    161,
+    251
+   ],
+   "generators": 30
+  }
+ },
+ "meta-llama/Llama-3.1-8B-Instruct": {
+  "answered": {
+   "orig": [
+    33,
+    82
+   ],
+   "regen": [
+    196,
+    725
+   ],
+   "generators": 82
+  },
+  "size10": {
+   "orig": [
+    7,
+    30
+   ],
+   "regen": [
+    73,
+    251
+   ],
+   "generators": 30
+  }
+ },
+ "Qwen/Qwen3.6-27B": {
+  "answered": {
+   "orig": [
+    25,
+    27
+   ],
+   "regen": [
+    163,
+    176
+   ],
+   "generators": 27
+  },
+  "size10": {
+   "orig": [
+    11,
+    30
+   ],
+   "regen": [
+    68,
+    251
+   ],
+   "generators": 30
+  }
+ },
+ "Qwen/Qwen3-14B": {
+  "answered": {
+   "orig": [
+    46,
+    59
+   ],
+   "regen": [
+    311,
+    419
+   ],
+   "generators": 59
+  },
+  "size10": {
+   "orig": [
+    16,
+    30
+   ],
+   "regen": [
+    87,
+    251
+   ],
+   "generators": 30
+  }
+ },
+ "Qwen/Qwen3-8B": {
+  "answered": {
+   "orig": [
+    35,
+    44
+   ],
+   "regen": [
+    213,
+    300
+   ],
+   "generators": 44
+  },
+  "size10": {
+   "orig": [
+    12,
+    30
+   ],
+   "regen": [
+    55,
+    251
+   ],
+   "generators": 30
+  }
+ }
+}

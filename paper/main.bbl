@@ -27,7 +27,7 @@ Gulati, A., Miranda, B., Chen, E., Xia, E., Fronsdal, K., Dumont, B., Obbad, E.,
 
 \bibitem[Hendrycks et~al.(2021)Hendrycks, Burns, Kadavath, Arora, Basart, Tang, Song, and Steinhardt]{hendrycks2021}
 Hendrycks, D., Burns, C., Kadavath, S., Arora, A., Basart, S., Tang, E., Song, D., and Steinhardt, J.
-\newblock Measuring mathematical problem solving with the math dataset, 2021.
+\newblock Measuring mathematical problem solving with the {MATH} dataset, 2021.
 \newblock arXiv:2103.03874.
 
 \bibitem[Loshchilov \& Hutter(2017)Loshchilov and Hutter]{loshchilov2019}
@@ -52,7 +52,7 @@ Sutskever, I., Vinyals, O., and Le, Q.~V.
 
 \bibitem[Vaswani et~al.(2017)Vaswani, Shazeer, Parmar, Uszkoreit, Jones, Gomez, Kaiser, and Polosukhin]{vaswani2017}
 Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A.~N., Kaiser, L., and Polosukhin, I.
-\newblock Attention is all you need, 2017.
+\newblock {Attention} is all you need, 2017.
 \newblock arXiv:1706.03762.
 
 \end{thebibliography}

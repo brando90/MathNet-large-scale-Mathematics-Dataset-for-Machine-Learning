@@ -27,7 +27,7 @@ Accuracy in percent with Wilson 95% intervals; gap = original minus regeneration
 ## Post-hoc analyses (not in the protocol; labelled as such)
 
 Written after the first grading run, to check what the gap means. `posthoc.md` and `truncation_by_kind.md` have the full tables.
-
+**Answered rows only** (final-answer line present; the gap is computed on the generators answered in both conditions, so the denominators differ from the counts here: see `posthoc_counts.md` for answered-and-paired counts)
 **Answered rows only** (final-answer line present)
 
 | Model | Answered original | Answered regenerations | Gap among answered, points [95%] |

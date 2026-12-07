@@ -6,7 +6,7 @@ N = json.load(open(glob.glob('../experiments/03_*/numbers.json')[0]))
 p = lambda s: f"{100*s['mean']:.1f} [{100*s['lo']:.1f}, {100*s['hi']:.1f}]"
 q = lambda x: f"{100*x:.1f}"
 names = [('copy', 'Copy the question'), ('lookup', 'Skeleton lookup'), ('g17_alg', '2017 GRU, algebra'), ('g17_all', '2017 GRU, all'), ('ga', 'GRU + attention'), ('tsmall', 'T-small'), ('tbase', 'T-base')]
-L = [r'\begin{table*}[t]', r'\caption{Character-level models on MathNet, mean over three seeds (single run for the two baselines). Exact match (EM) and skeleton match (Skel.) in percent with 95\% bootstrap intervals over generators; within-1\% and number-position accuracy are means. A: regenerations of seen generators ($n=4{,}050$ per run); B: original problems of seen generators ($n=81$); C: regenerations of held-out generators ($n=850$). Held-out originals (D, $n=17$) are 0 for every model. The 2017-algebra row has $n=350/7/50$.}', r'\label{tab:main}', r'\centering\small',
+L = [r'\begin{table*}[t]', r'\caption{Character-level models on MathNet, mean over three seeds (single run for the two baselines). Exact match (EM) and skeleton match (Skel.) in percent with 95\% bootstrap intervals over generators; within-1\% and number-position accuracy are means. A: regenerations of seen generators ($n=4{,}050$ per run); B: original problems of seen generators ($n=81$); C: regenerations of held-out generators ($n=850$). Held-out originals (D, $n=17$) have zero exact match and zero skeleton match for every model (the GRU with attention has nonzero within-1\% match on D, 3.9\%). The algebra-only 2017 GRU row has $n=350/7/50/1$ for A/B/C/D and uses seven seen and one held-out generator. For the 2017 GRU rows all metrics are computed on the transformed target (lowercased, alphabet-restricted, 72 positions); other rows use the full answer, so the rows do not isolate architecture.}', r'\label{tab:main}', r'\centering\small',
      r'\begin{tabular}{lcccccc}', r'\toprule', r'Model & EM (A) & Skel. (A) & Within 1\% (A) & Num. pos. (A) & EM (B) & EM, Skel. (C) \\', r'\midrule']
 for k, lab in names:
     a = N[k]['A_regen_seen_gen']; b = N[k]['B_orig_seen_gen']; c = N[k]['C_regen_heldout_gen']
@@ -15,7 +15,7 @@ L += [r'\bottomrule', r'\end{tabular}', r'\end{table*}']
 open('tables.tex', 'w').write('\n'.join(L) + '\n')
 
 # scaling table (04a) and contrast (04c)
-S = [r'\begin{table}[t]', r'\caption{Exact match (\%) of T-small on regenerations of seen generators (A) against the number of training regenerations per generator (3 seeds, 95\% interval over generators), and width (T-small, one seed at 128 and 512).}', r'\label{tab:scaling}', r'\centering\small', r'\begin{tabular}{lc}', r'\toprule', r'Setting & EM (A) \\', r'\midrule']
+S = [r'\begin{table}[t]', r'\caption{Exact match (\%) of T-small on regenerations of seen generators (A) against the number of training regenerations per generator (3 seeds, 95\% interval over generators), and width (T-small). The row "about 800 (all)" is the width-256 default, a three-seed mean; widths 128 and 512 use seed 0 only, so the width comparison mixes one and three seeds (width 256, seed 0: 0.8).}', r'\label{tab:scaling}', r'\centering\small', r'\begin{tabular}{lc}', r'\toprule', r'Setting & EM (A) \\', r'\midrule']
 for k, lab in [('s04_n10', '10 per generator'), ('s04_n30', '30'), ('s04_n100', '100'), ('s04_n300', '300'), ('tsmall', 'about 800 (all)'), ('s04_w128', 'width 128 (all data)'), ('s04_w512', 'width 512 (all data)')]:
     S.append(f"{lab} & {p(N[k]['A_regen_seen_gen']['em'])} \\\\")
 S += [r'\bottomrule', r'\end{tabular}', r'\end{table}']
@@ -31,14 +31,14 @@ open('tables.tex', 'a').write('\n'.join(C) + '\n')
 f = glob.glob('../experiments/01_*/numbers.json')
 if f:
     E = json.load(open(f[0])); m = lambda t: f"{100*t[0]:.1f} [{100*t[1]:.1f}, {100*t[2]:.1f}]"
-    T = [r'\begin{table*}[t]', r'\caption{Open-weight models answering MathNet problems (temperature 0, one sample, no internet). Accuracy in percent by a Qwen3-32B judge, with Wilson 95\% intervals; gap is original minus regeneration in points with a generator-level bootstrap interval. Thinking models were stopped at 8,192 tokens; Final line: answers with a final-answer line; Cut: answers stopped at the limit (both out of 1,078).}', r'\label{tab:llm}', r'\centering\footnotesize', r'\begin{tabular}{lccccc}', r'\toprule', r'Model & Original ($n=98$) & Regenerations ($n=980$) & Gap & Final line & Cut \\', r'\midrule']
+    T = [r'\begin{table*}[t]', r'\caption{Open-weight models answering MathNet problems (temperature 0, one sample, no internet). Accuracy in percent by a Qwen3-32B judge, with Wilson 95\% intervals; gap is original minus regeneration in points with a generator-level bootstrap interval. Models were stopped at 8,192 tokens (Llama-3.1-8B-Instruct: 2,048); Final line: answers with a final-answer line; Cut: answers stopped at the limit (both out of 1,078). Scores measure agreement with the generated reference answers.}', r'\label{tab:llm}', r'\centering\footnotesize', r'\begin{tabular}{lccccc}', r'\toprule', r'Model & Original ($n=98$) & Regenerations ($n=980$) & Gap & Final line & Cut \\', r'\midrule']
     for k, r in E.items():
         T.append(f"{k.split('/')[-1]} & {m(r['orig'])} & {m(r['regen'])} & {m(r['gap'])} & {r['with_final_line']} & {r['truncated']} \\\\")
     T += [r'\bottomrule', r'\end{tabular}', r'\end{table*}']
     P = glob.glob('../experiments/01_*/posthoc.json')
     if P:
         H = json.load(open(P[0]))
-        T += [r'\begin{table}[t]', r'\caption{Post-hoc number-size control: original versus regenerations whose question numbers are all at most 10 in absolute value (30 originals, 251 regenerations, 30 generators). Gap in points with 95\% bootstrap interval over generators, and the gap among answered questions only.}', r'\label{tab:llmsize}', r'\centering\small', r'\begin{tabular}{lcc}', r'\toprule', r'Model & Gap, numbers $\le 10$ & Gap, answered only \\', r'\midrule']
+        T += [r'\begin{table}[t]', r'\caption{Post-hoc number-size control: original versus regenerations whose question numbers are all at most 10 in absolute value (30 originals, 251 regenerations, 30 generators). Gap in points with 95\% bootstrap interval over generators, and the gap among questions answered in both conditions (Qwen models only, a different subset; see text).}', r'\label{tab:llmsize}', r'\centering\footnotesize\setlength{\tabcolsep}{3pt}', r'\begin{tabular}{lcc}', r'\toprule', r'Model & Gap, nums $\le 10$ & Gap, answered \\', r'\midrule']
         for k in E:
             h = H[k]; T.append(f"{k.split('/')[-1]} & {m(h['size']['10']['gap'])} & {m(h['answered_gap']) if h['answered_gap'] else 'n/a'} \\\\")
         T += [r'\bottomrule', r'\end{tabular}', r'\end{table}']
