@@ -3,9 +3,9 @@
 \appendix
 \section{Locked predictions and outcomes}
 \label{app:pred}
-Each study's protocol listed predictions before that study's runs (the census was preceded by a 30-seed pilot, Section~\ref{sec:rebuild}); the outcomes are copied from the \texttt{results.md} of the study. Study 01 predictions are those of its second protocol and are scored on the corrected v2.1 grading (Section~\ref{sec:llm}). Missed predictions are kept.
+Each study's protocol listed predictions before that study's runs (the census was preceded by a 30-seed pilot, Section~\ref{sec:rebuild}); the outcomes are copied from the \texttt{results.md} of the study, and the \texttt{numbers.json} files and run records hold the numerical values. Study 01 predictions are those of its second protocol and are scored on the corrected v2.1 grading (Section~\ref{sec:llm}). Missed predictions are kept.
 \begin{table}[!htb]
-\caption{Predictions committed before results, with outcomes. P1 to P5 of Study 03 and P1 to P4 of Study 04 are lists of locked predictions; Study 01 P1 to P3 were locked in its second protocol.}
+\caption{Predictions committed before results, with outcomes; the last row is a registered check, not a prediction. P1 to P5 of Study 03 and P1 to P4 of Study 04 are lists of locked predictions; Study 01 P1 to P3 were locked in its second protocol.}
 \centering\footnotesize
 \begin{tabular}{p{0.05\linewidth}p{0.4\linewidth}p{0.45\linewidth}}
 \toprule
@@ -13,7 +13,7 @@ Study & Prediction & Outcome \\
 \midrule
 02 & 90 to 110 usable generators & Hit: 98 \\
 02 & At least 90\% of usable reach 1{,}000 regenerations & Hit: 98 of 98 \\
-02 & At least 95\% of originals reproducible & Hit: 98 of 98 originals of the usable generators \\
+02 & At least 95\% of originals of usable generators reproducible & Hit: 98 of 98 originals of the usable generators \\
 03 & G17 exact match below 2\% on A & Hit: 0.0\% (algebra), 1.2\% (all) \\
 03 & Order T-base $\ge$ T-small $>$ GA $>$ G17; T-base EM 5 to 50\%, skeleton $\ge$ 70\% & Missed: GA is the best neural model (2.9\% EM); T-base EM 0.8\%, skeleton 20.3\% \\
 03 & C: EM below 2\% and skeleton below 30\% for every model & Hit: 0.0\% and 0.0\% \\
@@ -26,7 +26,7 @@ Study & Prediction & Outcome \\
 01 & Regeneration accuracy 30 to 85\% for the 8B to 27B models; simple generators easier than multi-step & Mostly missed: Qwen3-8B 24.9\%, Llama-3.1-8B 20.5\%, Qwen3.6-27B 19.3\%; Qwen3-14B 34.0\% hit; the complexity comparison was not run \\
 01 & Gap within $\pm 8$ points for every model & Missed: $+11.3$ to $+27.1$ \\
 01 & gpt-oss-120b best on regenerations & Hit: 64.2\%, next best 34.0\% \\
-01 & Automatic number check agrees with the judge (registered as a check) & Agrees on only 52 to 88\% of rows (rows whose reference contains numbers; no threshold was predicted); not used for any headline number \\
+01 & Automatic number check agrees with the judge (registered as a check) & Agrees on 52 to 88\% of rows (gpt-oss-120b 526 of 1{,}005, Llama-3.1-8B-Instruct 849 of 1{,}025, Qwen3.6-27B 951 of 1{,}077, Qwen3-14B 778 of 1{,}062, Qwen3-8B 857 of 1{,}073), counting rows without an extracted answer, which both scores mark wrong, and answered rows whose reference contains numbers; no threshold was predicted; not used for any headline number \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -34,7 +34,7 @@ Study & Prediction & Outcome \\
 \clearpage
 \section{Artifact map}
 \label{app:artifacts}
-Paths are relative to \texttt{experiments/} in the repository (branch \texttt{main}); \texttt{03} and \texttt{04} abbreviate the folders of Studies 03 and 04. Per-row graded language-model files and dataset shards are not in the repository (Section~\ref{sec:limits}).
+Paths are relative to \texttt{experiments/} in the repository (branch \texttt{main}); \texttt{03} and \texttt{04} abbreviate the folders of Studies 03 and 04. Per-row graded language-model files and dataset shards are not in the repository (Section~\ref{sec:limits}). Per-seed values of every character-model cell are the \texttt{seeds} entries of \texttt{03/numbers.json}; each run's \texttt{results.json} holds per-generator counts and the first 25 predictions of each condition with their questions and targets (strings cut at 300 characters), so the run files contain metrics and selected examples, not complete prediction dumps.
 Raw outputs are what a script reads; summaries are what the paper's table and figure scripts (\texttt{paper/make\_tables.py}, \texttt{paper/make\_figs.py}) read.
 \begin{center}\footnotesize\setlength{\tabcolsep}{4pt}
 \begin{tabular}{>{\raggedright\arraybackslash}p{0.18\linewidth}>{\raggedright\arraybackslash}p{0.32\linewidth}>{\raggedright\arraybackslash}p{0.3\linewidth}>{\raggedright\arraybackslash}p{0.1\linewidth}}
@@ -46,7 +46,8 @@ Tables~\ref{tab:scaling}, \ref{tab:contrast}, Figure~\ref{fig:contrast} & \textt
 Table~\ref{tab:llm} & per-row graded files of the five models (v2.1) & \texttt{01/numbers.json} from \texttt{01/summarize.py} & no \\
 Table~\ref{tab:llmsize}, post-hoc controls and cut counts by kind (Section~\ref{sec:llm}) & the same graded files & \texttt{01/posthoc.json}, \texttt{01/posthoc\_counts.json}, \texttt{01/truncation\_by\_kind.md} from \texttt{01/posthoc.py}, \texttt{posthoc\_counts.py}, \texttt{truncation\_by\_kind.py} & no \\
 Second-grader agreement and disagreement by kind & files in \texttt{01/second\_grader/}: \texttt{sample\_*.jsonl} (100 answered rows per model), \texttt{out\_*.jsonl} (second-grader answers), \texttt{primary\_*.json} & \texttt{01/second\_grader/agree.json}, \texttt{agree\_by\_kind.txt} from \texttt{agree.py}, \texttt{agree\_by\_kind.py} & yes \\
-Generator census (Section~\ref{sec:rebuild}) & \texttt{02/census.json}, \texttt{02/sample200.jsonl}; dataset shards from \texttt{02/build\_dataset.py} & \texttt{02/census.md}, \texttt{02/manifest.json} from \texttt{02/summarize\_census.py} & census yes, shards no \\
+Generator census (Section~\ref{sec:gen}) & \texttt{02/census.json}, \texttt{02/sample200.jsonl}; dataset shards from \texttt{02/build\_dataset.py} & \texttt{02/census.md}, \texttt{02/manifest.json} from \texttt{02/summarize\_census.py} & census yes, shards no \\
+Appendix~\ref{app:pred} (Table 6) & predictions in each study's \texttt{PROTOCOL.md} & outcomes from each study's \texttt{results.md} and \texttt{numbers.json} & yes \\
 \bottomrule
 \end{tabular}
 \end{center}
