@@ -1,0 +1,406 @@
+{
+ "mathematics/algebra/angle_2d_vectors": {
+  "rows": 1001,
+  "sha256": "68c67d6483b6573856f7b7071f68ba5e7c10037dccdb6915cd3d681d76b8ce4b"
+ },
+ "mathematics/algebra/angle_3d_vectors": {
+  "rows": 1001,
+  "sha256": "8075f13c9a0d3f3ee2594c24d1acfe243d71ae1714f94ae2f6c23f462d33e343"
+ },
+ "mathematics/algebra/constraint_inequality_new_lib": {
+  "rows": 1001,
+  "sha256": "c15091c8e2a8f88f5231023c80ca45c1486a1674f08d56db17471588ca54e03c"
+ },
+ "mathematics/algebra/geometric_series": {
+  "rows": 1001,
+  "sha256": "db0208f5de98ae5c84a337a561421425101b1840c7d831fccb039d2c2cd3b8d1"
+ },
+ "mathematics/algebra/perp_dot_product": {
+  "rows": 1001,
+  "sha256": "76746b315b349c3a9ab2835cde0d98868f3c88f02611614821205337a1f57f63"
+ },
+ "mathematics/algebra/simple_2d_dot_product": {
+  "rows": 1001,
+  "sha256": "93a849cc128841f66e2535d23ccbc9a32251e7f017b55fe40c4abf9c3ecd3aba"
+ },
+ "mathematics/algebra/simple_3d_dot_product": {
+  "rows": 1001,
+  "sha256": "d67faff92b31123b713a2b9892ea23d08ec6304b48eae9b59c748f66c2f7ef24"
+ },
+ "mathematics/algebra/simple_multiply_set_variable": {
+  "rows": 1001,
+  "sha256": "f86e7f0f5320a698027e13ef6cc21fdccd5c8f2a5027924ed9ca00b31d752f9e"
+ },
+ "mathematics/linear_algebra/3x3_matrix_equation": {
+  "rows": 1001,
+  "sha256": "6de3b133ff52995b5db44a9442048e2e43b83e4f251c74c5f448fb1c9a12d917"
+ },
+ "mathematics/linear_algebra/area_of_triangle_matrix": {
+  "rows": 1001,
+  "sha256": "dd15fa2128db474213bdb9259f6a34840a2568bd8e106ba1792a840ecceebbcd"
+ },
+ "mathematics/linear_algebra/inverse_3x3_matrix": {
+  "rows": 1001,
+  "sha256": "18f331872822b08f2394da2e81c4137d8986a3f701760503d39d76bf03ce07ec"
+ },
+ "mathematics/linear_algebra/simple_matrix_equation": {
+  "rows": 1001,
+  "sha256": "2d9cd2b29b78ea24077437fe48b4abd08cdcd17a2c40efc4dd93894cf2cf9049"
+ },
+ "mathematics/linear_algebra/simple_matrix_multiplication": {
+  "rows": 1001,
+  "sha256": "d6190c7d99f10d578f83207741adb775dfed59ca5edd5f01e2e0759460d51439"
+ },
+ "mathematics/multivariable_calculus/airport_temperature": {
+  "rows": 1001,
+  "sha256": "75924d2abe14252ef271721f2e9c65e73785316d43ff7938e51df33fdb62a61e"
+ },
+ "mathematics/multivariable_calculus/angle_between_two_planes": {
+  "rows": 1001,
+  "sha256": "5da5717e2f82558f5fd77b58f790c4d54a8a9fe3f23806d5d094ab9a29c67d2a"
+ },
+ "mathematics/multivariable_calculus/area_triangle_cross_product": {
+  "rows": 1001,
+  "sha256": "1118fa7f2b3921ebcdec79df78e561f5ead657f2cdff640a7787f6bc4a91e583"
+ },
+ "mathematics/multivariable_calculus/complicated_partial_diff": {
+  "rows": 1001,
+  "sha256": "518719d2d179d409f192bfad4f015a5e21fd165e31a03bc31a7a6253267cbed1"
+ },
+ "mathematics/multivariable_calculus/directional_derivative": {
+  "rows": 1001,
+  "sha256": "98935449ef3c865a3098a0d84e28b1c50e8c7be3891281ab5734f481a29a8e22"
+ },
+ "mathematics/multivariable_calculus/ellipsoid_tangent": {
+  "rows": 1001,
+  "sha256": "bce8acc220d0d380c9c2f549557bd13c9347850e51f9fd76482c8b8b1c1f927c"
+ },
+ "mathematics/multivariable_calculus/equation_of_plane": {
+  "rows": 1001,
+  "sha256": "f82bc367806b84ccd380058b6891956f5f8d84295aa8a799e40b5b862c1eae12"
+ },
+ "mathematics/multivariable_calculus/gradient_vector": {
+  "rows": 1001,
+  "sha256": "7a4ee34c64fb288faa315decc82675f2465531e2f9e51d3fcd806e7a7fabcd1d"
+ },
+ "mathematics/multivariable_calculus/line_integral_density": {
+  "rows": 1001,
+  "sha256": "a132e897cd840eee55642bf74353738dd873946a777d81364675eec27888fd4f"
+ },
+ "mathematics/multivariable_calculus/normal_vector_plane": {
+  "rows": 1001,
+  "sha256": "d138227a19dfe449bb0d4d1518309c3fc3675c24692bdc92b94524bbca8357dc"
+ },
+ "mathematics/multivariable_calculus/parametrized_arc_length": {
+  "rows": 1001,
+  "sha256": "2d770c63a01dd5c08099cff8a73d7ca04223975578a2f4983e84deffddf7a6c8"
+ },
+ "mathematics/multivariable_calculus/perp_to_plane": {
+  "rows": 1001,
+  "sha256": "e08336fb4bd15034ee07e708bd7c54144cff9a277c41ebc7e8599f8e9e673baf"
+ },
+ "mathematics/multivariable_calculus/perp_two_vectors": {
+  "rows": 1001,
+  "sha256": "115629ac93044ba7eeca4578a0a797e4a2d86e7b5997d3c75edc7891da4d69fd"
+ },
+ "mathematics/multivariable_calculus/perp_vect": {
+  "rows": 1001,
+  "sha256": "2c3eecfc0a8ee22457697a35ce7dd08f29e5a8656292fa4eb11db5618334e6b2"
+ },
+ "mathematics/multivariable_calculus/polar_integral": {
+  "rows": 1001,
+  "sha256": "b8c47c1d23f884bd34852ba1d2554d7530bd79edb5de5bef6a013b37e1efadf4"
+ },
+ "mathematics/multivariable_calculus/second_order_taylor_approx": {
+  "rows": 1001,
+  "sha256": "00d814ca2da31f6f0ab4ac5299fa703f1be3915a792c2e0798957d0d4943326b"
+ },
+ "mathematics/multivariable_calculus/simple_cross_product": {
+  "rows": 1001,
+  "sha256": "117104104c7f51169d56c1a556e4fbdccf5a1183516122de6eaf233ccd6ea367"
+ },
+ "mathematics/multivariable_calculus/simple_double_integral": {
+  "rows": 1001,
+  "sha256": "1ea29c1f180130eb67473ecc62b0bb12840cf550e6682209e7dd2841fb484ea6"
+ },
+ "mathematics/multivariable_calculus/simple_greens_theorem": {
+  "rows": 1001,
+  "sha256": "54a473b3f9fa4bbeb3535a1d0c2c68ea28220a5a4da3b2f97b14333ed9fbd3f7"
+ },
+ "mathematics/multivariable_calculus/simple_partial_diff": {
+  "rows": 1001,
+  "sha256": "82a90b193075a34a814ecaa82f97a290c7c42f3d8befc498a7b8504854e9bd14"
+ },
+ "mathematics/multivariable_calculus/simple_triple_integral": {
+  "rows": 1001,
+  "sha256": "62554194f9680110992864d2444585f5284a8aced9e72d06ecd62dced024d848"
+ },
+ "mathematics/multivariable_calculus/surface_integral_param": {
+  "rows": 39,
+  "sha256": "e3f269046fa4ca7c81858934e95b9a13f66132ba0520cbd766de17f6e9a7e6b2"
+ },
+ "mathematics/multivariable_calculus/triangle_in_plane": {
+  "rows": 1001,
+  "sha256": "0c260cdc59fe6b68d6f650b934ff8856a5fc60ec76b9868eb5b492fd2e9cf795"
+ },
+ "mathematics/multivariable_calculus/triangle_surface_integral": {
+  "rows": 1001,
+  "sha256": "7412ceac019cd49cd178bad44b508770c0310fcb7f892cc9c5bb45e103ad206c"
+ },
+ "mathematics/multivariable_calculus/unit_perp_two_vectors": {
+  "rows": 1001,
+  "sha256": "b42ec26649bda9a745dce5145328f06a7ae207c935d58ed25abab6f4ad0a2e95"
+ },
+ "mathematics/multivariable_calculus/velocity_vector": {
+  "rows": 1001,
+  "sha256": "e311e381fedc91ce2e62d91d43414ed8564d6610629dae7138606ed22e31abd2"
+ },
+ "mathematics/probability/bayes_theorem": {
+  "rows": 1001,
+  "sha256": "5fb803c6d44ac88c50fa74ab0e5ce3b50223b699f6529950b3b4c553fa519ef0"
+ },
+ "mathematics/probability/conditional_probability": {
+  "rows": 1001,
+  "sha256": "733b0dcd9d1584e90d86a727e2f1ace029812614ab5196ff3d911a162c6671ff"
+ },
+ "mathematics/probability/dependent_probability": {
+  "rows": 1001,
+  "sha256": "7e8cbd1a7831610cc2bc6cd1fb1eb96d1d7b3bcef548702f2a32637a6130317f"
+ },
+ "mathematics/probability/distinct_teams": {
+  "rows": 1,
+  "sha256": "9fcd59010ed24860b31c069751bac0f461b89d661ad1ba9c88ab921638dede80"
+ },
+ "mathematics/single_variable_calculus/integration_area": {
+  "rows": 1001,
+  "sha256": "a6dc5d7f458d7dfc23d00e1846122c83f91e31108c12e632cb2e37695e9e689c"
+ },
+ "mathematics/single_variable_calculus/simple_diff": {
+  "rows": 1001,
+  "sha256": "05c641cef8b49d406044d8b77d20f169266ed8a7db15127b7246584be28bce9d"
+ },
+ "mathematics/single_variable_calculus/simple_integrate": {
+  "rows": 1001,
+  "sha256": "6cf7b0362703819a937263577db538410b2d2aa05c94773e0d03c2cf6e3a165a"
+ },
+ "physics/classical_mechanics/Dynamics/Exponential_force": {
+  "rows": 1001,
+  "sha256": "5d92fb23f2930dc343fdb9bdf9d05af9f98ac35bdd4c3ea9e571d4a1510679f5"
+ },
+ "physics/classical_mechanics/Dynamics/min_time_slide": {
+  "rows": 1001,
+  "sha256": "cadd5dfffc39d62b3c88dfc28c474f9ff0eff4b45422f9b1e56a808cf57ea032"
+ },
+ "physics/classical_mechanics/Dynamics/sliding_sideways_plane": {
+  "rows": 1,
+  "sha256": "a321037cbd24a2b154647e9c3ed9e1243a8860066b8657b1a2311c22cbf7dacc"
+ },
+ "physics/classical_mechanics/Kinematics/calc_acceleration_circle": {
+  "rows": 1001,
+  "sha256": "659ce63a7da0ec3d989b5f06765c9db4a920de2626ac40d98214fed31b223e1a"
+ },
+ "physics/classical_mechanics/Kinematics/calc_angular_acceleration_circle": {
+  "rows": 1001,
+  "sha256": "da9e02f7799efb27ae095a2b982d9957390ab2913907bc5ae5135a221766b61c"
+ },
+ "physics/classical_mechanics/Kinematics/calc_radius_circle": {
+  "rows": 1001,
+  "sha256": "d1e83a442853229674c23956b0fd5bace7d029a0171843d5c084470e604857f6"
+ },
+ "physics/classical_mechanics/Kinematics/velocity_1D": {
+  "rows": 1001,
+  "sha256": "4685728c6e37c8441a76455066cb02f1395d9025ffdeb39675555493d8525f4f"
+ },
+ "physics/classical_mechanics/Kinematics/velocity_and_acceleration": {
+  "rows": 1001,
+  "sha256": "4eb4de303619234a59bcb6afb5a2a1a9a1184cca22581d1b38b442726a567f6c"
+ },
+ "physics/classical_mechanics/Statics/Block_on_plane_NormalF": {
+  "rows": 1001,
+  "sha256": "b20f72639b90efc144ce5a893784451a3ec85cca2f6cf53cb99bb02880d28193"
+ },
+ "physics/classical_mechanics/Statics/Block_on_plane_friction": {
+  "rows": 1001,
+  "sha256": "1bce12bcb89c28b3cd87e03f088ff09d956569dad40a51a30cc48cf955ad7189"
+ },
+ "physics/classical_mechanics/Statics/Block_on_plane_max_sum_forces": {
+  "rows": 1001,
+  "sha256": "afe6faed2d67c924c5d62a70174394d59cc093475ba7ba757496d5ebb4b0616b"
+ },
+ "physics/classical_mechanics/Statics/Block_on_plane_max_theta": {
+  "rows": 1001,
+  "sha256": "a7e92db4445063cfa08f155a5cabfa9ecfbdee715dbd9aba13a315a52ac11004"
+ },
+ "physics/classical_mechanics/Statics/Hanging_mass": {
+  "rows": 1001,
+  "sha256": "09f31bb8a2625b3ac70103648938f58f69ad108debc6740468efa4d490aed1fc"
+ },
+ "physics/classical_mechanics/Statics/Hanging_mass_both_strings": {
+  "rows": 1001,
+  "sha256": "5b91e19e0cc37fb1844229ccac28006a5e559beb934b43ee39a2ea9f2d44fe8e"
+ },
+ "physics/classical_mechanics/Statics/Hanging_mass_opposite_string": {
+  "rows": 1001,
+  "sha256": "bc06dde5b064054785a254de1118bebbdd51bc22c2b501560dba37abfcab1aa8"
+ },
+ "physics/classical_mechanics/Statics/Keeping_the_book_up_maximum": {
+  "rows": 1001,
+  "sha256": "175965a81b496dc9f3ac674df8b5fa0c901522d724ed6367342b41bb17dfb1bc"
+ },
+ "physics/classical_mechanics/Statics/Keeping_the_book_up_minimum": {
+  "rows": 1001,
+  "sha256": "4bafe214380a7958b648ed90fc7a2d4b836268ab507ede7e41d0bd9f20b412c2"
+ },
+ "physics/classical_mechanics/Statics/velocity_and_acceleration": {
+  "rows": 1001,
+  "sha256": "0e1ab9f417ce6e6fa2e96b0a5c77440880ddb83b176635f80c586700a375037e"
+ },
+ "physics/electricity_and_magnetism/EM_problem_1": {
+  "rows": 1001,
+  "sha256": "c536dfd4b9e7dfb9af66833c7b2df425bb067d9b83fea6469e4e89e62a05dd45"
+ },
+ "physics/electricity_and_magnetism/KE_efield": {
+  "rows": 1001,
+  "sha256": "cd6f2fa360f770e0f9ec61602c10b831f00d8760b1066905e58bb6e95be0559b"
+ },
+ "physics/electricity_and_magnetism/b_field_coaxial_cable": {
+  "rows": 1001,
+  "sha256": "d39b8d571aab1f53e3317e649b99061ae1874a6b4ac75e25f9d6060b7d4ce197"
+ },
+ "physics/electricity_and_magnetism/b_field_coil": {
+  "rows": 1001,
+  "sha256": "85f4d63c9266fd6fa2c42b636f86c8c6a6f38fbaa18c999226bcaa537571d3d6"
+ },
+ "physics/electricity_and_magnetism/bfield_plane": {
+  "rows": 1001,
+  "sha256": "a1c22e5754f82537cca57c438966ccb1af301ef7231ee24634faa5da336e8fdf"
+ },
+ "physics/electricity_and_magnetism/calc_terminal_v": {
+  "rows": 1001,
+  "sha256": "19d743707f8619e76d1d5357fecb620bb130486cef0c5eeeabd81248503b05ef"
+ },
+ "physics/electricity_and_magnetism/current_density": {
+  "rows": 1001,
+  "sha256": "7909736eb89f0de9371fe1488deabbba4c2f2abe141fa37e40135d50623a551d"
+ },
+ "physics/electricity_and_magnetism/current_density_rod_nonuniform_conductivity": {
+  "rows": 1001,
+  "sha256": "416eedd124e0657d0b0c34a10ba4c564948e07f62ff7479042718477ee3ccc9a"
+ },
+ "physics/electricity_and_magnetism/current_flow": {
+  "rows": 1001,
+  "sha256": "44cc08a16f8fb8626143ed997def31edf4eec3d5041019bbf8d9b3d761d28a8b"
+ },
+ "physics/electricity_and_magnetism/derive_potential_efield": {
+  "rows": 1001,
+  "sha256": "2587cc54e63494dd0342546eaa84ccd821282e72e958cf2e11ecd1217706568e"
+ },
+ "physics/electricity_and_magnetism/diff_eq_terminal_velocity": {
+  "rows": 1001,
+  "sha256": "1b7227a6806e85801ce80512f15aef7cb5bc5eb7066c492ddf7cca8e6e33100b"
+ },
+ "physics/electricity_and_magnetism/differential_equation": {
+  "rows": 1001,
+  "sha256": "42327f85e650089bfd4a6a2258c8260b1d199ca21ecff1269784ba95f5ea2023"
+ },
+ "physics/electricity_and_magnetism/e_field_coaxial_cable_numerical": {
+  "rows": 1001,
+  "sha256": "c4d3c2650a1716bf60da25bcfe4d248eb05607a5e32f07c1c0514d8bde51ad08"
+ },
+ "physics/electricity_and_magnetism/e_field_rod_nonuniform_conductivity": {
+  "rows": 1001,
+  "sha256": "fdc5e552b3b2ca68af4eece97c82336757c1eb905abb58657a6e828719d2a2ef"
+ },
+ "physics/electricity_and_magnetism/efield_nonuniform_spheres": {
+  "rows": 1001,
+  "sha256": "ab7c51d6a14ee8830e0f0c01e33ca877e255ff7f524997b18591ac4d3da45256"
+ },
+ "physics/electricity_and_magnetism/electric_force_pointcharge": {
+  "rows": 1001,
+  "sha256": "3da8716f178d684aea2c8519cfba137d2289e43b9fcf84bfde2ecdebb8e5f7a4"
+ },
+ "physics/electricity_and_magnetism/enclosed_current": {
+  "rows": 1001,
+  "sha256": "3e6f5be849aad1bca691ccce9bf2cd1ac6259c4f6f87a551d7771a484f1d0b06"
+ },
+ "physics/electricity_and_magnetism/energy_flow_coaxial_cable": {
+  "rows": 1001,
+  "sha256": "4e248804174ae0da888cc7f32dfefd07d6331ebf4e05fd7bf0b8141e6a6169e8"
+ },
+ "physics/electricity_and_magnetism/force_particle_infinite_plate": {
+  "rows": 1001,
+  "sha256": "ea47232dcd7aeb2dbaf63b3f06fc2652b5bc58a1d24f52ccfe6cfe698b1425e6"
+ },
+ "physics/electricity_and_magnetism/force_per_unit_length_wire": {
+  "rows": 1001,
+  "sha256": "ddd4d216add2fa323311f0331ad1b955fe442b2836cb248539e087fd4ab2882f"
+ },
+ "physics/electricity_and_magnetism/induced_current": {
+  "rows": 1001,
+  "sha256": "16c702be3dfef89091fa5d298e0e57670c8a1b06e78e55f21cbf3f013fbb797c"
+ },
+ "physics/electricity_and_magnetism/induced_emf": {
+  "rows": 1001,
+  "sha256": "c8d7db3875f2ca72dd3d6cd04e9bc184082f8c331bb2f690223afb2b37ed5787"
+ },
+ "physics/electricity_and_magnetism/lorentz_force": {
+  "rows": 1001,
+  "sha256": "ceb47c5c03d38f0f3384cc4a6718db0f2acd434a7625992afa2ba27bb2b989ba"
+ },
+ "physics/electricity_and_magnetism/magnetic_field_sheet": {
+  "rows": 1001,
+  "sha256": "2f57d7d66bce3563cdc26888ef5d99bb416510bda3790cbb62ce6e90880b37f6"
+ },
+ "physics/electricity_and_magnetism/magnetic_field_solenoid": {
+  "rows": 1001,
+  "sha256": "f4e536a95b28f1fc50724b5fc0b240c22e54bd4d34a055e9df4ed6777bec37cb"
+ },
+ "physics/electricity_and_magnetism/magnetic_field_toroid": {
+  "rows": 1001,
+  "sha256": "79984be851b523f14bc3ab0bc6780df72e83dcbb9efa2d40e28b27f325905700"
+ },
+ "physics/electricity_and_magnetism/magnetic_field_wire": {
+  "rows": 1001,
+  "sha256": "484067b48edf6d246a9dfee161e3fdaba74c568e5a12cf7a8dca6e0aaf24a76c"
+ },
+ "physics/electricity_and_magnetism/potential_difference_parallel_plates": {
+  "rows": 1001,
+  "sha256": "a7b2aee53145da0c223a913b5467f79a8cd678e0110df9e60c13cfb50f05167d"
+ },
+ "physics/electricity_and_magnetism/potential_efield_kinetic_energy": {
+  "rows": 1001,
+  "sha256": "649f02b64fa6a7380ab736f93138380633c3bee813890ebed4165ae03db24711"
+ },
+ "physics/electricity_and_magnetism/power_flow_coaxial_cable": {
+  "rows": 1001,
+  "sha256": "0823157cf7198069125a9a97b0b297f51aa12896cfc6f6fd68a33dd24568a6e7"
+ },
+ "physics/electricity_and_magnetism/poynting_vector_coaxial_cable": {
+  "rows": 1001,
+  "sha256": "60ad3c0708cdad01fc94ab46b810f27dc67a9694dba071ed97f713189fde42c3"
+ },
+ "physics/electricity_and_magnetism/resistance_concentric_cylinders": {
+  "rows": 1001,
+  "sha256": "75af49fa00e8f0f60074ab2f58fc9263a3894f5e2dd2404bfb09a90c880d0a6d"
+ },
+ "physics/electricity_and_magnetism/resistance_conductor_numerical": {
+  "rows": 1001,
+  "sha256": "b4a27eff0873bff34f340e9823c63795595ddbdf4af9352cd6b494d1b8e44e75"
+ },
+ "physics/electricity_and_magnetism/resistance_of_conductor": {
+  "rows": 1001,
+  "sha256": "54e9504606f6df4146f3c157dfccab8d839349a59a5f99c1ecb1596f01e74307"
+ },
+ "physics/electricity_and_magnetism/resistance_rod_nonuniform_conductivity": {
+  "rows": 1001,
+  "sha256": "81b9db864871cf7485cef0dc002d3032b8512cc07b9e51880e3438e223f74f7f"
+ },
+ "physics/electricity_and_magnetism/resistance_rod_nonuniform_conductivity_numerical": {
+  "rows": 1001,
+  "sha256": "7a5abb2230121c04b9fa3411cf230ed915e92121337e699d52907f5b563a3646"
+ },
+ "physics/electricity_and_magnetism/zero_efield": {
+  "rows": 1001,
+  "sha256": "9c88c235433cdd3184e80d86cd4eb6bce6f6af1fd4587f9e214f65bc7bbb21b5"
+ }
+}

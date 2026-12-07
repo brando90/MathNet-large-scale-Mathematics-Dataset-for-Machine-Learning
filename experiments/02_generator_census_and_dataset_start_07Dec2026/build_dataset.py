@@ -86,16 +86,41 @@ def work(args):
     return rec
 
 
+def work_and_save(args):
+    # the pool can hang if a worker dies, so each result is also written to its own part file
+    rec = work(args)
+    with open(os.path.join(args[1], 'census_parts', rec['gen'].replace('/', '__') + '.json'), 'w') as fh:
+        json.dump(rec, fh)
+    return rec['gen']
+
+
 if __name__ == '__main__':
     ap = argparse.ArgumentParser()
     ap.add_argument('--out', required=True)
     ap.add_argument('--procs', type=int, default=64)
+    ap.add_argument('--merge_only', action='store_true')  # skip generation; merge existing census_parts (a generator still running is recorded as hung)
     a = ap.parse_args()
     os.makedirs(a.out, exist_ok=True)
     base = os.path.join(ROOT, 'math_taxonomy')
     files = sorted(f for f in glob.glob(base + '/**/*.py', recursive=True) if not f.endswith(('__init__.py', 'todo.py')))
-    with mp.Pool(a.procs, maxtasksperchild=1) as p:
-        recs = p.map(work, [(f, a.out) for f in files], chunksize=1)
+    os.makedirs(os.path.join(a.out, 'census_parts'), exist_ok=True)
+    gid_of = lambda f: os.path.relpath(f, base)[:-3]
+    parts = lambda: set(x[:-5] for x in os.listdir(os.path.join(a.out, 'census_parts')))
+    if not a.merge_only:
+        p = mp.Pool(a.procs, maxtasksperchild=1)
+        for f in files:
+            p.apply_async(work_and_save, ((f, a.out),))
+        deadline = time.time() + 2400
+        while time.time() < deadline and len(parts()) < len(files):
+            time.sleep(5)
+        p.terminate()
+    recs = []
+    for f in files:
+        pf = os.path.join(a.out, 'census_parts', gid_of(f).replace('/', '__') + '.json')
+        if os.path.exists(pf):
+            recs.append(json.load(open(pf)))
+        else:
+            recs.append({'gen': gid_of(f), 'import_error': 'worker died, hung in one call (the 10 s alarm did not interrupt it), or exceeded the 2,400 s deadline', 'usable': False})
     recs.sort(key=lambda r: r['gen'])
     json.dump(recs, open(os.path.join(a.out, 'census.json'), 'w'), indent=1)
     print('modules', len(recs), 'usable', sum(bool(r.get('usable')) for r in recs))
