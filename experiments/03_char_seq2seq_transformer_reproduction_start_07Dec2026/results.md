@@ -4,9 +4,9 @@ Run 7 Dec 2026 by ub9sc (Brando Miranda's assistant). Harness: Claude Code (Sonn
 
 ## Bottom line
 
-- **No model gets the answer string exactly right on regenerations it has not seen** (exact match, condition A): the best configuration, GRU with attention, reaches 2.9% [0.9, 5.8]; the 2017 GRU rebuilt reaches 0.0% (algebra) and 1.2% [0.0, 3.7] (all generators); the Transformers reach 0.7 to 0.8%. The answers are long strings that restate the question and print floats to about 15 digits: the median answer has 94 characters and 62% exceed 72 characters (the 2017 model's window), so exact match is a very hard target. Copying the question gets 0.0%.
+- **Exact match on regenerations it has not seen is low for every model (0.0 to 2.9%)** (exact match, condition A): the best configuration, GRU with attention, reaches 2.9% [0.9, 5.8]; the 2017 GRU rebuilt reaches 0.0% (algebra) and 1.2% [0.0, 3.7] (all generators); the Transformers reach 0.7 to 0.8%. The answers are long strings that restate the question and print floats to about 15 digits: the median answer has 93 characters and 61.6% (2,496 of 4,050) exceed 72 characters (the 2017 model's window), so exact match is a very hard target. Copying the question gets 0.0%.
 - **What the models do learn is the shape of the answer, and some of its digits.** Skeleton match (numbers masked) on A: GRU+attention 27.6% [21.1, 34.3], T-base 20.3% [14.5, 26.6], T-small 18.4% [12.8, 24.7], a skeleton lookup table 19.5% [13.4, 25.6], 2017 GRU 0 to 2%. Within 1% of the target on every number: GRU+attention 13.3%, Transformers 7.5%. Larger Transformers do not help (d=512, 6+6 layers: 0.8% EM, 20.3% skeleton; d=256: 0.7%, 18.4%). The Transformers are not better than the recurrent model with attention at these training budgets (20,000 to 30,000 steps); a longer schedule was not tried.
-- **Nothing transfers to unseen generators:** exact match 0.0% and skeleton match 0.0% on held-out generators (C and D) for every model, except within-1% for GRU+attention (2.0% on C).
+- **Exact and skeleton match are 0.0% on held-out generators (C and D) for every Study 03 model**; within-1% match is not zero (GRU+attention 2.0% on C, 3.9% on D; T-base 0.3% on C). This does not establish an absence of all transfer.
 
 ## Tables
 

@@ -4,7 +4,7 @@ Run 7 Dec 2026 by ub9sc (Brando Miranda's assistant), Claude Code (Sonnet 5.5) h
 
 ## Bottom line
 
-**98 of the 128 generator modules are usable** on current Python and SymPy: 98 of 98 reach 1,000 distinct regenerations, and all 98 original instances are reproducible (two runs identical). The 30 others fail for reasons in the 2017 code (listed in `census.md`): 9 do not import (syntax or indentation errors, a missing import), 3 hang inside one call, 15 import but their original instance throws, 3 import and generate the original but produce fewer than 100 regenerations. This is a count of working generators, not of distinct mathematical problems: a regeneration changes names, symbols, numbers and wording, and 1,000 pairs per generator are 1,000 distinct strings.
+**98 of the 128 generator modules are usable** on current Python and SymPy: 98 of 98 reach 1,000 distinct regenerations, and all 98 original instances are reproducible (two runs identical). The 30 others fail for reasons in the 2017 code (listed in `census.md`): 9 do not import (syntax or indentation errors, a missing import), 3 have no completed record (a hang, worker death or deadline expiry; the census does not distinguish them), 15 import but their original instance throws, 3 import and generate the original but produce fewer than 100 regenerations. This is a count of working generators, not of distinct mathematical problems: a regeneration changes names, symbols, numbers and wording, and 1,000 pairs per generator are 1,000 distinct strings.
 
 The dataset the later studies use: 98 originals and 98,000 regenerations (98,098 rows, plus the rows of the unusable generators that produced some: not used).
 

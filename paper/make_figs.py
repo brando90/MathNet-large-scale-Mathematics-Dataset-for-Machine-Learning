@@ -29,5 +29,5 @@ fig, ax = plt.subplots(figsize=(3.3, 2.3))
 for cond, lab, col, mk in (('B_orig_seen_gen', 'originals', C[1], 'o'), ('A_regen_seen_gen', 'regenerations', C[0], 's')):
     ys = [N[k][cond]['em'] for k, _ in ks]
     ax.errorbar(range(4), [100 * y['mean'] for y in ys], yerr=[[100 * (y['mean'] - y['lo']) for y in ys], [100 * (y['hi'] - y['mean']) for y in ys]], marker=mk, color=col, label=lab, capsize=2, lw=1.2, ms=4)
-ax.set_xticks(range(4)); ax.set_xticklabels(['0', '1', '20', '100']); ax.set_xlabel('copies of each original in training'); ax.set_ylabel('exact match (%)'); ax.grid(alpha=.3); ax.legend(frameon=False, fontsize=7)
+ax.set_xticks(range(4)); ax.set_xticklabels(['0', '1', '20', '100']); ax.set_xlabel('copies of each original in training (categories, equally spaced)'); ax.set_ylabel('exact match (%)'); ax.grid(alpha=.3); ax.legend(frameon=False, fontsize=7)
 fig.tight_layout(); fig.savefig('fig_contrast.pdf')

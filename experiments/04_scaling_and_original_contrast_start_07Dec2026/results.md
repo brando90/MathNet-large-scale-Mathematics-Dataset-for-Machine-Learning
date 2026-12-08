@@ -5,8 +5,8 @@ Run 7 Dec 2026 by ub9sc (Brando Miranda's assistant). Harness: Claude Code (Sonn
 ## Bottom line
 
 - **The Putnam-AXIOM-style contrast, in miniature, is large and clean.** When each seen generator's original problem is added to the training set 100 times, exact match on that original goes to **91.8% [86.4, 96.3]** (3 seeds, 81 originals) while exact match on regenerations stays at 0.8% [0.2, 1.6] (no change from 0.7%). With 20 copies it is 20.6% [13.6, 28.4]; with one copy 0.4% [0.0, 1.2] (no rise over 1.2% with none). The model recalls what it saw and does not carry that over to new instances of the same problem.
-- **More regenerations per generator do not help exact match at this scale:** 10, 30, 100, 300 and about 800 regenerations per generator give 0.5, 0.6, 0.8, 0.8 and 0.7% on regenerations (all intervals overlap). Width 128, 256 and 512 give 0.5, 0.7 and 0.7%.
-- Held-out generators stay at 0.0% in every run.
+- **Exact match did not rise with more regenerations per generator at this scale (the locked prediction of a monotone increase was not observed; intervals overlap, which does not establish equivalence):** 10, 30, 100, 300 and about 800 regenerations per generator give 0.5, 0.6, 0.8, 0.8 and 0.7% on regenerations (all intervals overlap). Width 128, 256 and 512 give 0.5, 0.7 and 0.7%.
+- Held-out generators (C and D) have 0.0% exact match in every run; skeleton match is 0.0% except one run (s04_orig100_s1) with 1 of 17 held-out originals (D).
 
 ## Tables
 

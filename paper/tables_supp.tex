@@ -1,0 +1,41 @@
+\begin{table*}[!htb]
+\caption{Successes per seed behind Tables~\ref{tab:main}--\ref{tab:contrast} (seeds 0, 1, 2 in order; one value for single runs), with the observed range of the per-run rate in parentheses. Counts are summed over the per-generator counts in each run\textquoteright s \texttt{results.json}. Within-1\% and number-position accuracy have no binomial success count (number-position accuracy is a mean of per-answer fractions). For the 2017 GRU rows the counts are on the transformed target (Table~\ref{tab:main}); their per-run values are in \texttt{results.json} under \texttt{conditions.<condition>.mean}.}
+\label{tab:supp}
+\centering\footnotesize
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.13\linewidth}>{\raggedright\arraybackslash}p{0.27\linewidth}>{\raggedright\arraybackslash}p{0.27\linewidth}>{\raggedright\arraybackslash}p{0.2\linewidth}}
+\toprule
+Configuration & Exact match, A & Skeleton match, A & Exact match, B \\
+\midrule
+Copy the question & 0 of 4{,}050 (0.0\%) & 0 of 4{,}050 (0.0\%) & 0 of 81 (0.0\%) \\
+Skeleton lookup & 13 of 4{,}050 (0.3\%) & 788 of 4{,}050 (19.5\%) & 0 of 81 (0.0\%) \\
+2017 GRU, algebra & 0, 0, 0 of 350 (0.0\%) & 0, 0, 0 of 350 (0.0\%) & 0, 0, 0 of 7 (0.0\%) \\
+2017 GRU, all & 49, 50, 50 of 4{,}050 (1.2\%) & 49, 100, 100 of 4{,}050 (1.2--2.5\%) & 0, 0, 0 of 81 (0.0\%) \\
+GRU + attention & 125, 123, 108 of 4{,}050 (2.7--3.1\%) & 1{,}114, 1{,}124, 1{,}110 of 4{,}050 (27.4--27.8\%) & 0, 1, 0 of 81 (0.0--1.2\%) \\
+T-small & 34, 28, 24 of 4{,}050 (0.6--0.8\%) & 758, 716, 764 of 4{,}050 (17.7--18.9\%) & 1, 1, 1 of 81 (1.2\%) \\
+T-base & 30, 35, 33 of 4{,}050 (0.7--0.9\%) & 819, 818, 827 of 4{,}050 (20.2--20.4\%) & 1, 1, 1 of 81 (1.2\%) \\
+10 per gen. & 22, 20, 16 of 4{,}050 (0.4--0.5\%) & 534, 571, 573 of 4{,}050 (13.2--14.1\%) & 1, 2, 0 of 81 (0.0--2.5\%) \\
+30 per gen. & 23, 27, 26 of 4{,}050 (0.6--0.7\%) & 630, 638, 648 of 4{,}050 (15.6--16.0\%) & 0, 1, 1 of 81 (0.0--1.2\%) \\
+100 per gen. & 32, 31, 37 of 4{,}050 (0.8--0.9\%) & 698, 710, 680 of 4{,}050 (16.8--17.5\%) & 0, 0, 0 of 81 (0.0\%) \\
+300 per gen. & 38, 34, 30 of 4{,}050 (0.7--0.9\%) & 718, 749, 739 of 4{,}050 (17.7--18.5\%) & 1, 0, 1 of 81 (0.0--1.2\%) \\
+Width 128 & 21 of 4{,}050 (0.5\%) & 474 of 4{,}050 (11.7\%) & 0 of 81 (0.0\%) \\
+Width 512 & 30 of 4{,}050 (0.7\%) & 718 of 4{,}050 (17.7\%) & 1 of 81 (1.2\%) \\
+1 copy & 33, 26, 28 of 4{,}050 (0.6--0.8\%) & 760, 739, 760 of 4{,}050 (18.2--18.8\%) & 1, 0, 0 of 81 (0.0--1.2\%) \\
+20 copies & 34, 33, 26 of 4{,}050 (0.6--0.8\%) & 776, 730, 724 of 4{,}050 (17.9--19.2\%) & 18, 15, 17 of 81 (18.5--22.2\%) \\
+100 copies & 31, 35, 32 of 4{,}050 (0.8--0.9\%) & 774, 710, 737 of 4{,}050 (17.5--19.1\%) & 77, 72, 74 of 81 (88.9--95.1\%) \\
+\bottomrule
+\end{tabular}
+\end{table*}
+\begin{table*}[!htb]
+\caption{Retained failures (first stored example of the named run and condition; strings as stored, cut at 300 characters). All three are wrong by exact match; the first two restate the question correctly and give a wrong number, and the third restates a different question (different vectors). These examples illustrate prediction--target discrepancies and are not an audit of the generated references.}
+\label{tab:fail}
+\centering\scriptsize
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.12\linewidth}>{\raggedright\arraybackslash}p{0.2\linewidth}>{\raggedright\arraybackslash}p{0.3\linewidth}>{\raggedright\arraybackslash}p{0.3\linewidth}}
+\toprule
+Run, condition & Question & Prediction & Target \\
+\midrule
+ga seed 0, A (angle\_2d\_vectors) & Find the angle between the 2-d vectors v = (4, -1) and u = (-5, -4) & The angle between the 2-d vectors v = (4, -1) and u = (-5, -4) is 147.52880770915152 degrees & The angle between the 2-d vectors v = (4, -1) and u = (-5, -4) is 127.30394827798344 degrees \\
+ga seed 0, B (angle\_2d\_vectors) & Find the angle between the 2-d vectors v = (1, 2) and u = (-4, 3) & The angle between the 2-d vectors v = (1, 2) and u = (-4, 3) is 175.60129464500443 degrees & The angle between the 2-d vectors v = (1, 2) and u = (-4, 3) is 79.69515353123397 degrees \\
+tbase seed 0, A (angle\_2d\_vectors) & Find the angle between the 2-d vectors v = (4, -1) and u = (-5, -4) & The angle between the 2-d vectors v = (-4, -5) and u = (-1, -2) is 104.03624346792648 degrees & The angle between the 2-d vectors v = (4, -1) and u = (-5, -4) is 127.30394827798344 degrees \\
+\bottomrule
+\end{tabular}
+\end{table*}

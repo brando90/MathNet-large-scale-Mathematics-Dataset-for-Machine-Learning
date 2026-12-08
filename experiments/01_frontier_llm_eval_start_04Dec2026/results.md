@@ -6,17 +6,17 @@ Run 7 Dec 2026 by ub9sc (Brando Miranda's assistant). Harness: Claude Code (Sonn
 
 ## Bottom line
 
-- **Every model scores higher on the original problems than on regenerations (+11 to +27 points, every 95% interval excludes zero), but this is not evidence that the models saw the originals.** Three things explain much of it. (1) The originals use small numbers: 81% have every number at most 10 in absolute value, against 26% of regenerations. (2) The thinking models were cut at the 8,192-token limit far more often on regenerations (Qwen3-8B 594/980, Qwen3-14B 464/980, Qwen3.6-27B 772/980) than on originals (28, 18 and 59 of 98), and a cut answer counts as wrong. (3) Among answered rows only, the gap of the three Qwen models is -0.0 to +8.5 points and its interval includes zero for all three (post hoc).
-- With the number-size control (numbers at most 10; 30 originals, 251 regenerations; post hoc) the gap is -5.8 to +18.7 points. The interval excludes zero only for Qwen3-14B (3.3 to 34.8) and Qwen3-8B (3.9 to 33.1), the two models with the most cut answers; gpt-oss-120b, Llama-3.1-8B-Instruct and Qwen3.6-27B include zero. The protocol says a gap counts as recall only if its interval excludes zero and it is not otherwise interpreted; the truncation and number-size explanations are not ruled out, so **we make no recall claim**.
-- gpt-oss-120b is best on regenerations (64.2%, 629 of 980) and almost always answers (7 of 1,078 without a final line, 4 cut). The other four models are limited by the token cap and by format: their regeneration scores (19.3 to 34.0%) are floors for the thinking models.
-- The second grader (Codex gpt-6-astra, ultra effort) agrees with the Qwen3-32B judge on 88 to 98 of 100 rows per model (Cohen's kappa 0.64 to 0.86). It marks more rows correct than the primary judge for four of five models (29 rows against 11 the other way over 500), so the primary scores lean low, not high.
+- **Every model scores higher on the original problems than on regenerations (+11 to +27 points, every 95% interval excludes zero), but this is not evidence that the models saw the originals.** Three things may explain part of it (not separated here). (1) The originals use small numbers: 81% have every number at most 10 in absolute value, against 26% of regenerations. (2) The thinking models were cut at the 8,192-token limit far more often on regenerations (Qwen3-8B 594/980, Qwen3-14B 464/980, Qwen3.6-27B 772/980) than on originals (28, 18 and 59 of 98), and a cut answer without a usable final-answer extract counts as wrong. (3) Among answered rows only, the gap of the three Qwen models is -0.0 to +8.5 points and its interval includes zero for all three (post hoc).
+- With the number-size control (numbers at most 10; 30 originals, 251 regenerations; post hoc) the gap is -5.8 to +18.7 points. The interval excludes zero only for Qwen3-14B (3.3 to 34.8) and Qwen3-8B (3.9 to 33.1), two of the three models with the most cut answers (Qwen3.6-27B has the most, 831, but its interval includes zero); gpt-oss-120b, Llama-3.1-8B-Instruct and Qwen3.6-27B include zero. The protocol says a gap counts as recall only if its interval excludes zero and it is not otherwise interpreted; the truncation and number-size explanations are not ruled out, so **we make no recall claim**.
+- gpt-oss-120b is best on regenerations (64.2%, 629 of 980) and almost always answers (7 of 1,078 without a usable extract, 4 cut). The other four models are limited by the token cap and by format: their regeneration scores (19.3 to 34.0%) are measured under the token cap and format rule, which cost the thinking models many cut answers; they are not capability estimates.
+- The second grader (Codex gpt-6-astra, ultra effort) agrees with the Qwen3-32B judge on 88 to 98 of 100 rows per model (Cohen's kappa 0.64 to 0.86). It marks more rows correct than the primary judge for four of five models (29 rows against 11 the other way over 500), so the second grader's scores are higher on balance (a grading difference, not a ground truth).
 - An earlier grading run (v2.0) had an answer-extraction bug and produced different numbers (for example gpt-oss-120b 62.3% and Qwen3-14B 26.6% on regenerations). It was found by the second grader before these files were committed and is superseded (see the amendment); the Army tab line and a message to Brando on Dec 7 carried the v2.0 numbers for a few hours and are corrected.
 
 ## Table (primary grader Qwen3-32B, v2.1)
 
-Accuracy in percent with Wilson 95% intervals; gap = original minus regeneration in points with a generator-level paired bootstrap interval (2,000 draws). Originals: 98 (one per usable generator); regenerations: 980 (ten per generator, seeds with s mod 10 = 0). "Final line" counts answers that contain a `Final answer:` line (others count as wrong); "cut" counts answers stopped by the token limit (8,192 for thinking models, 2,048 for the others).
+Accuracy in percent with Wilson 95% intervals; gap = original minus regeneration in points with a generator-level paired bootstrap interval (2,000 draws). Originals: 98 (one per usable generator); regenerations: 980 (ten per generator, seeds with s mod 10 = 0). "Extract" counts answers with a usable final-answer extract (a `Final answer` label matched without regard to case, optional colon, possibly several lines; others count as wrong); "cut" counts answers stopped by the token limit (8,192 for gpt-oss-120b and the Qwen models, 2,048 for Llama-3.1-8B-Instruct).
 
-| Model | Original (k/n) | Regenerations (k/n) | Gap, points [95%] | Final line present | Cut at token limit |
+| Model | Original (k/n) | Regenerations (k/n) | Gap, points [95%] | Usable extract | Cut at token limit |
 | --- | --- | --- | --- | ---: | ---: |
 | openai/gpt-oss-120b | 75.5 [66.1, 83.0] (74/98) | 64.2 [61.1, 67.1] (629/980) | 11.3 [3.9, 18.4] | 1071/1078 | 4 |
 | meta-llama/Llama-3.1-8B-Instruct | 33.7 [25.1, 43.5] (33/98) | 20.5 [18.1, 23.2] (201/980) | 13.2 [5.4, 21.3] | 924/1078 | 144 |
@@ -57,7 +57,7 @@ Share of questions whose numbers are all at most 10 in absolute value: originals
 
 **Cut and final-line rates by kind**
 
-| Model | Cut, originals | Cut, regenerations | Final line, originals | Final line, regenerations |
+| Model | Cut, originals | Cut, regenerations | Usable extract, originals | Usable extract, regenerations |
 | --- | ---: | ---: | ---: | ---: |
 | openai/gpt-oss-120b | 0/98 | 4/980 | 98/98 | 973/980 |
 | meta-llama/Llama-3.1-8B-Instruct | 15/98 | 129/980 | 82/98 | 842/980 |
