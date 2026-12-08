@@ -15,7 +15,7 @@ L += [r'\bottomrule', r'\end{tabular}', r'\end{table*}']
 open('tables.tex', 'w').write('\n'.join(L) + '\n')
 
 # scaling table (04a) and contrast (04c)
-S = [r'\begin{table}[t]', r'\caption{Exact match (\%) of T-small on regenerations of seen generators (A) against the number of training regenerations per generator (3 seeds, 95\% interval over generators), and width (T-small). The row "about 800 (all)" is the width-256 default, a three-seed mean; widths 128 and 512 use seed 0 only, so the width comparison mixes one and three seeds (width 256, seed 0: 0.8). Source: experiments/04\_scaling\_and\_original\_contrast\_start\_07Dec2026.}', r'\label{tab:scaling}', r'\centering\small', r'\begin{tabular}{lc}', r'\toprule', r'Setting & EM (A) \\', r'\midrule']
+S = [r'\begin{table}[t]', r'\caption{Exact match (\%) of T-small on regenerations of seen generators (A) against the number of training regenerations per generator (3 seeds, 95\% interval over generators), and width (T-small). The row ``about 800 (all)\textquoteright\textquoteright{} is the width-256 default, a three-seed mean; widths 128 and 512 use seed 0 only, so the width comparison mixes one and three seeds (width 256, seed 0: 0.8). Source: experiments/04\_scaling\_and\_original\_contrast\_start\_07Dec2026.}', r'\label{tab:scaling}', r'\centering\small', r'\begin{tabular}{lc}', r'\toprule', r'Setting & EM (A) \\', r'\midrule']
 for k, lab in [('s04_n10', '10 per generator'), ('s04_n30', '30'), ('s04_n100', '100'), ('s04_n300', '300'), ('tsmall', 'about 800 (all)'), ('s04_w128', 'width 128 (all data)'), ('s04_w512', 'width 512 (all data)')]:
     S.append(f"{lab} & {p(N[k]['A_regen_seen_gen']['em'])} \\\\")
 S += [r'\bottomrule', r'\end{tabular}', r'\end{table}']

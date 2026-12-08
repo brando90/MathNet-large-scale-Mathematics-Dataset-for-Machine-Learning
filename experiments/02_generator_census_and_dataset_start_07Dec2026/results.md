@@ -1,6 +1,6 @@
 # Results: generator census and dataset build (study 02)
 
-Run 7 Dec 2026 by ub9sc (Brando Miranda's assistant), Claude Code (Sonnet 5.5) harness; CPU only (skampere1, Python 3.12.3, SymPy 1.14.0). Printed by `summarize_census.py` from `census.json` (both in this folder); the shards are on skampere1 and are not committed (manifest with sha256 in `manifest.json`, 200 sampled rows in `sample200.jsonl`).
+Run 7 Dec 2026 by ub9sc (Brando Miranda's assistant), Claude Code (Sonnet 5.5) harness; CPU only (skampere1, Python 3.12.3, SymPy 1.14.0). Printed by `summarize_census.py` from `census.json` (both in this folder); the shards are on skampere1 and are not committed (manifest with sha256 in `manifest.json`, a sample of rows in `sample200.jsonl`, which holds 192 rows, not the 200 the protocol names).
 
 ## Bottom line
 

@@ -27,7 +27,7 @@ Accuracy in percent with Wilson 95% intervals; gap = original minus regeneration
 ## Post-hoc analyses (not in the protocol; labelled as such)
 
 Written after the first grading run, to check what the gap means. `posthoc.md` and `truncation_by_kind.md` have the full tables.
-**Answered rows only** (final-answer line present; the gap is computed on the generators answered in both conditions, so the denominators differ from the counts here: see `posthoc_counts.md` for answered-and-paired counts)
+**Answered rows only, by kind** (final-answer line present; the gap is computed on the generators answered in both conditions, so the denominators differ from the counts here: see `posthoc_counts.md` for answered-and-paired counts)
 **Answered rows only** (final-answer line present)
 
 | Model | Answered original | Answered regenerations | Gap among answered, points [95%] |
@@ -78,7 +78,7 @@ Share of questions whose numbers are all at most 10 in absolute value: originals
 - **Grading bug fixed after the first run (v2.1)**: see `AMENDMENT_v2_1_07Dec2026.md`.
 - **Qwen3-14B replaced Qwen3.5-9B**: the Qwen3.5-9B weights were not in the offline cache.
 - vLLM's FlashInfer sampler was switched off (its JIT build failed); decoding is temperature 0 (greedy) either way.
-- **Truncation**: thinking models were capped at 8,192 tokens and a cut answer counts as wrong, so their accuracy is a lower bound, the cut rate differs between originals and regenerations, and the capped Qwen models are not comparable with gpt-oss-120b.
+- **Truncation**: thinking models were capped at 8,192 tokens and a cut answer counts as wrong, so their scores are measured under the cap, the cut rate differs between originals and regenerations, and the ranking cannot be attributed to reasoning capability alone.
 - Primary grader Qwen3-32B is a local open model. The re-read covers 100 randomly chosen answered rows per model (seed 0, rows with a final line), not all rows; unanswered rows are wrong by rule and were not re-graded. The second grader flagged `extraction_ok = false` on 1, 11, 0, 8 and 10 of 100 rows (gpt-oss-120b, Llama-3.1-8B, Qwen3.6-27B, Qwen3-14B, Qwen3-8B), i.e. the extracted line was not the model's actual answer, and left notes on rows where the reference answer or wording looks ambiguous (the 2017 generators sometimes print an answer in a form the question does not ask for); it graded those against the reference as told.
 - The automatic number check (every reference number appears in the final line) agrees with the judge on only 52 to 88% of rows and is not used for any headline number.
 - One sample at temperature 0: no variance over samples is measured. Thirty originals in the size-matched comparison make its intervals wide.

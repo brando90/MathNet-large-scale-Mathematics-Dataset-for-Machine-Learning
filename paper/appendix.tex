@@ -3,7 +3,7 @@
 \appendix
 \section{Locked predictions and outcomes}
 \label{app:pred}
-Each study's protocol listed predictions before that study's runs (the census was preceded by a 30-seed pilot, Section~\ref{sec:rebuild}); the outcomes are copied from the \texttt{results.md} of the study, and the \texttt{numbers.json} files and run records hold the numerical values. Study 01 predictions are those of its second protocol and are scored on the corrected v2.1 grading (Section~\ref{sec:llm}). Missed predictions are kept.
+Each study's protocol listed predictions before that study's runs (the census was preceded by a 30-seed probe, Section~\ref{sec:rebuild}); the outcomes are copied from the \texttt{results.md} of the study, and the \texttt{numbers.json} files and run records hold the numerical values. Study 01 predictions are those of its second protocol and are scored on the corrected v2.1 grading (Section~\ref{sec:llm}). Missed predictions are kept.
 \begin{table}[!htb]
 \caption{Predictions committed before results, with outcomes; the last row is a registered check, not a prediction. P1 to P5 of Study 03 and P1 to P4 of Study 04 are lists of locked predictions; Study 01 P1 to P3 were locked in its second protocol.}
 \centering\footnotesize
@@ -23,10 +23,10 @@ Study & Prediction & Outcome \\
 04 & Width 512 not worse than 128 by more than 2 points & Hit: 0.7\% against 0.5\% (both seed 0) \\
 04 & 100 copies give B EM $\ge$ 90\% with A changing by less than 2 points; one copy raises B by less than 20 points & Hit: 91.8\% on B; A 0.8\% against 0.7\%; one copy 0.4\% against 1.2\% \\
 04 & C EM below 2\% in every run & Hit: 0.0\% \\
-01 & Regeneration accuracy 30 to 85\% for the 8B to 27B models; simple generators easier than multi-step & Mostly missed: Qwen3-8B 24.9\%, Llama-3.1-8B 20.5\%, Qwen3.6-27B 19.3\%; Qwen3-14B 34.0\% hit; the complexity comparison was not run \\
+01 & Regeneration accuracy 30 to 85\% for the 8B to 27B models; simple generators easier than multi-step & Mostly missed: Qwen3-8B 24.9\%, Llama-3.1-8B-Instruct 20.5\%, Qwen3.6-27B 19.3\%; Qwen3-14B 34.0\% hit; the complexity comparison was not run \\
 01 & Gap within $\pm 8$ points for every model & Missed: $+11.3$ to $+27.1$ \\
 01 & gpt-oss-120b best on regenerations & Hit: 64.2\%, next best 34.0\% \\
-01 & Automatic number check agrees with the judge (registered as a check) & Agrees on 52 to 88\% of rows (gpt-oss-120b 526 of 1{,}005, Llama-3.1-8B-Instruct 849 of 1{,}025, Qwen3.6-27B 951 of 1{,}077, Qwen3-14B 778 of 1{,}062, Qwen3-8B 857 of 1{,}073), counting rows without an extracted answer, which both scores mark wrong, and answered rows whose reference contains numbers; no threshold was predicted; not used for any headline number \\
+01 & Automatic number check agrees with the judge (registered as a check: every number of the reference appears, within 1\%, among the numbers of the extract) & Agrees on 52 to 88\% of rows (gpt-oss-120b 526 of 1{,}005, Llama-3.1-8B-Instruct 849 of 1{,}025, Qwen3.6-27B 951 of 1{,}077, Qwen3-14B 778 of 1{,}062, Qwen3-8B 857 of 1{,}073), counting rows without an extracted answer, which both scores mark wrong, and answered rows whose reference contains numbers; no threshold was predicted; not used for any headline number \\
 \bottomrule
 \end{tabular}
 \end{table}

@@ -1,6 +1,6 @@
 """Build the two paper figures from ../experiments/03_*/numbers.json. Usage: python make_figs.py"""
 import glob, json
-import matplotlib; matplotlib.use('Agg')
+import matplotlib; matplotlib.use('Agg'); matplotlib.rcParams['pdf.fonttype'] = 42
 import matplotlib.pyplot as plt
 
 N = json.load(open(glob.glob('../experiments/03_*/numbers.json')[0]))
