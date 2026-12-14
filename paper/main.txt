@@ -6,109 +6,126 @@
                           DaMarcus Patterson 2 Skylar Brooks 2 Qianli Liao 2
 
 
-                          Abstract                                            ination (an 81.7-point gap) and still finds 11.5-
-                                                                              and 17.9-point gaps for Qwen3-8B and Qwen3-
-     MathNet is a 2017 library of 128 program gener-                          14B with lower likelihood for originals, which
-     ators of textbook mathematics and physics prob-                          meets our registered criterion for recall; a post-
-     lems: each generator states an original problem                          hoc reference-model check finds the likelihood
-     and is designed to regenerate it with new names,                         evidence largely shared by a model with no plau-
-     symbols, numbers and wording, recomputing the                            sible exposure, no pretrained model continues
-     answer. We found no recorded evaluation scores                           an original verbatim, and we read recall in these
-     in the available 2017 materials, so we reconstruct                       models as inconclusive. Protocols were commit-
-     the character-level question-to-answer task on a                         ted before results, with amendments listed, and
-     newly generated dataset and implement the 2017                           code and aggregate results are public.
-     architecture on it. Of the 128 generators, 98 pro-
-     duce an original instance and at least 100 distinct
-     regenerations under our census procedure. The all-                  1. Introduction
+                          Abstract                                            nation (an 81.7-point gap) and still finds 11.5- and
+                                                                              17.9-point gaps for Qwen3-8B and Qwen3-14B
+     MathNet is a 2017 library of 128 program gener-                          with lower NLL (higher likelihood) for originals,
+     ators of textbook mathematics and physics prob-                          which meets our registered criterion for recall; a
+     lems: each generator states an original problem                          post-hoc reference-model check, replicated with
+     and is designed to regenerate it with new names,                         two further same-corpus references, finds the like-
+     symbols, numbers and wording, recomputing the                            lihood evidence largely shared by a model with no
+     answer. We found no recorded evaluation scores                           plausible exposure, a second-family grader keeps
+     in the available 2017 materials, so we reconstruct                       the Qwen3-14B gap but not clearly the Qwen3-
+     the character-level question-to-answer task on a                         8B gap, no pretrained model continues an original
+     newly generated dataset and implement the 2017                           verbatim, and we read recall in these models as
+     architecture on it. Of the 128 generators, 98 pro-                       inconclusive. Protocols were committed before
+     duce an original instance and at least 100 distinct                      results, with amendments listed, and code and
+     regenerations under our census procedure. The all-                       aggregate results are public.
      subject character-model configurations (a gated
-     recurrent unit (GRU) rebuilt from the 2017 code, a                  Fixed-list     mathematics     benchmarks,      such     as
-     GRU with attention and two character-level Trans-                   MATH (Hendrycks et al., 2021) and GSM8K (Cobbe
-     formers) train on 81 generators and reach at most                   et al., 2021), can be exposed to models during pretraining,
-     2.9% exact match and 27.6% skeleton match on                        and a single wording of each problem cannot separate
-     unseen regenerations; on the 17 held-out gener-                     understanding from recall. A generator permits evaluation
-     ators exact match and skeleton match are zero                       on new instances and so reduces the dependence on fixed
-     in Study 03. The two Transformers have lower                        wordings; an original-minus-regeneration gap can still
-     mean exact match and skeleton match than the                        reflect differences in difficulty or evaluation conditions.
-     GRU with attention under these training config-                     A generator is a program that states one problem and
-     urations. Adding 100 copies of each seen gen-                       can draw new names, symbols and numbers, rewrite the
-     erator’s original instance raises original-instance                 wording, and compute the answer again, so a model can be
-     exact match from 1.2% to 91.8%, while regenera-                     scored on the original wording and on fresh regenerations
-     tion exact match changes from 0.7% to 0.8%, so                      of the same mathematics. Putnam-AXIOM (Gulati et al.,
-     repeated exposure can produce an original-minus-                    2025) and GSM-Symbolic (Mirzadeh et al., 2024) use
-     regeneration gap. Five pretrained open-weight                       this idea at benchmark scale; the DeepMind Mathematics
-     language models score higher on originals than                      Dataset (Saxton et al., 2019) used generators to produce
-     on regenerations by 11 to 27 percentage points,                     modules of school mathematics for neural models.
-     but originals use smaller numbers, the three Qwen                   MathNet (Miranda et al., 2017) is an earlier, smaller instance
-     thinking models are cut at the token limit less of-                 of the same idea, written in 2017: a Python framework in
-     ten on originals, and the reference answers were                    which every question is a class that subclasses QAGen, and a
-     not audited; we do not read the gap as recall. A                    library of 128 textbook-level generators in algebra, calculus,
-     pre-registered follow-up with number-matched                        linear algebra, probability, mechanics, and electricity and
-     regenerations, likelihood tests and a fine-tuned                    magnetism. The 2017 release trained one character-level
-     positive control detects heavy deliberate contam-                   recurrent sequence-to-sequence model on it. We found no
-   1                                                                     recorded evaluation scores in the available 2017 materials:
+     recurrent unit (GRU) rebuilt from the 2017 code, a
+     GRU with attention and two character-level Trans-                   1. Introduction
+     formers) train on 81 generators and reach at most
+     2.9% exact match and 27.6% skeleton match on                        Fixed-list     mathematics     benchmarks,      such     as
+     unseen regenerations; on the 17 held-out gener-                     MATH (Hendrycks et al., 2021) and GSM8K (Cobbe
+     ators exact match and skeleton match are zero                       et al., 2021), can be exposed to models during pretraining,
+     in Study 03. The two Transformers have lower                        and a single wording of each problem cannot separate
+     mean exact match and skeleton match than the                        understanding from recall. A generator permits evaluation
+     GRU with attention under these training config-                     on new instances and so reduces the dependence on fixed
+     urations. Adding 100 copies of each seen gen-                       wordings; an original-minus-regeneration gap can still
+     erator’s original instance raises original-instance                 reflect differences in difficulty or evaluation conditions.
+     exact match from 1.2% to 91.8%, while regenera-                     A generator is a program that states one problem and
+     tion exact match changes from 0.7% to 0.8%, so                      can draw new names, symbols and numbers, rewrite the
+     repeated exposure can produce an original-minus-                    wording, and compute the answer again, so a model can be
+     regeneration gap. Five pretrained open-weight                       scored on the original wording and on fresh regenerations
+     language models score higher on originals than                      of the same mathematics. Putnam-AXIOM (Gulati et al.,
+     on regenerations by 11 to 27 percentage points,                     2025) and GSM-Symbolic (Mirzadeh et al., 2024) use
+     but originals use smaller numbers, the three Qwen                   this idea at benchmark scale; the DeepMind Mathematics
+     thinking models are cut at the token limit less of-                 Dataset (Saxton et al., 2019) used generators to produce
+     ten on originals, and the reference answers were                    modules of school mathematics for neural models.
+     not audited; we do not read the gap as recall. A                    MathNet (Miranda et al., 2017) is an earlier, smaller instance
+     pre-registered follow-up with number-matched                        of the same idea, written in 2017: a Python framework in
+     regenerations, likelihood tests and a fine-tuned                    which every question is a class that subclasses QAGen, and a
+     positive control detects heavy deliberate contami-                  library of 128 textbook-level generators in algebra, calculus,
+   1                                                                     linear algebra, probability, mechanics, and electricity and
      Stanford University 2 Affiliation to be confirmed. Correspon-
-dence to: Brando Miranda <brando9@stanford.edu>.                         the repository holds the model code and weights, but no log,
-                                                                         plot or number that we could find, and the training files are
-Preprint. December 7, 2026.                                              not in it.
+dence to: Brando Miranda <brando9@stanford.edu>.                         magnetism. The 2017 release trained one character-level
+                                                                         recurrent sequence-to-sequence model on it. We found no
+Preprint. December 7, 2026.                                              recorded evaluation scores in the available 2017 materials:
 
                                                                      1
                        MathNet: Generator-based Mathematics Problems, Revisited with Transformers
 
-This paper does three things. First, it reconstructs the              change to the 2017 code and counted a generator as usable if
-character-level task, in which a model maps the question text         its original instance runs and it yields at least 100 distinct re-
-to the answer text, and implements the 2017 architecture              generations (stop at 1,000 kept regenerations, 5,000 seeds or
-on a newly generated dataset with new splits; the origi-              900 seconds per generator). Usable thus tests execution and
-nal training data and splits are unavailable, so no number            distinct output strings, not mathematical validity (Section 9).
-here is comparable with a 2017 number. We re-implement                98 of the 128 generators are usable (they produce an original
-the 2017 model, add a recurrent model with attention, and             instance and at least 100 distinct regenerations) and all 98
-train character-level Transformers (Vaswani et al., 2017) on          reach the cap of 1,000 distinct regenerations; their original
-this task, with the data split by generator so that unseen            instances are reproducible (two runs give identical strings).
-generators and unseen regenerations of seen generators are            The other 30 fail usability criteria, mostly for reasons in the
-measured separately. Second, it measures an original-minus-           2017 code: 9 do not import (syntax or indentation errors, a
-regeneration gap in a controlled setting: we add copies of            missing import), 3 produced no completed record before the
-each original problem to the training set and compare the             collection deadline (a hang, a worker death and a deadline
-accuracy on the original with the accuracy on regenerations.          expiry are not distinguished), 15 import but their original in-
-Third, it reports a census of which of the 128 generators still       stance throws, and 3 generate fewer than 100 regenerations.
-run on current Python and SymPy, and evaluates pretrained             Usable generators by subject: algebra 8 of 8, linear algebra
-open-weight language models, which we did not fine-tune,              5 of 5, multivariable calculus 25 of 28, probability 3 of 4,
-on the working generators.                                            single-variable calculus 3 of 7, classical mechanics 17 of
+the repository holds the model code and weights, but no log,          Census. The repository contains 128 generator modules.
+plot or number that we could find, and the training files are         We ran each one on Python 3.12 and SymPy 1.14 with no
+not in it.                                                            change to the 2017 code and counted a generator as usable if
+                                                                      its original instance runs and it yields at least 100 distinct re-
+This paper does three things. First, it reconstructs the
+                                                                      generations (stop at 1,000 kept regenerations, 5,000 seeds or
+character-level task, in which a model maps the question text
+                                                                      900 seconds per generator). Usable thus tests execution and
+to the answer text, and implements the 2017 architecture
+                                                                      distinct output strings, not mathematical validity (Section 9).
+on a newly generated dataset with new splits; the origi-
+                                                                      98 of the 128 generators are usable (they produce an original
+nal training data and splits are unavailable, so no number
+                                                                      instance and at least 100 distinct regenerations) and all 98
+here is comparable with a 2017 number. We re-implement
+                                                                      reach the cap of 1,000 distinct regenerations; their original
+the 2017 model, add a recurrent model with attention, and
+                                                                      instances are reproducible (two runs give identical strings).
+train character-level Transformers (Vaswani et al., 2017) on
+                                                                      The other 30 fail usability criteria, mostly for reasons in the
+this task, with the data split by generator so that unseen
+                                                                      2017 code: 9 do not import (syntax or indentation errors, a
+generators and unseen regenerations of seen generators are
+                                                                      missing import), 3 produced no completed record before the
+measured separately. Second, it measures an original-minus-
+                                                                      collection deadline (a hang, a worker death and a deadline
+regeneration gap in a controlled setting: we add copies of
+                                                                      expiry are not distinguished), 15 import but their original in-
+each original problem to the training set and compare the
+                                                                      stance throws, and 3 generate fewer than 100 regenerations.
+accuracy on the original with the accuracy on regenerations.
+                                                                      Usable generators by subject: algebra 8 of 8, linear algebra
+Third, it reports a census of which of the 128 generators still
+                                                                      5 of 5, multivariable calculus 25 of 28, probability 3 of 4,
+run on current Python and SymPy, and evaluates pretrained
+                                                                      single-variable calculus 3 of 7, classical mechanics 17 of
+open-weight language models, which we did not fine-tune,
                                                                       39, electricity and magnetism 37 of 37.
-Differences between percentages are given in percent-
-age points (“points). We do not recover or claim the
-2017 numbers. Every number below was produced
-for this paper.      The code, protocols, aggregate re-               Dataset. From the usable generators we build 98 origi-
-sults and selected run outputs are in the repository at               nal instances and 98,000 regenerations (1,000 per genera-
-https://github.com/brando90/MathNet-                                  tor). Regenerations can instantiate different mathematical
-large-scale-Mathematics-Dataset-for-                                  problems from the same generator, but the number of rows
-Machine-Learning (branch main); the results are                       does not measure the diversity of problem types, which is
-those of commits 4921d40 (studies 02 to 04) and d19aeac               bounded by the number of generators.
-(study 01), and each main table caption names its experi-
-ment folder (Study 04’s aggregate file is in the Study 03             3. Reconstructing the character-level task
-folder); Appendix B maps each main table and figure and
-the predictions table to its files. Full graded language-model        Task. The input is the question string and the target is the
-outputs and the dataset shards are retained separately and            answer string, both as sequences of characters; GA and the
-are not in the repository (Section 9).                                Transformers use the full strings (across the 98,098 usable
-                                                                      rows the longest question has 947 characters and the longest
-                                                                      answer 840); G17 applies the 2017 transformation described
-2. The MathNet generators                                             below.
-Generators. A MathNet question is a class. seed all
-seeds Python’s random, NumPy and Faker, and the frame-
-work seeds its own generator for the wording operators. The           Splits. A        generator      is      held     out      if
-class chooses names and symbols that question and answer              sha256(generator id) mod 5 = 0 (17 of 98).              For
-share, then numbers, and builds the question and the an-              each of the other 81 seen generators, regeneration seed s
-swer from the same variables, usually with SymPy. With                is test if s mod 10 = 0, validation if s mod 10 = 1, and
-debug=True the wording operators keep the order of the                training otherwise (the first ntrain by seed, default 1,000
-description, which reproduces the original problem; with              capped by what exists). We evaluate four conditions: A,
-debug=False a seed generates a candidate regeneration                 regenerations of seen generators on unseen seeds (up to
-that can vary names, symbols, numbers and wording, with               50 per generator, 4,050 rows); B, the original instances of
-the answer recomputed by the same program; the census                 seen generators, never trained on in Study 03 (81 rows;
-discards failures and duplicate question–answer pairs. The            copies of them are added to training only in the contrast of
-generators are textbook exercises: for example, the plane             Section 5); C, regenerations of held-out generators (850
-through three given points.                                           rows); D, the original instances of held-out generators (17
-                                                                      rows). Held-out generators contribute no training rows.
-                                                                      Conditions C and D measure unseen generators; they do
-Census. The repository contains 128 generator modules.                not measure unseen mathematics, since several generators
-We ran each one on Python 3.12 and SymPy 1.14 with no                 share a topic.
+on the working generators.
+Differences between percentages are given in percent-                 Dataset. From the usable generators we build 98 origi-
+age points (“points). We do not recover or claim the                  nal instances and 98,000 regenerations (1,000 per genera-
+2017 numbers. Every number below was produced                         tor). Regenerations can instantiate different mathematical
+for this paper.      The code, protocols, aggregate re-               problems from the same generator, but the number of rows
+sults and selected run outputs are in the repository at               does not measure the diversity of problem types, which is
+https://github.com/brando90/MathNet-                                  bounded by the number of generators.
+large-scale-Mathematics-Dataset-for-
+Machine-Learning (branch main); the results are
+those of commits 4921d40 (studies 02 to 04) and d19aeac
+                                                                      3. Reconstructing the character-level task
+(study 01), and each main table caption names its experi-             Task. The input is the question string and the target is the
+ment folder (Study 04’s aggregate file is in the Study 03             answer string, both as sequences of characters; GA and the
+folder); Appendix B maps each main table and figure and               Transformers use the full strings (across the 98,098 usable
+the predictions table to its files. Full graded language-model        rows the longest question has 947 characters and the longest
+outputs and the dataset shards are retained separately and            answer 840); G17 applies the 2017 transformation described
+are not in the repository (Section 9).                                below.
+
+2. The MathNet generators                                             Splits. A        generator      is      held     out      if
+                                                                      sha256(generator id) mod 5 = 0 (17 of 98).              For
+Generators. A MathNet question is a class. seed all                   each of the other 81 seen generators, regeneration seed s
+seeds Python’s random, NumPy and Faker, and the frame-                is test if s mod 10 = 0, validation if s mod 10 = 1, and
+work seeds its own generator for the wording operators. The           training otherwise (the first ntrain by seed, default 1,000
+class chooses names and symbols that question and answer              capped by what exists). We evaluate four conditions: A,
+share, then numbers, and builds the question and the an-              regenerations of seen generators on unseen seeds (up to
+swer from the same variables, usually with SymPy. With                50 per generator, 4,050 rows); B, the original instances of
+debug=True the wording operators keep the order of the                seen generators, never trained on in Study 03 (81 rows;
+description, which reproduces the original problem; with              copies of them are added to training only in the contrast of
+debug=False a seed generates a candidate regeneration                 Section 5); C, regenerations of held-out generators (850
+that can vary names, symbols, numbers and wording, with               rows); D, the original instances of held-out generators (17
+the answer recomputed by the same program; the census                 rows). Held-out generators contribute no training rows.
+discards failures and duplicate question–answer pairs. The            Conditions C and D measure unseen generators; they do
+generators are textbook exercises: for example, the plane             not measure unseen mathematics, since several generators
+through three given points.                                           share a topic.
 
                                                                   2
                        MathNet: Generator-based Mathematics Problems, Revisited with Transformers
@@ -422,8 +439,8 @@ M (base; post hoc, 33 gen.)                                   A post-hoc check o
                                                               total NLL with a reference model of no plausible exposure
 Study 05 (protocol committed before any run;                  (GPT-2 XL) and a small one (Qwen3-0.6B-Base). Original
 experiments/05 matched recall positive control                     start
-                                                              numbers   are13Dec2026/)
-                                                                            far more likely than swapped ones for every
+                                                              numbers    are13Dec2026/)
+                                                                             far more likely than swapped ones for every
 asks whether the original-minus-regeneration gap of Sec-      model, including GPT-2 XL (−26.4 [−44.0, −12.8] nats per
 tion 6 is recall. It changes three things. (i) Number-matched question; 33 generators where swaps differ). Subtracting
 regenerations: a regeneration matches its original if its     GPT-2 XL’s difference, the specific-number signal M is null
@@ -435,156 +452,207 @@ digit count, so originals still use smaller numbers: every    (−1.95 [−3.62,
 number is at most 10 in 89% (40/45) of original questions,    14B has the larger accuracy gap and no specific-number
 71% (315/442) of matched and 55% (247/450) of un-             signal.
 matched regenerations. (ii) Less truncation: Qwen3-8B and
-Qwen3-14B (bf16; the two models whose size-restricted         Reading. The regeneration gap detects heavy deliberate
-gap excluded zero in Section 6) answer in non-thinking        contamination (10 epochs of fine-tuning on the originals);
-mode with up to 2,048 tokens, graded by the same              its power for light exposure is not measured. In pretrained
-Qwen3-32B judge. (iii) Direct recall tests and a positive     Qwen3 models gaps of 11.5 and 17.9 points survive number
-control: per-token negative log-likelihood (NLL) of the       matching, and the registered rule returns “confirmed”, but
-question text and prefix completion under Qwen3-8B-Base       the likelihood evidence is largely shared by a reference
-and Qwen3-14B-Base, and Qwen3-8B fine-tuned with              model with no plausible exposure (only Qwen3-8B keeps a
-LoRA (rank 16, 10 epochs) on the 98 originals. The locked     small specific-number signal), there is no verbatim recall,
-rule calls recall confirmed if, for at least one model, the   and the gap depends on the grader. We read the result
-matched gap’s interval lies above zero and the base-model     as inconclusive about recall and recommend pairing any
-NLL difference (original minus matched) lies below zero.      regeneration gap with a reference-adjusted recall test.
-
-Result. The positive control is detected by every measure                                                               8. Related work
-(Table 6): a gap of 81.7 points, an NLL difference of −1.60
-nats per token and verbatim continuation of 87% of origi-                                                               Generated mathematics. The DeepMind Mathematics
-nals. For the pretrained models both legs of the locked rule                                                            Dataset (Saxton et al., 2019) generates question-answer
-are met: matched gaps of 11.5 and 17.9 points with inter-                                                               pairs for school mathematics modules and trains Transform-
-vals above zero, and lower NLL for originals under both                                                                 ers and recurrent models on them as sequences of char-
-base models. By the registered rule the recall hypothesis                                                               acters; MathNet’s task is the same kind of problem on a
-is confirmed; the registered predictions of no gap and no                                                               smaller, hand-written library, and our questions and an-
-likelihood difference were missed. Gaps against unmatched                                                               swers are free-form strings that restate the question. GSM-
-regenerations are about the same (12.4 and 16.7 points), so                                                             Symbolic (Mirzadeh et al., 2024) turns GSM8K (Cobbe
-digit matching did not shrink the gap, and dropping items                                                               et al., 2021) problems into templates and reports that accu-
-cut at the token limit lowers the Qwen3-8B gap to 8.6 [−0.7,                                                            racy varies across instantiations of the same template and
+Qwen3-14B (bf16; the two models whose size-restricted         Follow-up: a second grader, swapped accuracy
+gap excluded zero in Section 6) answer in non-thinking        and more references (study 06). A second pre-
+mode with up to 2,048 tokens, graded by the same              registered study (protocol committed before any run;
+Qwen3-32B judge. (iii) Direct recall tests and a positive     experiments/06 grader audit and number swap 13Dec2026/
+control: per-token negative log-likelihood (NLL) of the       checked the three weak points. Grader. Every study-05
+question text and prefix completion under Qwen3-8B-Base       row was regraded by a different-family judge (phi-4, same
+and Qwen3-14B-Base, and Qwen3-8B fine-tuned with              prompt; the 97 rows without an extracted final answer were
+LoRA (rank 16, 10 epochs) on the 98 originals. The locked     not sent and count as incorrect, as in study 05) and by a
+rule calls recall confirmed if, for at least one model, the   strict rule-based answer extractor (defined on 61% of rows).
+matched gap’s interval lies above zero and the base-model     The two LLM judges agree on 88.1% of rows (κ = 0.76);
+NLL difference (original minus matched) lies below zero.      on the 607 rows where the Qwen judge and the automatic
+                                                                                                                        check disagree, phi-4 sides with the Qwen judge on
+Result. The positive control is detected by every measure                                                               81.9%. Matched gaps under phi-4 are +10.1 [−0.0, 21.1]
+(Table 6): a gap of 81.7 points, an NLL difference of −1.60                                                             (Qwen3-8B) and +10.8 [0.1, 22.1] (Qwen3-14B); under the
+nats per token and verbatim continuation of 87% of origi-                                                               majority of the three graders +10.6 [0.3, 21.6] and +15.9
+nals. For the pretrained models both legs of the locked rule                                                            [5.3, 26.9]. By the locked rule Qwen3-14B is grader-robust
+are met: matched gaps of 11.5 and 17.9 points with inter-                                                               (its phi-4 lower bound is +0.135, the margin that blocks
+vals above zero, and lower NLL for originals under both                                                                 a downgrade) and Qwen3-8B is grader-dependent (phi-4
+base models. By the registered rule the recall hypothesis                                                               lower bound −0.012; counting the answers whose verdict
+is confirmed; the registered predictions of no gap and no                                                               word comes last as incorrect gives the same two labels); the
+likelihood difference were missed. Gaps against unmatched                                                               automatic check and the rule-based check, which have no
+regenerations are about the same (12.4 and 16.7 points), so                                                             judgement, give intervals that include zero (Table 7), and
+digit matching did not shrink the gap, and dropping items                                                               no human audit of the 607 disagreements was done. The
+cut at the token limit lowers the Qwen3-8B gap to 8.6 [−0.7,                                                            first run of the second judge truncated 15% of its verdicts
 
                                                                                                                     7
-                        MathNet: Generator-based Mathematics Problems, Revisited with Transformers
+                           MathNet: Generator-based Mathematics Problems, Revisited with Transformers
 
-falls when numbers change; Putnam-AXIOM (Gulati et al.,                  plexity), covers 45 of 98 generators, two Qwen3 mod-
-2025) pairs original competition problems with functional                els and one positive-control model, uses one sample
-variations; here we examine the original-minus-regeneration              per item, and its reference-model check (GPT-2 XL)
-gap while considering differences in difficulty and trunca-              is post hoc and covers 33 of the 45 generators; judge
-tion. The MathNet generator library dates to 2017; this study            and automatic check agree on only 60–63% of rows
-evaluates its original instances and regenerations separately.           and the disagreements were not audited by hand; the
-                                                                         positive control is heavy fine-tuning, so power for light
-Fixed benchmarks. MATH (Hendrycks et al., 2021) and                      exposure is unknown; no closed frontier model was
-GSM8K (Cobbe et al., 2021) are fixed lists of problems                   evaluated.
-and solutions. Generators can produce additional training
-instances. The available 2017 code loads a finite set of               • Language-model evaluation covers open-weight mod-
-generated files; the original training dataset is unavailable.           els only, a single sample at temperature 0, a Qwen3-
-                                                                         32B judge (checked against a second grader on 100
-Sequence models. The 2017 model is a GRU (Cho et al.,                    answered rows per model, 88 to 98 agreements, not
-2014) encoder-decoder in the style of Sutskever et al.                   on every row), answers cut at 8,192 tokens (2,048
-(2014). Attention (Bahdanau et al., 2014) and the Trans-                 for Llama-3.1-8B-Instruct) with a cut rate that differs
-former (Vaswani et al., 2017) are the two modern replace-                between originals and regenerations, a number-size
-ments we compare against.                                                confound between originals and regenerations, and an
-                                                                         answer-extraction bug that we found and corrected af-
-                                                                         ter the first grading run; the second grader still flags
-9. Limitations                                                           extraction errors in 30 of 500 sampled answered rows.
-   • Training budgets. GA and the Transformers use fixed                 The generated reference answers were not audited:
-     schedules of 20,000–30,000 steps and one learning                   some questions are ambiguous or inconsistent with
-     rate; G17 uses 50 epochs. We did not tune these con-                their references (for example constants stated in the
-     figurations, so the architecture comparison holds only              question that do not match the reference), so scores
-     for them.                                                           measure agreement with generated references. One
-                                                                         planned model (Qwen3.5-9B) was replaced by Qwen3-
-   • Exact match is low on unseen regenerations under                    14B because its weights were not available offline.
-     these training configurations and is sensitive to wording
-     and numeric formatting (answers restate the question              • Character coverage. A few targets contain a character
-     and include numbers); skeleton and within-1% scores                 outside the modern models’ vocabulary (50 of 850
-     carry more of the signal. Skeleton and number-position              condition-C targets and 1 of 17 condition-D targets),
-     scores do not distinguish copying from computation.                 so those cannot be matched exactly or by skeleton.
+Table 7. Study 06 (results.md). Matched gap (original minus                     8. Related work
+matched regenerations, points, generator-level bootstrap 95%) un-
+der each grader; swapped accuracy on the 14 generators with a                   Generated mathematics. The DeepMind Mathematics
+valid swap (majority grader).                                                   Dataset (Saxton et al., 2019) generates question-answer
+                                       Qwen3-8B           Qwen3-14B             pairs for school mathematics modules and trains Transform-
+ Gap, Qwen3-32B judge                11.5 [1.4, 22.3]    17.9 [6.5, 29.7]       ers and recurrent models on them as sequences of char-
+ Gap, phi-4 judge                   10.1 [−0.0, 21.1]    10.8 [0.1, 22.1]       acters; MathNet’s task is the same kind of problem on a
+ Gap, majority of three              10.6 [0.3, 21.6]    15.9 [5.3, 26.9]
+ Gap, rule-based (26 generators)      0.8 [−9.6, 9.7]   11.3 [−2.4, 24.5]       smaller, hand-written library, and our questions and an-
+ Gap, automatic check                8.3 [−3.8, 19.7]    9.6 [−3.8, 23.3]       swers are free-form strings that restate the question. GSM-
+ Original minus swapped (14 gen.)    7.4 [−9.0, 26.3]    9.1 [−7.4, 27.8]
+ Swapped minus matched (14 gen.)     4.5 [−2.9, 13.6]   −0.1 [−6.9, 8.6]
+                                                                                Symbolic (Mirzadeh et al., 2024) turns GSM8K (Cobbe
+                                                                                et al., 2021) problems into templates and reports that accu-
+                                                                                racy varies across instantiations of the same template and
+                                                                                falls when numbers change; Putnam-AXIOM (Gulati et al.,
+                                                                                2025) pairs original competition problems with functional
+and was redone with a longer generation limit (amendment                        variations; here we examine the original-minus-regeneration
+recorded; the superseded results are in the repository).                        gap while considering differences in difficulty and trunca-
+Swapped accuracy. Only 14 generators have a regeneration                        tion. The MathNet generator library dates to 2017; this study
+of the same template, so only 118 swapped questions have                        evaluates its original instances and regenerations separately.
+a usable reference (68 certain, because the swap equals
+a real regeneration; 50 assume that a variable renaming
+                                                                                Fixed benchmarks. MATH (Hendrycks et al., 2021) and
+does not change the answer). Original minus swapped
+                                                                                GSM8K (Cobbe et al., 2021) are fixed lists of problems
+accuracy is +7.4 [−9.0, 26.3] (Qwen3-8B) and +9.1 [−7.4,
+                                                                                and solutions. Generators can produce additional training
+27.8] (Qwen3-14B), swapped minus matched +4.5 and
+                                                                                instances. The available 2017 code loads a finite set of
+−0.1: the test cannot separate recall from easiness (original
+                                                                                generated files; the original training dataset is unavailable.
+numbers are also smaller), although it detects the fine-tuned
+control (+83.1 [70.0, 94.0]). On the 9 generators whose
+swaps are certain, original minus swapped is −3.8 [−19.7,                       Sequence models. The 2017 model is a GRU (Cho et al.,
+6.4] and −1.2 [−16.7, 10.0], so the +7 to +9 comes                              2014) encoder-decoder in the style of Sutskever et al.
+from the generators with renamed variables. References.                         (2014). Attention (Bahdanau et al., 2014) and the Trans-
+Against GPT-2 large and GPT-2 medium (same corpus as                            former (Vaswani et al., 2017) are the two modern replace-
+GPT-2 XL, so a check across model size, not corpora) the                        ments we compare against.
+specific-number signal is again null for Qwen3-14B-Base
+(interval includes zero against all three) and negative for                     9. Limitations
+Qwen3-8B-Base (point estimates −4.8 to −5.6, intervals
+excluding zero). The registered update rule leaves the                             • Training budgets. GA and the Transformers use fixed
+overall call unchanged.                                                              schedules of 20,000–30,000 steps and one learning
+                                                                                     rate; G17 uses 50 epochs. We did not tune these con-
+                                                                                     figurations, so the architecture comparison holds only
+                                                                                     for them.
+Reading. The regeneration gap detects heavy deliberate
+contamination (10 epochs of fine-tuning on the originals);                         • Exact match is low on unseen regenerations under
+its power for light exposure is not measured. In pretrained                          these training configurations and is sensitive to wording
+Qwen3 models gaps of 11.5 and 17.9 points survive number                             and numeric formatting (answers restate the question
+matching, and the registered rule returns “confirmed”, but                           and include numbers); skeleton and within-1% scores
+the likelihood evidence is largely shared by reference mod-                          carry more of the signal. Skeleton and number-position
+els with no plausible exposure (three, trained on one corpus)                        scores do not distinguish copying from computation.
+(only Qwen3-8B-Base keeps a small specific-number sig-
+nal), there is no verbatim recall, and the gap is partly grader-                   • Generators, not problems. Held-out generators test
+dependent (Qwen3-14B’s holds under two LLM judges,                                   unseen templates, not unseen mathematics: several gen-
+Qwen3-8B’s does not, and the judgement-free checks in-                               erators share a topic. Thirty generators fail the usability
+clude zero). A second grader, a swapped-accuracy test and                            criteria (three of these produce originals but fewer than
+two more reference models (study 06) did not change this                             100 distinct regenerations) and are excluded; usable
+reading. We read the result as inconclusive about recall and                         means executing and producing distinct strings, not
+recommend pairing any regeneration gap with a reference-                             mathematically validated, and the 98 usable ones are
+adjusted recall test.                                                                unevenly spread over subjects.
 
-   • Generators, not problems. Held-out generators test                • Intervals. Bootstrap intervals for the character models
-     unseen templates, not unseen mathematics: several gen-              resample generators with the observed seeds fixed, so
-     erators share a topic. Thirty generators fail the usability         they do not include the full variability of retraining;
-     criteria (three of these produce originals but fewer than           Wilson intervals for language-model accuracy treat
-     100 distinct regenerations) and are excluded; usable                the 980 regenerations as independent although they
-     means executing and producing distinct strings, not                 cluster within generators. The internet condition of the
-     mathematically validated, and the 98 usable ones are                character-model evaluations was not recorded.
-     unevenly spread over subjects.
-                                                                       • Availability. The per-row graded language-model files
-   • The 2017 results are not recovered. We found no                     (about 23 MB each) and the 98,098-row dataset shards
-     2017 scores in the repository; our G17 is a reconstruc-             are kept off-repository on the authors’ server and are
-     tion from the code on newly generated data and splits,              not yet deposited; the repository holds the code, pro-
-     with details (alphabet, padding) taken from it, and its             tocols, aggregate results, manifests and samples. Net-
-     metrics use transformed targets (lowercased, alphabet-              work isolation of the offline runs was not independently
-     restricted, 72 positions, with every ˆ and $ character              checked.
-     deleted in scoring), so its scores do not isolate archi-
-     tecture. Only the algebra-only G17 variant uses seven             • AI assistance. The experiment code was written
-     seen generators and one held-out generator.                         and run by an AI coding assistant (Claude Code,
-                                                                         Claude Sonnet 5.5) directed by the first author; quality-
-   • Study 05 matches regenerations on integer-digit counts              assurance reviews were made by Codex (gpt-6-astra,
-     only (not symbolic constants, wording or answer com-                ultra effort) and Claude (Opus 5.5).
+                                                                            8
+                    MathNet: Generator-based Mathematics Problems, Revisited with Transformers
 
-                                                                   8
+• The 2017 results are not recovered. We found no                      cluster within generators. The internet condition of the
+  2017 scores in the repository; our G17 is a reconstruc-              character-model evaluations was not recorded.
+  tion from the code on newly generated data and splits,
+  with details (alphabet, padding) taken from it, and its            • Availability. The per-row graded language-model files
+  metrics use transformed targets (lowercased, alphabet-               (about 23 MB each) and the 98,098-row dataset shards
+  restricted, 72 positions, with every ˆ and $ character               are kept off-repository on the authors’ server and are
+  deleted in scoring), so its scores do not isolate archi-             not yet deposited; the repository holds the code, pro-
+  tecture. Only the algebra-only G17 variant uses seven                tocols, aggregate results, manifests and samples. Net-
+  seen generators and one held-out generator.                          work isolation of the offline runs was not independently
+                                                                       checked.
+• Study 05 matches regenerations on integer-digit counts
+                                                                     • AI assistance. The experiment code was written
+  only (not symbolic constants, wording or answer com-
+                                                                       and run by an AI coding assistant (Claude Code,
+  plexity), covers 45 of 98 generators, two Qwen3 mod-
+                                                                       Claude Sonnet 5.5) directed by the first author; quality-
+  els and one positive-control model, uses one sample
+                                                                       assurance reviews were made by Codex (gpt-6-astra,
+  per item, and its reference-model check (GPT-2 XL)
+                                                                       ultra effort) and Claude (Opus 5.5).
+  is post hoc and covers 33 of the 45 generators; judge
+  and automatic check agree on only 60–63% of rows                   • Affiliations of eight of the nine authors are to be con-
+  and the disagreements were not audited by hand; the                  firmed.
+  positive control is heavy fine-tuning, so power for light
+  exposure is unknown; no closed frontier model was               10. Conclusion
+  evaluated. Study 06 added a second-family grader (phi-
+  4) and a rule-based check, but no human audit of judge          Reconstructing the task and architectures of the 2017 Math-
+  disagreements; its number-swap test has a certain ref-          Net experiment on newly generated data with current tools
+  erence for only 14 generators and is underpowered; its          gives a clear but modest picture. Under our training con-
+  extra reference models share GPT-2 XL’s corpus.                 figurations, exact match on unseen regenerations is low for
+                                                                  every character-level model (0.0% to 2.9%), and on held-
+• Language-model evaluation covers open-weight mod-               out generators exact and skeleton match are zero in Study
+  els only, a single sample at temperature 0, a Qwen3-            03 (one Study 04 copy-contrast run has 1 of 17 held-out
+  32B judge (checked against a second grader on 100               originals with matching skeleton), although the GRU with
+  answered rows per model, 88 to 98 agreements, not               attention has nonzero within-1% match, so we do not estab-
+  on every row), answers cut at 8,192 tokens (2,048               lish an absence of all transfer. The two Transformers have
+  for Llama-3.1-8B-Instruct) with a cut rate that differs         lower mean exact, skeleton and within-1% match than the
+  between originals and regenerations, a number-size              GRU with attention. Adding 100 copies of each seen origi-
+  confound between originals and regenerations, and an            nal raises original-instance exact match from 1.2% to 91.8%
+  answer-extraction bug that we found and corrected af-           with little change on regenerations (0.7% to 0.8%); this
+  ter the first grading run; the second grader still flags        shows one way to produce an original-minus-regeneration
+  extraction errors in 30 of 500 sampled answered rows.           gap, not a diagnostic test for contamination in pretrained
+  The generated reference answers were not audited:               models. For language models the gap is positive (11 to 27
+  some questions are ambiguous or inconsistent with               points), but it differs in number size and truncation between
+  their references (for example constants stated in the           originals and regenerations and rests on unaudited reference
+  question that do not match the reference), so scores            answers, and we do not interpret it as recall. Code, protocols
+  measure agreement with generated references. One                (committed before the results, with amendments listed), ag-
+  planned model (Qwen3.5-9B) was replaced by Qwen3-               gregate results and selected run outputs are in the MathNet
+  14B because its weights were not available offline.             repository on its main branch.
+
+• Character coverage. A few targets contain a character
+  outside the modern models’ vocabulary (50 of 850                References
+  condition-C targets and 1 of 17 condition-D targets),           Bahdanau, D., Cho, K., and Bengio, Y. Neural machine
+  so those cannot be matched exactly or by skeleton.                translation by jointly learning to align and translate, 2014.
+                                                                    arXiv:1409.0473.
+• Intervals. Bootstrap intervals for the character models
+  resample generators with the observed seeds fixed, so           Cho, K., van Merrienboer, B., Gulcehre, C., Bahdanau, D.,
+  they do not include the full variability of retraining;           Bougares, F., Schwenk, H., and Bengio, Y. Learning
+  Wilson intervals for language-model accuracy treat                phrase representations using RNN encoder-decoder for
+  the 980 regenerations as independent although they                statistical machine translation, 2014. arXiv:1406.1078.
+
+                                                              9
                        MathNet: Generator-based Mathematics Problems, Revisited with Transformers
-
-   • Affiliations of eight of the nine authors are to be con-         Loshchilov, I. and Hutter, F. Decoupled weight decay regu-
-     firmed.                                                            larization, 2017. arXiv:1711.05101.
-                                                                      Miranda, B., Ahmadi, E., Rod, E., Guo, H., Sechopoulos,
-10. Conclusion                                                         T., Siahpoosh, Y., Patterson, D., Brooks, S., and Liao,
-                                                                       Q. MathNet: Large-scale mathematics dataset for
-Reconstructing the task and architectures of the 2017 Math-
-                                                                       machine learning. GitHub repository, 2017. URL
-Net experiment on newly generated data with current tools
-                                                                       https://github.com/brando90/MathNet-
-gives a clear but modest picture. Under our training con-
-                                                                       large-scale-Mathematics-Dataset-for-
-figurations, exact match on unseen regenerations is low for
-                                                                       Machine-Learning.
-every character-level model (0.0% to 2.9%), and on held-
-out generators exact and skeleton match are zero in Study             Mirzadeh, I., Alizadeh, K., Shahrokhi, H., Tuzel, O., Bengio,
-03 (one Study 04 copy-contrast run has 1 of 17 held-out                S., and Farajtabar, M. GSM-Symbolic: Understanding the
-originals with matching skeleton), although the GRU with               limitations of mathematical reasoning in large language
-attention has nonzero within-1% match, so we do not estab-             models, 2024. arXiv:2410.05229.
-lish an absence of all transfer. The two Transformers have
-lower mean exact, skeleton and within-1% match than the               Saxton, D., Grefenstette, E., Hill, F., and Kohli, P. Analysing
-GRU with attention. Adding 100 copies of each seen origi-               mathematical reasoning abilities of neural models, 2019.
-nal raises original-instance exact match from 1.2% to 91.8%             arXiv:1904.01557.
-with little change on regenerations (0.7% to 0.8%); this
-                                                                      Sutskever, I., Vinyals, O., and Le, Q. V. Sequence
-shows one way to produce an original-minus-regeneration
-                                                                        to sequence learning with neural networks, 2014.
-gap, not a diagnostic test for contamination in pretrained
-                                                                        arXiv:1409.3215.
-models. For language models the gap is positive (11 to 27
-points), but it differs in number size and truncation between         Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones,
-originals and regenerations and rests on unaudited reference            L., Gomez, A. N., Kaiser, L., and Polosukhin, I. Attention
-answers, and we do not interpret it as recall. Code, protocols          is all you need, 2017. arXiv:1706.03762.
-(committed before the results, with amendments listed), ag-
-gregate results and selected run outputs are in the MathNet
-repository on its main branch.
-
-References
-Bahdanau, D., Cho, K., and Bengio, Y. Neural machine
-  translation by jointly learning to align and translate, 2014.
-  arXiv:1409.0473.
-
-Cho, K., van Merrienboer, B., Gulcehre, C., Bahdanau, D.,
-  Bougares, F., Schwenk, H., and Bengio, Y. Learning
-  phrase representations using RNN encoder-decoder for
-  statistical machine translation, 2014. arXiv:1406.1078.
 
 Cobbe, K., Kosaraju, V., Bavarian, M., Chen, M., Jun, H.,
   Kaiser, L., Plappert, M., Tworek, J., Hilton, J., Nakano,
   R., Hesse, C., and Schulman, J. Training verifiers to solve
   math word problems, 2021. arXiv:2110.14168.
-
 Gulati, A., Miranda, B., Chen, E., Xia, E., Fronsdal,
   K., Dumont, B., Obbad, E., and Koyejo, S. Putnam-
  AXIOM: A functional and static benchmark for measur-
   ing higher level mathematical reasoning in LLMs, 2025.
   arXiv:2508.08292.
-
 Hendrycks, D., Burns, C., Kadavath, S., Arora, A., Basart,
   S., Tang, E., Song, D., and Steinhardt, J. Measuring
   mathematical problem solving with the MATH dataset,
   2021. arXiv:2103.03874.
+Loshchilov, I. and Hutter, F. Decoupled weight decay regu-
+  larization, 2017. arXiv:1711.05101.
+Miranda, B., Ahmadi, E., Rod, E., Guo, H., Sechopoulos,
+ T., Siahpoosh, Y., Patterson, D., Brooks, S., and Liao,
+ Q. MathNet: Large-scale mathematics dataset for
+ machine learning. GitHub repository, 2017. URL
+ https://github.com/brando90/MathNet-
+ large-scale-Mathematics-Dataset-for-
+ Machine-Learning.
 
-                                                                  9
+Mirzadeh, I., Alizadeh, K., Shahrokhi, H., Tuzel, O., Bengio,
+ S., and Farajtabar, M. GSM-Symbolic: Understanding the
+ limitations of mathematical reasoning in large language
+ models, 2024. arXiv:2410.05229.
+Saxton, D., Grefenstette, E., Hill, F., and Kohli, P. Analysing
+  mathematical reasoning abilities of neural models, 2019.
+  arXiv:1904.01557.
+Sutskever, I., Vinyals, O., and Le, Q. V. Sequence
+  to sequence learning with neural networks, 2014.
+  arXiv:1409.3215.
+
+Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones,
+  L., Gomez, A. N., Kaiser, L., and Polosukhin, I. Attention
+  is all you need, 2017. arXiv:1706.03762.
+
+
+
+
+                                                                  10
                            MathNet: Generator-based Mathematics Problems, Revisited with Transformers
 
 A. Locked predictions and outcomes
@@ -593,7 +661,7 @@ the outcomes are copied from the results.md of the study, and the numbers.json f
 numerical values. Study 01 predictions are those of its second protocol and are scored on the corrected v2.1 grading
 (Section 6). Missed predictions are kept.
 
-Table 7. Predictions committed before results, with outcomes; the last row is a registered check, not a prediction. P1 to P5 of Study 03 and
+Table 8. Predictions committed before results, with outcomes; the last row is a registered check, not a prediction. P1 to P5 of Study 03 and
 P1 to P4 of Study 04 are lists of locked predictions; Study 01 P1 to P3 were locked in its second protocol.
 
    Study      Prediction                                                 Outcome
@@ -631,7 +699,7 @@ P1 to P4 of Study 04 are lists of locked predictions; Study 01 P1 to P3 were loc
 
 
 
-                                                                    10
+                                                                    11
                            MathNet: Generator-based Mathematics Problems, Revisited with Transformers
 
 B. Artifact map
@@ -642,7 +710,7 @@ within-1% and number-position accuracy are stored there only as means over seeds
 run’s results.json (conditions.<condition>.mean). Each run’s results.json also holds per-generator
 counts and, for the trained models, up to the first 25 predictions of each condition with their questions and targets (strings
 cut at 300 characters; conditions with fewer rows retain all of them, and the two baselines retain none), so the run files
-contain metrics and selected examples, not complete prediction dumps. Tables 8 and 9 give per-seed success counts
+contain metrics and selected examples, not complete prediction dumps. Tables 9 and 10 give per-seed success counts
 and three retained failures. Raw outputs are what a script reads; summaries support the paper’s numbers, and the inputs
 of the generated tables and figures (paper/make tables.py, paper/make figs.py, paper/make supp.py)
 are 03/numbers.json, 01/numbers.json, 01/posthoc.json and the Study 03 and 04 run files; the other
@@ -679,44 +747,44 @@ summaries are cited in the table.
 
 
 
-                                                                11
+                                                                12
                           MathNet: Generator-based Mathematics Problems, Revisited with Transformers
 
 
 
 
-Table 8. Successes per seed behind Tables 1–3 (seeds 0, 1, 2 in order; one value for single runs), with the observed range of the per-run
+Table 9. Successes per seed behind Tables 1–3 (seeds 0, 1, 2 in order; one value for single runs), with the observed range of the per-run
 rate in parentheses. Counts are summed over the per-generator counts in each run’s results.json. Within-1% and number-position
 accuracy have no binomial success count (number-position accuracy is a mean of per-answer fractions). For the 2017 GRU rows the counts
 are on the transformed target (Table 1); their per-run values are in results.json under conditions.<condition>.mean.
 
-   Configuration          Exact match, A                                     Skeleton match, A                                  Exact match, B
-   Copy the               0 of 4,050 (0.0%)                                  0 of 4,050 (0.0%)                                  0 of 81 (0.0%)
-   question
-   Skeleton lookup        13 of 4,050 (0.3%)                                 788 of 4,050 (19.5%)                               0 of 81 (0.0%)
-   2017 GRU,              0, 0, 0 of 350 (0.0%)                              0, 0, 0 of 350 (0.0%)                              0, 0, 0 of 7 (0.0%)
-   algebra
-   2017 GRU, all          49, 50, 50 of 4,050 (1.2%)                         49, 100, 100 of 4,050 (1.2–2.5%)                   0, 0, 0 of 81 (0.0%)
-   GRU + attention        125, 123, 108 of 4,050 (2.7–3.1%)                  1,114, 1,124, 1,110 of 4,050                       0, 1, 0 of 81 (0.0–1.2%)
+    Configuration         Exact match, A                                     Skeleton match, A                                  Exact match, B
+    Copy the              0 of 4,050 (0.0%)                                  0 of 4,050 (0.0%)                                  0 of 81 (0.0%)
+    question
+    Skeleton lookup       13 of 4,050 (0.3%)                                 788 of 4,050 (19.5%)                               0 of 81 (0.0%)
+    2017 GRU,             0, 0, 0 of 350 (0.0%)                              0, 0, 0 of 350 (0.0%)                              0, 0, 0 of 7 (0.0%)
+    algebra
+    2017 GRU, all         49, 50, 50 of 4,050 (1.2%)                         49, 100, 100 of 4,050 (1.2–2.5%)                   0, 0, 0 of 81 (0.0%)
+    GRU + attention       125, 123, 108 of 4,050 (2.7–3.1%)                  1,114, 1,124, 1,110 of 4,050                       0, 1, 0 of 81 (0.0–1.2%)
                                                                              (27.4–27.8%)
-   T-small                34, 28, 24 of 4,050 (0.6–0.8%)                     758, 716, 764 of 4,050 (17.7–18.9%)                1, 1, 1 of 81 (1.2%)
-   T-base                 30, 35, 33 of 4,050 (0.7–0.9%)                     819, 818, 827 of 4,050 (20.2–20.4%)                1, 1, 1 of 81 (1.2%)
-   10 per gen.            22, 20, 16 of 4,050 (0.4–0.5%)                     534, 571, 573 of 4,050 (13.2–14.1%)                1, 2, 0 of 81 (0.0–2.5%)
-   30 per gen.            23, 27, 26 of 4,050 (0.6–0.7%)                     630, 638, 648 of 4,050 (15.6–16.0%)                0, 1, 1 of 81 (0.0–1.2%)
-   100 per gen.           32, 31, 37 of 4,050 (0.8–0.9%)                     698, 710, 680 of 4,050 (16.8–17.5%)                0, 0, 0 of 81 (0.0%)
-   300 per gen.           38, 34, 30 of 4,050 (0.7–0.9%)                     718, 749, 739 of 4,050 (17.7–18.5%)                1, 0, 1 of 81 (0.0–1.2%)
-   Width 128              21 of 4,050 (0.5%)                                 474 of 4,050 (11.7%)                               0 of 81 (0.0%)
-   Width 512              30 of 4,050 (0.7%)                                 718 of 4,050 (17.7%)                               1 of 81 (1.2%)
-   1 copy                 33, 26, 28 of 4,050 (0.6–0.8%)                     760, 739, 760 of 4,050 (18.2–18.8%)                1, 0, 0 of 81 (0.0–1.2%)
-   20 copies              34, 33, 26 of 4,050 (0.6–0.8%)                     776, 730, 724 of 4,050 (17.9–19.2%)                18, 15, 17 of 81
+    T-small               34, 28, 24 of 4,050 (0.6–0.8%)                     758, 716, 764 of 4,050 (17.7–18.9%)                1, 1, 1 of 81 (1.2%)
+    T-base                30, 35, 33 of 4,050 (0.7–0.9%)                     819, 818, 827 of 4,050 (20.2–20.4%)                1, 1, 1 of 81 (1.2%)
+    10 per gen.           22, 20, 16 of 4,050 (0.4–0.5%)                     534, 571, 573 of 4,050 (13.2–14.1%)                1, 2, 0 of 81 (0.0–2.5%)
+    30 per gen.           23, 27, 26 of 4,050 (0.6–0.7%)                     630, 638, 648 of 4,050 (15.6–16.0%)                0, 1, 1 of 81 (0.0–1.2%)
+    100 per gen.          32, 31, 37 of 4,050 (0.8–0.9%)                     698, 710, 680 of 4,050 (16.8–17.5%)                0, 0, 0 of 81 (0.0%)
+    300 per gen.          38, 34, 30 of 4,050 (0.7–0.9%)                     718, 749, 739 of 4,050 (17.7–18.5%)                1, 0, 1 of 81 (0.0–1.2%)
+    Width 128             21 of 4,050 (0.5%)                                 474 of 4,050 (11.7%)                               0 of 81 (0.0%)
+    Width 512             30 of 4,050 (0.7%)                                 718 of 4,050 (17.7%)                               1 of 81 (1.2%)
+    1 copy                33, 26, 28 of 4,050 (0.6–0.8%)                     760, 739, 760 of 4,050 (18.2–18.8%)                1, 0, 0 of 81 (0.0–1.2%)
+    20 copies             34, 33, 26 of 4,050 (0.6–0.8%)                     776, 730, 724 of 4,050 (17.9–19.2%)                18, 15, 17 of 81
                                                                                                                                 (18.5–22.2%)
-   100 copies             31, 35, 32 of 4,050 (0.8–0.9%)                     774, 710, 737 of 4,050 (17.5–19.1%)                77, 72, 74 of 81
+    100 copies            31, 35, 32 of 4,050 (0.8–0.9%)                     774, 710, 737 of 4,050 (17.5–19.1%)                77, 72, 74 of 81
                                                                                                                                 (88.9–95.1%)
 
 
 
 
-Table 9. Retained failures (first stored example of the named run and condition; strings as stored, cut at 300 characters). All three are
+Table 10. Retained failures (first stored example of the named run and condition; strings as stored, cut at 300 characters). All three are
 wrong by exact match; the first two restate the question correctly and give a wrong number, and the third restates a different question
 (different vectors). These examples illustrate prediction–target discrepancies and are not an audit of the generated references.
 
@@ -731,5 +799,5 @@ wrong by exact match; the first two restate the question correctly and give a wr
 
 
 
-                                                                                12
+                                                                                13
 
