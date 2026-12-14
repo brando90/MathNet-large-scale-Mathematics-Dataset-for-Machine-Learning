@@ -1,0 +1,937 @@
+{"id": "mathematics/algebra/angle_2d_vectors#0", "kind": "original", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "mathematics/algebra/angle_2d_vectors#1", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/algebra/angle_2d_vectors#2", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe reference answer is"}
+{"id": "mathematics/algebra/angle_2d_vectors#3", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/algebra/angle_2d_vectors#4", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/algebra/angle_2d_vectors#5", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "mathematics/algebra/angle_2d_vectors#6", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/algebra/angle_2d_vectors#7", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/algebra/angle_2d_vectors#8", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/algebra/angle_2d_vectors#9", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/algebra/angle_2d_vectors#10", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/algebra/angle_2d_vectors#u10", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/algebra/angle_2d_vectors#u20", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT"}
+{"id": "mathematics/algebra/angle_2d_vectors#u30", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe reference answer is"}
+{"id": "mathematics/algebra/angle_2d_vectors#u40", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/algebra/angle_2d_vectors#u50", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/algebra/angle_2d_vectors#u60", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/algebra/angle_2d_vectors#u70", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/algebra/angle_2d_vectors#u80", "kind": "unmatched", "j2_ok": true, "j2_text": "CORRECT\n\nTo determine if the model"}
+{"id": "mathematics/algebra/angle_2d_vectors#u90", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/algebra/angle_2d_vectors#u100", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/algebra/angle_3d_vectors#0", "kind": "original", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "mathematics/algebra/angle_3d_vectors#1", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/algebra/angle_3d_vectors#2", "kind": "matched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "mathematics/algebra/angle_3d_vectors#3", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/algebra/angle_3d_vectors#4", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe reference answer is"}
+{"id": "mathematics/algebra/angle_3d_vectors#5", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/algebra/angle_3d_vectors#6", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/algebra/angle_3d_vectors#7", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/algebra/angle_3d_vectors#8", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/algebra/angle_3d_vectors#9", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/algebra/angle_3d_vectors#10", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/algebra/angle_3d_vectors#u10", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/algebra/angle_3d_vectors#u20", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe reference answer is"}
+{"id": "mathematics/algebra/angle_3d_vectors#u30", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/algebra/angle_3d_vectors#u40", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/algebra/angle_3d_vectors#u50", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/algebra/angle_3d_vectors#u60", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe reference answer is"}
+{"id": "mathematics/algebra/angle_3d_vectors#u70", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe reference answer is"}
+{"id": "mathematics/algebra/angle_3d_vectors#u80", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/algebra/angle_3d_vectors#u90", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/algebra/angle_3d_vectors#u100", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/algebra/geometric_series#0", "kind": "original", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "mathematics/algebra/geometric_series#61", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/algebra/geometric_series#63", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/algebra/geometric_series#130", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/algebra/geometric_series#133", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/algebra/geometric_series#272", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/algebra/geometric_series#320", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/algebra/geometric_series#476", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/algebra/geometric_series#491", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/algebra/geometric_series#804", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/algebra/geometric_series#805", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/algebra/geometric_series#u20", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/algebra/geometric_series#u30", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/algebra/geometric_series#u40", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/algebra/geometric_series#u60", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/algebra/geometric_series#u70", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/algebra/geometric_series#u80", "kind": "unmatched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "mathematics/algebra/geometric_series#u90", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/algebra/geometric_series#u110", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/algebra/geometric_series#u130", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/algebra/geometric_series#u180", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/algebra/perp_dot_product#0", "kind": "original", "j2_ok": true, "j2_text": "CORRECT\n\nTo determine if the vectors"}
+{"id": "mathematics/algebra/perp_dot_product#1", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if two"}
+{"id": "mathematics/algebra/perp_dot_product#2", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if two"}
+{"id": "mathematics/algebra/perp_dot_product#3", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if two"}
+{"id": "mathematics/algebra/perp_dot_product#4", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if two"}
+{"id": "mathematics/algebra/perp_dot_product#5", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if two"}
+{"id": "mathematics/algebra/perp_dot_product#6", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if two"}
+{"id": "mathematics/algebra/perp_dot_product#7", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if two"}
+{"id": "mathematics/algebra/perp_dot_product#8", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if two"}
+{"id": "mathematics/algebra/perp_dot_product#9", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if two"}
+{"id": "mathematics/algebra/perp_dot_product#10", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if two"}
+{"id": "mathematics/algebra/perp_dot_product#u10", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if two"}
+{"id": "mathematics/algebra/perp_dot_product#u20", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if two"}
+{"id": "mathematics/algebra/perp_dot_product#u30", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if two"}
+{"id": "mathematics/algebra/perp_dot_product#u40", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if two"}
+{"id": "mathematics/algebra/perp_dot_product#u50", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if two"}
+{"id": "mathematics/algebra/perp_dot_product#u60", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if two"}
+{"id": "mathematics/algebra/perp_dot_product#u70", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if two"}
+{"id": "mathematics/algebra/perp_dot_product#u80", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if two"}
+{"id": "mathematics/algebra/perp_dot_product#u90", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if two"}
+{"id": "mathematics/algebra/perp_dot_product#u100", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if two"}
+{"id": "mathematics/algebra/simple_2d_dot_product#0", "kind": "original", "j2_ok": false, "j2_text": "INCORRECT\n\nThe correct dot product"}
+{"id": "mathematics/algebra/simple_2d_dot_product#1", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe dot product of"}
+{"id": "mathematics/algebra/simple_2d_dot_product#2", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/algebra/simple_2d_dot_product#3", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "mathematics/algebra/simple_2d_dot_product#4", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "mathematics/algebra/simple_2d_dot_product#5", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "mathematics/algebra/simple_2d_dot_product#6", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe dot product of"}
+{"id": "mathematics/algebra/simple_2d_dot_product#7", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "mathematics/algebra/simple_2d_dot_product#8", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "mathematics/algebra/simple_2d_dot_product#9", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "mathematics/algebra/simple_2d_dot_product#10", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe dot product of"}
+{"id": "mathematics/algebra/simple_2d_dot_product#u10", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe dot product of"}
+{"id": "mathematics/algebra/simple_2d_dot_product#u20", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe dot product of"}
+{"id": "mathematics/algebra/simple_2d_dot_product#u30", "kind": "unmatched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "mathematics/algebra/simple_2d_dot_product#u40", "kind": "unmatched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "mathematics/algebra/simple_2d_dot_product#u50", "kind": "unmatched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "mathematics/algebra/simple_2d_dot_product#u60", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe dot product of"}
+{"id": "mathematics/algebra/simple_2d_dot_product#u70", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe dot product of"}
+{"id": "mathematics/algebra/simple_2d_dot_product#u80", "kind": "unmatched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "mathematics/algebra/simple_2d_dot_product#u90", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe dot product of"}
+{"id": "mathematics/algebra/simple_2d_dot_product#u100", "kind": "unmatched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "mathematics/algebra/simple_3d_dot_product#0", "kind": "original", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "mathematics/algebra/simple_3d_dot_product#1", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/algebra/simple_3d_dot_product#2", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe dot product of"}
+{"id": "mathematics/algebra/simple_3d_dot_product#3", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/algebra/simple_3d_dot_product#4", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo verify, let"}
+{"id": "mathematics/algebra/simple_3d_dot_product#5", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo verify, calculate"}
+{"id": "mathematics/algebra/simple_3d_dot_product#6", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo verify, calculate"}
+{"id": "mathematics/algebra/simple_3d_dot_product#7", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "mathematics/algebra/simple_3d_dot_product#8", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo verify, calculate"}
+{"id": "mathematics/algebra/simple_3d_dot_product#9", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo verify, let"}
+{"id": "mathematics/algebra/simple_3d_dot_product#10", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo verify, calculate"}
+{"id": "mathematics/algebra/simple_3d_dot_product#u10", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo verify, calculate"}
+{"id": "mathematics/algebra/simple_3d_dot_product#u20", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo verify, let"}
+{"id": "mathematics/algebra/simple_3d_dot_product#u30", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo verify, let"}
+{"id": "mathematics/algebra/simple_3d_dot_product#u40", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/algebra/simple_3d_dot_product#u50", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo verify, calculate"}
+{"id": "mathematics/algebra/simple_3d_dot_product#u60", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo verify, calculate"}
+{"id": "mathematics/algebra/simple_3d_dot_product#u70", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/algebra/simple_3d_dot_product#u80", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo verify, let"}
+{"id": "mathematics/algebra/simple_3d_dot_product#u90", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo verify, let"}
+{"id": "mathematics/algebra/simple_3d_dot_product#u100", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe dot product of"}
+{"id": "mathematics/algebra/simple_multiply_set_variable#0", "kind": "original", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "mathematics/algebra/simple_multiply_set_variable#1", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo verify, let"}
+{"id": "mathematics/algebra/simple_multiply_set_variable#2", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT"}
+{"id": "mathematics/algebra/simple_multiply_set_variable#3", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo verify, let"}
+{"id": "mathematics/algebra/simple_multiply_set_variable#4", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/algebra/simple_multiply_set_variable#5", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/algebra/simple_multiply_set_variable#6", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nExplanation: The reference"}
+{"id": "mathematics/algebra/simple_multiply_set_variable#7", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT"}
+{"id": "mathematics/algebra/simple_multiply_set_variable#8", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT"}
+{"id": "mathematics/algebra/simple_multiply_set_variable#9", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT"}
+{"id": "mathematics/algebra/simple_multiply_set_variable#10", "kind": "matched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "mathematics/algebra/simple_multiply_set_variable#u10", "kind": "unmatched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "mathematics/algebra/simple_multiply_set_variable#u20", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo verify, let"}
+{"id": "mathematics/algebra/simple_multiply_set_variable#u30", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT"}
+{"id": "mathematics/algebra/simple_multiply_set_variable#u40", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT"}
+{"id": "mathematics/algebra/simple_multiply_set_variable#u50", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/algebra/simple_multiply_set_variable#u60", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT"}
+{"id": "mathematics/algebra/simple_multiply_set_variable#u70", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT"}
+{"id": "mathematics/algebra/simple_multiply_set_variable#u80", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/algebra/simple_multiply_set_variable#u90", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nExplanation: The reference"}
+{"id": "mathematics/algebra/simple_multiply_set_variable#u100", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT"}
+{"id": "mathematics/multivariable_calculus/airport_temperature#0", "kind": "original", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "mathematics/multivariable_calculus/airport_temperature#91", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/multivariable_calculus/airport_temperature#127", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/multivariable_calculus/airport_temperature#166", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/multivariable_calculus/airport_temperature#211", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/multivariable_calculus/airport_temperature#252", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/multivariable_calculus/airport_temperature#401", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT\n\nThe model's final answer"}
+{"id": "mathematics/multivariable_calculus/airport_temperature#415", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/multivariable_calculus/airport_temperature#563", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/multivariable_calculus/airport_temperature#695", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/multivariable_calculus/airport_temperature#722", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/multivariable_calculus/airport_temperature#u10", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/multivariable_calculus/airport_temperature#u20", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/multivariable_calculus/airport_temperature#u30", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/multivariable_calculus/airport_temperature#u40", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/multivariable_calculus/airport_temperature#u50", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/multivariable_calculus/airport_temperature#u60", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/multivariable_calculus/airport_temperature#u70", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/multivariable_calculus/airport_temperature#u80", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/multivariable_calculus/airport_temperature#u90", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/multivariable_calculus/airport_temperature#u100", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/multivariable_calculus/area_triangle_cross_product#0", "kind": "original", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "mathematics/multivariable_calculus/area_triangle_cross_product#11", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe reference answer is"}
+{"id": "mathematics/multivariable_calculus/area_triangle_cross_product#38", "kind": "matched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "mathematics/multivariable_calculus/area_triangle_cross_product#64", "kind": "matched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "mathematics/multivariable_calculus/area_triangle_cross_product#82", "kind": "matched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "mathematics/multivariable_calculus/area_triangle_cross_product#87", "kind": "matched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "mathematics/multivariable_calculus/area_triangle_cross_product#92", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe reference answer is"}
+{"id": "mathematics/multivariable_calculus/area_triangle_cross_product#94", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/multivariable_calculus/area_triangle_cross_product#135", "kind": "matched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "mathematics/multivariable_calculus/area_triangle_cross_product#150", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe reference answer is"}
+{"id": "mathematics/multivariable_calculus/area_triangle_cross_product#152", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/multivariable_calculus/area_triangle_cross_product#u10", "kind": "unmatched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "mathematics/multivariable_calculus/area_triangle_cross_product#u20", "kind": "unmatched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "mathematics/multivariable_calculus/area_triangle_cross_product#u30", "kind": "unmatched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "mathematics/multivariable_calculus/area_triangle_cross_product#u40", "kind": "unmatched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "mathematics/multivariable_calculus/area_triangle_cross_product#u50", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe reference answer is"}
+{"id": "mathematics/multivariable_calculus/area_triangle_cross_product#u60", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe reference answer is"}
+{"id": "mathematics/multivariable_calculus/area_triangle_cross_product#u70", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe reference answer is"}
+{"id": "mathematics/multivariable_calculus/area_triangle_cross_product#u80", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe reference answer is"}
+{"id": "mathematics/multivariable_calculus/area_triangle_cross_product#u90", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe reference answer is"}
+{"id": "mathematics/multivariable_calculus/area_triangle_cross_product#u100", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe reference answer is"}
+{"id": "mathematics/multivariable_calculus/line_integral_density#0", "kind": "original", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "mathematics/multivariable_calculus/line_integral_density#271", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/multivariable_calculus/line_integral_density#315", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/multivariable_calculus/line_integral_density#391", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe reference answer involves"}
+{"id": "mathematics/multivariable_calculus/line_integral_density#445", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/multivariable_calculus/line_integral_density#691", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe reference answer simpl"}
+{"id": "mathematics/multivariable_calculus/line_integral_density#722", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe reference answer simpl"}
+{"id": "mathematics/multivariable_calculus/line_integral_density#835", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/multivariable_calculus/line_integral_density#847", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe reference answer involves"}
+{"id": "mathematics/multivariable_calculus/line_integral_density#916", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe reference answer simpl"}
+{"id": "mathematics/multivariable_calculus/line_integral_density#988", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/multivariable_calculus/line_integral_density#u10", "kind": "unmatched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "mathematics/multivariable_calculus/line_integral_density#u20", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/multivariable_calculus/line_integral_density#u30", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe reference answer involves"}
+{"id": "mathematics/multivariable_calculus/line_integral_density#u40", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/multivariable_calculus/line_integral_density#u50", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/multivariable_calculus/line_integral_density#u60", "kind": "unmatched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "mathematics/multivariable_calculus/line_integral_density#u70", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe reference answer involves"}
+{"id": "mathematics/multivariable_calculus/line_integral_density#u80", "kind": "unmatched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "mathematics/multivariable_calculus/line_integral_density#u90", "kind": "unmatched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "mathematics/multivariable_calculus/line_integral_density#u100", "kind": "unmatched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "mathematics/multivariable_calculus/normal_vector_plane#0", "kind": "original", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "mathematics/multivariable_calculus/normal_vector_plane#2", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT."}
+{"id": "mathematics/multivariable_calculus/normal_vector_plane#5", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/multivariable_calculus/normal_vector_plane#6", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/multivariable_calculus/normal_vector_plane#8", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/multivariable_calculus/normal_vector_plane#9", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/multivariable_calculus/normal_vector_plane#10", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/multivariable_calculus/normal_vector_plane#12", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/multivariable_calculus/normal_vector_plane#17", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/multivariable_calculus/normal_vector_plane#18", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/multivariable_calculus/normal_vector_plane#21", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/multivariable_calculus/normal_vector_plane#u10", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/multivariable_calculus/normal_vector_plane#u20", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/multivariable_calculus/normal_vector_plane#u30", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/multivariable_calculus/normal_vector_plane#u40", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/multivariable_calculus/normal_vector_plane#u50", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/multivariable_calculus/normal_vector_plane#u60", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/multivariable_calculus/normal_vector_plane#u70", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/multivariable_calculus/normal_vector_plane#u80", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/multivariable_calculus/normal_vector_plane#u90", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT."}
+{"id": "mathematics/multivariable_calculus/normal_vector_plane#u100", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/multivariable_calculus/polar_integral#0", "kind": "original", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "mathematics/multivariable_calculus/polar_integral#139", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo verify, let"}
+{"id": "mathematics/multivariable_calculus/polar_integral#174", "kind": "matched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "mathematics/multivariable_calculus/polar_integral#206", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/multivariable_calculus/polar_integral#336", "kind": "matched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "mathematics/multivariable_calculus/polar_integral#364", "kind": "matched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "mathematics/multivariable_calculus/polar_integral#581", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/multivariable_calculus/polar_integral#737", "kind": "matched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "mathematics/multivariable_calculus/polar_integral#769", "kind": "matched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "mathematics/multivariable_calculus/polar_integral#849", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo verify, let"}
+{"id": "mathematics/multivariable_calculus/polar_integral#906", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT\n\nThe reference answer is \\"}
+{"id": "mathematics/multivariable_calculus/polar_integral#u10", "kind": "unmatched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "mathematics/multivariable_calculus/polar_integral#u20", "kind": "unmatched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "mathematics/multivariable_calculus/polar_integral#u30", "kind": "unmatched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "mathematics/multivariable_calculus/polar_integral#u40", "kind": "unmatched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "mathematics/multivariable_calculus/polar_integral#u50", "kind": "unmatched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "mathematics/multivariable_calculus/polar_integral#u60", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/multivariable_calculus/polar_integral#u70", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo verify, let"}
+{"id": "mathematics/multivariable_calculus/polar_integral#u80", "kind": "unmatched", "j2_ok": false, "j2_text": ""}
+{"id": "mathematics/multivariable_calculus/polar_integral#u90", "kind": "unmatched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "mathematics/multivariable_calculus/polar_integral#u100", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/multivariable_calculus/second_order_taylor_approx#0", "kind": "original", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "mathematics/multivariable_calculus/second_order_taylor_approx#28", "kind": "matched", "j2_ok": false, "j2_text": ""}
+{"id": "mathematics/multivariable_calculus/second_order_taylor_approx#47", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT."}
+{"id": "mathematics/multivariable_calculus/second_order_taylor_approx#402", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/multivariable_calculus/second_order_taylor_approx#606", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/multivariable_calculus/second_order_taylor_approx#840", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/multivariable_calculus/second_order_taylor_approx#844", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/multivariable_calculus/second_order_taylor_approx#954", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT."}
+{"id": "mathematics/multivariable_calculus/second_order_taylor_approx#u10", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/multivariable_calculus/second_order_taylor_approx#u20", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/multivariable_calculus/second_order_taylor_approx#u30", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT."}
+{"id": "mathematics/multivariable_calculus/second_order_taylor_approx#u40", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/multivariable_calculus/second_order_taylor_approx#u50", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/multivariable_calculus/second_order_taylor_approx#u60", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/multivariable_calculus/second_order_taylor_approx#u70", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/multivariable_calculus/second_order_taylor_approx#u80", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT"}
+{"id": "mathematics/multivariable_calculus/second_order_taylor_approx#u90", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/multivariable_calculus/second_order_taylor_approx#u100", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT."}
+{"id": "mathematics/multivariable_calculus/simple_double_integral#0", "kind": "original", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "mathematics/multivariable_calculus/simple_double_integral#2", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe reference answer involves"}
+{"id": "mathematics/multivariable_calculus/simple_double_integral#6", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe reference answer indicates"}
+{"id": "mathematics/multivariable_calculus/simple_double_integral#7", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/multivariable_calculus/simple_double_integral#8", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe integral of \\("}
+{"id": "mathematics/multivariable_calculus/simple_double_integral#17", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe reference answer is"}
+{"id": "mathematics/multivariable_calculus/simple_double_integral#21", "kind": "matched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "mathematics/multivariable_calculus/simple_double_integral#24", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/multivariable_calculus/simple_double_integral#37", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe reference answer indicates"}
+{"id": "mathematics/multivariable_calculus/simple_double_integral#41", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe integral of the"}
+{"id": "mathematics/multivariable_calculus/simple_double_integral#42", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe reference answer is"}
+{"id": "mathematics/multivariable_calculus/simple_double_integral#u10", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/multivariable_calculus/simple_double_integral#u20", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe function \\(\\"}
+{"id": "mathematics/multivariable_calculus/simple_double_integral#u30", "kind": "unmatched", "j2_ok": false, "j2_text": ""}
+{"id": "mathematics/multivariable_calculus/simple_double_integral#u40", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/multivariable_calculus/simple_double_integral#u50", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/multivariable_calculus/simple_double_integral#u60", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/multivariable_calculus/simple_double_integral#u70", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe integral of \\"}
+{"id": "mathematics/multivariable_calculus/simple_double_integral#u80", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe integral of the"}
+{"id": "mathematics/multivariable_calculus/simple_double_integral#u90", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/multivariable_calculus/simple_double_integral#u100", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/multivariable_calculus/simple_triple_integral#0", "kind": "original", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "mathematics/multivariable_calculus/simple_triple_integral#1", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe reference answer is"}
+{"id": "mathematics/multivariable_calculus/simple_triple_integral#25", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe reference answer is"}
+{"id": "mathematics/multivariable_calculus/simple_triple_integral#26", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/multivariable_calculus/simple_triple_integral#27", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe function \\( x"}
+{"id": "mathematics/multivariable_calculus/simple_triple_integral#30", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe reference answer is"}
+{"id": "mathematics/multivariable_calculus/simple_triple_integral#31", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe integral of the"}
+{"id": "mathematics/multivariable_calculus/simple_triple_integral#35", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/multivariable_calculus/simple_triple_integral#37", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/multivariable_calculus/simple_triple_integral#45", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe reference answer is"}
+{"id": "mathematics/multivariable_calculus/simple_triple_integral#55", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe reference answer is"}
+{"id": "mathematics/multivariable_calculus/simple_triple_integral#u10", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/multivariable_calculus/simple_triple_integral#u20", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/multivariable_calculus/simple_triple_integral#u30", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe reference answer is"}
+{"id": "mathematics/multivariable_calculus/simple_triple_integral#u40", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe reference answer is"}
+{"id": "mathematics/multivariable_calculus/simple_triple_integral#u50", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/multivariable_calculus/simple_triple_integral#u60", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe reference answer is"}
+{"id": "mathematics/multivariable_calculus/simple_triple_integral#u70", "kind": "unmatched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "mathematics/multivariable_calculus/simple_triple_integral#u80", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe volume V is"}
+{"id": "mathematics/multivariable_calculus/simple_triple_integral#u90", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/multivariable_calculus/simple_triple_integral#u100", "kind": "unmatched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "mathematics/multivariable_calculus/triangle_surface_integral#0", "kind": "original", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "mathematics/multivariable_calculus/triangle_surface_integral#310", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/multivariable_calculus/triangle_surface_integral#330", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/multivariable_calculus/triangle_surface_integral#448", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/multivariable_calculus/triangle_surface_integral#559", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/multivariable_calculus/triangle_surface_integral#847", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/multivariable_calculus/triangle_surface_integral#890", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/multivariable_calculus/triangle_surface_integral#988", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/multivariable_calculus/triangle_surface_integral#u10", "kind": "unmatched", "j2_ok": false, "j2_text": ""}
+{"id": "mathematics/multivariable_calculus/triangle_surface_integral#u20", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/multivariable_calculus/triangle_surface_integral#u30", "kind": "unmatched", "j2_ok": false, "j2_text": ""}
+{"id": "mathematics/multivariable_calculus/triangle_surface_integral#u40", "kind": "unmatched", "j2_ok": false, "j2_text": ""}
+{"id": "mathematics/multivariable_calculus/triangle_surface_integral#u50", "kind": "unmatched", "j2_ok": false, "j2_text": ""}
+{"id": "mathematics/multivariable_calculus/triangle_surface_integral#u60", "kind": "unmatched", "j2_ok": false, "j2_text": ""}
+{"id": "mathematics/multivariable_calculus/triangle_surface_integral#u70", "kind": "unmatched", "j2_ok": false, "j2_text": ""}
+{"id": "mathematics/multivariable_calculus/triangle_surface_integral#u80", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/multivariable_calculus/triangle_surface_integral#u90", "kind": "unmatched", "j2_ok": false, "j2_text": ""}
+{"id": "mathematics/multivariable_calculus/triangle_surface_integral#u100", "kind": "unmatched", "j2_ok": false, "j2_text": ""}
+{"id": "mathematics/probability/bayes_theorem#0", "kind": "original", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/probability/bayes_theorem#1", "kind": "matched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "mathematics/probability/bayes_theorem#2", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/probability/bayes_theorem#3", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT\n\nThe model's final answer"}
+{"id": "mathematics/probability/bayes_theorem#4", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT\n\nTo determine if the model"}
+{"id": "mathematics/probability/bayes_theorem#5", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/probability/bayes_theorem#6", "kind": "matched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "mathematics/probability/bayes_theorem#7", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/probability/bayes_theorem#8", "kind": "matched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "mathematics/probability/bayes_theorem#9", "kind": "matched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "mathematics/probability/bayes_theorem#10", "kind": "matched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "mathematics/probability/bayes_theorem#u10", "kind": "unmatched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "mathematics/probability/bayes_theorem#u20", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/probability/bayes_theorem#u30", "kind": "unmatched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "mathematics/probability/bayes_theorem#u40", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/probability/bayes_theorem#u50", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/probability/bayes_theorem#u60", "kind": "unmatched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "mathematics/probability/bayes_theorem#u70", "kind": "unmatched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "mathematics/probability/bayes_theorem#u80", "kind": "unmatched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "mathematics/probability/bayes_theorem#u90", "kind": "unmatched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "mathematics/probability/bayes_theorem#u100", "kind": "unmatched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "mathematics/probability/conditional_probability#0", "kind": "original", "j2_ok": true, "j2_text": "CORRECT\n\nTo verify, we calculate"}
+{"id": "mathematics/probability/conditional_probability#1", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/probability/conditional_probability#2", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/probability/conditional_probability#3", "kind": "matched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "mathematics/probability/conditional_probability#4", "kind": "matched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "mathematics/probability/conditional_probability#5", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/probability/conditional_probability#6", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/probability/conditional_probability#7", "kind": "matched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "mathematics/probability/conditional_probability#8", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/probability/conditional_probability#9", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/probability/conditional_probability#10", "kind": "matched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "mathematics/probability/conditional_probability#u10", "kind": "unmatched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "mathematics/probability/conditional_probability#u20", "kind": "unmatched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "mathematics/probability/conditional_probability#u30", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/probability/conditional_probability#u40", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/probability/conditional_probability#u50", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/probability/conditional_probability#u60", "kind": "unmatched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "mathematics/probability/conditional_probability#u70", "kind": "unmatched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "mathematics/probability/conditional_probability#u80", "kind": "unmatched", "j2_ok": true, "j2_text": "CORRECT\n\nTo determine if the model"}
+{"id": "mathematics/probability/conditional_probability#u90", "kind": "unmatched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "mathematics/probability/conditional_probability#u100", "kind": "unmatched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "mathematics/probability/dependent_probability#0", "kind": "original", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "mathematics/probability/dependent_probability#1", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/probability/dependent_probability#2", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe reference answer is"}
+{"id": "mathematics/probability/dependent_probability#3", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/probability/dependent_probability#4", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/probability/dependent_probability#5", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/probability/dependent_probability#6", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT\n\nExplanation:\nThe model's"}
+{"id": "mathematics/probability/dependent_probability#7", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/probability/dependent_probability#8", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/probability/dependent_probability#9", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe reference answer is"}
+{"id": "mathematics/probability/dependent_probability#10", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT\n\nExplanation:\nThe model's"}
+{"id": "mathematics/probability/dependent_probability#u10", "kind": "unmatched", "j2_ok": true, "j2_text": "CORRECT\n\nExplanation:\nThe model's"}
+{"id": "mathematics/probability/dependent_probability#u20", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/probability/dependent_probability#u30", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe reference answer is"}
+{"id": "mathematics/probability/dependent_probability#u40", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/probability/dependent_probability#u50", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/probability/dependent_probability#u60", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe reference answer is"}
+{"id": "mathematics/probability/dependent_probability#u70", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/probability/dependent_probability#u80", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe reference answer is"}
+{"id": "mathematics/probability/dependent_probability#u90", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe reference answer is"}
+{"id": "mathematics/probability/dependent_probability#u100", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe reference answer is"}
+{"id": "mathematics/single_variable_calculus/integration_area#0", "kind": "original", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "mathematics/single_variable_calculus/integration_area#45", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/single_variable_calculus/integration_area#82", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/single_variable_calculus/integration_area#294", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/single_variable_calculus/integration_area#435", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/single_variable_calculus/integration_area#506", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/single_variable_calculus/integration_area#629", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "mathematics/single_variable_calculus/integration_area#698", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/single_variable_calculus/integration_area#803", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/single_variable_calculus/integration_area#821", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/single_variable_calculus/integration_area#827", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/single_variable_calculus/integration_area#u10", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/single_variable_calculus/integration_area#u20", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/single_variable_calculus/integration_area#u30", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/single_variable_calculus/integration_area#u40", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/single_variable_calculus/integration_area#u50", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/single_variable_calculus/integration_area#u60", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/single_variable_calculus/integration_area#u70", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "mathematics/single_variable_calculus/integration_area#u80", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/single_variable_calculus/integration_area#u90", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "mathematics/single_variable_calculus/integration_area#u100", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/classical_mechanics/Kinematics/velocity_and_acceleration#0", "kind": "original", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/classical_mechanics/Kinematics/velocity_and_acceleration#1", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "physics/classical_mechanics/Kinematics/velocity_and_acceleration#2", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo verify, we"}
+{"id": "physics/classical_mechanics/Kinematics/velocity_and_acceleration#3", "kind": "matched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "physics/classical_mechanics/Kinematics/velocity_and_acceleration#4", "kind": "matched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "physics/classical_mechanics/Kinematics/velocity_and_acceleration#5", "kind": "matched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "physics/classical_mechanics/Kinematics/velocity_and_acceleration#6", "kind": "matched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "physics/classical_mechanics/Kinematics/velocity_and_acceleration#7", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "physics/classical_mechanics/Kinematics/velocity_and_acceleration#8", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo verify, we"}
+{"id": "physics/classical_mechanics/Kinematics/velocity_and_acceleration#9", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo verify, we"}
+{"id": "physics/classical_mechanics/Kinematics/velocity_and_acceleration#11", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/classical_mechanics/Kinematics/velocity_and_acceleration#u10", "kind": "unmatched", "j2_ok": true, "j2_text": "CORRECT\n\nThe model's final answer"}
+{"id": "physics/classical_mechanics/Kinematics/velocity_and_acceleration#u20", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo verify, we"}
+{"id": "physics/classical_mechanics/Kinematics/velocity_and_acceleration#u30", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo verify, we"}
+{"id": "physics/classical_mechanics/Kinematics/velocity_and_acceleration#u40", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo verify, we"}
+{"id": "physics/classical_mechanics/Kinematics/velocity_and_acceleration#u50", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo verify, we"}
+{"id": "physics/classical_mechanics/Kinematics/velocity_and_acceleration#u60", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo verify, we"}
+{"id": "physics/classical_mechanics/Kinematics/velocity_and_acceleration#u70", "kind": "unmatched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "physics/classical_mechanics/Kinematics/velocity_and_acceleration#u80", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo verify, we"}
+{"id": "physics/classical_mechanics/Kinematics/velocity_and_acceleration#u90", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo verify, we"}
+{"id": "physics/classical_mechanics/Kinematics/velocity_and_acceleration#u100", "kind": "unmatched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "physics/classical_mechanics/Statics/velocity_and_acceleration#0", "kind": "original", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/classical_mechanics/Statics/velocity_and_acceleration#1", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "physics/classical_mechanics/Statics/velocity_and_acceleration#2", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo verify, we"}
+{"id": "physics/classical_mechanics/Statics/velocity_and_acceleration#3", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo verify, we"}
+{"id": "physics/classical_mechanics/Statics/velocity_and_acceleration#4", "kind": "matched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "physics/classical_mechanics/Statics/velocity_and_acceleration#5", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo verify, we"}
+{"id": "physics/classical_mechanics/Statics/velocity_and_acceleration#6", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo verify, we"}
+{"id": "physics/classical_mechanics/Statics/velocity_and_acceleration#7", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo verify, we"}
+{"id": "physics/classical_mechanics/Statics/velocity_and_acceleration#8", "kind": "matched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "physics/classical_mechanics/Statics/velocity_and_acceleration#9", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo verify, we"}
+{"id": "physics/classical_mechanics/Statics/velocity_and_acceleration#11", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/classical_mechanics/Statics/velocity_and_acceleration#u10", "kind": "unmatched", "j2_ok": true, "j2_text": "CORRECT\n\nThe model's final answer"}
+{"id": "physics/classical_mechanics/Statics/velocity_and_acceleration#u20", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo verify, we"}
+{"id": "physics/classical_mechanics/Statics/velocity_and_acceleration#u30", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo verify, we"}
+{"id": "physics/classical_mechanics/Statics/velocity_and_acceleration#u40", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo verify, we"}
+{"id": "physics/classical_mechanics/Statics/velocity_and_acceleration#u50", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo verify, we"}
+{"id": "physics/classical_mechanics/Statics/velocity_and_acceleration#u60", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo verify, we"}
+{"id": "physics/classical_mechanics/Statics/velocity_and_acceleration#u70", "kind": "unmatched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "physics/classical_mechanics/Statics/velocity_and_acceleration#u80", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo verify, we"}
+{"id": "physics/classical_mechanics/Statics/velocity_and_acceleration#u90", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo verify, we"}
+{"id": "physics/classical_mechanics/Statics/velocity_and_acceleration#u100", "kind": "unmatched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "physics/electricity_and_magnetism/EM_problem_1#0", "kind": "original", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/EM_problem_1#4", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/EM_problem_1#30", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "physics/electricity_and_magnetism/EM_problem_1#42", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "physics/electricity_and_magnetism/EM_problem_1#51", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/EM_problem_1#54", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "physics/electricity_and_magnetism/EM_problem_1#56", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "physics/electricity_and_magnetism/EM_problem_1#59", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "physics/electricity_and_magnetism/EM_problem_1#63", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "physics/electricity_and_magnetism/EM_problem_1#65", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "physics/electricity_and_magnetism/EM_problem_1#87", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/EM_problem_1#u10", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/EM_problem_1#u20", "kind": "unmatched", "j2_ok": true, "j2_text": "CORRECT\n\nThe model's final answer"}
+{"id": "physics/electricity_and_magnetism/EM_problem_1#u30", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "physics/electricity_and_magnetism/EM_problem_1#u40", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "physics/electricity_and_magnetism/EM_problem_1#u50", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/EM_problem_1#u60", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "physics/electricity_and_magnetism/EM_problem_1#u70", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "physics/electricity_and_magnetism/EM_problem_1#u80", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "physics/electricity_and_magnetism/EM_problem_1#u90", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "physics/electricity_and_magnetism/EM_problem_1#u100", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "physics/electricity_and_magnetism/b_field_coaxial_cable#0", "kind": "original", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/b_field_coaxial_cable#5", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/b_field_coaxial_cable#8", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/b_field_coaxial_cable#9", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/b_field_coaxial_cable#12", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/b_field_coaxial_cable#13", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/b_field_coaxial_cable#14", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/b_field_coaxial_cable#19", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/b_field_coaxial_cable#20", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/b_field_coaxial_cable#21", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/b_field_coaxial_cable#29", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/b_field_coaxial_cable#u10", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/b_field_coaxial_cable#u20", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/b_field_coaxial_cable#u30", "kind": "unmatched", "j2_ok": true, "j2_text": "CORRECT\n\nThe model's final answer"}
+{"id": "physics/electricity_and_magnetism/b_field_coaxial_cable#u40", "kind": "unmatched", "j2_ok": true, "j2_text": "CORRECT\n\nThe model's final answer"}
+{"id": "physics/electricity_and_magnetism/b_field_coaxial_cable#u50", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/b_field_coaxial_cable#u60", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/b_field_coaxial_cable#u70", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/b_field_coaxial_cable#u80", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/b_field_coaxial_cable#u90", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/b_field_coaxial_cable#u100", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/bfield_plane#0", "kind": "original", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/bfield_plane#105", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/bfield_plane#150", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe directions of the"}
+{"id": "physics/electricity_and_magnetism/bfield_plane#220", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/bfield_plane#322", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/bfield_plane#469", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/bfield_plane#517", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/bfield_plane#525", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT\n\nThe model's final answer"}
+{"id": "physics/electricity_and_magnetism/bfield_plane#599", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe directions of the"}
+{"id": "physics/electricity_and_magnetism/bfield_plane#712", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/bfield_plane#748", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/bfield_plane#u10", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/bfield_plane#u20", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe directions of the"}
+{"id": "physics/electricity_and_magnetism/bfield_plane#u30", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/bfield_plane#u40", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/bfield_plane#u50", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/bfield_plane#u60", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/bfield_plane#u70", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/bfield_plane#u80", "kind": "unmatched", "j2_ok": true, "j2_text": "CORRECT\n\nThe model's final answer"}
+{"id": "physics/electricity_and_magnetism/bfield_plane#u90", "kind": "unmatched", "j2_ok": true, "j2_text": "CORRECT\n\nThe model's final answer"}
+{"id": "physics/electricity_and_magnetism/bfield_plane#u100", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/current_density#0", "kind": "original", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/current_density#1", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/current_density#2", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/current_density#3", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/current_density#4", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/current_density#5", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/current_density#6", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/current_density#7", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/current_density#8", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/current_density#9", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/current_density#10", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/current_density#u10", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/current_density#u20", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/current_density#u30", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/current_density#u40", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/current_density#u50", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/current_density#u60", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/current_density#u70", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/current_density#u80", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/current_density#u90", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/current_density#u100", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/current_flow#0", "kind": "original", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/current_flow#1", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/current_flow#2", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/current_flow#3", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/current_flow#4", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/current_flow#5", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/current_flow#6", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/current_flow#7", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/current_flow#8", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/current_flow#9", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/current_flow#10", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/current_flow#u10", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/current_flow#u20", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/current_flow#u30", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/current_flow#u40", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/current_flow#u50", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/current_flow#u60", "kind": "unmatched", "j2_ok": true, "j2_text": "CORRECT\n\nThe model's final answer"}
+{"id": "physics/electricity_and_magnetism/current_flow#u70", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/current_flow#u80", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/current_flow#u90", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/current_flow#u100", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/diff_eq_terminal_velocity#0", "kind": "original", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/diff_eq_terminal_velocity#1", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/diff_eq_terminal_velocity#2", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/diff_eq_terminal_velocity#3", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/diff_eq_terminal_velocity#4", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/diff_eq_terminal_velocity#5", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/diff_eq_terminal_velocity#6", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/diff_eq_terminal_velocity#7", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/diff_eq_terminal_velocity#8", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/diff_eq_terminal_velocity#9", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/diff_eq_terminal_velocity#10", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/diff_eq_terminal_velocity#u10", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/diff_eq_terminal_velocity#u20", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/diff_eq_terminal_velocity#u30", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/diff_eq_terminal_velocity#u40", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/diff_eq_terminal_velocity#u50", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/diff_eq_terminal_velocity#u60", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/diff_eq_terminal_velocity#u70", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/diff_eq_terminal_velocity#u80", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/diff_eq_terminal_velocity#u90", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/diff_eq_terminal_velocity#u100", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/differential_equation#0", "kind": "original", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/differential_equation#1", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's values"}
+{"id": "physics/electricity_and_magnetism/differential_equation#2", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/differential_equation#3", "kind": "matched", "j2_ok": false, "j2_text": ""}
+{"id": "physics/electricity_and_magnetism/differential_equation#4", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/differential_equation#5", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/differential_equation#6", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's value"}
+{"id": "physics/electricity_and_magnetism/differential_equation#7", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's values"}
+{"id": "physics/electricity_and_magnetism/differential_equation#8", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT\n\nThe model's final answer"}
+{"id": "physics/electricity_and_magnetism/differential_equation#9", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's values"}
+{"id": "physics/electricity_and_magnetism/differential_equation#10", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/differential_equation#u10", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/differential_equation#u20", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's values"}
+{"id": "physics/electricity_and_magnetism/differential_equation#u30", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's values"}
+{"id": "physics/electricity_and_magnetism/differential_equation#u40", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's values"}
+{"id": "physics/electricity_and_magnetism/differential_equation#u50", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's values"}
+{"id": "physics/electricity_and_magnetism/differential_equation#u60", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's values"}
+{"id": "physics/electricity_and_magnetism/differential_equation#u70", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's values"}
+{"id": "physics/electricity_and_magnetism/differential_equation#u80", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's values"}
+{"id": "physics/electricity_and_magnetism/differential_equation#u90", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's values"}
+{"id": "physics/electricity_and_magnetism/differential_equation#u100", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's values"}
+{"id": "physics/electricity_and_magnetism/efield_nonuniform_spheres#0", "kind": "original", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/efield_nonuniform_spheres#2", "kind": "matched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "physics/electricity_and_magnetism/efield_nonuniform_spheres#10", "kind": "matched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "physics/electricity_and_magnetism/efield_nonuniform_spheres#15", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/efield_nonuniform_spheres#35", "kind": "matched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "physics/electricity_and_magnetism/efield_nonuniform_spheres#40", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/efield_nonuniform_spheres#41", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/efield_nonuniform_spheres#52", "kind": "matched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "physics/electricity_and_magnetism/efield_nonuniform_spheres#59", "kind": "matched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "physics/electricity_and_magnetism/efield_nonuniform_spheres#65", "kind": "matched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "physics/electricity_and_magnetism/efield_nonuniform_spheres#66", "kind": "matched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "physics/electricity_and_magnetism/efield_nonuniform_spheres#u10", "kind": "unmatched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "physics/electricity_and_magnetism/efield_nonuniform_spheres#u20", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/efield_nonuniform_spheres#u30", "kind": "unmatched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "physics/electricity_and_magnetism/efield_nonuniform_spheres#u40", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/efield_nonuniform_spheres#u50", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/efield_nonuniform_spheres#u60", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/efield_nonuniform_spheres#u70", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/efield_nonuniform_spheres#u80", "kind": "unmatched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "physics/electricity_and_magnetism/efield_nonuniform_spheres#u90", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/efield_nonuniform_spheres#u100", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/electric_force_pointcharge#0", "kind": "original", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/electric_force_pointcharge#125", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "physics/electricity_and_magnetism/electric_force_pointcharge#127", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/electric_force_pointcharge#178", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's magnitude"}
+{"id": "physics/electricity_and_magnetism/electric_force_pointcharge#281", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/electric_force_pointcharge#433", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/electric_force_pointcharge#875", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's magnitude"}
+{"id": "physics/electricity_and_magnetism/electric_force_pointcharge#909", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/electric_force_pointcharge#961", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/electric_force_pointcharge#u10", "kind": "unmatched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "physics/electricity_and_magnetism/electric_force_pointcharge#u20", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/electric_force_pointcharge#u30", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "physics/electricity_and_magnetism/electric_force_pointcharge#u40", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/electric_force_pointcharge#u50", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/electric_force_pointcharge#u60", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's magnitude"}
+{"id": "physics/electricity_and_magnetism/electric_force_pointcharge#u70", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's magnitude"}
+{"id": "physics/electricity_and_magnetism/electric_force_pointcharge#u80", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's magnitude"}
+{"id": "physics/electricity_and_magnetism/electric_force_pointcharge#u90", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/electric_force_pointcharge#u100", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/enclosed_current#0", "kind": "original", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/enclosed_current#105", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/enclosed_current#150", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT\n\nThe model's final answer"}
+{"id": "physics/electricity_and_magnetism/enclosed_current#220", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/enclosed_current#322", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT\n\nThe model's final answer"}
+{"id": "physics/electricity_and_magnetism/enclosed_current#469", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/enclosed_current#517", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/enclosed_current#525", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/enclosed_current#599", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/enclosed_current#712", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT\n\nThe model's final answer"}
+{"id": "physics/electricity_and_magnetism/enclosed_current#748", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/enclosed_current#u10", "kind": "unmatched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/enclosed_current#u20", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/enclosed_current#u30", "kind": "unmatched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/enclosed_current#u40", "kind": "unmatched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/enclosed_current#u50", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe reference answer is"}
+{"id": "physics/electricity_and_magnetism/enclosed_current#u60", "kind": "unmatched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/enclosed_current#u70", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/enclosed_current#u80", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/enclosed_current#u90", "kind": "unmatched", "j2_ok": true, "j2_text": "CORRECT\n\nThe model's final answer"}
+{"id": "physics/electricity_and_magnetism/enclosed_current#u100", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/energy_flow_coaxial_cable#0", "kind": "original", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/energy_flow_coaxial_cable#5", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/energy_flow_coaxial_cable#8", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/energy_flow_coaxial_cable#9", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/energy_flow_coaxial_cable#12", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/energy_flow_coaxial_cable#13", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/energy_flow_coaxial_cable#14", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT\n\nThe model's final answer"}
+{"id": "physics/electricity_and_magnetism/energy_flow_coaxial_cable#19", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT\n\nThe model's final answer"}
+{"id": "physics/electricity_and_magnetism/energy_flow_coaxial_cable#20", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/energy_flow_coaxial_cable#21", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT\n\nThe model's final answer"}
+{"id": "physics/electricity_and_magnetism/energy_flow_coaxial_cable#29", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/energy_flow_coaxial_cable#u10", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/energy_flow_coaxial_cable#u20", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/energy_flow_coaxial_cable#u30", "kind": "unmatched", "j2_ok": true, "j2_text": "CORRECT\n\nThe model's final answer"}
+{"id": "physics/electricity_and_magnetism/energy_flow_coaxial_cable#u40", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/energy_flow_coaxial_cable#u50", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/energy_flow_coaxial_cable#u60", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/energy_flow_coaxial_cable#u70", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/energy_flow_coaxial_cable#u80", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/energy_flow_coaxial_cable#u90", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/energy_flow_coaxial_cable#u100", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/force_particle_infinite_plate#0", "kind": "original", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/force_particle_infinite_plate#1", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/force_particle_infinite_plate#2", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe direction of the"}
+{"id": "physics/electricity_and_magnetism/force_particle_infinite_plate#3", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/force_particle_infinite_plate#4", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT\n\nThe model's final answer"}
+{"id": "physics/electricity_and_magnetism/force_particle_infinite_plate#5", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/force_particle_infinite_plate#6", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/force_particle_infinite_plate#7", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT\n\nThe model's final answer"}
+{"id": "physics/electricity_and_magnetism/force_particle_infinite_plate#8", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/force_particle_infinite_plate#9", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/force_particle_infinite_plate#10", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/force_particle_infinite_plate#u10", "kind": "unmatched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/force_particle_infinite_plate#u20", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/force_particle_infinite_plate#u30", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/force_particle_infinite_plate#u40", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe direction of the"}
+{"id": "physics/electricity_and_magnetism/force_particle_infinite_plate#u50", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/force_particle_infinite_plate#u60", "kind": "unmatched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/force_particle_infinite_plate#u70", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/force_particle_infinite_plate#u80", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/force_particle_infinite_plate#u90", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/force_particle_infinite_plate#u100", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/force_per_unit_length_wire#0", "kind": "original", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/force_per_unit_length_wire#105", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/force_per_unit_length_wire#150", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/force_per_unit_length_wire#220", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/force_per_unit_length_wire#322", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/force_per_unit_length_wire#469", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/force_per_unit_length_wire#517", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/force_per_unit_length_wire#525", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/force_per_unit_length_wire#599", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/force_per_unit_length_wire#712", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe direction of the"}
+{"id": "physics/electricity_and_magnetism/force_per_unit_length_wire#748", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/force_per_unit_length_wire#u10", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/force_per_unit_length_wire#u20", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/force_per_unit_length_wire#u30", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/force_per_unit_length_wire#u40", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/force_per_unit_length_wire#u50", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/force_per_unit_length_wire#u60", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/force_per_unit_length_wire#u70", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe direction of the"}
+{"id": "physics/electricity_and_magnetism/force_per_unit_length_wire#u80", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe direction of the"}
+{"id": "physics/electricity_and_magnetism/force_per_unit_length_wire#u90", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/force_per_unit_length_wire#u100", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/induced_current#0", "kind": "original", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/induced_current#1", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/induced_current#2", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/induced_current#3", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/induced_current#4", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/induced_current#5", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/induced_current#6", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/induced_current#7", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/induced_current#8", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/induced_current#9", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/induced_current#10", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT\n\nThe model's final answer"}
+{"id": "physics/electricity_and_magnetism/induced_current#u10", "kind": "unmatched", "j2_ok": true, "j2_text": "CORRECT\n\nThe model's final answer"}
+{"id": "physics/electricity_and_magnetism/induced_current#u20", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/induced_current#u30", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT"}
+{"id": "physics/electricity_and_magnetism/induced_current#u40", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/induced_current#u50", "kind": "unmatched", "j2_ok": true, "j2_text": "CORRECT\n\nThe model's final answer"}
+{"id": "physics/electricity_and_magnetism/induced_current#u60", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/induced_current#u70", "kind": "unmatched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/induced_current#u80", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/induced_current#u90", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/induced_current#u100", "kind": "unmatched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/induced_emf#0", "kind": "original", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/induced_emf#1", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/induced_emf#2", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/induced_emf#3", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/induced_emf#4", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/induced_emf#5", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/induced_emf#6", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/induced_emf#7", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/induced_emf#8", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/induced_emf#9", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/induced_emf#10", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/induced_emf#u10", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/induced_emf#u20", "kind": "unmatched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/induced_emf#u30", "kind": "unmatched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/induced_emf#u40", "kind": "unmatched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/induced_emf#u50", "kind": "unmatched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/induced_emf#u60", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/induced_emf#u70", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/induced_emf#u80", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/induced_emf#u90", "kind": "unmatched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/induced_emf#u100", "kind": "unmatched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/lorentz_force#0", "kind": "original", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/lorentz_force#1", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/lorentz_force#2", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/lorentz_force#3", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/lorentz_force#4", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/lorentz_force#5", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/lorentz_force#6", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/lorentz_force#7", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/lorentz_force#8", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/lorentz_force#9", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/lorentz_force#10", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/lorentz_force#u10", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/lorentz_force#u20", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/lorentz_force#u30", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/lorentz_force#u40", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/lorentz_force#u50", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/lorentz_force#u60", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/lorentz_force#u70", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/lorentz_force#u80", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/lorentz_force#u90", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/lorentz_force#u100", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_sheet#0", "kind": "original", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_sheet#7", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_sheet#9", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_sheet#19", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_sheet#21", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_sheet#34", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe directions of the"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_sheet#48", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_sheet#55", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_sheet#57", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_sheet#62", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_sheet#78", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_sheet#u10", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe directions of the"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_sheet#u20", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_sheet#u30", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_sheet#u40", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_sheet#u50", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe directions of the"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_sheet#u60", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_sheet#u70", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe directions of the"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_sheet#u80", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_sheet#u90", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe directions of the"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_sheet#u100", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_solenoid#0", "kind": "original", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_solenoid#40", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_solenoid#57", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_solenoid#285", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT\n\nThe model's final answer"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_solenoid#291", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_solenoid#441", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_solenoid#545", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_solenoid#615", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_solenoid#776", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_solenoid#825", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_solenoid#859", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_solenoid#u10", "kind": "unmatched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_solenoid#u20", "kind": "unmatched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_solenoid#u30", "kind": "unmatched", "j2_ok": true, "j2_text": "CORRECT\n\nThe model's final answer"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_solenoid#u40", "kind": "unmatched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_solenoid#u50", "kind": "unmatched", "j2_ok": true, "j2_text": "CORRECT\n\nThe model's final answer"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_solenoid#u60", "kind": "unmatched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_solenoid#u70", "kind": "unmatched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_solenoid#u80", "kind": "unmatched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_solenoid#u90", "kind": "unmatched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_solenoid#u100", "kind": "unmatched", "j2_ok": true, "j2_text": "CORRECT\n\nThe model's final answer"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_toroid#0", "kind": "original", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_toroid#67", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT\n\nExplanation: The model's"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_toroid#254", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_toroid#310", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_toroid#341", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_toroid#554", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_toroid#619", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_toroid#647", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_toroid#682", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_toroid#790", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT\n\nExplanation: The model's"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_toroid#797", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_toroid#u10", "kind": "unmatched", "j2_ok": true, "j2_text": "CORRECT\n\nExplanation: The model's"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_toroid#u20", "kind": "unmatched", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_toroid#u30", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_toroid#u40", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_toroid#u50", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_toroid#u60", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_toroid#u70", "kind": "unmatched", "j2_ok": true, "j2_text": "CORRECT\n\nExplanation: The model's"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_toroid#u80", "kind": "unmatched", "j2_ok": true, "j2_text": "CORRECT\n\nThe model's final answer"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_toroid#u90", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_toroid#u100", "kind": "unmatched", "j2_ok": true, "j2_text": "CORRECT\n\nExplanation:\nThe model's"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_wire#0", "kind": "original", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_wire#11", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT\n\nExplanation:\n- For \\("}
+{"id": "physics/electricity_and_magnetism/magnetic_field_wire#13", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe reference answer for"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_wire#23", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe reference answer for"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_wire#31", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe reference answer for"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_wire#38", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_wire#39", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_wire#71", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe reference answer for"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_wire#72", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe reference answer for"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_wire#75", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_wire#79", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_wire#u10", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe reference answer for"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_wire#u20", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_wire#u30", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe reference answer for"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_wire#u40", "kind": "unmatched", "j2_ok": true, "j2_text": "CORRECT\n\nExplanation:\n- For \\("}
+{"id": "physics/electricity_and_magnetism/magnetic_field_wire#u50", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_wire#u60", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe reference answer for"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_wire#u70", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe reference answer for"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_wire#u80", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe reference answer for"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_wire#u90", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/magnetic_field_wire#u100", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/potential_difference_parallel_plates#0", "kind": "original", "j2_ok": true, "j2_text": "CORRECT"}
+{"id": "physics/electricity_and_magnetism/potential_difference_parallel_plates#6", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "physics/electricity_and_magnetism/potential_difference_parallel_plates#12", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/potential_difference_parallel_plates#14", "kind": "matched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "physics/electricity_and_magnetism/potential_difference_parallel_plates#17", "kind": "matched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "physics/electricity_and_magnetism/potential_difference_parallel_plates#24", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "physics/electricity_and_magnetism/potential_difference_parallel_plates#25", "kind": "matched", "j2_ok": true, "j2_text": "CORRECT\n\nTo determine if the model"}
+{"id": "physics/electricity_and_magnetism/potential_difference_parallel_plates#27", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "physics/electricity_and_magnetism/potential_difference_parallel_plates#28", "kind": "matched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "physics/electricity_and_magnetism/potential_difference_parallel_plates#29", "kind": "matched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "physics/electricity_and_magnetism/potential_difference_parallel_plates#31", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/potential_difference_parallel_plates#u10", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "physics/electricity_and_magnetism/potential_difference_parallel_plates#u20", "kind": "unmatched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "physics/electricity_and_magnetism/potential_difference_parallel_plates#u30", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "physics/electricity_and_magnetism/potential_difference_parallel_plates#u40", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "physics/electricity_and_magnetism/potential_difference_parallel_plates#u50", "kind": "unmatched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "physics/electricity_and_magnetism/potential_difference_parallel_plates#u60", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "physics/electricity_and_magnetism/potential_difference_parallel_plates#u70", "kind": "unmatched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "physics/electricity_and_magnetism/potential_difference_parallel_plates#u80", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "physics/electricity_and_magnetism/potential_difference_parallel_plates#u90", "kind": "unmatched", "j2_ok": false, "j2_text": "To determine if the model's final answer"}
+{"id": "physics/electricity_and_magnetism/potential_difference_parallel_plates#u100", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nTo determine if the"}
+{"id": "physics/electricity_and_magnetism/power_flow_coaxial_cable#0", "kind": "original", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/power_flow_coaxial_cable#5", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/power_flow_coaxial_cable#8", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/power_flow_coaxial_cable#9", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/power_flow_coaxial_cable#12", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/power_flow_coaxial_cable#14", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/power_flow_coaxial_cable#15", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/power_flow_coaxial_cable#19", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/power_flow_coaxial_cable#20", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/power_flow_coaxial_cable#21", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/power_flow_coaxial_cable#23", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/power_flow_coaxial_cable#u10", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/power_flow_coaxial_cable#u20", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/power_flow_coaxial_cable#u30", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/power_flow_coaxial_cable#u40", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/power_flow_coaxial_cable#u50", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/power_flow_coaxial_cable#u60", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/power_flow_coaxial_cable#u70", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/power_flow_coaxial_cable#u80", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/power_flow_coaxial_cable#u90", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/power_flow_coaxial_cable#u100", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/poynting_vector_coaxial_cable#0", "kind": "original", "j2_ok": true, "j2_text": "CORRECT\n\nThe model's final answer"}
+{"id": "physics/electricity_and_magnetism/poynting_vector_coaxial_cable#5", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/poynting_vector_coaxial_cable#8", "kind": "matched", "j2_ok": false, "j2_text": ""}
+{"id": "physics/electricity_and_magnetism/poynting_vector_coaxial_cable#9", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/poynting_vector_coaxial_cable#12", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/poynting_vector_coaxial_cable#13", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/poynting_vector_coaxial_cable#14", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/poynting_vector_coaxial_cable#19", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/poynting_vector_coaxial_cable#20", "kind": "matched", "j2_ok": false, "j2_text": ""}
+{"id": "physics/electricity_and_magnetism/poynting_vector_coaxial_cable#21", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/poynting_vector_coaxial_cable#29", "kind": "matched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/poynting_vector_coaxial_cable#u10", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/poynting_vector_coaxial_cable#u20", "kind": "unmatched", "j2_ok": false, "j2_text": ""}
+{"id": "physics/electricity_and_magnetism/poynting_vector_coaxial_cable#u30", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/poynting_vector_coaxial_cable#u40", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/poynting_vector_coaxial_cable#u50", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/poynting_vector_coaxial_cable#u60", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/poynting_vector_coaxial_cable#u70", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/poynting_vector_coaxial_cable#u80", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/poynting_vector_coaxial_cable#u90", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
+{"id": "physics/electricity_and_magnetism/poynting_vector_coaxial_cable#u100", "kind": "unmatched", "j2_ok": false, "j2_text": "INCORRECT\n\nThe model's final"}
