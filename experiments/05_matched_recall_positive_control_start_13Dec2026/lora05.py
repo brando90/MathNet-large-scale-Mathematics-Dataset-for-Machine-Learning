@@ -8,6 +8,7 @@ ap = argparse.ArgumentParser(); ap.add_argument('--model', required=True); ap.ad
 ap.add_argument('--epochs', type=int, default=10); ap.add_argument('--lr', type=float, default=2e-4); ap.add_argument('--bs', type=int, default=8)
 a = ap.parse_args()
 torch.manual_seed(0); random.seed(0)
+torch.backends.cudnn.enabled = False; torch.backends.cuda.enable_cudnn_sdp(False)  # cuDNN sublibrary fails to load in this venv (13 Dec run)
 tok = AutoTokenizer.from_pretrained(a.model)
 model = AutoModelForCausalLM.from_pretrained(a.model, torch_dtype=torch.bfloat16).cuda()
 model.gradient_checkpointing_enable(); model.enable_input_require_grads()

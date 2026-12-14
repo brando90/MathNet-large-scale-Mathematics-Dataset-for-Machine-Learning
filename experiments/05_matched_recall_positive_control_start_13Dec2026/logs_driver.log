@@ -1,0 +1,74 @@
+[2026-12-13 19:25:17] start solve_qwen3-8b
+[2026-12-13 19:26:18] end solve_qwen3-8b rc=1
+[2026-12-13 19:26:18] start solve_qwen3-14b
+[2026-12-13 19:27:21] end solve_qwen3-14b rc=1
+[2026-12-13 19:27:21] start lora_qwen3-8b
+[2026-12-13 19:27:35] end lora_qwen3-8b rc=1
+[2026-12-13 19:27:35] start solve_qwen3-8b-lora
+[2026-12-13 19:28:12] end solve_qwen3-8b-lora rc=1
+[2026-12-13 19:28:12] start recall_qwen3-8b-lora
+[2026-12-13 19:28:47] end recall_qwen3-8b-lora rc=1
+[2026-12-13 19:28:47] start recall_qwen3-8b
+[2026-12-13 19:29:15] end recall_qwen3-8b rc=1
+[2026-12-13 19:29:15] start recall_qwen3-8b-base
+[2026-12-13 19:33:35] start solve_qwen3-8b
+[2026-12-13 19:34:12] end solve_qwen3-8b rc=1
+[2026-12-13 19:34:12] start solve_qwen3-14b
+[2026-12-13 19:34:53] end solve_qwen3-14b rc=1
+[2026-12-13 19:34:53] start lora_qwen3-8b
+[2026-12-13 19:35:35] end lora_qwen3-8b rc=0
+[2026-12-13 19:35:35] start solve_qwen3-8b-lora
+[2026-12-13 19:36:19] end solve_qwen3-8b-lora rc=1
+[2026-12-13 19:36:19] start recall_qwen3-8b-lora
+[2026-12-13 19:37:04] end recall_qwen3-8b-lora rc=1
+[2026-12-13 19:37:04] start recall_qwen3-8b
+[2026-12-13 19:37:41] end recall_qwen3-8b rc=1
+[2026-12-13 19:37:41] start recall_qwen3-8b-base
+[2026-12-13 19:38:17] end recall_qwen3-8b-base rc=1
+[2026-12-13 19:38:17] start recall_qwen3-14b-base
+[2026-12-13 19:39:32] end recall_qwen3-14b-base rc=1
+[2026-12-13 19:39:32] start grade_*
+[2026-12-13 19:39:32] end grade_* rc=1
+[2026-12-13 19:39:32] ALL_DONE
+[2026-12-13 20:48:34] start solve_qwen3-8b
+[2026-12-13 20:49:40] end solve_qwen3-8b rc=0
+[2026-12-13 20:49:40] start solve_qwen3-14b
+[2026-12-13 20:50:16] end solve_qwen3-14b rc=1
+[2026-12-13 20:50:16] skip lora_qwen3-8b
+[2026-12-13 20:50:16] start solve_qwen3-8b-lora
+[2026-12-13 20:52:21] end solve_qwen3-8b-lora rc=0
+[2026-12-13 20:52:21] start recall_qwen3-8b-lora
+[2026-12-13 20:53:34] end recall_qwen3-8b-lora rc=0
+[2026-12-13 20:53:34] start recall_qwen3-8b
+[2026-12-13 20:54:27] end recall_qwen3-8b rc=0
+[2026-12-13 20:54:27] start recall_qwen3-8b-base
+[2026-12-13 20:55:21] end recall_qwen3-8b-base rc=0
+[2026-12-13 20:55:21] start recall_qwen3-14b-base
+[2026-12-13 20:56:20] end recall_qwen3-14b-base rc=0
+[2026-12-13 20:56:20] start grade_qwen3-8b
+[2026-12-13 20:58:48] end grade_qwen3-8b rc=1
+[2026-12-13 20:58:48] start grade_qwen3-8b-lora
+[2026-12-13 21:00:10] end grade_qwen3-8b-lora rc=0
+[2026-12-13 21:00:10] ALL_DONE
+[2026-12-13 22:29:07] start solve_qwen3-14b gpu=7 util=0.789
+[2026-12-13 22:30:51] end solve_qwen3-14b rc=0
+[2026-12-13 22:30:51] start grade_qwen3-8b gpu=7 util=0.458
+[2026-12-13 22:31:50] end grade_qwen3-8b rc=0
+[2026-12-13 22:31:50] start grade_qwen3-14b gpu=7 util=0.458
+[2026-12-13 22:32:49] end grade_qwen3-14b rc=0
+[2026-12-13 22:32:49] start grade_qwen3-8b-lora gpu=7 util=0.458
+[2026-12-13 22:33:50] end grade_qwen3-8b-lora rc=0
+[2026-12-13 22:33:50] ALL_DONE_B
+[2026-12-13 22:48:51] start swap_qwen3-8b-base gpu=7 util=0.387
+[2026-12-13 22:49:42] end swap_qwen3-8b-base rc=0
+[2026-12-13 22:49:42] start swap_qwen3-14b-base gpu=7 util=0.471
+[2026-12-13 22:50:45] end swap_qwen3-14b-base rc=0
+[2026-12-13 22:50:45] start swap_qwen3-8b gpu=7 util=0.387
+[2026-12-13 22:51:35] end swap_qwen3-8b rc=0
+[2026-12-13 22:51:36] start swap_qwen3-8b-lora gpu=7 util=0.398
+[2026-12-13 22:52:58] end swap_qwen3-8b-lora rc=0
+[2026-12-13 22:52:58] start swap_gpt2-xl gpu=7 util=0.286
+[2026-12-13 22:54:09] end swap_gpt2-xl rc=0
+[2026-12-13 22:54:09] start swap_qwen3-0.6b-base gpu=7 util=0.125
+[2026-12-13 22:54:59] end swap_qwen3-0.6b-base rc=0
+[2026-12-13 22:54:59] ALL_DONE_A1

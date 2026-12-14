@@ -3,6 +3,8 @@
 # Usage: G=7 PY=/path/venv/bin/python bash run05_s3.sh   (inside its folder; HF_HOME set by caller)
 set -u
 mkdir -p out logs
+export CUDA_HOME=/usr/local/cuda-12.8 PATH=/usr/local/cuda-12.8/bin:$PATH  # FlashInfer JIT needs nvcc >= 12.8 (default 12.4 lacks --compress-mode)
+export VLLM_USE_FLASHINFER_SAMPLER=0  # FlashInfer JIT (ninja) build fails here, as in study 01; greedy decoding either way
 PY=${PY:-python}; U=${U:-0.40}
 log(){ echo "[$(date '+%F %T')] $*" | tee -a logs/driver.log; }
 run(){ local name=$1; shift; if [ -s "out/$name.done" ]; then log "skip $name"; return; fi; log "start $name"; CUDA_VISIBLE_DEVICES=$G "$@" > logs/$name.log 2>&1; rc=$?; log "end $name rc=$rc"; [ $rc -eq 0 ] && echo ok > out/$name.done; }
