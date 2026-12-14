@@ -1,0 +1,37 @@
+[2026-12-13 23:51:20] start s06_solve_qwen3-8b gpu=5 util=0.869
+[2026-12-13 23:53:13] end s06_solve_qwen3-8b rc=0
+[2026-12-13 23:59:14] start s06_solve_qwen3-14b gpu=6 util=0.672
+[2026-12-14 00:01:14] end s06_solve_qwen3-14b rc=0
+[2026-12-14 00:01:14] start s06_solve_qwen3-8b-lora gpu=6 util=0.722
+[2026-12-14 00:03:01] end s06_solve_qwen3-8b-lora rc=0
+[2026-12-14 00:03:01] start swap_gpt2-large gpu=6 util=0.599
+[2026-12-14 00:03:59] end swap_gpt2-large rc=0
+[2026-12-14 00:04:00] start swap_gpt2-medium gpu=6 util=0.588
+[2026-12-14 00:04:51] end swap_gpt2-medium rc=0
+[2026-12-14 00:11:23] skip s06_solve_qwen3-8b
+[2026-12-14 00:11:23] skip s06_solve_qwen3-14b
+[2026-12-14 00:11:23] skip s06_solve_qwen3-8b-lora
+[2026-12-14 00:11:23] skip swap_gpt2-large
+[2026-12-14 00:11:23] skip swap_gpt2-medium
+[2026-12-14 00:11:23] start j2_exp05 gpu=1 util=0.872
+[2026-12-14 00:13:20] end j2_exp05 rc=0
+[2026-12-14 00:13:20] start j2_swaps gpu=1 util=0.872
+[2026-12-14 00:14:28] end j2_swaps rc=0
+[2026-12-14 00:15:28] start j1_swaps single gpu=6 util=0.826
+[2026-12-14 00:15:43] end j1_swaps rc=1
+[2026-12-14 00:15:43] ALL_DONE06
+[2026-12-14 00:19:17] skip s06_solve_qwen3-8b
+[2026-12-14 00:19:17] skip s06_solve_qwen3-14b
+[2026-12-14 00:19:17] skip s06_solve_qwen3-8b-lora
+[2026-12-14 00:19:17] skip swap_gpt2-large
+[2026-12-14 00:19:17] skip swap_gpt2-medium
+[2026-12-14 00:19:17] skip j2_exp05
+[2026-12-14 00:19:17] skip j2_swaps
+[2026-12-14 00:21:17] start j1_swaps tp2 gpus=6,1 util=0.894
+[2026-12-14 00:24:30] end j1_swaps rc=0
+[2026-12-14 00:24:30] ALL_DONE06
+[2026-12-14 00:26:06] start j2b_exp05 gpu=6 util=0.605
+[2026-12-14 00:28:45] end j2b_exp05 rc=0
+[2026-12-14 00:28:45] start j2b_swaps gpu=6 util=0.755
+[2026-12-14 00:30:34] end j2b_swaps rc=0
+[2026-12-14 00:30:34] ALL_DONE06B

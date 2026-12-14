@@ -82,8 +82,9 @@ L += ['', '## (b) Number-swap accuracy', '']
 S = {}
 for m in NAMES:
     rows = [json.loads(l) for l in open(os.path.join(S06, f's06_{m}.jsonl'))]
+    p2 = os.path.join(J2D, f's06_j2_{m}.jsonl'); j2s = {json.loads(l)['id']: bool(json.loads(l)['j2_ok']) for l in open(p2)} if os.path.exists(p2) else None  # amendment A1: J2 rerun on the swap rows
     for r in rows:
-        r['J1'] = bool(r['j1_ok']); r['J2'] = bool(r['j2_ok']); r['R'] = rulegrade.rule_ok(r['question'], r['reference'], r['response'], r['finish']); r['MAJ'] = maj(r['J1'], r['J2'], r['R'])
+        r['J1'] = bool(r['j1_ok']); r['J2'] = bool(r['j2_ok']) if j2s is None else j2s[r['id']]; r['R'] = rulegrade.rule_ok(r['question'], r['reference'], r['response'], r['finish']); r['MAJ'] = maj(r['J1'], r['J2'], r['R'])
     S[m] = rows
 gens6 = sorted({r['gen'] for r in S[NAMES[0]]}); tierS_gens = {r['gen'] for r in S[NAMES[0]] if r['kind'] == 'swap' and r['tier'] == 'S'}
 B = res['b']; L += ['| Model | Grader | Subset | n gens | Original | Swapped | Matched (study 05) | Same-number regen | Original - swapped | Swapped - matched | Swapped - same-number regen | Pattern |', '| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |']
