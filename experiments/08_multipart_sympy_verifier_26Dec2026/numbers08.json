@@ -1,0 +1,1032 @@
+{
+  "n_gens_total": 45,
+  "n_exp07_25_gens": 25,
+  "n_exp07_abstained_20_gens": 20,
+  "n_var_preserved_gens": 14,
+  "n_var_renamed_gens": 31,
+  "models": {
+    "qwen3-8b": {
+      "n_rows": 937,
+      "s1_cov_pct": 57.52,
+      "s2_cov_pct": 68.73,
+      "s2_strict_cov_pct": 70.65,
+      "MAJ3_all45": {
+        "eq_wt": {
+          "n_gens": 45,
+          "orig": 66.67,
+          "match": 54.72,
+          "gap": 11.94,
+          "lo": 2.39,
+          "hi": 21.94
+        },
+        "ratio": {
+          "n_gens": 45,
+          "orig": 66.67,
+          "match": 55.66,
+          "gap": 11.01,
+          "lo": 1.62,
+          "hi": 20.65
+        }
+      },
+      "HYB2_all45": {
+        "eq_wt": {
+          "n_gens": 45,
+          "orig": 62.22,
+          "match": 53.17,
+          "gap": 9.06,
+          "lo": -0.28,
+          "hi": 19.28
+        },
+        "ratio": {
+          "n_gens": 45,
+          "orig": 62.22,
+          "match": 54.07,
+          "gap": 8.15,
+          "lo": -0.99,
+          "hi": 18.41
+        }
+      },
+      "HYB2_clean_refs": {
+        "eq_wt": {
+          "n_gens": 45,
+          "orig": 62.22,
+          "match": 54.06,
+          "gap": 8.17,
+          "lo": -1.06,
+          "hi": 18.39
+        },
+        "ratio": {
+          "n_gens": 45,
+          "orig": 62.22,
+          "match": 54.55,
+          "gap": 7.68,
+          "lo": -1.35,
+          "hi": 17.91
+        }
+      },
+      "HYB2_strict_all45": {
+        "eq_wt": {
+          "n_gens": 45,
+          "orig": 62.22,
+          "match": 51.83,
+          "gap": 10.39,
+          "lo": 0.44,
+          "hi": 21.06
+        },
+        "ratio": {
+          "n_gens": 45,
+          "orig": 62.22,
+          "match": 52.71,
+          "gap": 9.51,
+          "lo": -0.05,
+          "hi": 20.23
+        }
+      },
+      "S1_matched": {
+        "eq_wt": {
+          "n_gens": 25,
+          "orig": 84.0,
+          "match": 77.2,
+          "gap": 6.8,
+          "lo": 1.2,
+          "hi": 13.2
+        },
+        "ratio": {
+          "n_gens": 25,
+          "orig": 84.0,
+          "match": 81.08,
+          "gap": 2.92,
+          "lo": -3.71,
+          "hi": 9.78
+        }
+      },
+      "S2_matched": {
+        "eq_wt": {
+          "n_gens": 34,
+          "orig": 73.53,
+          "match": 61.02,
+          "gap": 12.51,
+          "lo": 4.27,
+          "hi": 22.21
+        },
+        "ratio": {
+          "n_gens": 34,
+          "orig": 73.53,
+          "match": 73.66,
+          "gap": -0.13,
+          "lo": -10.34,
+          "hi": 11.41
+        }
+      },
+      "S2_strict_matched": {
+        "eq_wt": {
+          "n_gens": 35,
+          "orig": 71.43,
+          "match": 58.68,
+          "gap": 12.74,
+          "lo": 4.29,
+          "hi": 22.89
+        },
+        "ratio": {
+          "n_gens": 35,
+          "orig": 71.43,
+          "match": 69.93,
+          "gap": 1.5,
+          "lo": -9.87,
+          "hi": 14.66
+        }
+      },
+      "S2_unmatched": {
+        "eq_wt": {
+          "n_gens": 34,
+          "orig": 73.53,
+          "match": 58.43,
+          "gap": 15.1,
+          "lo": 5.76,
+          "hi": 25.9
+        },
+        "ratio": {
+          "n_gens": 34,
+          "orig": 73.53,
+          "match": 68.12,
+          "gap": 5.41,
+          "lo": -5.36,
+          "hi": 18.01
+        }
+      },
+      "S2_exp07_25gens": {
+        "eq_wt": {
+          "n_gens": 25,
+          "orig": 84.0,
+          "match": 77.66,
+          "gap": 6.34,
+          "lo": 1.2,
+          "hi": 12.4
+        },
+        "ratio": {
+          "n_gens": 25,
+          "orig": 84.0,
+          "match": 83.11,
+          "gap": 0.89,
+          "lo": -7.0,
+          "hi": 8.74
+        }
+      },
+      "S2_new_20gens": {
+        "eq_wt": {
+          "n_gens": 9,
+          "orig": 44.44,
+          "match": 14.81,
+          "gap": 29.63,
+          "lo": 0.0,
+          "hi": 59.26
+        },
+        "ratio": {
+          "n_gens": 9,
+          "orig": 44.44,
+          "match": 25.58,
+          "gap": 18.86,
+          "lo": -15.5,
+          "hi": 57.78
+        }
+      },
+      "MAJ3_new_20gens": {
+        "eq_wt": {
+          "n_gens": 20,
+          "orig": 45.0,
+          "match": 28.5,
+          "gap": 16.5,
+          "lo": -4.0,
+          "hi": 37.5
+        },
+        "ratio": {
+          "n_gens": 20,
+          "orig": 45.0,
+          "match": 28.93,
+          "gap": 16.07,
+          "lo": -3.5,
+          "hi": 38.17
+        }
+      },
+      "HYB2_new_20gens": {
+        "eq_wt": {
+          "n_gens": 20,
+          "orig": 35.0,
+          "match": 24.0,
+          "gap": 11.0,
+          "lo": -9.0,
+          "hi": 31.5
+        },
+        "ratio": {
+          "n_gens": 20,
+          "orig": 35.0,
+          "match": 24.37,
+          "gap": 10.63,
+          "lo": -8.43,
+          "hi": 32.32
+        }
+      },
+      "MAJ3_var_preserved": {
+        "eq_wt": {
+          "n_gens": 14,
+          "orig": 92.86,
+          "match": 80.18,
+          "gap": 12.68,
+          "lo": 4.11,
+          "hi": 22.14
+        },
+        "ratio": {
+          "n_gens": 14,
+          "orig": 92.86,
+          "match": 81.16,
+          "gap": 11.7,
+          "lo": 2.49,
+          "hi": 21.84
+        }
+      },
+      "MAJ3_var_renamed": {
+        "eq_wt": {
+          "n_gens": 31,
+          "orig": 54.84,
+          "match": 43.23,
+          "gap": 11.61,
+          "lo": -1.94,
+          "hi": 25.16
+        },
+        "ratio": {
+          "n_gens": 31,
+          "orig": 54.84,
+          "match": 44.08,
+          "gap": 10.76,
+          "lo": -1.84,
+          "hi": 24.39
+        }
+      },
+      "HYB2_var_preserved": {
+        "eq_wt": {
+          "n_gens": 14,
+          "orig": 92.86,
+          "match": 83.75,
+          "gap": 9.11,
+          "lo": 1.25,
+          "hi": 18.57
+        },
+        "ratio": {
+          "n_gens": 14,
+          "orig": 92.86,
+          "match": 84.78,
+          "gap": 8.07,
+          "lo": -0.53,
+          "hi": 18.22
+        }
+      },
+      "HYB2_var_renamed": {
+        "eq_wt": {
+          "n_gens": 31,
+          "orig": 48.39,
+          "match": 39.35,
+          "gap": 9.03,
+          "lo": -4.19,
+          "hi": 22.9
+        },
+        "ratio": {
+          "n_gens": 31,
+          "orig": 48.39,
+          "match": 40.13,
+          "gap": 8.26,
+          "lo": -4.48,
+          "hi": 22.48
+        }
+      },
+      "S2_var_preserved": {
+        "eq_wt": {
+          "n_gens": 14,
+          "orig": 92.86,
+          "match": 85.71,
+          "gap": 7.14,
+          "lo": 1.43,
+          "hi": 15.0
+        },
+        "ratio": {
+          "n_gens": 14,
+          "orig": 92.86,
+          "match": 91.74,
+          "gap": 1.12,
+          "lo": -9.28,
+          "hi": 9.48
+        }
+      },
+      "S2_var_renamed": {
+        "eq_wt": {
+          "n_gens": 20,
+          "orig": 60.0,
+          "match": 43.74,
+          "gap": 16.26,
+          "lo": 3.5,
+          "hi": 32.0
+        },
+        "ratio": {
+          "n_gens": 20,
+          "orig": 60.0,
+          "match": 58.16,
+          "gap": 1.84,
+          "lo": -14.23,
+          "hi": 20.12
+        }
+      }
+    },
+    "qwen3-14b": {
+      "n_rows": 937,
+      "s1_cov_pct": 54.43,
+      "s2_cov_pct": 65.31,
+      "s2_strict_cov_pct": 67.02,
+      "MAJ3_all45": {
+        "eq_wt": {
+          "n_gens": 45,
+          "orig": 73.33,
+          "match": 55.11,
+          "gap": 18.22,
+          "lo": 6.89,
+          "hi": 30.22
+        },
+        "ratio": {
+          "n_gens": 45,
+          "orig": 73.33,
+          "match": 55.88,
+          "gap": 17.45,
+          "lo": 5.7,
+          "hi": 29.65
+        }
+      },
+      "HYB2_all45": {
+        "eq_wt": {
+          "n_gens": 45,
+          "orig": 68.89,
+          "match": 55.72,
+          "gap": 13.17,
+          "lo": 2.0,
+          "hi": 24.72
+        },
+        "ratio": {
+          "n_gens": 45,
+          "orig": 68.89,
+          "match": 56.56,
+          "gap": 12.33,
+          "lo": 1.07,
+          "hi": 24.26
+        }
+      },
+      "HYB2_clean_refs": {
+        "eq_wt": {
+          "n_gens": 45,
+          "orig": 68.89,
+          "match": 56.39,
+          "gap": 12.5,
+          "lo": 1.39,
+          "hi": 24.22
+        },
+        "ratio": {
+          "n_gens": 45,
+          "orig": 68.89,
+          "match": 56.88,
+          "gap": 12.01,
+          "lo": 0.71,
+          "hi": 24.07
+        }
+      },
+      "HYB2_strict_all45": {
+        "eq_wt": {
+          "n_gens": 45,
+          "orig": 66.67,
+          "match": 54.17,
+          "gap": 12.5,
+          "lo": 2.5,
+          "hi": 23.61
+        },
+        "ratio": {
+          "n_gens": 45,
+          "orig": 66.67,
+          "match": 54.98,
+          "gap": 11.69,
+          "lo": 1.73,
+          "hi": 23.45
+        }
+      },
+      "S1_matched": {
+        "eq_wt": {
+          "n_gens": 25,
+          "orig": 88.0,
+          "match": 79.33,
+          "gap": 8.67,
+          "lo": 2.4,
+          "hi": 16.27
+        },
+        "ratio": {
+          "n_gens": 25,
+          "orig": 88.0,
+          "match": 83.64,
+          "gap": 4.36,
+          "lo": -0.42,
+          "hi": 10.4
+        }
+      },
+      "S2_matched": {
+        "eq_wt": {
+          "n_gens": 34,
+          "orig": 67.65,
+          "match": 65.05,
+          "gap": 2.6,
+          "lo": -4.95,
+          "hi": 10.1
+        },
+        "ratio": {
+          "n_gens": 34,
+          "orig": 67.65,
+          "match": 76.25,
+          "gap": -8.6,
+          "lo": -17.65,
+          "hi": 0.26
+        }
+      },
+      "S2_strict_matched": {
+        "eq_wt": {
+          "n_gens": 35,
+          "orig": 65.71,
+          "match": 62.46,
+          "gap": 3.25,
+          "lo": -2.68,
+          "hi": 9.78
+        },
+        "ratio": {
+          "n_gens": 35,
+          "orig": 65.71,
+          "match": 72.99,
+          "gap": -7.28,
+          "lo": -15.28,
+          "hi": 0.91
+        }
+      },
+      "S2_unmatched": {
+        "eq_wt": {
+          "n_gens": 32,
+          "orig": 71.88,
+          "match": 65.63,
+          "gap": 6.24,
+          "lo": -1.56,
+          "hi": 14.94
+        },
+        "ratio": {
+          "n_gens": 32,
+          "orig": 71.88,
+          "match": 72.62,
+          "gap": -0.75,
+          "lo": -11.34,
+          "hi": 10.85
+        }
+      },
+      "S2_exp07_25gens": {
+        "eq_wt": {
+          "n_gens": 24,
+          "orig": 87.5,
+          "match": 81.25,
+          "gap": 6.25,
+          "lo": 1.25,
+          "hi": 12.5
+        },
+        "ratio": {
+          "n_gens": 24,
+          "orig": 87.5,
+          "match": 86.32,
+          "gap": 1.18,
+          "lo": -5.95,
+          "hi": 7.8
+        }
+      },
+      "S2_new_20gens": {
+        "eq_wt": {
+          "n_gens": 10,
+          "orig": 20.0,
+          "match": 26.17,
+          "gap": -6.17,
+          "lo": -26.5,
+          "hi": 14.67
+        },
+        "ratio": {
+          "n_gens": 10,
+          "orig": 20.0,
+          "match": 32.65,
+          "gap": -12.65,
+          "lo": -34.68,
+          "hi": 12.5
+        }
+      },
+      "MAJ3_new_20gens": {
+        "eq_wt": {
+          "n_gens": 20,
+          "orig": 60.0,
+          "match": 28.5,
+          "gap": 31.5,
+          "lo": 8.0,
+          "hi": 54.5
+        },
+        "ratio": {
+          "n_gens": 20,
+          "orig": 60.0,
+          "match": 28.93,
+          "gap": 31.07,
+          "lo": 9.0,
+          "hi": 54.38
+        }
+      },
+      "HYB2_new_20gens": {
+        "eq_wt": {
+          "n_gens": 20,
+          "orig": 50.0,
+          "match": 25.5,
+          "gap": 24.5,
+          "lo": 1.5,
+          "hi": 48.0
+        },
+        "ratio": {
+          "n_gens": 20,
+          "orig": 50.0,
+          "match": 25.89,
+          "gap": 24.11,
+          "lo": 1.5,
+          "hi": 46.81
+        }
+      },
+      "MAJ3_var_preserved": {
+        "eq_wt": {
+          "n_gens": 14,
+          "orig": 92.86,
+          "match": 84.29,
+          "gap": 8.57,
+          "lo": -3.57,
+          "hi": 19.29
+        },
+        "ratio": {
+          "n_gens": 14,
+          "orig": 92.86,
+          "match": 84.78,
+          "gap": 8.07,
+          "lo": -4.26,
+          "hi": 18.94
+        }
+      },
+      "MAJ3_var_renamed": {
+        "eq_wt": {
+          "n_gens": 31,
+          "orig": 64.52,
+          "match": 41.94,
+          "gap": 22.58,
+          "lo": 6.77,
+          "hi": 38.71
+        },
+        "ratio": {
+          "n_gens": 31,
+          "orig": 64.52,
+          "match": 42.76,
+          "gap": 21.75,
+          "lo": 6.22,
+          "hi": 37.32
+        }
+      },
+      "HYB2_var_preserved": {
+        "eq_wt": {
+          "n_gens": 14,
+          "orig": 92.86,
+          "match": 87.68,
+          "gap": 5.18,
+          "lo": -4.46,
+          "hi": 15.18
+        },
+        "ratio": {
+          "n_gens": 14,
+          "orig": 92.86,
+          "match": 88.41,
+          "gap": 4.45,
+          "lo": -6.2,
+          "hi": 15.0
+        }
+      },
+      "HYB2_var_renamed": {
+        "eq_wt": {
+          "n_gens": 31,
+          "orig": 58.06,
+          "match": 41.29,
+          "gap": 16.77,
+          "lo": 1.61,
+          "hi": 32.58
+        },
+        "ratio": {
+          "n_gens": 31,
+          "orig": 58.06,
+          "match": 42.11,
+          "gap": 15.96,
+          "lo": 1.29,
+          "hi": 31.38
+        }
+      },
+      "S2_var_preserved": {
+        "eq_wt": {
+          "n_gens": 14,
+          "orig": 92.86,
+          "match": 87.14,
+          "gap": 5.71,
+          "lo": 0.0,
+          "hi": 13.57
+        },
+        "ratio": {
+          "n_gens": 14,
+          "orig": 92.86,
+          "match": 93.39,
+          "gap": -0.53,
+          "lo": -11.15,
+          "hi": 7.81
+        }
+      },
+      "S2_var_renamed": {
+        "eq_wt": {
+          "n_gens": 20,
+          "orig": 50.0,
+          "match": 49.58,
+          "gap": 0.42,
+          "lo": -11.5,
+          "hi": 11.92
+        },
+        "ratio": {
+          "n_gens": 20,
+          "orig": 50.0,
+          "match": 61.43,
+          "gap": -11.43,
+          "lo": -23.46,
+          "hi": 1.45
+        }
+      }
+    },
+    "qwen3-8b-lora": {
+      "n_rows": 937,
+      "s1_cov_pct": 50.05,
+      "s2_cov_pct": 59.77,
+      "s2_strict_cov_pct": 59.98,
+      "MAJ3_all45": {
+        "eq_wt": {
+          "n_gens": 45,
+          "orig": 97.78,
+          "match": 15.33,
+          "gap": 82.44,
+          "lo": 74.0,
+          "hi": 90.0
+        },
+        "ratio": {
+          "n_gens": 45,
+          "orig": 97.78,
+          "match": 15.61,
+          "gap": 82.17,
+          "lo": 73.47,
+          "hi": 89.49
+        }
+      },
+      "HYB2_all45": {
+        "eq_wt": {
+          "n_gens": 45,
+          "orig": 97.78,
+          "match": 16.89,
+          "gap": 80.89,
+          "lo": 72.22,
+          "hi": 88.67
+        },
+        "ratio": {
+          "n_gens": 45,
+          "orig": 97.78,
+          "match": 17.19,
+          "gap": 80.58,
+          "lo": 71.74,
+          "hi": 88.48
+        }
+      },
+      "HYB2_clean_refs": {
+        "eq_wt": {
+          "n_gens": 45,
+          "orig": 97.78,
+          "match": 16.89,
+          "gap": 80.89,
+          "lo": 72.22,
+          "hi": 88.67
+        },
+        "ratio": {
+          "n_gens": 45,
+          "orig": 97.78,
+          "match": 17.72,
+          "gap": 80.06,
+          "lo": 71.14,
+          "hi": 88.17
+        }
+      },
+      "HYB2_strict_all45": {
+        "eq_wt": {
+          "n_gens": 45,
+          "orig": 97.78,
+          "match": 16.44,
+          "gap": 81.33,
+          "lo": 72.67,
+          "hi": 89.11
+        },
+        "ratio": {
+          "n_gens": 45,
+          "orig": 97.78,
+          "match": 16.74,
+          "gap": 81.04,
+          "lo": 72.2,
+          "hi": 88.93
+        }
+      },
+      "S1_matched": {
+        "eq_wt": {
+          "n_gens": 23,
+          "orig": 95.65,
+          "match": 8.26,
+          "gap": 87.39,
+          "lo": 75.65,
+          "hi": 96.52
+        },
+        "ratio": {
+          "n_gens": 23,
+          "orig": 95.65,
+          "match": 8.96,
+          "gap": 86.69,
+          "lo": 75.12,
+          "hi": 95.79
+        }
+      },
+      "S2_matched": {
+        "eq_wt": {
+          "n_gens": 33,
+          "orig": 96.97,
+          "match": 13.33,
+          "gap": 83.64,
+          "lo": 72.73,
+          "hi": 93.48
+        },
+        "ratio": {
+          "n_gens": 33,
+          "orig": 96.97,
+          "match": 14.06,
+          "gap": 82.91,
+          "lo": 71.32,
+          "hi": 92.72
+        }
+      },
+      "S2_strict_matched": {
+        "eq_wt": {
+          "n_gens": 34,
+          "orig": 97.06,
+          "match": 12.94,
+          "gap": 84.12,
+          "lo": 73.38,
+          "hi": 93.68
+        },
+        "ratio": {
+          "n_gens": 34,
+          "orig": 97.06,
+          "match": 13.95,
+          "gap": 83.11,
+          "lo": 71.68,
+          "hi": 92.27
+        }
+      },
+      "S2_unmatched": {
+        "eq_wt": {
+          "n_gens": 33,
+          "orig": 96.97,
+          "match": 12.25,
+          "gap": 84.72,
+          "lo": 74.62,
+          "hi": 93.28
+        },
+        "ratio": {
+          "n_gens": 33,
+          "orig": 96.97,
+          "match": 13.13,
+          "gap": 83.84,
+          "lo": 73.79,
+          "hi": 92.62
+        }
+      },
+      "S2_exp07_25gens": {
+        "eq_wt": {
+          "n_gens": 23,
+          "orig": 95.65,
+          "match": 8.26,
+          "gap": 87.39,
+          "lo": 75.65,
+          "hi": 96.52
+        },
+        "ratio": {
+          "n_gens": 23,
+          "orig": 95.65,
+          "match": 9.18,
+          "gap": 86.47,
+          "lo": 75.11,
+          "hi": 95.61
+        }
+      },
+      "S2_new_20gens": {
+        "eq_wt": {
+          "n_gens": 10,
+          "orig": 100.0,
+          "match": 25.0,
+          "gap": 75.0,
+          "lo": 50.0,
+          "hi": 100.0
+        },
+        "ratio": {
+          "n_gens": 10,
+          "orig": 100.0,
+          "match": 34.69,
+          "gap": 65.31,
+          "lo": 35.84,
+          "hi": 100.0
+        }
+      },
+      "MAJ3_new_20gens": {
+        "eq_wt": {
+          "n_gens": 20,
+          "orig": 100.0,
+          "match": 22.5,
+          "gap": 77.5,
+          "lo": 64.0,
+          "hi": 89.5
+        },
+        "ratio": {
+          "n_gens": 20,
+          "orig": 100.0,
+          "match": 22.84,
+          "gap": 77.16,
+          "lo": 63.96,
+          "hi": 89.18
+        }
+      },
+      "HYB2_new_20gens": {
+        "eq_wt": {
+          "n_gens": 20,
+          "orig": 100.0,
+          "match": 25.5,
+          "gap": 74.5,
+          "lo": 60.0,
+          "hi": 87.5
+        },
+        "ratio": {
+          "n_gens": 20,
+          "orig": 100.0,
+          "match": 25.89,
+          "gap": 74.11,
+          "lo": 59.5,
+          "hi": 87.5
+        }
+      },
+      "MAJ3_var_preserved": {
+        "eq_wt": {
+          "n_gens": 14,
+          "orig": 100.0,
+          "match": 3.57,
+          "gap": 96.43,
+          "lo": 92.86,
+          "hi": 99.29
+        },
+        "ratio": {
+          "n_gens": 14,
+          "orig": 100.0,
+          "match": 3.62,
+          "gap": 96.38,
+          "lo": 92.86,
+          "hi": 99.28
+        }
+      },
+      "MAJ3_var_renamed": {
+        "eq_wt": {
+          "n_gens": 31,
+          "orig": 96.77,
+          "match": 20.65,
+          "gap": 76.13,
+          "lo": 64.52,
+          "hi": 86.45
+        },
+        "ratio": {
+          "n_gens": 31,
+          "orig": 96.77,
+          "match": 21.05,
+          "gap": 75.72,
+          "lo": 63.98,
+          "hi": 85.81
+        }
+      },
+      "HYB2_var_preserved": {
+        "eq_wt": {
+          "n_gens": 14,
+          "orig": 100.0,
+          "match": 6.43,
+          "gap": 93.57,
+          "lo": 85.71,
+          "hi": 98.57
+        },
+        "ratio": {
+          "n_gens": 14,
+          "orig": 100.0,
+          "match": 6.52,
+          "gap": 93.48,
+          "lo": 85.71,
+          "hi": 98.55
+        }
+      },
+      "HYB2_var_renamed": {
+        "eq_wt": {
+          "n_gens": 31,
+          "orig": 96.77,
+          "match": 21.61,
+          "gap": 75.16,
+          "lo": 63.55,
+          "hi": 85.81
+        },
+        "ratio": {
+          "n_gens": 31,
+          "orig": 96.77,
+          "match": 22.04,
+          "gap": 74.73,
+          "lo": 63.25,
+          "hi": 85.34
+        }
+      },
+      "S2_var_preserved": {
+        "eq_wt": {
+          "n_gens": 14,
+          "orig": 100.0,
+          "match": 6.43,
+          "gap": 93.57,
+          "lo": 85.71,
+          "hi": 98.57
+        },
+        "ratio": {
+          "n_gens": 14,
+          "orig": 100.0,
+          "match": 7.44,
+          "gap": 92.56,
+          "lo": 84.17,
+          "hi": 98.26
+        }
+      },
+      "S2_var_renamed": {
+        "eq_wt": {
+          "n_gens": 19,
+          "orig": 94.74,
+          "match": 18.42,
+          "gap": 76.32,
+          "lo": 58.42,
+          "hi": 92.11
+        },
+        "ratio": {
+          "n_gens": 19,
+          "orig": 94.74,
+          "match": 20.0,
+          "gap": 74.74,
+          "lo": 57.6,
+          "hi": 90.37
+        }
+      }
+    }
+  },
+  "pooled_8b_14b": {
+    "n_s2_defined": 1256,
+    "fleiss_4rater_exact_pct": 82.48,
+    "fleiss_4rater_kappa": 0.7831567615225759,
+    "pairwise_vs_S2": {
+      "MAJ3": {
+        "agree_pct": 92.2,
+        "kappa": 0.8244
+      },
+      "J1": {
+        "agree_pct": 90.84,
+        "kappa": 0.7984
+      },
+      "J2": {
+        "agree_pct": 93.39,
+        "kappa": 0.8508
+      },
+      "J3": {
+        "agree_pct": 88.22,
+        "kappa": 0.736
+      },
+      "AU": {
+        "agree_pct": 60.99,
+        "kappa": 0.3068
+      }
+    }
+  },
+  "invalid_ref_counts": {
+    "original": 0,
+    "matched": 13,
+    "unmatched": 8
+  },
+  "locked_verdict": "grader_objection_inconclusive_s2_and_hyb2_mixed"
+}
