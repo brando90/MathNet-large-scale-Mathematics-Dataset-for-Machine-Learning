@@ -1,0 +1,5 @@
+## 6. Post-QA scientific reading
+
+**Post-QA reading: `mixed_or_family_specific_signal`.** The locked label `naturalness_and_surface_confound_dominant` is retained only as the mechanical output of the pre-registered rule. See `qa/CONSENSUS.md`.
+
+Originals have lower question+reference NLL than matched regenerations on all 7 models. Repaired ISO_v2 accounts for only 21.8–31.7% of that gap on the targets, and the Pythia-subtracted residual depends on the reference model and the normalization. Under the registered HYB2_phi4 grades, non-thinking Qwen3-8B is higher on originals than on MATCHED and ISO_v2, but that result is sensitive to a few grading errors, is weaker under SymPy v2, and is not confirmed by the SymPy-only 4,096-token fallback. Qwen3-14B shows no ORIG − MATCHED gap under the Exp 10 prompt, and the non-Qwen accuracy gaps are compatible with zero. No exact full-question copy of the 45 originals was found in the queried corpora. Neither memorization nor dominant surface confounding is established.

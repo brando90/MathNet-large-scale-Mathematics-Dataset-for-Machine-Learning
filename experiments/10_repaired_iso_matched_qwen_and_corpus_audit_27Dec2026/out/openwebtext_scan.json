@@ -1,0 +1,282 @@
+{
+ "corpus": "OpenWebText (Skylion007/openwebtext, HuggingFace parquet)",
+ "n_shards": 80,
+ "n_docs": 8013769,
+ "n_chars": 39228895840,
+ "hits": {
+  "mathematics/algebra/angle_2d_vectors": {
+   "full": 0,
+   "full_lower": 0,
+   "w8": {},
+   "w8_lower": {}
+  },
+  "mathematics/algebra/angle_3d_vectors": {
+   "full": 0,
+   "full_lower": 0,
+   "w8": {},
+   "w8_lower": {}
+  },
+  "mathematics/algebra/geometric_series": {
+   "full": 0,
+   "full_lower": 0,
+   "w8": {},
+   "w8_lower": {}
+  },
+  "mathematics/algebra/perp_dot_product": {
+   "full": 0,
+   "full_lower": 0,
+   "w8": {},
+   "w8_lower": {}
+  },
+  "mathematics/algebra/simple_2d_dot_product": {
+   "full": 0,
+   "full_lower": 0,
+   "w8": {},
+   "w8_lower": {}
+  },
+  "mathematics/algebra/simple_3d_dot_product": {
+   "full": 0,
+   "full_lower": 0,
+   "w8": {},
+   "w8_lower": {}
+  },
+  "mathematics/algebra/simple_multiply_set_variable": {
+   "full": 0,
+   "full_lower": 0,
+   "w8": {},
+   "w8_lower": {}
+  },
+  "mathematics/multivariable_calculus/airport_temperature": {
+   "full": 0,
+   "full_lower": 0,
+   "w8": {},
+   "w8_lower": {}
+  },
+  "mathematics/multivariable_calculus/area_triangle_cross_product": {
+   "full": 0,
+   "full_lower": 0,
+   "w8": {},
+   "w8_lower": {}
+  },
+  "mathematics/multivariable_calculus/line_integral_density": {
+   "full": 0,
+   "full_lower": 0,
+   "w8": {},
+   "w8_lower": {}
+  },
+  "mathematics/multivariable_calculus/normal_vector_plane": {
+   "full": 0,
+   "full_lower": 0,
+   "w8": {},
+   "w8_lower": {}
+  },
+  "mathematics/multivariable_calculus/polar_integral": {
+   "full": 0,
+   "full_lower": 0,
+   "w8": {},
+   "w8_lower": {}
+  },
+  "mathematics/multivariable_calculus/second_order_taylor_approx": {
+   "full": 0,
+   "full_lower": 0,
+   "w8": {},
+   "w8_lower": {}
+  },
+  "mathematics/multivariable_calculus/simple_double_integral": {
+   "full": 0,
+   "full_lower": 0,
+   "w8": {},
+   "w8_lower": {}
+  },
+  "mathematics/multivariable_calculus/simple_triple_integral": {
+   "full": 0,
+   "full_lower": 0,
+   "w8": {},
+   "w8_lower": {}
+  },
+  "mathematics/multivariable_calculus/triangle_surface_integral": {
+   "full": 0,
+   "full_lower": 0,
+   "w8": {},
+   "w8_lower": {}
+  },
+  "mathematics/probability/bayes_theorem": {
+   "full": 0,
+   "full_lower": 0,
+   "w8": {},
+   "w8_lower": {}
+  },
+  "mathematics/probability/conditional_probability": {
+   "full": 0,
+   "full_lower": 0,
+   "w8": {},
+   "w8_lower": {}
+  },
+  "mathematics/probability/dependent_probability": {
+   "full": 0,
+   "full_lower": 0,
+   "w8": {},
+   "w8_lower": {}
+  },
+  "mathematics/single_variable_calculus/integration_area": {
+   "full": 0,
+   "full_lower": 0,
+   "w8": {},
+   "w8_lower": {}
+  },
+  "physics/classical_mechanics/Kinematics/velocity_and_acceleration": {
+   "full": 0,
+   "full_lower": 0,
+   "w8": {},
+   "w8_lower": {}
+  },
+  "physics/classical_mechanics/Statics/velocity_and_acceleration": {
+   "full": 0,
+   "full_lower": 0,
+   "w8": {},
+   "w8_lower": {}
+  },
+  "physics/electricity_and_magnetism/EM_problem_1": {
+   "full": 0,
+   "full_lower": 0,
+   "w8": {},
+   "w8_lower": {}
+  },
+  "physics/electricity_and_magnetism/b_field_coaxial_cable": {
+   "full": 0,
+   "full_lower": 0,
+   "w8": {},
+   "w8_lower": {}
+  },
+  "physics/electricity_and_magnetism/bfield_plane": {
+   "full": 0,
+   "full_lower": 0,
+   "w8": {},
+   "w8_lower": {}
+  },
+  "physics/electricity_and_magnetism/current_density": {
+   "full": 0,
+   "full_lower": 0,
+   "w8": {},
+   "w8_lower": {}
+  },
+  "physics/electricity_and_magnetism/current_flow": {
+   "full": 0,
+   "full_lower": 0,
+   "w8": {},
+   "w8_lower": {}
+  },
+  "physics/electricity_and_magnetism/diff_eq_terminal_velocity": {
+   "full": 0,
+   "full_lower": 0,
+   "w8": {},
+   "w8_lower": {}
+  },
+  "physics/electricity_and_magnetism/differential_equation": {
+   "full": 0,
+   "full_lower": 0,
+   "w8": {},
+   "w8_lower": {}
+  },
+  "physics/electricity_and_magnetism/efield_nonuniform_spheres": {
+   "full": 0,
+   "full_lower": 0,
+   "w8": {},
+   "w8_lower": {}
+  },
+  "physics/electricity_and_magnetism/electric_force_pointcharge": {
+   "full": 0,
+   "full_lower": 0,
+   "w8": {
+    "the magnitude and direction of the electric field": 2
+   },
+   "w8_lower": {
+    "the magnitude and direction of the electric field": 2
+   }
+  },
+  "physics/electricity_and_magnetism/enclosed_current": {
+   "full": 0,
+   "full_lower": 0,
+   "w8": {},
+   "w8_lower": {}
+  },
+  "physics/electricity_and_magnetism/energy_flow_coaxial_cable": {
+   "full": 0,
+   "full_lower": 0,
+   "w8": {},
+   "w8_lower": {}
+  },
+  "physics/electricity_and_magnetism/force_particle_infinite_plate": {
+   "full": 0,
+   "full_lower": 0,
+   "w8": {},
+   "w8_lower": {}
+  },
+  "physics/electricity_and_magnetism/force_per_unit_length_wire": {
+   "full": 0,
+   "full_lower": 0,
+   "w8": {},
+   "w8_lower": {}
+  },
+  "physics/electricity_and_magnetism/induced_current": {
+   "full": 0,
+   "full_lower": 0,
+   "w8": {},
+   "w8_lower": {}
+  },
+  "physics/electricity_and_magnetism/induced_emf": {
+   "full": 0,
+   "full_lower": 0,
+   "w8": {},
+   "w8_lower": {}
+  },
+  "physics/electricity_and_magnetism/lorentz_force": {
+   "full": 0,
+   "full_lower": 0,
+   "w8": {},
+   "w8_lower": {}
+  },
+  "physics/electricity_and_magnetism/magnetic_field_sheet": {
+   "full": 0,
+   "full_lower": 0,
+   "w8": {},
+   "w8_lower": {}
+  },
+  "physics/electricity_and_magnetism/magnetic_field_solenoid": {
+   "full": 0,
+   "full_lower": 0,
+   "w8": {},
+   "w8_lower": {}
+  },
+  "physics/electricity_and_magnetism/magnetic_field_toroid": {
+   "full": 0,
+   "full_lower": 0,
+   "w8": {},
+   "w8_lower": {}
+  },
+  "physics/electricity_and_magnetism/magnetic_field_wire": {
+   "full": 0,
+   "full_lower": 0,
+   "w8": {},
+   "w8_lower": {}
+  },
+  "physics/electricity_and_magnetism/potential_difference_parallel_plates": {
+   "full": 0,
+   "full_lower": 0,
+   "w8": {},
+   "w8_lower": {}
+  },
+  "physics/electricity_and_magnetism/power_flow_coaxial_cable": {
+   "full": 0,
+   "full_lower": 0,
+   "w8": {},
+   "w8_lower": {}
+  },
+  "physics/electricity_and_magnetism/poynting_vector_coaxial_cable": {
+   "full": 0,
+   "full_lower": 0,
+   "w8": {},
+   "w8_lower": {}
+  }
+ }
+}

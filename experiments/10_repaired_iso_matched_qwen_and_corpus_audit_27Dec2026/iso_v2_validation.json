@@ -1,0 +1,334 @@
+{
+  "n_items": 45,
+  "items": [
+    {
+      "gen": "mathematics/algebra/angle_2d_vectors",
+      "iso_type": "var_rename",
+      "repair": "var_rename_kept_from_exp09",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "gen": "mathematics/algebra/angle_3d_vectors",
+      "iso_type": "var_rename",
+      "repair": "var_rename_kept_from_exp09",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "gen": "mathematics/algebra/geometric_series",
+      "iso_type": "wording_only",
+      "repair": "wording_only_rephrased",
+      "pass": true,
+      "errors": [],
+      "content_word_overlap": 0.75
+    },
+    {
+      "gen": "mathematics/algebra/perp_dot_product",
+      "iso_type": "wording_only",
+      "repair": "wording_only_rephrased",
+      "pass": true,
+      "errors": [],
+      "content_word_overlap": 1.0
+    },
+    {
+      "gen": "mathematics/algebra/simple_2d_dot_product",
+      "iso_type": "var_rename",
+      "repair": "var_rename_kept_from_exp09",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "gen": "mathematics/algebra/simple_3d_dot_product",
+      "iso_type": "var_rename",
+      "repair": "var_rename_kept_from_exp09",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "gen": "mathematics/algebra/simple_multiply_set_variable",
+      "iso_type": "var_rename",
+      "repair": "var_rename_kept_from_exp09",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "gen": "mathematics/multivariable_calculus/airport_temperature",
+      "iso_type": "var_rename",
+      "repair": "var_rename_repaired",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "gen": "mathematics/multivariable_calculus/area_triangle_cross_product",
+      "iso_type": "wording_only",
+      "repair": "wording_only_rephrased",
+      "pass": true,
+      "errors": [],
+      "content_word_overlap": 1.0
+    },
+    {
+      "gen": "mathematics/multivariable_calculus/line_integral_density",
+      "iso_type": "var_rename",
+      "repair": "var_rename_kept_from_exp09",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "gen": "mathematics/multivariable_calculus/normal_vector_plane",
+      "iso_type": "var_rename",
+      "repair": "var_rename_kept_from_exp09",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "gen": "mathematics/multivariable_calculus/polar_integral",
+      "iso_type": "wording_only",
+      "repair": "wording_only_rephrased",
+      "pass": true,
+      "errors": [],
+      "content_word_overlap": 0.882
+    },
+    {
+      "gen": "mathematics/multivariable_calculus/second_order_taylor_approx",
+      "iso_type": "var_rename",
+      "repair": "var_rename_kept_from_exp09",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "gen": "mathematics/multivariable_calculus/simple_double_integral",
+      "iso_type": "wording_only",
+      "repair": "wording_only_rephrased",
+      "pass": true,
+      "errors": [],
+      "content_word_overlap": 0.857
+    },
+    {
+      "gen": "mathematics/multivariable_calculus/simple_triple_integral",
+      "iso_type": "wording_only",
+      "repair": "wording_only_rephrased",
+      "pass": true,
+      "errors": [],
+      "content_word_overlap": 0.889
+    },
+    {
+      "gen": "mathematics/multivariable_calculus/triangle_surface_integral",
+      "iso_type": "var_rename",
+      "repair": "var_rename_kept_from_exp09",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "gen": "mathematics/probability/bayes_theorem",
+      "iso_type": "var_rename",
+      "repair": "var_rename_kept_from_exp09",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "gen": "mathematics/probability/conditional_probability",
+      "iso_type": "wording_only",
+      "repair": "wording_only_rephrased",
+      "pass": true,
+      "errors": [],
+      "content_word_overlap": 0.979
+    },
+    {
+      "gen": "mathematics/probability/dependent_probability",
+      "iso_type": "var_rename",
+      "repair": "var_rename_kept_from_exp09",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "gen": "mathematics/single_variable_calculus/integration_area",
+      "iso_type": "var_rename",
+      "repair": "var_rename_kept_from_exp09",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "gen": "physics/classical_mechanics/Kinematics/velocity_and_acceleration",
+      "iso_type": "var_rename",
+      "repair": "var_rename_kept_from_exp09",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "gen": "physics/classical_mechanics/Statics/velocity_and_acceleration",
+      "iso_type": "var_rename",
+      "repair": "var_rename_kept_from_exp09",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "gen": "physics/electricity_and_magnetism/EM_problem_1",
+      "iso_type": "wording_only",
+      "repair": "wording_only_rephrased",
+      "pass": true,
+      "errors": [],
+      "content_word_overlap": 1.0
+    },
+    {
+      "gen": "physics/electricity_and_magnetism/b_field_coaxial_cable",
+      "iso_type": "var_rename",
+      "repair": "var_rename_kept_from_exp09",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "gen": "physics/electricity_and_magnetism/bfield_plane",
+      "iso_type": "var_rename",
+      "repair": "var_rename_kept_from_exp09",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "gen": "physics/electricity_and_magnetism/current_density",
+      "iso_type": "var_rename",
+      "repair": "var_rename_repaired",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "gen": "physics/electricity_and_magnetism/current_flow",
+      "iso_type": "var_rename",
+      "repair": "var_rename_kept_from_exp09",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "gen": "physics/electricity_and_magnetism/diff_eq_terminal_velocity",
+      "iso_type": "var_rename",
+      "repair": "var_rename_repaired",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "gen": "physics/electricity_and_magnetism/differential_equation",
+      "iso_type": "var_rename",
+      "repair": "var_rename_repaired",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "gen": "physics/electricity_and_magnetism/efield_nonuniform_spheres",
+      "iso_type": "var_rename",
+      "repair": "var_rename_repaired",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "gen": "physics/electricity_and_magnetism/electric_force_pointcharge",
+      "iso_type": "wording_only",
+      "repair": "wording_only_rephrased",
+      "pass": true,
+      "errors": [],
+      "content_word_overlap": 1.0
+    },
+    {
+      "gen": "physics/electricity_and_magnetism/enclosed_current",
+      "iso_type": "var_rename",
+      "repair": "var_rename_kept_from_exp09",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "gen": "physics/electricity_and_magnetism/energy_flow_coaxial_cable",
+      "iso_type": "var_rename",
+      "repair": "var_rename_kept_from_exp09",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "gen": "physics/electricity_and_magnetism/force_particle_infinite_plate",
+      "iso_type": "var_rename",
+      "repair": "var_rename_kept_from_exp09",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "gen": "physics/electricity_and_magnetism/force_per_unit_length_wire",
+      "iso_type": "var_rename",
+      "repair": "var_rename_kept_from_exp09",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "gen": "physics/electricity_and_magnetism/induced_current",
+      "iso_type": "var_rename",
+      "repair": "var_rename_kept_from_exp09",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "gen": "physics/electricity_and_magnetism/induced_emf",
+      "iso_type": "var_rename",
+      "repair": "var_rename_kept_from_exp09",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "gen": "physics/electricity_and_magnetism/lorentz_force",
+      "iso_type": "var_rename",
+      "repair": "var_rename_kept_from_exp09",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "gen": "physics/electricity_and_magnetism/magnetic_field_sheet",
+      "iso_type": "var_rename",
+      "repair": "var_rename_kept_from_exp09",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "gen": "physics/electricity_and_magnetism/magnetic_field_solenoid",
+      "iso_type": "var_rename",
+      "repair": "var_rename_kept_from_exp09",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "gen": "physics/electricity_and_magnetism/magnetic_field_toroid",
+      "iso_type": "var_rename",
+      "repair": "var_rename_kept_from_exp09",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "gen": "physics/electricity_and_magnetism/magnetic_field_wire",
+      "iso_type": "var_rename",
+      "repair": "var_rename_kept_from_exp09",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "gen": "physics/electricity_and_magnetism/potential_difference_parallel_plates",
+      "iso_type": "wording_only",
+      "repair": "wording_only_rephrased",
+      "pass": true,
+      "errors": [],
+      "content_word_overlap": 1.0
+    },
+    {
+      "gen": "physics/electricity_and_magnetism/power_flow_coaxial_cable",
+      "iso_type": "var_rename",
+      "repair": "var_rename_repaired",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "gen": "physics/electricity_and_magnetism/poynting_vector_coaxial_cable",
+      "iso_type": "var_rename",
+      "repair": "var_rename_kept_from_exp09",
+      "pass": true,
+      "errors": []
+    }
+  ],
+  "n_pass": 45,
+  "n_var_rename": 35,
+  "n_wording_only": 10,
+  "all_pass": true
+}
