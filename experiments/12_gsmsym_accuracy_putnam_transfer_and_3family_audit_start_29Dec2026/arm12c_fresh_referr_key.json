@@ -1,0 +1,210 @@
+{
+ "seed": 42,
+ "n_packets": 15,
+ "mapping": {
+  "FRESH12C_0001": {
+   "content_hash": "da38e7f60103488c5f416c155e3e502dee06b4c419d4b786ddef92c48361ee4e",
+   "role": "fresh_referr_nocontrol",
+   "occurrences": [
+    {
+     "run": "qwen3_8b_2048",
+     "id": "physics/electricity_and_magnetism/lorentz_force#0",
+     "gen": "physics/electricity_and_magnetism/lorentz_force",
+     "kind": "original"
+    },
+    {
+     "run": "qwen3_8b_4096",
+     "id": "physics/electricity_and_magnetism/lorentz_force#0",
+     "gen": "physics/electricity_and_magnetism/lorentz_force",
+     "kind": "original"
+    }
+   ]
+  },
+  "FRESH12C_0002": {
+   "content_hash": "b3718dd52e55be0bc162c982d26a5cc9d88ac4d7b7741cd010760de7213c21e7",
+   "role": "fresh_referr_nocontrol",
+   "occurrences": [
+    {
+     "run": "qwen3_8b_2048",
+     "id": "physics/electricity_and_magnetism/current_density#0",
+     "gen": "physics/electricity_and_magnetism/current_density",
+     "kind": "original"
+    },
+    {
+     "run": "qwen3_8b_4096",
+     "id": "physics/electricity_and_magnetism/current_density#0",
+     "gen": "physics/electricity_and_magnetism/current_density",
+     "kind": "original"
+    }
+   ]
+  },
+  "FRESH12C_0003": {
+   "content_hash": "5ffcd5fc4badb858d0551cdccb2baa746cd9592df52c027d5b2ef6055cf7c8bc",
+   "role": "fresh_referr_nocontrol",
+   "occurrences": [
+    {
+     "run": "qwen3_8b_2048",
+     "id": "mathematics/multivariable_calculus/triangle_surface_integral#isov2_0",
+     "gen": "mathematics/multivariable_calculus/triangle_surface_integral",
+     "kind": "iso"
+    },
+    {
+     "run": "qwen3_8b_4096",
+     "id": "mathematics/multivariable_calculus/triangle_surface_integral#isov2_0",
+     "gen": "mathematics/multivariable_calculus/triangle_surface_integral",
+     "kind": "iso"
+    }
+   ]
+  },
+  "FRESH12C_0004": {
+   "content_hash": "250f9540417efee6094f3871ae658c5dca65c35224bb85a2a0e3731f5be7bc07",
+   "role": "blind_decoy_calibration",
+   "occurrences": [
+    {
+     "run": "qwen3_14b_2048",
+     "id": "mathematics/probability/bayes_theorem#1",
+     "gen": "mathematics/probability/bayes_theorem",
+     "kind": "matched"
+    }
+   ]
+  },
+  "FRESH12C_0005": {
+   "content_hash": "afe6e9fd89339d7286c83cecf072a180fd39469be92b9d57a3bfe79238f8c52c",
+   "role": "blind_decoy_calibration",
+   "occurrences": [
+    {
+     "run": "qwen3_14b_2048",
+     "id": "physics/electricity_and_magnetism/diff_eq_terminal_velocity#1",
+     "gen": "physics/electricity_and_magnetism/diff_eq_terminal_velocity",
+     "kind": "matched"
+    }
+   ]
+  },
+  "FRESH12C_0006": {
+   "content_hash": "c75648ea6e1b795bc120f6846b232987c7050f7851498960a04e93d068745272",
+   "role": "blind_decoy_calibration",
+   "occurrences": [
+    {
+     "run": "qwen3_14b_2048",
+     "id": "mathematics/multivariable_calculus/airport_temperature#isov2_0",
+     "gen": "mathematics/multivariable_calculus/airport_temperature",
+     "kind": "iso"
+    }
+   ]
+  },
+  "FRESH12C_0007": {
+   "content_hash": "093ebe04d26f51d87b7f70745c935e4f4d21eb31a1e7d1c49bd345780c4aedfe",
+   "role": "blind_decoy_calibration",
+   "occurrences": [
+    {
+     "run": "qwen3_8b_2048",
+     "id": "physics/electricity_and_magnetism/magnetic_field_solenoid#57",
+     "gen": "physics/electricity_and_magnetism/magnetic_field_solenoid",
+     "kind": "matched"
+    }
+   ]
+  },
+  "FRESH12C_0008": {
+   "content_hash": "2eff2e87e97c9383a81704e84d2fe35c0ff7e350a214794f92ccb14ed0be94c5",
+   "role": "blind_decoy_calibration",
+   "occurrences": [
+    {
+     "run": "qwen3_14b_2048",
+     "id": "mathematics/multivariable_calculus/simple_triple_integral#26",
+     "gen": "mathematics/multivariable_calculus/simple_triple_integral",
+     "kind": "matched"
+    }
+   ]
+  },
+  "FRESH12C_0009": {
+   "content_hash": "2a45d6b6ecb232020312befd678f845ee435b71ebb15ea49fc061c3bf4b8cb13",
+   "role": "fresh_referr_nocontrol",
+   "occurrences": [
+    {
+     "run": "qwen3_8b_2048",
+     "id": "physics/electricity_and_magnetism/poynting_vector_coaxial_cable#5",
+     "gen": "physics/electricity_and_magnetism/poynting_vector_coaxial_cable",
+     "kind": "matched"
+    }
+   ]
+  },
+  "FRESH12C_0010": {
+   "content_hash": "277742f360523b4a3da6c87b59e492cbc1f8ac0e52906e3a29f2992cd6896135",
+   "role": "blind_decoy_calibration",
+   "occurrences": [
+    {
+     "run": "qwen3_14b_2048",
+     "id": "mathematics/multivariable_calculus/normal_vector_plane#isov2_0",
+     "gen": "mathematics/multivariable_calculus/normal_vector_plane",
+     "kind": "iso"
+    }
+   ]
+  },
+  "FRESH12C_0011": {
+   "content_hash": "4d41736303976297ae08396100318c18d7b4680bf2e6a44730a88ee8c00df4e6",
+   "role": "blind_decoy_calibration",
+   "occurrences": [
+    {
+     "run": "qwen3_8b_2048",
+     "id": "mathematics/multivariable_calculus/second_order_taylor_approx#isov2_0",
+     "gen": "mathematics/multivariable_calculus/second_order_taylor_approx",
+     "kind": "iso"
+    }
+   ]
+  },
+  "FRESH12C_0012": {
+   "content_hash": "58dc5575a50af3cdbea2d6a53b99c0ff1cce72ac9deb36ba91ffafe0c0d55427",
+   "role": "fresh_referr_nocontrol",
+   "occurrences": [
+    {
+     "run": "qwen3_8b_2048",
+     "id": "physics/electricity_and_magnetism/power_flow_coaxial_cable#0",
+     "gen": "physics/electricity_and_magnetism/power_flow_coaxial_cable",
+     "kind": "original"
+    },
+    {
+     "run": "qwen3_8b_4096",
+     "id": "physics/electricity_and_magnetism/power_flow_coaxial_cable#0",
+     "gen": "physics/electricity_and_magnetism/power_flow_coaxial_cable",
+     "kind": "original"
+    }
+   ]
+  },
+  "FRESH12C_0013": {
+   "content_hash": "cac634a936ca0311367dd588ac4f453ec55dc4d4a571dc73bbcfd90a2f88f8dd",
+   "role": "blind_decoy_calibration",
+   "occurrences": [
+    {
+     "run": "qwen3_8b_2048",
+     "id": "physics/classical_mechanics/Kinematics/velocity_and_acceleration#3",
+     "gen": "physics/classical_mechanics/Kinematics/velocity_and_acceleration",
+     "kind": "matched"
+    }
+   ]
+  },
+  "FRESH12C_0014": {
+   "content_hash": "438d537c3f00a725dda57331ca506fddf4f2d2e51a411cdb1d79ccda81dec745",
+   "role": "blind_decoy_calibration",
+   "occurrences": [
+    {
+     "run": "qwen3_14b_2048",
+     "id": "mathematics/multivariable_calculus/simple_triple_integral#1",
+     "gen": "mathematics/multivariable_calculus/simple_triple_integral",
+     "kind": "matched"
+    }
+   ]
+  },
+  "FRESH12C_0015": {
+   "content_hash": "48fee8c100d4143ddeb1c8801cd80a65938fd39df3c7800ddd6cdd2a8164c340",
+   "role": "blind_decoy_calibration",
+   "occurrences": [
+    {
+     "run": "qwen3_14b_2048",
+     "id": "mathematics/algebra/perp_dot_product#3",
+     "gen": "mathematics/algebra/perp_dot_product",
+     "kind": "matched"
+    }
+   ]
+  }
+ }
+}
