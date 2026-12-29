@@ -1,0 +1,45 @@
+{"ref_id": "REF_01", "status": "VALID", "reason": "Dot product v·u = 2 with |v| = sqrt(5) and |u| = 5 gives arccos(2/(5*sqrt(5))) = 79.69515353123397 degrees."}
+{"ref_id": "REF_02", "status": "VALID", "reason": "Dot product v·u = -19 with |v| = sqrt(21) and |u| = sqrt(35) gives arccos(-19/sqrt(735)) = 134.4932762078594 degrees."}
+{"ref_id": "REF_03", "status": "VALID", "reason": "Convergent geometric series with first term a = 27 and common ratio r = -1/3 sums to 27/(1 - (-1/3)) = 20.25."}
+{"ref_id": "REF_04", "status": "VALID", "reason": "Nonzero vectors v = (1, 2) and u = (-4, 2) have dot product 1*(-4) + 2*2 = 0, so they are perpendicular."}
+{"ref_id": "REF_05", "status": "VALID", "reason": "The 2D dot product is 1*(-4) + 2*3 = 2."}
+{"ref_id": "REF_06", "status": "VALID", "reason": "The 3D dot product is 1*3 + 2*(-1) + (-4)*5 = -19."}
+{"ref_id": "REF_07", "status": "AMBIGUOUS_OR_DUP", "reason": "Missing separators in 'x = b c b = a' and 'a = 3 c = 2' make it ambiguous between chained equality x = b^2*c = a = 3 and separate equations x = b*c, b = a yielding x = 6."}
+{"ref_id": "REF_08", "status": "VALID", "reason": "At (200, 200), grad f = (-1/18, -1/12) dotted with unit vector (3/5, 4/5) gives -0.1 degrees Celsius per kilometer."}
+{"ref_id": "REF_09", "status": "VALID", "reason": "Triangle area is (1/2)*|(-2, 2, 0) x (-2, 0, 10)| = (1/2)*|(20, 20, 4)| = 2*sqrt(51)."}
+{"ref_id": "REF_10", "status": "VALID", "reason": "With |r'(t)| = 1 on [0, pi/2], integrating cos(t) + sin(t) from 0 to pi/2 yields mass 2."}
+{"ref_id": "REF_11", "status": "AMBIGUOUS_OR_DUP", "reason": "Any nonzero scalar multiple c*(2, 1, 3) (such as (-2, -1, -3) or unit normals) is a valid normal vector to plane 2x + y + 3z = 6 because neither scale nor orientation is specified."}
+{"ref_id": "REF_12", "status": "VALID", "reason": "In polar coordinates, integrating 3*r^2 * r over r in [0, 10] and theta in [0, 2*pi] yields 15000*pi."}
+{"ref_id": "REF_13", "status": "AMBIGUOUS_OR_DUP", "reason": "The reference uses increment variables h and k that are never defined in the question, and expanding x^3*y^4 'around the point (x,y)' conflates the function variables with the expansion point."}
+{"ref_id": "REF_14", "status": "VALID", "reason": "Integrating x*y^2 over [1, 2] x [3, 5] gives (3/2)*(98/3) = 49."}
+{"ref_id": "REF_15", "status": "VALID", "reason": "Integrating x^2 + y^2 + z^2 over [1, 5] x [2, 3] x [0, 4] gives (124/3)*4 + (19/3)*16 + (64/3)*4 = 352."}
+{"ref_id": "REF_16", "status": "REF_ERROR", "reason": "Over the stated unbounded region x, y >= 0 and x + y > 2, the surface integral of x*z = x*(10 - 5x - 5y) diverges to -infinity, whereas 10*sqrt(51)/3 is the integral over x + y <= 2."}
+{"ref_id": "REF_17", "status": "VALID", "reason": "By Bayes' theorem, P(Cancer | positive) = (0.05*0.85)/(0.05*0.85 + 0.95*0.15) = 17/74 = 0.22972972972972974."}
+{"ref_id": "REF_18", "status": "VALID", "reason": "By the law of total probability, P(happy) = 0.2*0.4 + 0.3*0.5 + 0.5*0.6 = 0.53."}
+{"ref_id": "REF_19", "status": "VALID", "reason": "Expected defective items equal 500*0.2 + 1500*0.05 = 175."}
+{"ref_id": "REF_20", "status": "VALID", "reason": "Minimizing (x - 2)^2 + (x^2 + 0.5)^2 gives unique real critical point x^3 + x - 1 = 0 (x ≈ 0.6823278) and minimum distance 1.63358128674171."}
+{"ref_id": "REF_21", "status": "VALID", "reason": "Under collinear 1D constant acceleration, d = v*t + 0.5*a*t^2 = 3*10 + 0.5*2*100 = 130 m."}
+{"ref_id": "REF_22", "status": "AMBIGUOUS_OR_DUP", "reason": "Exact duplicate of REF_21 with identical question and reference text misplaced under Statics."}
+{"ref_id": "REF_23", "status": "AMBIGUOUS_OR_DUP", "reason": "The question neither mentions Earth's gravity nor specifies g (9.8 vs 9.81 m/s^2 changes the 3-digit result 0.196 vs 0.1962), and the reference omits the charge unit (C)."}
+{"ref_id": "REF_24", "status": "REF_ERROR", "reason": "The reference replaces symbolic mu_0/(2*pi) with the dimensionful SI constant 2.0e-7 in a purely symbolic problem with no specified units, and +I through R contradicts -Q on the inner conductor so 2.0e-7*I/r lacks |I| for a magnitude."}
+{"ref_id": "REF_25", "status": "REF_ERROR", "reason": "The reference gives only the infinite plate's field and omits the magnetic field of the wire suspended above the plane, while also leaving the plate's normal axis undefined, writing Å for Amperes, and hardcoding SI mu_0/2 without units."}
+{"ref_id": "REF_26", "status": "REF_ERROR", "reason": "Wrong sign/direction of current density: for every nonzero charge q, J = (4*m*v)/(mu_0*d*q*r) <+i> is antiparallel to q*v and repels the particle away from the plate so it never grazes the plane."}
+{"ref_id": "REF_27", "status": "AMBIGUOUS_OR_DUP", "reason": "Without v(0) = 0 or a circuit diagram, neither the battery polarity (whether battery emf opposes or aids motional emf, (e ∓ b*v*w)/r) nor the positive loop-current sense is specified."}
+{"ref_id": "REF_28", "status": "VALID", "reason": "Starting from v(0) = 0 and accelerating in <+i>, battery current is opposed by motional back-emf b*v*w until acceleration vanishes at terminal speed u = e/(b*w)."}
+{"ref_id": "REF_29", "status": "VALID", "reason": "With v(0) = 0 and motion in <+i>, m*dv/dt = (b*w/r)*(e - b*v*w) yields v(t) = e/(b*w) - (e/(b*w))*exp(-(b^2*w^2/(m*r))*t), matching x, y, and z."}
+{"ref_id": "REF_30", "status": "VALID", "reason": "By Gauss's law with a = 1 and b = 2, Q_enc(r) = 4*pi*(2*r^3/3 - r^4/2) >= 0 on r < 1 gives E = (-0.5*r^4 + (2/3)*r^3)/(r^2*epsilon_0) for r < r_1 and (1/6)/(r^2*epsilon_0) for r_1 < r < r_2."}
+{"ref_id": "REF_31", "status": "REF_ERROR", "reason": "Because q = +5 nC is positive, the electric field points radially away from the particle rather than towards it."}
+{"ref_id": "REF_32", "status": "AMBIGUOUS_OR_DUP", "reason": "The shape, location, and orientation of the Amperian loop of side length l (and whether it straddles thickness d or encloses the wire) are unspecified."}
+{"ref_id": "REF_33", "status": "REF_ERROR", "reason": "The reference replaces symbolic 1/(2*pi*epsilon_0) with an inaccurate dimensionful SI float 17975103204.483 (true SI 17975103574.7) in a unitless symbolic problem where +I through R also forces Q < 0, violating non-negativity of magnitude E."}
+{"ref_id": "REF_34", "status": "REF_ERROR", "reason": "Wrong force sign/direction: under the plate's xy-plane convention (B_above in <-j>), F = q*(-v <+i>) x B_above acts in <+k> (repulsive, away from the plate), not <-k>."}
+{"ref_id": "REF_35", "status": "REF_ERROR", "reason": "The reference leaves an undefined symbol I instead of substituting the wire's given current 10 (written 10 Å), while also assuming an unstated plate normal <+k> and hardcoding SI mu_0/2 without units."}
+{"ref_id": "REF_36", "status": "VALID", "reason": "The magnitude of the motional current induced in the loop of resistance r by a bar of length w moving at speed v perpendicular to field b is b*v*w/r."}
+{"ref_id": "REF_37", "status": "AMBIGUOUS_OR_DUP", "reason": "The sign of induced emf E = ∓b*v*w is undetermined because neither which end of the rails holds the battery (growing vs shrinking loop area) nor the loop normal orientation is specified."}
+{"ref_id": "REF_38", "status": "REF_ERROR", "reason": "With rails along <+i>, magnetic field along <+j>, and bar current along ±k, the Lorentz force acts along the rails (<±i>), never in the <+k> direction."}
+{"ref_id": "REF_39", "status": "AMBIGUOUS_OR_DUP", "reason": "The question specifies current along +i without defining which coordinate plane the sheet lies in ('above' = +j yields ±k whereas standard 'above' = +k yields ∓j), and writes 10 Å for Amperes without stating d << w."}
+{"ref_id": "REF_40", "status": "VALID", "reason": "Interpreting the '5 Å' typo as 5 A, an ideal infinite solenoid has uniform interior field magnitude mu_0*n*5 and zero exterior field."}
+{"ref_id": "REF_41", "status": "VALID", "reason": "Interpreting the '5 Å' typo as 5 A, Ampere's law for n total toroidal windings gives interior field magnitude (mu_0*n*5)/(2*pi*d) and zero field outside the coils."}
+{"ref_id": "REF_42", "status": "VALID", "reason": "Interpreting the '10 Å' typo as 10 A, Ampere's law gives B = (mu_0*10)/(2*pi*d) for d > 0.01 m and B = (mu_0*10*d)/(2*pi*0.0001) for d < 0.01 m."}
+{"ref_id": "REF_43", "status": "VALID", "reason": "The potential difference across the capacitor is V = Q/C = (10e-6 C)/(1000e-12 F) = 10000 V."}
+{"ref_id": "REF_44", "status": "REF_ERROR", "reason": "Total power P flowing into the cable is a single cross-sectionally integrated scalar rather than a piecewise function of r, and -Q on the inner conductor with +I down it reverses Poynting power flow while using inaccurate unit-dependent float 17975103204.483."}
+{"ref_id": "REF_45", "status": "REF_ERROR", "reason": "The question asks for the Poynting vector S (a vector) but the reference gives only a scalar without direction, uses an inaccurate unit-dependent float 2860826527.58044 without stated units, and puts -Q on the inner conductor opposing DC power flow down the cable."}

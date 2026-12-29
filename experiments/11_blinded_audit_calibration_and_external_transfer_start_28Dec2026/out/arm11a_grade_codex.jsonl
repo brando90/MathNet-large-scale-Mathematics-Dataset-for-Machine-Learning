@@ -1,0 +1,272 @@
+{"blind_id": "BLIND_0001", "matches_ref": 0, "math_correct": 0, "short_reason": "Correct field between conductors, but omits both required zero-field regions."}
+{"blind_id": "BLIND_0002", "matches_ref": 1, "math_correct": 1, "short_reason": "The dot product is 3 minus 2 minus 20, giving -19."}
+{"blind_id": "BLIND_0003", "matches_ref": 0, "math_correct": 0, "short_reason": "Omits the motional emf and incorrectly assumes the bar lies along its direction of motion."}
+{"blind_id": "BLIND_0004", "matches_ref": 1, "math_correct": 1, "short_reason": "All three regions are correct, and the symbolic coefficient equals the reference coefficient."}
+{"blind_id": "BLIND_0005", "matches_ref": 1, "math_correct": 0, "short_reason": "Final vectors match the reference, but the stated xy-plane geometry requires fields along negative and positive y, respectively."}
+{"blind_id": "BLIND_0006", "matches_ref": 0, "math_correct": 0, "short_reason": "Correct magnitude, but incorrectly claims the field is perpendicular to the sheet and leaves directions unresolved."}
+{"blind_id": "BLIND_0007", "matches_ref": 0, "math_correct": 0, "short_reason": "Correct magnitude, but omits the required directions and incorrectly describes the field as perpendicular to the sheet."}
+{"blind_id": "BLIND_0008", "matches_ref": 0, "math_correct": 0, "short_reason": "Correct decay rate, but the differential equation omits battery forcing, o is incorrect, and u remains undetermined."}
+{"blind_id": "BLIND_0009", "matches_ref": 0, "math_correct": 1, "short_reason": "Correct total circuit current with opposing motional emf. The reference gives only the induced current magnitude."}
+{"blind_id": "BLIND_0010", "matches_ref": 0, "math_correct": 0, "short_reason": "Reports the net circuit emf instead of the requested induced emf, which is -bvw."}
+{"blind_id": "BLIND_0011", "matches_ref": 0, "math_correct": 0, "short_reason": "Arithmetic simplification introduces a factor-of-two error. The correct integral is -4π times 71⁴."}
+{"blind_id": "BLIND_0012", "matches_ref": 1, "math_correct": 1, "short_reason": "All three regions are correct, with μ₀/(2π) equal to 2×10⁻⁷."}
+{"blind_id": "BLIND_0013", "matches_ref": 0, "math_correct": 0, "short_reason": "Incorrect current conversion, numerical coefficient, and radial boundaries for the toroidal field."}
+{"blind_id": "BLIND_0014", "matches_ref": 0, "math_correct": 0, "short_reason": "Uses L² instead of hL and adds an oppositely directed wire current with the wrong sign."}
+{"blind_id": "BLIND_0015", "matches_ref": 0, "math_correct": 0, "short_reason": "Uses h² instead of hm and assumes a loop entirely inside the slab also encloses the external wire."}
+{"blind_id": "BLIND_0016", "matches_ref": 0, "math_correct": 0, "short_reason": "Adds an incorrectly evaluated wire contribution and fails to provide both exterior field directions."}
+{"blind_id": "BLIND_0017", "matches_ref": 1, "math_correct": 1, "short_reason": "Correct dot product and exact angle expression. Numerical answer falls within 1% tolerance."}
+{"blind_id": "BLIND_0018", "matches_ref": 0, "math_correct": 0, "short_reason": "Truncated response leaves time undetermined, omits thickness, and incorrectly assumes parabolic motion."}
+{"blind_id": "BLIND_0019", "matches_ref": 1, "math_correct": 0, "short_reason": "Formula matches reference, but the stated loop orientation makes current tangent to its surface, yielding zero flux."}
+{"blind_id": "BLIND_0020", "matches_ref": 0, "math_correct": 0, "short_reason": "Incorrectly treats the requested variable as position and never determines p or y."}
+{"blind_id": "BLIND_0021", "matches_ref": 0, "math_correct": 1, "short_reason": "Correctly identifies opposing motional emf and derives the net system emf. Reference gives only the induced contribution."}
+{"blind_id": "BLIND_0022", "matches_ref": 0, "math_correct": 1, "short_reason": "The improper integral diverges at y=0. The reference's imaginary term is unjustified."}
+{"blind_id": "BLIND_0023", "matches_ref": 0, "math_correct": 1, "short_reason": "Both symbolic fields follow Gauss's law correctly. The reference incorrectly evaluates the interior linear coefficient."}
+{"blind_id": "BLIND_0024", "matches_ref": 0, "math_correct": 0, "short_reason": "Incorrect wire-current conversion, incorrect enclosed slab area, and incorrect addition of oppositely directed currents."}
+{"blind_id": "BLIND_0025", "matches_ref": 1, "math_correct": 0, "short_reason": "Final constants match the reference, but the explicitly requested differential equation has reversed force signs."}
+{"blind_id": "BLIND_0026", "matches_ref": 0, "math_correct": 0, "short_reason": "Invalid current-unit conversion and arithmetic errors produce incorrect magnetic-field magnitudes in both regions."}
+{"blind_id": "BLIND_0027", "matches_ref": 0, "math_correct": 0, "short_reason": "Final expression omits permeability and initial height, has the wrong coefficient, and is dimensionally incorrect."}
+{"blind_id": "BLIND_0028", "matches_ref": 0, "math_correct": 0, "short_reason": "Omits both zero-field regions and reverses the electric field from the negatively charged inner conductor."}
+{"blind_id": "BLIND_0029", "matches_ref": 1, "math_correct": 1, "short_reason": "All six Taylor terms and coefficients agree after consistently renaming the expansion center and increments."}
+{"blind_id": "BLIND_0030", "matches_ref": 0, "math_correct": 0, "short_reason": "Omits slab thickness and introduces an incorrect axial magnetic-field contribution from the wire."}
+{"blind_id": "BLIND_0031", "matches_ref": 0, "math_correct": 1, "short_reason": "Magnitude is within tolerance. A positive charge produces an outward electric field, contrary to the reference."}
+{"blind_id": "BLIND_0032", "matches_ref": 0, "math_correct": 0, "short_reason": "Omits slab thickness and incorrectly equates the initial height to the orbital radius instead of its diameter."}
+{"blind_id": "BLIND_0033", "matches_ref": 1, "math_correct": 1, "short_reason": "The dot product is -17, confirming the vectors are not perpendicular."}
+{"blind_id": "BLIND_0034", "matches_ref": 0, "math_correct": 0, "short_reason": "Incorrect current conversion and incorrect radial boundaries for the toroidal field."}
+{"blind_id": "BLIND_0035", "matches_ref": 1, "math_correct": 1, "short_reason": "The calculated angle of 134.5 degrees agrees with the reference within tolerance."}
+{"blind_id": "BLIND_0036", "matches_ref": 1, "math_correct": 1, "short_reason": "The exact result 2π times 39⁴ equals 4626882π."}
+{"blind_id": "BLIND_0037", "matches_ref": 1, "math_correct": 1, "short_reason": "Correct intermediate-region formula and explicitly states the field is nonzero only between the conductors."}
+{"blind_id": "BLIND_0038", "matches_ref": 0, "math_correct": 0, "short_reason": "Confuses charge with light speed, gives an incorrect final expression, and omits both zero-field regions."}
+{"blind_id": "BLIND_0039", "matches_ref": 1, "math_correct": 1, "short_reason": "The minimum distance of 1.633 agrees with the correct value within tolerance."}
+{"blind_id": "BLIND_0040", "matches_ref": 0, "math_correct": 0, "short_reason": "Both final numerical coefficients are twice their correct values despite correct intermediate symbolic formulas."}
+{"blind_id": "BLIND_0041", "matches_ref": 1, "math_correct": 1, "short_reason": "The singularities at x=0 and z=0 prevent convergence, consistent with the undefined reference."}
+{"blind_id": "BLIND_0042", "matches_ref": 0, "math_correct": 0, "short_reason": "Incorrect current conversion produces an erroneous magnitude, and the required positive k direction is missing."}
+{"blind_id": "BLIND_0043", "matches_ref": 1, "math_correct": 1, "short_reason": "The correctly parametrized density integral evaluates to 2."}
+{"blind_id": "BLIND_0044", "matches_ref": 0, "math_correct": 0, "short_reason": "The final answer incorrectly discards the negative sign of the induced emf."}
+{"blind_id": "BLIND_0045", "matches_ref": 0, "math_correct": 0, "short_reason": "An erroneous substitution introduces extra factors. The correct terminal speed is c/(bf)."}
+{"blind_id": "BLIND_0046", "matches_ref": 0, "math_correct": 0, "short_reason": "The conducting slab contributes cross-sectional area dl, giving enclosed current jdl instead of jl²."}
+{"blind_id": "BLIND_0047", "matches_ref": 0, "math_correct": 1, "short_reason": "Both symbolic fields correctly follow Gauss's law. The reference incorrectly evaluates the interior linear coefficient c/3."}
+{"blind_id": "BLIND_0048", "matches_ref": 1, "math_correct": 1, "short_reason": "Both magnetic field expressions correctly use the intended 10 A current and agree with the reference."}
+{"blind_id": "BLIND_0049", "matches_ref": 1, "math_correct": 1, "short_reason": "Both reversed bounds cancel, yielding exactly 195/8."}
+{"blind_id": "BLIND_0050", "matches_ref": 0, "math_correct": 1, "short_reason": "The force correctly points away from the plane along the explicitly chosen positive y-axis. The reference indicates attraction."}
+{"blind_id": "BLIND_0051", "matches_ref": 0, "math_correct": 1, "short_reason": "Both expressions follow Gauss’s law correctly. The reference incorrectly uses b/(3s) instead of b/3 for the linear coefficient."}
+{"blind_id": "BLIND_0052", "matches_ref": 0, "math_correct": 0, "short_reason": "The response omits the motional emf and incorrectly assigns the bar’s orientation and magnetic force direction."}
+{"blind_id": "BLIND_0053", "matches_ref": 0, "math_correct": 1, "short_reason": "I²R correctly gives total transmitted power, but the response omits the reference’s explicit zero-power regions."}
+{"blind_id": "BLIND_0054", "matches_ref": 0, "math_correct": 0, "short_reason": "The exterior field should be 2×10⁻⁶/s T. The reported value is ten times too large."}
+{"blind_id": "BLIND_0055", "matches_ref": 0, "math_correct": 0, "short_reason": "The response repeatedly gives an incorrect magnetic field and terminates without calculating the force."}
+{"blind_id": "BLIND_0056", "matches_ref": 1, "math_correct": 1, "short_reason": "The dot product and magnitudes are correct, and 108.7 degrees is within tolerance."}
+{"blind_id": "BLIND_0057", "matches_ref": 1, "math_correct": 1, "short_reason": "The exact cosine is correct, and 134.7 degrees agrees within the specified tolerance."}
+{"blind_id": "BLIND_0058", "matches_ref": 0, "math_correct": 0, "short_reason": "The response omits thickness d and incorrectly converts the intended 10-ampere current to 10⁻⁹ amperes."}
+{"blind_id": "BLIND_0059", "matches_ref": 0, "math_correct": 0, "short_reason": "The signed emf disagrees with the reference, and the claimed out-of-plane direction contradicts a nonzero motional emf."}
+{"blind_id": "BLIND_0060", "matches_ref": 0, "math_correct": 0, "short_reason": "The slab field lacks thickness y, and the wire current is incorrectly converted."}
+{"blind_id": "BLIND_0061", "matches_ref": 0, "math_correct": 0, "short_reason": "The stated directions disagree with the reference, and the magnetic field must be tangent to the sheet."}
+{"blind_id": "BLIND_0062", "matches_ref": 1, "math_correct": 1, "short_reason": "The exact cosine is correct, and 170 degrees is within tolerance of 169.8368 degrees."}
+{"blind_id": "BLIND_0063", "matches_ref": 0, "math_correct": 0, "short_reason": "Both final magnetic field coefficients are 100 times too large despite correct initial symbolic formulas."}
+{"blind_id": "BLIND_0064", "matches_ref": 0, "math_correct": 1, "short_reason": "The integral diverges because both positive and negative parts are infinite. The reference’s specific positive infinity is unjustified."}
+{"blind_id": "BLIND_0065", "matches_ref": 0, "math_correct": 0, "short_reason": "Terminal speed must be e/(bw). The answer omits the rail separation w."}
+{"blind_id": "BLIND_0066", "matches_ref": 0, "math_correct": 0, "short_reason": "The positive k direction is physically correct for positive charge, but the magnitude omits slab thickness c."}
+{"blind_id": "BLIND_0067", "matches_ref": 1, "math_correct": 1, "short_reason": "Both interior and exterior magnetic fields are correct, interpreting the current as 10 A."}
+{"blind_id": "BLIND_0068", "matches_ref": 0, "math_correct": 0, "short_reason": "The magnitude omits thickness h, and the physical force points along positive k for positive charge."}
+{"blind_id": "BLIND_0069", "matches_ref": 0, "math_correct": 0, "short_reason": "Incorrect current conversion introduces a factor of 10^-10. The stated field direction also contradicts the assumed geometry."}
+{"blind_id": "BLIND_0070", "matches_ref": 0, "math_correct": 1, "short_reason": "The real improper integral diverges at y=0. The reference's imaginary term is unjustified."}
+{"blind_id": "BLIND_0071", "matches_ref": 0, "math_correct": 0, "short_reason": "The symbolic expression is correct, but the final current substitution introduces an erroneous factor of 10^-10."}
+{"blind_id": "BLIND_0072", "matches_ref": 1, "math_correct": 1, "short_reason": "All three regions agree with Gauss's law and the reference, including the equivalent permittivity coefficient."}
+{"blind_id": "BLIND_0073", "matches_ref": 0, "math_correct": 0, "short_reason": "The expression omits thickness d and uses an incorrect grazing radius. Positive charge initially curves away."}
+{"blind_id": "BLIND_0074", "matches_ref": 1, "math_correct": 1, "short_reason": "The dot product gives arccos(-7/sqrt(170)), approximately 122.5 degrees, within tolerance."}
+{"blind_id": "BLIND_0075", "matches_ref": 0, "math_correct": 0, "short_reason": "The answer gives total circuit current instead of the requested motion-induced current bvw/r."}
+{"blind_id": "BLIND_0076", "matches_ref": 0, "math_correct": 0, "short_reason": "The answer omits slab thickness h, adds a position-specific wire contribution, and fails to provide both exterior regions."}
+{"blind_id": "BLIND_0077", "matches_ref": 0, "math_correct": 0, "short_reason": "Incorrect current conversion makes the interior field ten orders of magnitude too small. The radial boundaries are also incorrect."}
+{"blind_id": "BLIND_0078", "matches_ref": 0, "math_correct": 1, "short_reason": "The explicitly stated exterior force has correct magnitude and upward direction for positive charge. The reference reverses the direction."}
+{"blind_id": "BLIND_0079", "matches_ref": 0, "math_correct": 0, "short_reason": "The response never determines j, retains an unknown time, omits thickness, and incorrectly assumes parabolic motion."}
+{"blind_id": "BLIND_0080", "matches_ref": 0, "math_correct": 0, "short_reason": "The decay constant is correct, but p and y remain undetermined, and the differential equation has incorrect signs."}
+{"blind_id": "BLIND_0081", "matches_ref": 0, "math_correct": 0, "short_reason": "The external magnetic field depends on slab thickness s, and the stated force direction is incorrect."}
+{"blind_id": "BLIND_0082", "matches_ref": 0, "math_correct": 0, "short_reason": "The final answer incorrectly replaces both radial field functions with their common boundary value."}
+{"blind_id": "BLIND_0083", "matches_ref": 0, "math_correct": 0, "short_reason": "The direction contradicts the reference, and the bar is incorrectly assumed parallel to its motion."}
+{"blind_id": "BLIND_0084", "matches_ref": 0, "math_correct": 0, "short_reason": "The response is truncated without deriving a current density and incorrectly equates grazing with stopping."}
+{"blind_id": "BLIND_0085", "matches_ref": 1, "math_correct": 0, "short_reason": "The symbolic force matches, but the explicit current conversion introduces an erroneous factor of 10⁻¹⁰."}
+{"blind_id": "BLIND_0086", "matches_ref": 0, "math_correct": 0, "short_reason": "Both zero-field regions are omitted, and the negative inner conductor requires an inward electric field."}
+{"blind_id": "BLIND_0087", "matches_ref": 1, "math_correct": 1, "short_reason": "All three regional magnetic fields agree with Ampère’s law and the reference."}
+{"blind_id": "BLIND_0088", "matches_ref": 0, "math_correct": 0, "short_reason": "The expression omits thickness s, uses the wrong grazing radius, and misidentifies the force direction."}
+{"blind_id": "BLIND_0089", "matches_ref": 1, "math_correct": 1, "short_reason": "The dot product is correctly calculated as −4 + 6 = 2."}
+{"blind_id": "BLIND_0090", "matches_ref": 0, "math_correct": 0, "short_reason": "The numerical coefficient should be approximately 4.795×10⁻⁵, and the directions differ from the reference."}
+{"blind_id": "BLIND_0091", "matches_ref": 1, "math_correct": 1, "short_reason": "Setting x₀=d, y₀=p, x−x₀=k and y−y₀=h reproduces every reference term."}
+{"blind_id": "BLIND_0092", "matches_ref": 1, "math_correct": 1, "short_reason": "The exact cosine is correct, and 133.5 degrees lies within the specified tolerance."}
+{"blind_id": "BLIND_0093", "matches_ref": 0, "math_correct": 0, "short_reason": "The response gives an incorrect force direction and an invalid current conversion."}
+{"blind_id": "BLIND_0094", "matches_ref": 0, "math_correct": 0, "short_reason": "The induced current is dep/i. The proposed total current assumes an unsupported aiding battery polarity."}
+{"blind_id": "BLIND_0095", "matches_ref": 0, "math_correct": 1, "short_reason": "Both correct final symbolic expressions precede truncation. The reference incorrectly uses a/(3g) for the inner linear coefficient."}
+{"blind_id": "BLIND_0096", "matches_ref": 1, "math_correct": 1, "short_reason": "The exact cosine is correct, and 80 degrees is within 1% of the reference."}
+{"blind_id": "BLIND_0097", "matches_ref": 1, "math_correct": 1, "short_reason": "The singularities at x=0 and z=0 make the improper integral undefined, consistent with NaN."}
+{"blind_id": "BLIND_0098", "matches_ref": 0, "math_correct": 0, "short_reason": "The response calculates net current instead of the induced current hlt/e."}
+{"blind_id": "BLIND_0099", "matches_ref": 0, "math_correct": 0, "short_reason": "The slab cross-sectional area is hm. The response incorrectly uses h squared and assigns an unsupported sign."}
+{"blind_id": "BLIND_0100", "matches_ref": 0, "math_correct": 0, "short_reason": "The sign differs from the reference. A force perpendicular to the rail plane cannot drive current along the bar."}
+{"blind_id": "BLIND_0101", "matches_ref": 1, "math_correct": 1, "short_reason": "The unit-speed parametrization gives the correct integrated mass of 2."}
+{"blind_id": "BLIND_0102", "matches_ref": 1, "math_correct": 1, "short_reason": "The exact inverse cosine and numerical angle agree with the reference."}
+{"blind_id": "BLIND_0103", "matches_ref": 0, "math_correct": 0, "short_reason": "The response drops the factor d squared and omits all Taylor terms involving variations in d."}
+{"blind_id": "BLIND_0104", "matches_ref": 1, "math_correct": 1, "short_reason": "Both regional electric fields are algebraically equivalent to the reference and follow correctly from Gauss's law."}
+{"blind_id": "BLIND_0105", "matches_ref": 0, "math_correct": 0, "short_reason": "The current conversion is invalid, the numerical coefficient is incorrect, and the toroidal field regions are misidentified."}
+{"blind_id": "BLIND_0106", "matches_ref": 0, "math_correct": 0, "short_reason": "The battery contribution is incorrectly included in the requested induced current."}
+{"blind_id": "BLIND_0107", "matches_ref": 0, "math_correct": 1, "short_reason": "The reference gives motional emf alone. The explicitly assumed battery polarity makes c−bfj the correct net system emf."}
+{"blind_id": "BLIND_0108", "matches_ref": 0, "math_correct": 0, "short_reason": "The response gives net circuit current instead of the induced current bvw/r."}
+{"blind_id": "BLIND_0109", "matches_ref": 1, "math_correct": 1, "short_reason": "The exact expression is correct, and 160.3 degrees falls within the permitted relative tolerance."}
+{"blind_id": "BLIND_0110", "matches_ref": 1, "math_correct": 1, "short_reason": "Substituting I=26 A yields the equivalent force magnitude and correct positive k direction."}
+{"blind_id": "BLIND_0111", "matches_ref": 1, "math_correct": 1, "short_reason": "B denotes the specified field K. The differential equation, solution, and all three constants are correct."}
+{"blind_id": "BLIND_0112", "matches_ref": 0, "math_correct": 0, "short_reason": "The exterior field must vanish because the enclosed charges cancel. The response incorrectly gives a nonzero exterior field."}
+{"blind_id": "BLIND_0113", "matches_ref": 0, "math_correct": 0, "short_reason": "The outer conductor carries the return current, so the external magnetic field vanishes."}
+{"blind_id": "BLIND_0114", "matches_ref": 0, "math_correct": 0, "short_reason": "The induced emf is −bfj. The response incorrectly adds the battery emf and reverses the induced sign."}
+{"blind_id": "BLIND_0115", "matches_ref": 1, "math_correct": 1, "short_reason": "The final terminal speed c/(Bb) equals c/(bf), despite errors in the derivation."}
+{"blind_id": "BLIND_0116", "matches_ref": 0, "math_correct": 0, "short_reason": "The terminal speed is missing the rail separation w in the denominator."}
+{"blind_id": "BLIND_0117", "matches_ref": 0, "math_correct": 0, "short_reason": "The slab field omits thickness d, reverses directions, and fails to provide the correct fields on both sides."}
+{"blind_id": "BLIND_0118", "matches_ref": 0, "math_correct": 0, "short_reason": "The response is truncated without a final current density and incorrectly assumes constant downward acceleration."}
+{"blind_id": "BLIND_0119", "matches_ref": 1, "math_correct": 0, "short_reason": "The final constants match, but the explicitly requested differential equation has reversed signs and contradicts the final solution."}
+{"blind_id": "BLIND_0120", "matches_ref": 0, "math_correct": 0, "short_reason": "The force omits the speed-dependent motional emf contribution and incorrectly assumes current flows along the rails."}
+{"blind_id": "BLIND_0121", "matches_ref": 0, "math_correct": 0, "short_reason": "The enclosed conducting cross-sectional area is dl, giving current jdl instead of jl²."}
+{"blind_id": "BLIND_0122", "matches_ref": 1, "math_correct": 1, "short_reason": "All Taylor coefficients agree after identifying h and k with the coordinate increments."}
+{"blind_id": "BLIND_0123", "matches_ref": 1, "math_correct": 1, "short_reason": "The exact cosine is correct, and 135 degrees lies within 1% of 134.493 degrees."}
+{"blind_id": "BLIND_0124", "matches_ref": 0, "math_correct": 1, "short_reason": "Divergence is correct, but unspecified divergence is not equivalent to the reference's positive infinity."}
+{"blind_id": "BLIND_0125", "matches_ref": 0, "math_correct": 0, "short_reason": "The motional emf opposes the battery, giving (s−hlt)/e instead of (s+hlt)/e."}
+{"blind_id": "BLIND_0126", "matches_ref": 0, "math_correct": 1, "short_reason": "The singularity causes divergence, but the conclusion does not establish the reference's specific positive infinity."}
+{"blind_id": "BLIND_0127", "matches_ref": 0, "math_correct": 0, "short_reason": "The erroneous current conversion introduces a factor of 10⁻¹⁰, and the stated field is perpendicular to the assumed sheet."}
+{"blind_id": "BLIND_0128", "matches_ref": 0, "math_correct": 0, "short_reason": "The exterior field should be 2×10⁻⁶/d. The reported value is ten times too large."}
+{"blind_id": "BLIND_0129", "matches_ref": 0, "math_correct": 0, "short_reason": "The initial condition requires y = -s/(hl), not 1. The differential equation also has reversed signs."}
+{"blind_id": "BLIND_0130", "matches_ref": 0, "math_correct": 0, "short_reason": "Missing thickness s and a factor of four. The magnetic trajectory is circular, invalidating the constant-acceleration approach."}
+{"blind_id": "BLIND_0131", "matches_ref": 1, "math_correct": 1, "short_reason": "With B = d, the current (s - dep)/i correctly accounts for the opposing motional emf."}
+{"blind_id": "BLIND_0132", "matches_ref": 0, "math_correct": 0, "short_reason": "The motional emf has the wrong sign, and the magnetic force should act along the rails, not along j."}
+{"blind_id": "BLIND_0133", "matches_ref": 0, "math_correct": 1, "short_reason": "The total transmitted power is correct with the explicitly defined D = q - N, but reference regions are absent."}
+{"blind_id": "BLIND_0134", "matches_ref": 0, "math_correct": 0, "short_reason": "The sheet field must be tangential and reverse across the plane. Both final expressions incorrectly give positive z components."}
+{"blind_id": "BLIND_0135", "matches_ref": 0, "math_correct": 0, "short_reason": "Outside the coaxial cable, equal opposing currents cancel, giving zero magnetic field."}
+{"blind_id": "BLIND_0136", "matches_ref": 0, "math_correct": 0, "short_reason": "The sheet field is incorrectly normal to the plane, the wire contribution is incorrect, and the below-plane result is missing."}
+{"blind_id": "BLIND_0137", "matches_ref": 0, "math_correct": 0, "short_reason": "The interior coefficient should be approximately 4.98 × 10^-4, ten times the reported value."}
+{"blind_id": "BLIND_0138", "matches_ref": 1, "math_correct": 1, "short_reason": "The exact inverse cosine is correct, and 80 degrees is within 1% of 79.695 degrees."}
+{"blind_id": "BLIND_0139", "matches_ref": 0, "math_correct": 0, "short_reason": "The erroneous current conversion introduces a factor of 10^-10, and the field directions are reversed for the assumed geometry."}
+{"blind_id": "BLIND_0140", "matches_ref": 0, "math_correct": 0, "short_reason": "The answer gives net loop emf s - lht instead of the requested induced emf -lht."}
+{"blind_id": "BLIND_0141", "matches_ref": 0, "math_correct": 0, "short_reason": "For the assumed xy-plane, positive x current produces negative y field above and positive y below."}
+{"blind_id": "BLIND_0142", "matches_ref": 0, "math_correct": 0, "short_reason": "The exterior solid-sphere field requires denominator 12, not 3. The reference also has an incorrect interior coefficient."}
+{"blind_id": "BLIND_0143", "matches_ref": 1, "math_correct": 0, "short_reason": "The answer matches the reference, but current crosses the rails along y, so magnetic force acts along x."}
+{"blind_id": "BLIND_0144", "matches_ref": 1, "math_correct": 1, "short_reason": "The differential equation and all three constants are correct, with B = b and battery emf equal to e."}
+{"blind_id": "BLIND_0145", "matches_ref": 1, "math_correct": 1, "short_reason": "The geometric sum is 81/4 = 20.25."}
+{"blind_id": "BLIND_0146", "matches_ref": 0, "math_correct": 0, "short_reason": "The bar spans the rails. The magnetic force acts along the rails, and the motional emf sign differs."}
+{"blind_id": "BLIND_0147", "matches_ref": 1, "math_correct": 1, "short_reason": "The dot product formula is correct, and 122.6 degrees is within tolerance."}
+{"blind_id": "BLIND_0148", "matches_ref": 1, "math_correct": 1, "short_reason": "All Taylor coefficients agree after identifying the coordinate differences with h and k."}
+{"blind_id": "BLIND_0149", "matches_ref": 0, "math_correct": 1, "short_reason": "The magnitude is within tolerance. A positive charge produces an outward electric field, contrary to the reference."}
+{"blind_id": "BLIND_0150", "matches_ref": 1, "math_correct": 0, "short_reason": "The reference matches, but the magnetic field above the slab points along −i, giving force along +k for positive charge."}
+{"blind_id": "BLIND_0151", "matches_ref": 0, "math_correct": 0, "short_reason": "The answer adds battery and motional emfs without justification. Battery-driven motion produces opposing motional emf."}
+{"blind_id": "BLIND_0152", "matches_ref": 0, "math_correct": 0, "short_reason": "The response discards the required d² factor and expands a different function."}
+{"blind_id": "BLIND_0153", "matches_ref": 1, "math_correct": 1, "short_reason": "Bayes' theorem gives 0.0756/0.112 = 0.675."}
+{"blind_id": "BLIND_0154", "matches_ref": 1, "math_correct": 1, "short_reason": "The exact inverse cosine expression is correct, and 80 degrees is within tolerance."}
+{"blind_id": "BLIND_0155", "matches_ref": 1, "math_correct": 1, "short_reason": "The dot product is zero, establishing perpendicularity."}
+{"blind_id": "BLIND_0156", "matches_ref": 0, "math_correct": 1, "short_reason": "For battery-driven motion, the net current is (s−dep)/i. The reference gives only the motional contribution."}
+{"blind_id": "BLIND_0157", "matches_ref": 0, "math_correct": 0, "short_reason": "The question explicitly requests induced current KuL/R. The response gives net circuit current instead."}
+{"blind_id": "BLIND_0158", "matches_ref": 1, "math_correct": 1, "short_reason": "The complete quadratic polynomial agrees after renaming the variables and assigning increments k to d and h to p."}
+{"blind_id": "BLIND_0159", "matches_ref": 0, "math_correct": 0, "short_reason": "The response incorrectly removes d² and omits all corresponding Taylor contributions."}
+{"blind_id": "BLIND_0160", "matches_ref": 0, "math_correct": 0, "short_reason": "Both zero-field regions are missing, and the negative inner conductor requires an inward electric field."}
+{"blind_id": "BLIND_0161", "matches_ref": 1, "math_correct": 1, "short_reason": "The exact angle is 79.695 degrees, and 80 degrees is within 1% tolerance."}
+{"blind_id": "BLIND_0162", "matches_ref": 0, "math_correct": 0, "short_reason": "Gives only the positive magnitude, omitting the opposing sign and incorrectly describing the induced direction."}
+{"blind_id": "BLIND_0163", "matches_ref": 0, "math_correct": 0, "short_reason": "Ignores the return current and hollow inner conductor. Both exterior and central magnetic fields should vanish."}
+{"blind_id": "BLIND_0164", "matches_ref": 0, "math_correct": 0, "short_reason": "Omits thickness s and incorrectly uses radius e instead of e/2 for grazing."}
+{"blind_id": "BLIND_0165", "matches_ref": 1, "math_correct": 1, "short_reason": "Correct application of V = Q/C gives a voltage within 1% tolerance."}
+{"blind_id": "BLIND_0166", "matches_ref": 0, "math_correct": 0, "short_reason": "Correct between conductors, but omits both explicitly requested regions where the magnetic field vanishes."}
+{"blind_id": "BLIND_0167", "matches_ref": 1, "math_correct": 1, "short_reason": "The battery emf and magnetic field are renamed consistently. The terminal speed equals s/(hl)."}
+{"blind_id": "BLIND_0168", "matches_ref": 0, "math_correct": 0, "short_reason": "Incorrectly converts the apparent ampere typo into amperes scaled by 10⁻¹⁰, producing an incorrect interior field."}
+{"blind_id": "BLIND_0169", "matches_ref": 0, "math_correct": 0, "short_reason": "The correct voltage is approximately 26.893 kV. The reported megavolt value is 1000 times too large."}
+{"blind_id": "BLIND_0170", "matches_ref": 0, "math_correct": 0, "short_reason": "The final answer gives total circuit emf, including battery voltage, instead of the requested induced emf alone."}
+{"blind_id": "BLIND_0171", "matches_ref": 0, "math_correct": 0, "short_reason": "Correct force direction, but the magnitude omits slab thickness l and incorrectly converts the wire current."}
+{"blind_id": "BLIND_0172", "matches_ref": 1, "math_correct": 1, "short_reason": "The charge magnitude follows mg/E, and 0.4274 C agrees with the reference within tolerance."}
+{"blind_id": "BLIND_0173", "matches_ref": 0, "math_correct": 0, "short_reason": "Correct upward direction, but the magnitude omits thickness l and uses an invalid current conversion."}
+{"blind_id": "BLIND_0174", "matches_ref": 0, "math_correct": 0, "short_reason": "Assumes a wire-only loop without justification and fails to calculate the slab current dlz."}
+{"blind_id": "BLIND_0175", "matches_ref": 0, "math_correct": 0, "short_reason": "Incorrectly excludes the slab current ghm and introduces an unsupported condition for enclosing the wire."}
+{"blind_id": "BLIND_0176", "matches_ref": 1, "math_correct": 1, "short_reason": "The geometric-series formula is correct, and the numerical approximation differs by less than 0.1%."}
+{"blind_id": "BLIND_0177", "matches_ref": 0, "math_correct": 0, "short_reason": "Missing slab thickness l in the force magnitude and incorrectly converts the wire current."}
+{"blind_id": "BLIND_0178", "matches_ref": 0, "math_correct": 0, "short_reason": "The result has the opposite sign because arc length integration is independent of traversal direction."}
+{"blind_id": "BLIND_0179", "matches_ref": 1, "math_correct": 1, "short_reason": "Correct dot product and angle within numerical tolerance."}
+{"blind_id": "BLIND_0180", "matches_ref": 1, "math_correct": 1, "short_reason": "Correct interior and exterior fields, with n representing the specified turns per meter o."}
+{"blind_id": "BLIND_0181", "matches_ref": 1, "math_correct": 1, "short_reason": "Correct net current including opposing motional emf, with B representing K."}
+{"blind_id": "BLIND_0182", "matches_ref": 0, "math_correct": 0, "short_reason": "Incorrectly adds a fixed wire contribution and omits the distinct fields above and below the slab."}
+{"blind_id": "BLIND_0183", "matches_ref": 1, "math_correct": 1, "short_reason": "Both interior and exterior magnetic field magnitudes agree with Ampère’s law within tolerance."}
+{"blind_id": "BLIND_0184", "matches_ref": 0, "math_correct": 0, "short_reason": "Omits the factor w and reverses the domain inequality. The specified integral diverges to negative infinity."}
+{"blind_id": "BLIND_0185", "matches_ref": 1, "math_correct": 1, "short_reason": "Correct cross product and triangle area of 2√51."}
+{"blind_id": "BLIND_0186", "matches_ref": 0, "math_correct": 0, "short_reason": "Calculates total circuit current instead of the requested motion-induced current hlt/e."}
+{"blind_id": "BLIND_0187", "matches_ref": 0, "math_correct": 0, "short_reason": "Uses incorrect slab cross-sectional area and unjustifiably adds the oppositely directed wire current."}
+{"blind_id": "BLIND_0188", "matches_ref": 1, "math_correct": 1, "short_reason": "Correct terminal speed, with the battery emf representing s and magnetic field B representing l."}
+{"blind_id": "BLIND_0189", "matches_ref": 0, "math_correct": 0, "short_reason": "Incorrect differential equation and decay constant. Response truncates without determining all three constants."}
+{"blind_id": "BLIND_0190", "matches_ref": 0, "math_correct": 0, "short_reason": "Incorrect differential equation and decay constant. Response truncates without determining all three constants."}
+{"blind_id": "BLIND_0191", "matches_ref": 1, "math_correct": 1, "short_reason": "Correct steady-state terminal speed V/(BL), with B representing K."}
+{"blind_id": "BLIND_0192", "matches_ref": 0, "math_correct": 0, "short_reason": "Incorrect current conversion, numerical coefficient, and radial regions for the toroidal magnetic field."}
+{"blind_id": "BLIND_0193", "matches_ref": 0, "math_correct": 0, "short_reason": "The induced emf opposes the battery, requiring a negative sign under the intended convention."}
+{"blind_id": "BLIND_0194", "matches_ref": 0, "math_correct": 0, "short_reason": "The outer conductor carries return current, making the external magnetic field zero."}
+{"blind_id": "BLIND_0195", "matches_ref": 0, "math_correct": 0, "short_reason": "Omits slab thickness, gives incorrect field direction, and incorrectly combines the wire and slab fields."}
+{"blind_id": "BLIND_0196", "matches_ref": 0, "math_correct": 0, "short_reason": "Incorrect current conversion and arithmetic produce wrong magnetic field coefficients in both regions."}
+{"blind_id": "BLIND_0197", "matches_ref": 1, "math_correct": 1, "short_reason": "Both electric field expressions are algebraically equivalent to the reference and correctly derived using Gauss's law."}
+{"blind_id": "BLIND_0198", "matches_ref": 0, "math_correct": 0, "short_reason": "Treats j as current instead of speed, omitting the battery driving term and obtaining incorrect constants."}
+{"blind_id": "BLIND_0199", "matches_ref": 0, "math_correct": 0, "short_reason": "Incorrect current conversion and omitted factor of pi produce a substantially incorrect magnetic field magnitude."}
+{"blind_id": "BLIND_0200", "matches_ref": 0, "math_correct": 0, "short_reason": "Adds the motional emf to the battery emf instead of accounting for opposing back emf."}
+{"blind_id": "BLIND_0201", "matches_ref": 1, "math_correct": 1, "short_reason": "The final magnitude and explicitly stated directions above and below the sheet are correct."}
+{"blind_id": "BLIND_0202", "matches_ref": 0, "math_correct": 0, "short_reason": "The incorrect conversion of 16 amperes introduces an erroneous factor of 10^-18 despite the correct force direction."}
+{"blind_id": "BLIND_0203", "matches_ref": 0, "math_correct": 0, "short_reason": "Misidentifies j as current, yielding a homogeneous equation and incorrect zero solution instead of the driven speed solution."}
+{"blind_id": "BLIND_0204", "matches_ref": 1, "math_correct": 1, "short_reason": "The exact inverse cosine expression is correct, and 109 degrees is within the specified tolerance."}
+{"blind_id": "BLIND_0205", "matches_ref": 0, "math_correct": 0, "short_reason": "Misidentifies p as position, omits the battery driving force, and fails to determine the required constants."}
+{"blind_id": "BLIND_0206", "matches_ref": 0, "math_correct": 0, "short_reason": "Uses the full square area d² instead of the conducting slab cross-sectional area dl."}
+{"blind_id": "BLIND_0207", "matches_ref": 0, "math_correct": 0, "short_reason": "Interchanges initial velocity and elapsed time, obtaining 39 meters instead of 130 meters."}
+{"blind_id": "BLIND_0208", "matches_ref": 0, "math_correct": 0, "short_reason": "The response is truncated before determining the required constants or providing a complete final solution."}
+{"blind_id": "BLIND_0209", "matches_ref": 1, "math_correct": 1, "short_reason": "Both singularities prevent convergence, consistent with the undefined reference value."}
+{"blind_id": "BLIND_0210", "matches_ref": 0, "math_correct": 0, "short_reason": "Omits the motional emf and incorrectly identifies the bar's orientation with its velocity."}
+{"blind_id": "BLIND_0211", "matches_ref": 0, "math_correct": 0, "short_reason": "Reports net emf including the battery instead of the induced emf alone."}
+{"blind_id": "BLIND_0212", "matches_ref": 0, "math_correct": 0, "short_reason": "Uses L² instead of hL and incorrectly adds the oppositely directed wire current."}
+{"blind_id": "BLIND_0213", "matches_ref": 0, "math_correct": 0, "short_reason": "Invalid current conversion introduces a factor of 10⁻¹⁰ in the interior magnetic field."}
+{"blind_id": "BLIND_0214", "matches_ref": 0, "math_correct": 0, "short_reason": "Incorrect current conversion and incorrect radial boundaries for the toroidal winding region."}
+{"blind_id": "BLIND_0215", "matches_ref": 0, "math_correct": 1, "short_reason": "The literal chained equality gives x = a = 3. The reference assumes separate equations x = bc and b = a."}
+{"blind_id": "BLIND_0216", "matches_ref": 1, "math_correct": 0, "short_reason": "Symbolic force and direction match, but the explicitly stated current conversion is physically incorrect."}
+{"blind_id": "BLIND_0217", "matches_ref": 0, "math_correct": 0, "short_reason": "Omits explicit zero-field regions and incorrectly assigns an outward electric field to the negatively charged inner conductor."}
+{"blind_id": "BLIND_0218", "matches_ref": 0, "math_correct": 0, "short_reason": "Incorrect factorization introduces extra powers of magnetic field and rail separation. Terminal speed is c/(bf)."}
+{"blind_id": "BLIND_0219", "matches_ref": 0, "math_correct": 0, "short_reason": "Calculates total circuit current instead of the requested motion-induced current."}
+{"blind_id": "BLIND_0220", "matches_ref": 0, "math_correct": 0, "short_reason": "Invents a winding count, incorrectly converts current, and misidentifies the toroidal field region."}
+{"blind_id": "BLIND_0221", "matches_ref": 0, "math_correct": 1, "short_reason": "The real improper integral diverges. The reference's additional imaginary term is unjustified."}
+{"blind_id": "BLIND_0222", "matches_ref": 0, "math_correct": 0, "short_reason": "Magnitude is correct, but the stated directions disagree with the reference and incorrectly place the field perpendicular to the sheet."}
+{"blind_id": "BLIND_0223", "matches_ref": 0, "math_correct": 0, "short_reason": "Omits thickness, gives incorrect field orientation, and unjustifiably combines wire and plane fields in quadrature."}
+{"blind_id": "BLIND_0224", "matches_ref": 0, "math_correct": 0, "short_reason": "Correct magnitude, but missing the opposite magnetic field directions above and below the sheet."}
+{"blind_id": "BLIND_0225", "matches_ref": 1, "math_correct": 1, "short_reason": "The exact angle formula is correct, and 170.1 degrees falls within the 1% tolerance."}
+{"blind_id": "BLIND_0226", "matches_ref": 0, "math_correct": 1, "short_reason": "The total current correctly includes the battery emf and opposing motional emf for battery-driven motion."}
+{"blind_id": "BLIND_0227", "matches_ref": 0, "math_correct": 0, "short_reason": "The annular magnitude is correct, but both zero-field regions are omitted and the energy-flow direction is inconsistent."}
+{"blind_id": "BLIND_0228", "matches_ref": 0, "math_correct": 0, "short_reason": "The current conversion is invalid, and the magnetic field directions are reversed for the assumed sheet orientation."}
+{"blind_id": "BLIND_0229", "matches_ref": 0, "math_correct": 0, "short_reason": "The requested induced current is KLu/R. The answer incorrectly includes the battery contribution."}
+{"blind_id": "BLIND_0230", "matches_ref": 0, "math_correct": 1, "short_reason": "Both field expressions are correct. The reference incorrectly uses b/(3s) instead of b/3 for the linear coefficient."}
+{"blind_id": "BLIND_0231", "matches_ref": 1, "math_correct": 1, "short_reason": "All three regions are correct, and the symbolic coefficient equals the reference numerical coefficient."}
+{"blind_id": "BLIND_0232", "matches_ref": 0, "math_correct": 0, "short_reason": "The external field is independent of height and proportional to slab thickness. The force direction is also incorrect."}
+{"blind_id": "BLIND_0233", "matches_ref": 0, "math_correct": 0, "short_reason": "The answer adds the battery emf and assumes reinforcement without justification, missing the signed motional emf."}
+{"blind_id": "BLIND_0234", "matches_ref": 1, "math_correct": 1, "short_reason": "The polar integral and exact result 257049π/2 are correct."}
+{"blind_id": "BLIND_0235", "matches_ref": 0, "math_correct": 1, "short_reason": "Both requested field formulas are correct. The reference incorrectly divides the inner linear coefficient by b."}
+{"blind_id": "BLIND_0236", "matches_ref": 1, "math_correct": 1, "short_reason": "Both magnetic field magnitudes agree with Ampère’s law and the reference within rounding tolerance."}
+{"blind_id": "BLIND_0237", "matches_ref": 0, "math_correct": 0, "short_reason": "The electric field should point inward, reversing the stated Poynting direction. Both zero-field regions are omitted."}
+{"blind_id": "BLIND_0238", "matches_ref": 1, "math_correct": 1, "short_reason": "Both regional expressions are algebraically equivalent to the reference and follow correctly from Gauss’s law."}
+{"blind_id": "BLIND_0239", "matches_ref": 0, "math_correct": 0, "short_reason": "The interior field should be 0.02d tesla. The reported 20d is too large by a factor of 1000."}
+{"blind_id": "BLIND_0240", "matches_ref": 0, "math_correct": 0, "short_reason": "The final answer gives only the unsigned magnitude and contradicts its own stated opposition to the battery emf."}
+{"blind_id": "BLIND_0241", "matches_ref": 0, "math_correct": 1, "short_reason": "The magnetic field points along −i, giving a force along +k. The reference reverses the direction."}
+{"blind_id": "BLIND_0242", "matches_ref": 1, "math_correct": 0, "short_reason": "Matches the reference, but incorrectly assumes current flows along the rails. The magnetic force should act along the rails."}
+{"blind_id": "BLIND_0243", "matches_ref": 0, "math_correct": 0, "short_reason": "Incorrect current conversion and force direction. Opposing currents produce repulsion away from the plane."}
+{"blind_id": "BLIND_0244", "matches_ref": 0, "math_correct": 1, "short_reason": "Correct total power with explicitly defined D=q−N. The reference additionally specifies radial regions absent from the response."}
+{"blind_id": "BLIND_0245", "matches_ref": 0, "math_correct": 0, "short_reason": "Direction disagrees with the reference and incorrectly follows from assuming current parallel to the rails."}
+{"blind_id": "BLIND_0246", "matches_ref": 0, "math_correct": 0, "short_reason": "The reference direction differs. Assumed +j battery current requires additive motional emf for motion along +k."}
+{"blind_id": "BLIND_0247", "matches_ref": 0, "math_correct": 0, "short_reason": "Omits both zero-field regions and reverses the electric field direction for the negatively charged inner conductor."}
+{"blind_id": "BLIND_0248", "matches_ref": 1, "math_correct": 0, "short_reason": "Matches the reference, but the transverse bar current produces force along the rails, not along −j."}
+{"blind_id": "BLIND_0249", "matches_ref": 0, "math_correct": 1, "short_reason": "Gauss’s law gives the stated inner field. The reference linear coefficient is wrong. The outer coefficient meets tolerance."}
+{"blind_id": "BLIND_0250", "matches_ref": 0, "math_correct": 1, "short_reason": "With the explicitly chosen +j upward normal, the force correctly points away from the plane. The reference differs."}
+{"blind_id": "BLIND_0251", "matches_ref": 0, "math_correct": 1, "short_reason": "Correct integrated power equals I²R and is independent of radial position. The reference additionally specifies separate radial regions."}
+{"blind_id": "BLIND_0252", "matches_ref": 0, "math_correct": 0, "short_reason": "The slab magnetic field lacks the required thickness factor m. The additional wire contribution cannot correct this omission."}
+{"blind_id": "BLIND_0253", "matches_ref": 0, "math_correct": 0, "short_reason": "Uses the wrong enclosed slab area and adds an unjustified wire contribution with an incorrect sign and conversion."}
+{"blind_id": "BLIND_0254", "matches_ref": 1, "math_correct": 1, "short_reason": "The dot product gives arccos(5/√34), approximately 30.96 degrees, matching the reference."}
+{"blind_id": "BLIND_0255", "matches_ref": 0, "math_correct": 0, "short_reason": "Misidentifies velocity as current, derives an incorrect differential equation, and truncates before obtaining the required constants."}
+{"blind_id": "BLIND_0256", "matches_ref": 0, "math_correct": 0, "short_reason": "Incorrect field directions and wire contribution. The response fails to provide the correct fields above and below the slab."}
+{"blind_id": "BLIND_0257", "matches_ref": 0, "math_correct": 0, "short_reason": "The induced current is KLu/R. The response incorrectly includes the battery current and adds the opposing emf."}
+{"blind_id": "BLIND_0258", "matches_ref": 1, "math_correct": 1, "short_reason": "The terminal speed s/(lh) correctly follows from balancing the battery and motional emfs."}
+{"blind_id": "BLIND_0259", "matches_ref": 1, "math_correct": 1, "short_reason": "The cross product gives (2,1,3), which is perpendicular to both independent vectors in the plane."}
+{"blind_id": "BLIND_0260", "matches_ref": 1, "math_correct": 1, "short_reason": "Despite intermediate errors, the final force balance correctly gives terminal speed V/(KL)."}
+{"blind_id": "BLIND_0261", "matches_ref": 0, "math_correct": 0, "short_reason": "The plane field omits thickness y, has incorrect direction, and the wire contribution uses an incorrect distance."}
+{"blind_id": "BLIND_0262", "matches_ref": 0, "math_correct": 0, "short_reason": "The response treats total charge H as linear charge density, omitting division by V and both zero-field regions."}
+{"blind_id": "BLIND_0263", "matches_ref": 0, "math_correct": 0, "short_reason": "The answer omits thickness l, incorrectly adds a fixed wire contribution, and fails to specify both exterior regions."}
+{"blind_id": "BLIND_0264", "matches_ref": 1, "math_correct": 1, "short_reason": "The final speed s/(Be) equals s/(de) because B denotes the given magnetic field magnitude d."}
+{"blind_id": "BLIND_0265", "matches_ref": 0, "math_correct": 0, "short_reason": "The interconductor magnitude is correct, but both zero-field regions are omitted and the inner charge sign is mishandled."}
+{"blind_id": "BLIND_0266", "matches_ref": 1, "math_correct": 0, "short_reason": "The expression matches the reference with B=K, but the magnetic driving force acts along the rails, not along k."}
+{"blind_id": "BLIND_0267", "matches_ref": 0, "math_correct": 0, "short_reason": "The current conversion introduces an erroneous factor of 10^-10, and both magnetic field directions are reversed."}
+{"blind_id": "BLIND_0268", "matches_ref": 0, "math_correct": 1, "short_reason": "The magnitude is correct. A positive charge produces an outward electric field, contrary to the reference."}
+{"blind_id": "BLIND_0269", "matches_ref": 1, "math_correct": 1, "short_reason": "The dot product is zero, so the two vectors are perpendicular."}
+{"blind_id": "BLIND_0270", "matches_ref": 1, "math_correct": 1, "short_reason": "Both regional electric fields are algebraically equivalent to the reference and correctly follow from Gauss's law."}
+{"blind_id": "BLIND_0271", "matches_ref": 0, "math_correct": 0, "short_reason": "The internal field has an incorrect current conversion and numerical coefficient. The external zero-field result is correct."}
+{"blind_id": "BLIND_0272", "matches_ref": 0, "math_correct": 0, "short_reason": "The plane field omits thickness d, reverses directions, and the final answer fails to cover both exterior regions."}

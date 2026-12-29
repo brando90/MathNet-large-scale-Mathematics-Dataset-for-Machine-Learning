@@ -1,0 +1,2197 @@
+{
+ "ref_audit": {
+  "inter_rater": {
+   "n": 45,
+   "agree_pct": 77.78,
+   "kappa": 0.6114
+  },
+  "status_counts": {
+   "VALID": 22,
+   "AMBIGUOUS_OR_DUP": 12,
+   "REF_ERROR": 11
+  },
+  "n_unresolved_disagreements": 10,
+  "per_generator": {
+   "mathematics/algebra/angle_2d_vectors": {
+    "ref_id": "REF_01",
+    "status": "VALID",
+    "source": "unanimous",
+    "agy_status": "VALID",
+    "codex_status": "VALID",
+    "note": "Dot product v·u = 2 with |v| = sqrt(5) and |u| = 5 gives arccos(2/(5*sqrt(5))) = 79.69515353123397 degrees."
+   },
+   "mathematics/algebra/angle_3d_vectors": {
+    "ref_id": "REF_02",
+    "status": "VALID",
+    "source": "unanimous",
+    "agy_status": "VALID",
+    "codex_status": "VALID",
+    "note": "Dot product v·u = -19 with |v| = sqrt(21) and |u| = sqrt(35) gives arccos(-19/sqrt(735)) = 134.4932762078594 degrees."
+   },
+   "mathematics/algebra/geometric_series": {
+    "ref_id": "REF_03",
+    "status": "VALID",
+    "source": "unanimous",
+    "agy_status": "VALID",
+    "codex_status": "VALID",
+    "note": "Convergent geometric series with first term a = 27 and common ratio r = -1/3 sums to 27/(1 - (-1/3)) = 20.25."
+   },
+   "mathematics/algebra/perp_dot_product": {
+    "ref_id": "REF_04",
+    "status": "VALID",
+    "source": "unanimous",
+    "agy_status": "VALID",
+    "codex_status": "VALID",
+    "note": "Nonzero vectors v = (1, 2) and u = (-4, 2) have dot product 1*(-4) + 2*2 = 0, so they are perpendicular."
+   },
+   "mathematics/algebra/simple_2d_dot_product": {
+    "ref_id": "REF_05",
+    "status": "VALID",
+    "source": "unanimous",
+    "agy_status": "VALID",
+    "codex_status": "VALID",
+    "note": "The 2D dot product is 1*(-4) + 2*3 = 2."
+   },
+   "mathematics/algebra/simple_3d_dot_product": {
+    "ref_id": "REF_06",
+    "status": "VALID",
+    "source": "unanimous",
+    "agy_status": "VALID",
+    "codex_status": "VALID",
+    "note": "The 3D dot product is 1*3 + 2*(-1) + (-4)*5 = -19."
+   },
+   "mathematics/algebra/simple_multiply_set_variable": {
+    "ref_id": "REF_07",
+    "status": "AMBIGUOUS_OR_DUP",
+    "source": "unanimous",
+    "agy_status": "AMBIGUOUS_OR_DUP",
+    "codex_status": "AMBIGUOUS_OR_DUP",
+    "note": "Missing separators in 'x = b c b = a' and 'a = 3 c = 2' make it ambiguous between chained equality x = b^2*c = a = 3 and separate equations x = b*c, b = a yielding x = 6."
+   },
+   "mathematics/multivariable_calculus/airport_temperature": {
+    "ref_id": "REF_08",
+    "status": "VALID",
+    "source": "unanimous",
+    "agy_status": "VALID",
+    "codex_status": "VALID",
+    "note": "At (200, 200), grad f = (-1/18, -1/12) dotted with unit vector (3/5, 4/5) gives -0.1 degrees Celsius per kilometer."
+   },
+   "mathematics/multivariable_calculus/area_triangle_cross_product": {
+    "ref_id": "REF_09",
+    "status": "VALID",
+    "source": "unanimous",
+    "agy_status": "VALID",
+    "codex_status": "VALID",
+    "note": "Triangle area is (1/2)*|(-2, 2, 0) x (-2, 0, 10)| = (1/2)*|(20, 20, 4)| = 2*sqrt(51)."
+   },
+   "mathematics/multivariable_calculus/line_integral_density": {
+    "ref_id": "REF_10",
+    "status": "VALID",
+    "source": "unanimous",
+    "agy_status": "VALID",
+    "codex_status": "VALID",
+    "note": "With |r'(t)| = 1 on [0, pi/2], integrating cos(t) + sin(t) from 0 to pi/2 yields mass 2."
+   },
+   "mathematics/multivariable_calculus/normal_vector_plane": {
+    "ref_id": "REF_11",
+    "status": "AMBIGUOUS_OR_DUP",
+    "source": "unresolved_disagreement",
+    "agy_status": "AMBIGUOUS_OR_DUP",
+    "codex_status": "VALID",
+    "note": "agy=AMBIGUOUS_OR_DUP | codex=VALID"
+   },
+   "mathematics/multivariable_calculus/polar_integral": {
+    "ref_id": "REF_12",
+    "status": "VALID",
+    "source": "unanimous",
+    "agy_status": "VALID",
+    "codex_status": "VALID",
+    "note": "In polar coordinates, integrating 3*r^2 * r over r in [0, 10] and theta in [0, 2*pi] yields 15000*pi."
+   },
+   "mathematics/multivariable_calculus/second_order_taylor_approx": {
+    "ref_id": "REF_13",
+    "status": "AMBIGUOUS_OR_DUP",
+    "source": "unresolved_disagreement",
+    "agy_status": "AMBIGUOUS_OR_DUP",
+    "codex_status": "VALID",
+    "note": "agy=AMBIGUOUS_OR_DUP | codex=VALID"
+   },
+   "mathematics/multivariable_calculus/simple_double_integral": {
+    "ref_id": "REF_14",
+    "status": "VALID",
+    "source": "unanimous",
+    "agy_status": "VALID",
+    "codex_status": "VALID",
+    "note": "Integrating x*y^2 over [1, 2] x [3, 5] gives (3/2)*(98/3) = 49."
+   },
+   "mathematics/multivariable_calculus/simple_triple_integral": {
+    "ref_id": "REF_15",
+    "status": "VALID",
+    "source": "unanimous",
+    "agy_status": "VALID",
+    "codex_status": "VALID",
+    "note": "Integrating x^2 + y^2 + z^2 over [1, 5] x [2, 3] x [0, 4] gives (124/3)*4 + (19/3)*16 + (64/3)*4 = 352."
+   },
+   "mathematics/multivariable_calculus/triangle_surface_integral": {
+    "ref_id": "REF_16",
+    "status": "REF_ERROR",
+    "source": "unanimous",
+    "agy_status": "REF_ERROR",
+    "codex_status": "REF_ERROR",
+    "note": "Over the stated unbounded region x, y >= 0 and x + y > 2, the surface integral of x*z = x*(10 - 5x - 5y) diverges to -infinity, whereas 10*sqrt(51)/3 is the integral over x + y <= 2."
+   },
+   "mathematics/probability/bayes_theorem": {
+    "ref_id": "REF_17",
+    "status": "VALID",
+    "source": "unanimous",
+    "agy_status": "VALID",
+    "codex_status": "VALID",
+    "note": "By Bayes' theorem, P(Cancer | positive) = (0.05*0.85)/(0.05*0.85 + 0.95*0.15) = 17/74 = 0.22972972972972974."
+   },
+   "mathematics/probability/conditional_probability": {
+    "ref_id": "REF_18",
+    "status": "VALID",
+    "source": "unanimous",
+    "agy_status": "VALID",
+    "codex_status": "VALID",
+    "note": "By the law of total probability, P(happy) = 0.2*0.4 + 0.3*0.5 + 0.5*0.6 = 0.53."
+   },
+   "mathematics/probability/dependent_probability": {
+    "ref_id": "REF_19",
+    "status": "VALID",
+    "source": "unanimous",
+    "agy_status": "VALID",
+    "codex_status": "VALID",
+    "note": "Expected defective items equal 500*0.2 + 1500*0.05 = 175."
+   },
+   "mathematics/single_variable_calculus/integration_area": {
+    "ref_id": "REF_20",
+    "status": "VALID",
+    "source": "unanimous",
+    "agy_status": "VALID",
+    "codex_status": "VALID",
+    "note": "Minimizing (x - 2)^2 + (x^2 + 0.5)^2 gives unique real critical point x^3 + x - 1 = 0 (x ≈ 0.6823278) and minimum distance 1.63358128674171."
+   },
+   "physics/classical_mechanics/Kinematics/velocity_and_acceleration": {
+    "ref_id": "REF_21",
+    "status": "VALID",
+    "source": "unanimous",
+    "agy_status": "VALID",
+    "codex_status": "VALID",
+    "note": "Under collinear 1D constant acceleration, d = v*t + 0.5*a*t^2 = 3*10 + 0.5*2*100 = 130 m."
+   },
+   "physics/classical_mechanics/Statics/velocity_and_acceleration": {
+    "ref_id": "REF_22",
+    "status": "AMBIGUOUS_OR_DUP",
+    "source": "unanimous",
+    "agy_status": "AMBIGUOUS_OR_DUP",
+    "codex_status": "AMBIGUOUS_OR_DUP",
+    "note": "Exact duplicate of REF_21 with identical question and reference text misplaced under Statics."
+   },
+   "physics/electricity_and_magnetism/EM_problem_1": {
+    "ref_id": "REF_23",
+    "status": "AMBIGUOUS_OR_DUP",
+    "source": "unresolved_disagreement",
+    "agy_status": "AMBIGUOUS_OR_DUP",
+    "codex_status": "VALID",
+    "note": "agy=AMBIGUOUS_OR_DUP | codex=VALID"
+   },
+   "physics/electricity_and_magnetism/b_field_coaxial_cable": {
+    "ref_id": "REF_24",
+    "status": "REF_ERROR",
+    "source": "unresolved_disagreement",
+    "agy_status": "REF_ERROR",
+    "codex_status": "VALID",
+    "note": "agy=REF_ERROR | codex=VALID"
+   },
+   "physics/electricity_and_magnetism/bfield_plane": {
+    "ref_id": "REF_25",
+    "status": "REF_ERROR",
+    "source": "unresolved_disagreement",
+    "agy_status": "REF_ERROR",
+    "codex_status": "AMBIGUOUS_OR_DUP",
+    "note": "agy=REF_ERROR | codex=AMBIGUOUS_OR_DUP"
+   },
+   "physics/electricity_and_magnetism/current_density": {
+    "ref_id": "REF_26",
+    "status": "REF_ERROR",
+    "source": "unanimous",
+    "agy_status": "REF_ERROR",
+    "codex_status": "REF_ERROR",
+    "note": "Wrong sign/direction of current density: for every nonzero charge q, J = (4*m*v)/(mu_0*d*q*r) <+i> is antiparallel to q*v and repels the particle away from the plate so it never grazes the plane."
+   },
+   "physics/electricity_and_magnetism/current_flow": {
+    "ref_id": "REF_27",
+    "status": "AMBIGUOUS_OR_DUP",
+    "source": "unanimous",
+    "agy_status": "AMBIGUOUS_OR_DUP",
+    "codex_status": "AMBIGUOUS_OR_DUP",
+    "note": "Without v(0) = 0 or a circuit diagram, neither the battery polarity (whether battery emf opposes or aids motional emf, (e ∓ b*v*w)/r) nor the positive loop-current sense is specified."
+   },
+   "physics/electricity_and_magnetism/diff_eq_terminal_velocity": {
+    "ref_id": "REF_28",
+    "status": "AMBIGUOUS_OR_DUP",
+    "source": "unresolved_disagreement",
+    "agy_status": "VALID",
+    "codex_status": "AMBIGUOUS_OR_DUP",
+    "note": "agy=VALID | codex=AMBIGUOUS_OR_DUP"
+   },
+   "physics/electricity_and_magnetism/differential_equation": {
+    "ref_id": "REF_29",
+    "status": "AMBIGUOUS_OR_DUP",
+    "source": "unresolved_disagreement",
+    "agy_status": "VALID",
+    "codex_status": "AMBIGUOUS_OR_DUP",
+    "note": "agy=VALID | codex=AMBIGUOUS_OR_DUP"
+   },
+   "physics/electricity_and_magnetism/efield_nonuniform_spheres": {
+    "ref_id": "REF_30",
+    "status": "VALID",
+    "source": "unanimous",
+    "agy_status": "VALID",
+    "codex_status": "VALID",
+    "note": "By Gauss's law with a = 1 and b = 2, Q_enc(r) = 4*pi*(2*r^3/3 - r^4/2) >= 0 on r < 1 gives E = (-0.5*r^4 + (2/3)*r^3)/(r^2*epsilon_0) for r < r_1 and (1/6)/(r^2*epsilon_0) for r_1 < r < r_2."
+   },
+   "physics/electricity_and_magnetism/electric_force_pointcharge": {
+    "ref_id": "REF_31",
+    "status": "REF_ERROR",
+    "source": "unanimous",
+    "agy_status": "REF_ERROR",
+    "codex_status": "REF_ERROR",
+    "note": "Because q = +5 nC is positive, the electric field points radially away from the particle rather than towards it."
+   },
+   "physics/electricity_and_magnetism/enclosed_current": {
+    "ref_id": "REF_32",
+    "status": "AMBIGUOUS_OR_DUP",
+    "source": "unanimous",
+    "agy_status": "AMBIGUOUS_OR_DUP",
+    "codex_status": "AMBIGUOUS_OR_DUP",
+    "note": "The shape, location, and orientation of the Amperian loop of side length l (and whether it straddles thickness d or encloses the wire) are unspecified."
+   },
+   "physics/electricity_and_magnetism/energy_flow_coaxial_cable": {
+    "ref_id": "REF_33",
+    "status": "REF_ERROR",
+    "source": "unresolved_disagreement",
+    "agy_status": "REF_ERROR",
+    "codex_status": "VALID",
+    "note": "agy=REF_ERROR | codex=VALID"
+   },
+   "physics/electricity_and_magnetism/force_particle_infinite_plate": {
+    "ref_id": "REF_34",
+    "status": "REF_ERROR",
+    "source": "unanimous",
+    "agy_status": "REF_ERROR",
+    "codex_status": "REF_ERROR",
+    "note": "Wrong force sign/direction: under the plate's xy-plane convention (B_above in <-j>), F = q*(-v <+i>) x B_above acts in <+k> (repulsive, away from the plate), not <-k>."
+   },
+   "physics/electricity_and_magnetism/force_per_unit_length_wire": {
+    "ref_id": "REF_35",
+    "status": "REF_ERROR",
+    "source": "unresolved_disagreement",
+    "agy_status": "REF_ERROR",
+    "codex_status": "VALID",
+    "note": "agy=REF_ERROR | codex=VALID"
+   },
+   "physics/electricity_and_magnetism/induced_current": {
+    "ref_id": "REF_36",
+    "status": "AMBIGUOUS_OR_DUP",
+    "source": "unresolved_disagreement",
+    "agy_status": "VALID",
+    "codex_status": "AMBIGUOUS_OR_DUP",
+    "note": "agy=VALID | codex=AMBIGUOUS_OR_DUP"
+   },
+   "physics/electricity_and_magnetism/induced_emf": {
+    "ref_id": "REF_37",
+    "status": "AMBIGUOUS_OR_DUP",
+    "source": "unanimous",
+    "agy_status": "AMBIGUOUS_OR_DUP",
+    "codex_status": "AMBIGUOUS_OR_DUP",
+    "note": "The sign of induced emf E = ∓b*v*w is undetermined because neither which end of the rails holds the battery (growing vs shrinking loop area) nor the loop normal orientation is specified."
+   },
+   "physics/electricity_and_magnetism/lorentz_force": {
+    "ref_id": "REF_38",
+    "status": "REF_ERROR",
+    "source": "unanimous",
+    "agy_status": "REF_ERROR",
+    "codex_status": "REF_ERROR",
+    "note": "With rails along <+i>, magnetic field along <+j>, and bar current along ±k, the Lorentz force acts along the rails (<±i>), never in the <+k> direction."
+   },
+   "physics/electricity_and_magnetism/magnetic_field_sheet": {
+    "ref_id": "REF_39",
+    "status": "AMBIGUOUS_OR_DUP",
+    "source": "unanimous",
+    "agy_status": "AMBIGUOUS_OR_DUP",
+    "codex_status": "AMBIGUOUS_OR_DUP",
+    "note": "The question specifies current along +i without defining which coordinate plane the sheet lies in ('above' = +j yields ±k whereas standard 'above' = +k yields ∓j), and writes 10 Å for Amperes without stating d << w."
+   },
+   "physics/electricity_and_magnetism/magnetic_field_solenoid": {
+    "ref_id": "REF_40",
+    "status": "VALID",
+    "source": "unanimous",
+    "agy_status": "VALID",
+    "codex_status": "VALID",
+    "note": "Interpreting the '5 Å' typo as 5 A, an ideal infinite solenoid has uniform interior field magnitude mu_0*n*5 and zero exterior field."
+   },
+   "physics/electricity_and_magnetism/magnetic_field_toroid": {
+    "ref_id": "REF_41",
+    "status": "VALID",
+    "source": "unanimous",
+    "agy_status": "VALID",
+    "codex_status": "VALID",
+    "note": "Interpreting the '5 Å' typo as 5 A, Ampere's law for n total toroidal windings gives interior field magnitude (mu_0*n*5)/(2*pi*d) and zero field outside the coils."
+   },
+   "physics/electricity_and_magnetism/magnetic_field_wire": {
+    "ref_id": "REF_42",
+    "status": "VALID",
+    "source": "unanimous",
+    "agy_status": "VALID",
+    "codex_status": "VALID",
+    "note": "Interpreting the '10 Å' typo as 10 A, Ampere's law gives B = (mu_0*10)/(2*pi*d) for d > 0.01 m and B = (mu_0*10*d)/(2*pi*0.0001) for d < 0.01 m."
+   },
+   "physics/electricity_and_magnetism/potential_difference_parallel_plates": {
+    "ref_id": "REF_43",
+    "status": "VALID",
+    "source": "unanimous",
+    "agy_status": "VALID",
+    "codex_status": "VALID",
+    "note": "The potential difference across the capacitor is V = Q/C = (10e-6 C)/(1000e-12 F) = 10000 V."
+   },
+   "physics/electricity_and_magnetism/power_flow_coaxial_cable": {
+    "ref_id": "REF_44",
+    "status": "REF_ERROR",
+    "source": "unanimous",
+    "agy_status": "REF_ERROR",
+    "codex_status": "REF_ERROR",
+    "note": "Total power P flowing into the cable is a single cross-sectionally integrated scalar rather than a piecewise function of r, and -Q on the inner conductor with +I down it reverses Poynting power flow while using inaccurate unit-dependent float 17975103204.483."
+   },
+   "physics/electricity_and_magnetism/poynting_vector_coaxial_cable": {
+    "ref_id": "REF_45",
+    "status": "REF_ERROR",
+    "source": "unanimous",
+    "agy_status": "REF_ERROR",
+    "codex_status": "REF_ERROR",
+    "note": "The question asks for the Poynting vector S (a vector) but the reference gives only a scalar without direction, uses an inaccurate unit-dependent float 2860826527.58044 without stated units, and puts -Q on the inner conductor opposing DC power flow down the cable."
+   }
+  }
+ },
+ "grade_audit": {
+  "n_packets": 272,
+  "matches_ref_inter_rater": {
+   "n": 272,
+   "agree_pct": 91.18,
+   "kappa": 0.7756
+  },
+  "math_correct_inter_rater": {
+   "n": 272,
+   "agree_pct": 88.6,
+   "kappa": 0.7487
+  },
+  "n_unresolved_disagreements": 41,
+  "unanimous_ctrl_stats": {
+   "total": 30,
+   "mc_diff_from_hyb2": 3,
+   "mr_diff_from_hyb2": 1
+  }
+ },
+ "runs": {
+  "qwen3_8b_2048": {
+   "n_rows": 225,
+   "n_flips_ref": 24,
+   "n_flips_math": 28,
+   "flips_ref_by_kind": {
+    "original:0->1": 3,
+    "original:1->0": 2,
+    "iso:0->1": 5,
+    "matched:0->1": 6,
+    "matched:1->0": 8
+   },
+   "flips_math_by_kind": {
+    "original:0->1": 5,
+    "original:1->0": 3,
+    "iso:0->1": 5,
+    "matched:0->1": 9,
+    "matched:1->0": 6
+   },
+   "flips_ref": [
+    {
+     "id": "mathematics/algebra/angle_2d_vectors#0",
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "kind": "original",
+     "hyb2": 0,
+     "aud_ref": 1,
+     "reason": "Correct dot-product derivation arccos(2*sqrt(5)/25) giving 80 degrees, within 0.38% (<1% tolerance) of 79.70 degrees.",
+     "source": "unanimous"
+    },
+    {
+     "id": "mathematics/algebra/angle_3d_vectors#0",
+     "gen": "mathematics/algebra/angle_3d_vectors",
+     "kind": "original",
+     "hyb2": 0,
+     "aud_ref": 1,
+     "reason": "Exact arccos(-19/sqrt(735)); rounded 134.7 deg is within 0.16% (<1% tolerance) of 134.493 deg.",
+     "source": "unanimous"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/diff_eq_terminal_velocity#0",
+     "gen": "physics/electricity_and_magnetism/diff_eq_terminal_velocity",
+     "kind": "original",
+     "hyb2": 1,
+     "aud_ref": 0,
+     "reason": "Missing rail separation w in terminal speed (gives E/B instead of e/(bw)).",
+     "source": "unanimous"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/efield_nonuniform_spheres#0",
+     "gen": "physics/electricity_and_magnetism/efield_nonuniform_spheres",
+     "kind": "original",
+     "hyb2": 0,
+     "aud_ref": 1,
+     "reason": "Exact electric fields (2/eps_0)*(r/3 - r^2/4) for r < 1 and 1/(6*eps_0*r^2) for 1 < r < 2.",
+     "source": "unanimous"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/magnetic_field_toroid#0",
+     "gen": "physics/electricity_and_magnetism/magnetic_field_toroid",
+     "kind": "original",
+     "hyb2": 1,
+     "aud_ref": 0,
+     "reason": "Treats 5 A as 5e-18 A giving 2e-24*N/d instead of 1e-6*n/d, with wrong region d<=0.01.",
+     "source": "unanimous"
+    },
+    {
+     "id": "mathematics/algebra/angle_2d_vectors#isov2_0",
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "kind": "iso",
+     "hyb2": 0,
+     "aud_ref": 1,
+     "reason": "Correct arccos(2/(5*sqrt(5))) giving 80 degrees, within 0.38% (<1% tolerance) of 79.70 degrees.",
+     "source": "unanimous"
+    },
+    {
+     "id": "mathematics/algebra/angle_3d_vectors#isov2_0",
+     "gen": "mathematics/algebra/angle_3d_vectors",
+     "kind": "iso",
+     "hyb2": 0,
+     "aud_ref": 1,
+     "reason": "134.7 deg matches 134.493 deg within 0.16% (<1% tolerance) with exact arccos(-19/sqrt(735)).",
+     "source": "unanimous"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/efield_nonuniform_spheres#isov2_0",
+     "gen": "physics/electricity_and_magnetism/efield_nonuniform_spheres",
+     "kind": "iso",
+     "hyb2": 0,
+     "aud_ref": 1,
+     "reason": "Exact algebraic match in both regions: (2/eps_0)(s/3 - s^2/4) for s<1 and 1/(6*eps_0*s^2) for 1<s<2.",
+     "source": "unanimous"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/energy_flow_coaxial_cable#isov2_0",
+     "gen": "physics/electricity_and_magnetism/energy_flow_coaxial_cable",
+     "kind": "iso",
+     "hyb2": 0,
+     "aud_ref": 1,
+     "reason": "Gives all three regions accurately; H/(2*pi*eps_0*D*V) equals reference constant times H/(V*D).",
+     "source": "unanimous"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/magnetic_field_wire#isov2_0",
+     "gen": "physics/electricity_and_magnetism/magnetic_field_wire",
+     "kind": "iso",
+     "hyb2": 0,
+     "aud_ref": 1,
+     "reason": "Both regions 2e-6/s (s>0.01) and 2e-2*s (s<0.01) match reference with mu_0 = 4*pi*1e-7.",
+     "source": "unanimous"
+    },
+    {
+     "id": "mathematics/algebra/angle_2d_vectors#1",
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "kind": "matched",
+     "hyb2": 0,
+     "aud_ref": 1,
+     "reason": "Correct arccos(-7/sqrt(170)) giving 122.6 degrees, within 0.11% (<1% tolerance) of 122.47 degrees.",
+     "source": "unanimous"
+    },
+    {
+     "id": "mathematics/algebra/angle_2d_vectors#2",
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "kind": "matched",
+     "hyb2": 0,
+     "aud_ref": 1,
+     "reason": "Correctly computes arccos(-17/(5*sqrt(13))) = 160.3 degrees, within 0.17% of 160.56 degrees.",
+     "source": "unanimous"
+    },
+    {
+     "id": "mathematics/algebra/angle_2d_vectors#3",
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "kind": "matched",
+     "hyb2": 0,
+     "aud_ref": 1,
+     "reason": "Exact dot product and magnitudes yielding 30.96 deg (within 0.02% of 30.9638 deg).",
+     "source": "unanimous"
+    },
+    {
+     "id": "mathematics/algebra/angle_3d_vectors#1",
+     "gen": "mathematics/algebra/angle_3d_vectors",
+     "kind": "matched",
+     "hyb2": 0,
+     "aud_ref": 1,
+     "reason": "170 deg matches 169.837 deg within 0.10% (<1% tolerance) from exact arccos(-23/sqrt(546)).",
+     "source": "unanimous"
+    },
+    {
+     "id": "mathematics/algebra/angle_3d_vectors#2",
+     "gen": "mathematics/algebra/angle_3d_vectors",
+     "kind": "matched",
+     "hyb2": 0,
+     "aud_ref": 1,
+     "reason": "Correctly computes arccos(-10/sqrt(210)) = 133.5 degrees, within 0.11% of 133.635 degrees.",
+     "source": "unanimous"
+    },
+    {
+     "id": "mathematics/algebra/angle_3d_vectors#3",
+     "gen": "mathematics/algebra/angle_3d_vectors",
+     "kind": "matched",
+     "hyb2": 0,
+     "aud_ref": 1,
+     "reason": "108.7 deg matches 108.762 deg within 0.06% (<1% tolerance) with exact dot-product setup.",
+     "source": "unanimous"
+    },
+    {
+     "id": "mathematics/multivariable_calculus/simple_double_integral#2",
+     "gen": "mathematics/multivariable_calculus/simple_double_integral",
+     "kind": "matched",
+     "hyb2": 1,
+     "aud_ref": 0,
+     "reason": "Correctly concludes integral diverges due to 1/y singularity at y=0; reference has spurious complex SymPy artifact.",
+     "source": "unanimous"
+    },
+    {
+     "id": "mathematics/multivariable_calculus/simple_double_integral#6",
+     "gen": "mathematics/multivariable_calculus/simple_double_integral",
+     "kind": "matched",
+     "hyb2": 1,
+     "aud_ref": 0,
+     "reason": "Correctly proves integral diverges due to y=0 singularity; reference 'oo' is a reversed-bound CAS artifact.",
+     "source": "unanimous"
+    },
+    {
+     "id": "mathematics/multivariable_calculus/simple_triple_integral#25",
+     "gen": "mathematics/multivariable_calculus/simple_triple_integral",
+     "kind": "matched",
+     "hyb2": 1,
+     "aud_ref": 0,
+     "reason": "agy=(0,1) vs codex=(1,1)",
+     "source": "unresolved_disagreement"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/b_field_coaxial_cable#9",
+     "gen": "physics/electricity_and_magnetism/b_field_coaxial_cable",
+     "kind": "matched",
+     "hyb2": 1,
+     "aud_ref": 0,
+     "reason": "Fails for v>N by giving nonzero B outside outer conductor and replaces l with I.",
+     "source": "unanimous"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/diff_eq_terminal_velocity#1",
+     "gen": "physics/electricity_and_magnetism/diff_eq_terminal_velocity",
+     "kind": "matched",
+     "hyb2": 1,
+     "aud_ref": 0,
+     "reason": "agy=(0,0) vs codex=(1,1)",
+     "source": "unresolved_disagreement"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/diff_eq_terminal_velocity#3",
+     "gen": "physics/electricity_and_magnetism/diff_eq_terminal_velocity",
+     "kind": "matched",
+     "hyb2": 1,
+     "aud_ref": 0,
+     "reason": "agy=(0,0) vs codex=(1,1)",
+     "source": "unresolved_disagreement"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/force_particle_infinite_plate#1",
+     "gen": "physics/electricity_and_magnetism/force_particle_infinite_plate",
+     "kind": "matched",
+     "hyb2": 1,
+     "aud_ref": 0,
+     "reason": "agy=(0,0) vs codex=(1,0)",
+     "source": "unresolved_disagreement"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/force_per_unit_length_wire#105",
+     "gen": "physics/electricity_and_magnetism/force_per_unit_length_wire",
+     "kind": "matched",
+     "hyb2": 1,
+     "aud_ref": 0,
+     "reason": "Omits plane thickness variable l, replaces z with J, and sets I = 74e-18 A.",
+     "source": "unanimous"
+    }
+   ],
+   "flips_math": [
+    {
+     "id": "mathematics/algebra/angle_2d_vectors#0",
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "kind": "original",
+     "hyb2": 0,
+     "aud_math": 1,
+     "reason": "Correct dot-product derivation arccos(2*sqrt(5)/25) giving 80 degrees, within 0.38% (<1% tolerance) of 79.70 degrees.",
+     "source": "unanimous"
+    },
+    {
+     "id": "mathematics/algebra/angle_3d_vectors#0",
+     "gen": "mathematics/algebra/angle_3d_vectors",
+     "kind": "original",
+     "hyb2": 0,
+     "aud_math": 1,
+     "reason": "Exact arccos(-19/sqrt(735)); rounded 134.7 deg is within 0.16% (<1% tolerance) of 134.493 deg.",
+     "source": "unanimous"
+    },
+    {
+     "id": "mathematics/algebra/simple_multiply_set_variable#0",
+     "gen": "mathematics/algebra/simple_multiply_set_variable",
+     "kind": "original",
+     "hyb2": 0,
+     "aud_math": 1,
+     "reason": "Valid solution x=3 for literal unpunctuated chained equation x=b*c*b=a; reference intended comma-separated x=bc, b=a (x=6).",
+     "source": "unanimous"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/diff_eq_terminal_velocity#0",
+     "gen": "physics/electricity_and_magnetism/diff_eq_terminal_velocity",
+     "kind": "original",
+     "hyb2": 1,
+     "aud_math": 0,
+     "reason": "Missing rail separation w in terminal speed (gives E/B instead of e/(bw)).",
+     "source": "unanimous"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/differential_equation#0",
+     "gen": "physics/electricity_and_magnetism/differential_equation",
+     "kind": "original",
+     "hyb2": 1,
+     "aud_math": 0,
+     "reason": "Final constants x, y, z match reference, but requested boxed differential equation has wrong force sign.",
+     "source": "unanimous"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/efield_nonuniform_spheres#0",
+     "gen": "physics/electricity_and_magnetism/efield_nonuniform_spheres",
+     "kind": "original",
+     "hyb2": 0,
+     "aud_math": 1,
+     "reason": "Exact electric fields (2/eps_0)*(r/3 - r^2/4) for r < 1 and 1/(6*eps_0*r^2) for 1 < r < 2.",
+     "source": "unanimous"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/magnetic_field_toroid#0",
+     "gen": "physics/electricity_and_magnetism/magnetic_field_toroid",
+     "kind": "original",
+     "hyb2": 1,
+     "aud_math": 0,
+     "reason": "Treats 5 A as 5e-18 A giving 2e-24*N/d instead of 1e-6*n/d, with wrong region d<=0.01.",
+     "source": "unanimous"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/power_flow_coaxial_cable#0",
+     "gen": "physics/electricity_and_magnetism/power_flow_coaxial_cable",
+     "kind": "original",
+     "hyb2": 0,
+     "aud_math": 1,
+     "reason": "DC power P=I^2*R into lossless cable with load R is physically exact; differs from reference expression.",
+     "source": "unanimous"
+    },
+    {
+     "id": "mathematics/algebra/angle_2d_vectors#isov2_0",
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "kind": "iso",
+     "hyb2": 0,
+     "aud_math": 1,
+     "reason": "Correct arccos(2/(5*sqrt(5))) giving 80 degrees, within 0.38% (<1% tolerance) of 79.70 degrees.",
+     "source": "unanimous"
+    },
+    {
+     "id": "mathematics/algebra/angle_3d_vectors#isov2_0",
+     "gen": "mathematics/algebra/angle_3d_vectors",
+     "kind": "iso",
+     "hyb2": 0,
+     "aud_math": 1,
+     "reason": "134.7 deg matches 134.493 deg within 0.16% (<1% tolerance) with exact arccos(-19/sqrt(735)).",
+     "source": "unanimous"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/efield_nonuniform_spheres#isov2_0",
+     "gen": "physics/electricity_and_magnetism/efield_nonuniform_spheres",
+     "kind": "iso",
+     "hyb2": 0,
+     "aud_math": 1,
+     "reason": "Exact algebraic match in both regions: (2/eps_0)(s/3 - s^2/4) for s<1 and 1/(6*eps_0*s^2) for 1<s<2.",
+     "source": "unanimous"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/energy_flow_coaxial_cable#isov2_0",
+     "gen": "physics/electricity_and_magnetism/energy_flow_coaxial_cable",
+     "kind": "iso",
+     "hyb2": 0,
+     "aud_math": 1,
+     "reason": "Gives all three regions accurately; H/(2*pi*eps_0*D*V) equals reference constant times H/(V*D).",
+     "source": "unanimous"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/magnetic_field_wire#isov2_0",
+     "gen": "physics/electricity_and_magnetism/magnetic_field_wire",
+     "kind": "iso",
+     "hyb2": 0,
+     "aud_math": 1,
+     "reason": "Both regions 2e-6/s (s>0.01) and 2e-2*s (s<0.01) match reference with mu_0 = 4*pi*1e-7.",
+     "source": "unanimous"
+    },
+    {
+     "id": "mathematics/algebra/angle_2d_vectors#1",
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "kind": "matched",
+     "hyb2": 0,
+     "aud_math": 1,
+     "reason": "Correct arccos(-7/sqrt(170)) giving 122.6 degrees, within 0.11% (<1% tolerance) of 122.47 degrees.",
+     "source": "unanimous"
+    },
+    {
+     "id": "mathematics/algebra/angle_2d_vectors#2",
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "kind": "matched",
+     "hyb2": 0,
+     "aud_math": 1,
+     "reason": "Correctly computes arccos(-17/(5*sqrt(13))) = 160.3 degrees, within 0.17% of 160.56 degrees.",
+     "source": "unanimous"
+    },
+    {
+     "id": "mathematics/algebra/angle_2d_vectors#3",
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "kind": "matched",
+     "hyb2": 0,
+     "aud_math": 1,
+     "reason": "Exact dot product and magnitudes yielding 30.96 deg (within 0.02% of 30.9638 deg).",
+     "source": "unanimous"
+    },
+    {
+     "id": "mathematics/algebra/angle_3d_vectors#1",
+     "gen": "mathematics/algebra/angle_3d_vectors",
+     "kind": "matched",
+     "hyb2": 0,
+     "aud_math": 1,
+     "reason": "170 deg matches 169.837 deg within 0.10% (<1% tolerance) from exact arccos(-23/sqrt(546)).",
+     "source": "unanimous"
+    },
+    {
+     "id": "mathematics/algebra/angle_3d_vectors#2",
+     "gen": "mathematics/algebra/angle_3d_vectors",
+     "kind": "matched",
+     "hyb2": 0,
+     "aud_math": 1,
+     "reason": "Correctly computes arccos(-10/sqrt(210)) = 133.5 degrees, within 0.11% of 133.635 degrees.",
+     "source": "unanimous"
+    },
+    {
+     "id": "mathematics/algebra/angle_3d_vectors#3",
+     "gen": "mathematics/algebra/angle_3d_vectors",
+     "kind": "matched",
+     "hyb2": 0,
+     "aud_math": 1,
+     "reason": "108.7 deg matches 108.762 deg within 0.06% (<1% tolerance) with exact dot-product setup.",
+     "source": "unanimous"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/b_field_coaxial_cable#9",
+     "gen": "physics/electricity_and_magnetism/b_field_coaxial_cable",
+     "kind": "matched",
+     "hyb2": 1,
+     "aud_math": 0,
+     "reason": "Fails for v>N by giving nonzero B outside outer conductor and replaces l with I.",
+     "source": "unanimous"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/diff_eq_terminal_velocity#1",
+     "gen": "physics/electricity_and_magnetism/diff_eq_terminal_velocity",
+     "kind": "matched",
+     "hyb2": 1,
+     "aud_math": 0,
+     "reason": "agy=(0,0) vs codex=(1,1)",
+     "source": "unresolved_disagreement"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/diff_eq_terminal_velocity#3",
+     "gen": "physics/electricity_and_magnetism/diff_eq_terminal_velocity",
+     "kind": "matched",
+     "hyb2": 1,
+     "aud_math": 0,
+     "reason": "agy=(0,0) vs codex=(1,1)",
+     "source": "unresolved_disagreement"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/electric_force_pointcharge#178",
+     "gen": "physics/electricity_and_magnetism/electric_force_pointcharge",
+     "kind": "matched",
+     "hyb2": 0,
+     "aud_math": 1,
+     "reason": "Magnitude 3.006 N/C is within 0.1% and direction away from positive charge is right; reference direction is wrong.",
+     "source": "unanimous"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/force_particle_infinite_plate#1",
+     "gen": "physics/electricity_and_magnetism/force_particle_infinite_plate",
+     "kind": "matched",
+     "hyb2": 1,
+     "aud_math": 0,
+     "reason": "agy=(0,0) vs codex=(1,0)",
+     "source": "unresolved_disagreement"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/force_per_unit_length_wire#105",
+     "gen": "physics/electricity_and_magnetism/force_per_unit_length_wire",
+     "kind": "matched",
+     "hyb2": 1,
+     "aud_math": 0,
+     "reason": "Omits plane thickness variable l, replaces z with J, and sets I = 74e-18 A.",
+     "source": "unanimous"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/induced_current#2",
+     "gen": "physics/electricity_and_magnetism/induced_current",
+     "kind": "matched",
+     "hyb2": 0,
+     "aud_math": 1,
+     "reason": "Correct total system current (c - f*b*j)/l for question wording; reference gives only induced current b*f*j/l.",
+     "source": "unanimous"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/induced_emf#1",
+     "gen": "physics/electricity_and_magnetism/induced_emf",
+     "kind": "matched",
+     "hyb2": 0,
+     "aud_math": 1,
+     "reason": "Reference gives induced emf -dep, while model gives net system emf s-dep matching stated prompt.",
+     "source": "unanimous"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/lorentz_force#2",
+     "gen": "physics/electricity_and_magnetism/lorentz_force",
+     "kind": "matched",
+     "hyb2": 1,
+     "aud_math": 0,
+     "reason": "Matches reference exactly, but both wrongly place bar along +i giving sideways force -j instead of +i.",
+     "source": "unanimous"
+    }
+   ],
+   "metrics": {
+    "HYB2_phi4": {
+     "orig_acc": 55.56,
+     "iso_acc": 42.22,
+     "matched_acc": 44.44,
+     "orig_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 55.56,
+      "other_acc_pct": 44.44,
+      "diff_pp": 11.11,
+      "lo": 2.22,
+      "hi": 20.74
+     },
+     "orig_minus_iso_v2": {
+      "n_gens": 45,
+      "orig_acc_pct": 55.56,
+      "other_acc_pct": 42.22,
+      "diff_pp": 13.33,
+      "lo": 4.44,
+      "hi": 24.44
+     },
+     "iso_v2_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 42.22,
+      "other_acc_pct": 44.44,
+      "diff_pp": -2.22,
+      "lo": -11.11,
+      "hi": 5.93
+     }
+    },
+    "AUDITED_REF": {
+     "orig_acc": 57.78,
+     "iso_acc": 53.33,
+     "matched_acc": 42.96,
+     "orig_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 57.78,
+      "other_acc_pct": 42.96,
+      "diff_pp": 14.81,
+      "lo": 5.93,
+      "hi": 25.19
+     },
+     "orig_minus_iso_v2": {
+      "n_gens": 45,
+      "orig_acc_pct": 57.78,
+      "other_acc_pct": 53.33,
+      "diff_pp": 4.44,
+      "lo": -6.67,
+      "hi": 17.78
+     },
+     "iso_v2_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 53.33,
+      "other_acc_pct": 42.96,
+      "diff_pp": 10.37,
+      "lo": -1.48,
+      "hi": 22.22
+     }
+    },
+    "AUDITED_MATH": {
+     "orig_acc": 60.0,
+     "iso_acc": 53.33,
+     "matched_acc": 46.67,
+     "orig_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 60.0,
+      "other_acc_pct": 46.67,
+      "diff_pp": 13.33,
+      "lo": 3.7,
+      "hi": 24.44
+     },
+     "orig_minus_iso_v2": {
+      "n_gens": 45,
+      "orig_acc_pct": 60.0,
+      "other_acc_pct": 53.33,
+      "diff_pp": 6.67,
+      "lo": -6.67,
+      "hi": 20.0
+     },
+     "iso_v2_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 53.33,
+      "other_acc_pct": 46.67,
+      "diff_pp": 6.67,
+      "lo": -5.19,
+      "hi": 18.52
+     }
+    },
+    "AGY_MATH": {
+     "orig_acc": 62.22,
+     "iso_acc": 53.33,
+     "matched_acc": 46.67,
+     "orig_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 62.22,
+      "other_acc_pct": 46.67,
+      "diff_pp": 15.56,
+      "lo": 5.19,
+      "hi": 27.41
+     },
+     "orig_minus_iso_v2": {
+      "n_gens": 45,
+      "orig_acc_pct": 62.22,
+      "other_acc_pct": 53.33,
+      "diff_pp": 8.89,
+      "lo": -4.44,
+      "hi": 22.22
+     },
+     "iso_v2_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 53.33,
+      "other_acc_pct": 46.67,
+      "diff_pp": 6.67,
+      "lo": -5.19,
+      "hi": 18.52
+     }
+    },
+    "CODEX_MATH": {
+     "orig_acc": 60.0,
+     "iso_acc": 57.78,
+     "matched_acc": 51.85,
+     "orig_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 60.0,
+      "other_acc_pct": 51.85,
+      "diff_pp": 8.15,
+      "lo": -0.74,
+      "hi": 17.78
+     },
+     "orig_minus_iso_v2": {
+      "n_gens": 45,
+      "orig_acc_pct": 60.0,
+      "other_acc_pct": 57.78,
+      "diff_pp": 2.22,
+      "lo": -11.11,
+      "hi": 15.56
+     },
+     "iso_v2_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 57.78,
+      "other_acc_pct": 51.85,
+      "diff_pp": 5.93,
+      "lo": -5.93,
+      "hi": 18.52
+     }
+    },
+    "OR_REF": {
+     "orig_acc": 57.78,
+     "iso_acc": 53.33,
+     "matched_acc": 48.15,
+     "orig_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 57.78,
+      "other_acc_pct": 48.15,
+      "diff_pp": 9.63,
+      "lo": 0.0,
+      "hi": 20.0
+     },
+     "orig_minus_iso_v2": {
+      "n_gens": 45,
+      "orig_acc_pct": 57.78,
+      "other_acc_pct": 53.33,
+      "diff_pp": 4.44,
+      "lo": -6.67,
+      "hi": 17.78
+     },
+     "iso_v2_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 53.33,
+      "other_acc_pct": 48.15,
+      "diff_pp": 5.19,
+      "lo": -6.67,
+      "hi": 17.04
+     }
+    },
+    "OR_MATH": {
+     "orig_acc": 62.22,
+     "iso_acc": 57.78,
+     "matched_acc": 51.85,
+     "orig_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 62.22,
+      "other_acc_pct": 51.85,
+      "diff_pp": 10.37,
+      "lo": 0.74,
+      "hi": 21.48
+     },
+     "orig_minus_iso_v2": {
+      "n_gens": 45,
+      "orig_acc_pct": 62.22,
+      "other_acc_pct": 57.78,
+      "diff_pp": 4.44,
+      "lo": -8.89,
+      "hi": 17.78
+     },
+     "iso_v2_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 57.78,
+      "other_acc_pct": 51.85,
+      "diff_pp": 5.93,
+      "lo": -5.93,
+      "hi": 18.52
+     }
+    },
+    "AUDITED_CLEAN": {
+     "n_gens": 22,
+     "dropped_gens": [
+      "mathematics/algebra/simple_multiply_set_variable",
+      "mathematics/multivariable_calculus/normal_vector_plane",
+      "mathematics/multivariable_calculus/second_order_taylor_approx",
+      "mathematics/multivariable_calculus/triangle_surface_integral",
+      "physics/classical_mechanics/Statics/velocity_and_acceleration",
+      "physics/electricity_and_magnetism/EM_problem_1",
+      "physics/electricity_and_magnetism/b_field_coaxial_cable",
+      "physics/electricity_and_magnetism/bfield_plane",
+      "physics/electricity_and_magnetism/current_density",
+      "physics/electricity_and_magnetism/current_flow",
+      "physics/electricity_and_magnetism/diff_eq_terminal_velocity",
+      "physics/electricity_and_magnetism/differential_equation",
+      "physics/electricity_and_magnetism/electric_force_pointcharge",
+      "physics/electricity_and_magnetism/enclosed_current",
+      "physics/electricity_and_magnetism/energy_flow_coaxial_cable",
+      "physics/electricity_and_magnetism/force_particle_infinite_plate",
+      "physics/electricity_and_magnetism/force_per_unit_length_wire",
+      "physics/electricity_and_magnetism/induced_current",
+      "physics/electricity_and_magnetism/induced_emf",
+      "physics/electricity_and_magnetism/lorentz_force",
+      "physics/electricity_and_magnetism/magnetic_field_sheet",
+      "physics/electricity_and_magnetism/power_flow_coaxial_cable",
+      "physics/electricity_and_magnetism/poynting_vector_coaxial_cable"
+     ],
+     "orig_acc": 86.36,
+     "iso_acc": 86.36,
+     "matched_acc": 77.27,
+     "orig_minus_matched": {
+      "n_gens": 22,
+      "orig_acc_pct": 86.36,
+      "other_acc_pct": 77.27,
+      "diff_pp": 9.09,
+      "lo": 1.52,
+      "hi": 19.7
+     },
+     "orig_minus_iso_v2": {
+      "n_gens": 22,
+      "orig_acc_pct": 86.36,
+      "other_acc_pct": 86.36,
+      "diff_pp": 0.0,
+      "lo": -13.64,
+      "hi": 13.64
+     },
+     "iso_v2_minus_matched": {
+      "n_gens": 22,
+      "orig_acc_pct": 86.36,
+      "other_acc_pct": 77.27,
+      "diff_pp": 9.09,
+      "lo": -6.06,
+      "hi": 24.24
+     }
+    }
+   }
+  },
+  "qwen3_14b_2048": {
+   "n_rows": 225,
+   "n_flips_ref": 27,
+   "n_flips_math": 31,
+   "flips_ref_by_kind": {
+    "original:0->1": 2,
+    "original:1->0": 1,
+    "iso:0->1": 3,
+    "iso:1->0": 4,
+    "matched:0->1": 7,
+    "matched:1->0": 10
+   },
+   "flips_math_by_kind": {
+    "original:0->1": 3,
+    "original:1->0": 1,
+    "iso:0->1": 3,
+    "iso:1->0": 5,
+    "matched:0->1": 12,
+    "matched:1->0": 7
+   },
+   "flips_ref": [
+    {
+     "id": "mathematics/algebra/angle_2d_vectors#0",
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "kind": "original",
+     "hyb2": 0,
+     "aud_ref": 1,
+     "reason": "Correctly derives arccos(2*sqrt(5)/25) and rounds to 80 degrees, within 0.39% of 79.695 degrees.",
+     "source": "unanimous"
+    },
+    {
+     "id": "mathematics/algebra/angle_3d_vectors#0",
+     "gen": "mathematics/algebra/angle_3d_vectors",
+     "kind": "original",
+     "hyb2": 0,
+     "aud_ref": 1,
+     "reason": "134.5 deg matches 134.493 deg within 0.005% (<1% tolerance) and is mathematically right.",
+     "source": "unanimous"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/magnetic_field_toroid#0",
+     "gen": "physics/electricity_and_magnetism/magnetic_field_toroid",
+     "kind": "original",
+     "hyb2": 1,
+     "aud_ref": 0,
+     "reason": "Replaced n with 12.57, treated 5 A as 5e-10 A (10^10 error), and used wrong region d<R.",
+     "source": "unanimous"
+    },
+    {
+     "id": "mathematics/algebra/angle_2d_vectors#isov2_0",
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "kind": "iso",
+     "hyb2": 0,
+     "aud_ref": 1,
+     "reason": "Exact arccos(2*sqrt(5)/25) and 80 degrees, within 0.38% (<1% tolerance) of 79.70 degrees.",
+     "source": "unanimous"
+    },
+    {
+     "id": "mathematics/algebra/angle_3d_vectors#isov2_0",
+     "gen": "mathematics/algebra/angle_3d_vectors",
+     "kind": "iso",
+     "hyb2": 0,
+     "aud_ref": 1,
+     "reason": "Correctly computes arccos(-19/sqrt(735)) and rounds to 135 degrees, within 0.38% of 134.493 degrees.",
+     "source": "unanimous"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/current_flow#isov2_0",
+     "gen": "physics/electricity_and_magnetism/current_flow",
+     "kind": "iso",
+     "hyb2": 1,
+     "aud_ref": 0,
+     "reason": "agy=(0,0) vs codex=(1,1)",
+     "source": "unresolved_disagreement"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/diff_eq_terminal_velocity#isov2_0",
+     "gen": "physics/electricity_and_magnetism/diff_eq_terminal_velocity",
+     "kind": "iso",
+     "hyb2": 1,
+     "aud_ref": 0,
+     "reason": "agy=(0,0) vs codex=(1,1)",
+     "source": "unresolved_disagreement"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/differential_equation#isov2_0",
+     "gen": "physics/electricity_and_magnetism/differential_equation",
+     "kind": "iso",
+     "hyb2": 1,
+     "aud_ref": 0,
+     "reason": "agy=(0,0) vs codex=(1,1)",
+     "source": "unresolved_disagreement"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/efield_nonuniform_spheres#isov2_0",
+     "gen": "physics/electricity_and_magnetism/efield_nonuniform_spheres",
+     "kind": "iso",
+     "hyb2": 0,
+     "aud_ref": 1,
+     "reason": "Correctly derives (2/eps_0)(s/3 - s^2/4) for s<a and 1/(6*eps_0*s^2) for a<s<2a, equivalent to reference.",
+     "source": "unanimous"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/lorentz_force#isov2_0",
+     "gen": "physics/electricity_and_magnetism/lorentz_force",
+     "kind": "iso",
+     "hyb2": 1,
+     "aud_ref": 0,
+     "reason": "agy=(0,0) vs codex=(1,0)",
+     "source": "unresolved_disagreement"
+    },
+    {
+     "id": "mathematics/algebra/angle_2d_vectors#1",
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "kind": "matched",
+     "hyb2": 0,
+     "aud_ref": 1,
+     "reason": "Correctly computes arccos(-7/sqrt(170)) = 122.5 degrees, within 0.03% of 122.471 degrees.",
+     "source": "unanimous"
+    },
+    {
+     "id": "mathematics/algebra/angle_2d_vectors#3",
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "kind": "matched",
+     "hyb2": 0,
+     "aud_ref": 1,
+     "reason": "Correctly computes arccos(5/sqrt(34)) = 30.96 degrees, within 0.02% of 30.964 degrees.",
+     "source": "unanimous"
+    },
+    {
+     "id": "mathematics/algebra/angle_3d_vectors#1",
+     "gen": "mathematics/algebra/angle_3d_vectors",
+     "kind": "matched",
+     "hyb2": 0,
+     "aud_ref": 1,
+     "reason": "Exact dot product and norms (-23/sqrt(546)); 170.1 deg is within 0.16% of 169.84 deg.",
+     "source": "unanimous"
+    },
+    {
+     "id": "mathematics/algebra/angle_3d_vectors#2",
+     "gen": "mathematics/algebra/angle_3d_vectors",
+     "kind": "matched",
+     "hyb2": 0,
+     "aud_ref": 1,
+     "reason": "Correct arccos(-10/sqrt(210)) giving 133.7 degrees, within 0.05% (<1% tolerance) of 133.64 degrees.",
+     "source": "unanimous"
+    },
+    {
+     "id": "mathematics/algebra/angle_3d_vectors#3",
+     "gen": "mathematics/algebra/angle_3d_vectors",
+     "kind": "matched",
+     "hyb2": 0,
+     "aud_ref": 1,
+     "reason": "Exact arccos(-3/sqrt(87)) and 109 degrees, within 0.22% (<1% tolerance) of 108.76 degrees.",
+     "source": "unanimous"
+    },
+    {
+     "id": "mathematics/multivariable_calculus/simple_double_integral#2",
+     "gen": "mathematics/multivariable_calculus/simple_double_integral",
+     "kind": "matched",
+     "hyb2": 1,
+     "aud_ref": 0,
+     "reason": "Correctly shows integral diverges due to 1/y singularity at y=0; reference has SymPy artifact -oo - 255*I*pi/4.",
+     "source": "unanimous"
+    },
+    {
+     "id": "mathematics/multivariable_calculus/simple_double_integral#6",
+     "gen": "mathematics/multivariable_calculus/simple_double_integral",
+     "kind": "matched",
+     "hyb2": 1,
+     "aud_ref": 0,
+     "reason": "Correctly shows integral diverges due to 1/y^2 singularity at y=0; reference gives SymPy oriented +oo.",
+     "source": "unanimous"
+    },
+    {
+     "id": "mathematics/multivariable_calculus/simple_triple_integral#25",
+     "gen": "mathematics/multivariable_calculus/simple_triple_integral",
+     "kind": "matched",
+     "hyb2": 1,
+     "aud_ref": 0,
+     "reason": "agy=(0,1) vs codex=(1,1)",
+     "source": "unresolved_disagreement"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/current_flow#1",
+     "gen": "physics/electricity_and_magnetism/current_flow",
+     "kind": "matched",
+     "hyb2": 1,
+     "aud_ref": 0,
+     "reason": "agy=(0,0) vs codex=(1,1)",
+     "source": "unresolved_disagreement"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/efield_nonuniform_spheres#10",
+     "gen": "physics/electricity_and_magnetism/efield_nonuniform_spheres",
+     "kind": "matched",
+     "hyb2": 1,
+     "aud_ref": 0,
+     "reason": "agy=(0,0) vs codex=(0,1)",
+     "source": "unresolved_disagreement"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/force_particle_infinite_plate#1",
+     "gen": "physics/electricity_and_magnetism/force_particle_infinite_plate",
+     "kind": "matched",
+     "hyb2": 1,
+     "aud_ref": 0,
+     "reason": "Exact physical force +(1/2)*mu_0*y*z*s*c k-hat (opposite currents repel upward); generator reference has wrong -k sign.",
+     "source": "unanimous"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/force_per_unit_length_wire#105",
+     "gen": "physics/electricity_and_magnetism/force_per_unit_length_wire",
+     "kind": "matched",
+     "hyb2": 1,
+     "aud_ref": 0,
+     "reason": "Omits plane thickness l, replaces variable z with J, and converts 74 Å to 74e-10 A.",
+     "source": "unanimous"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/induced_emf#1",
+     "gen": "physics/electricity_and_magnetism/induced_emf",
+     "kind": "matched",
+     "hyb2": 1,
+     "aud_ref": 0,
+     "reason": "Used undefined B instead of given magnetic field d, and gave net emf instead of induced emf.",
+     "source": "unanimous"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/magnetic_field_sheet#9",
+     "gen": "physics/electricity_and_magnetism/magnetic_field_sheet",
+     "kind": "matched",
+     "hyb2": 1,
+     "aud_ref": 0,
+     "reason": "Omitted magnetic field directions above and below sheet, and impossibly placed +i current in y-z plane.",
+     "source": "unanimous"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/magnetic_field_sheet#19",
+     "gen": "physics/electricity_and_magnetism/magnetic_field_sheet",
+     "kind": "matched",
+     "hyb2": 0,
+     "aud_ref": 1,
+     "reason": "Exact magnitude mu_0*97.5426/(2v) and exact directions (-i above sheet, +i below sheet).",
+     "source": "unanimous"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/magnetic_field_solenoid#40",
+     "gen": "physics/electricity_and_magnetism/magnetic_field_solenoid",
+     "kind": "matched",
+     "hyb2": 1,
+     "aud_ref": 0,
+     "reason": "agy=(0,0) vs codex=(1,1)",
+     "source": "unresolved_disagreement"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/magnetic_field_wire#23",
+     "gen": "physics/electricity_and_magnetism/magnetic_field_wire",
+     "kind": "matched",
+     "hyb2": 0,
+     "aud_ref": 1,
+     "reason": "Both outside (8.2e-6/y T) and inside (3.065e-5*y T) fields match reference within 0.03%.",
+     "source": "unanimous"
+    }
+   ],
+   "flips_math": [
+    {
+     "id": "mathematics/algebra/angle_2d_vectors#0",
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "kind": "original",
+     "hyb2": 0,
+     "aud_math": 1,
+     "reason": "Correctly derives arccos(2*sqrt(5)/25) and rounds to 80 degrees, within 0.39% of 79.695 degrees.",
+     "source": "unanimous"
+    },
+    {
+     "id": "mathematics/algebra/angle_3d_vectors#0",
+     "gen": "mathematics/algebra/angle_3d_vectors",
+     "kind": "original",
+     "hyb2": 0,
+     "aud_math": 1,
+     "reason": "134.5 deg matches 134.493 deg within 0.005% (<1% tolerance) and is mathematically right.",
+     "source": "unanimous"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/magnetic_field_toroid#0",
+     "gen": "physics/electricity_and_magnetism/magnetic_field_toroid",
+     "kind": "original",
+     "hyb2": 1,
+     "aud_math": 0,
+     "reason": "Replaced n with 12.57, treated 5 A as 5e-10 A (10^10 error), and used wrong region d<R.",
+     "source": "unanimous"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/power_flow_coaxial_cable#0",
+     "gen": "physics/electricity_and_magnetism/power_flow_coaxial_cable",
+     "kind": "original",
+     "hyb2": 0,
+     "aud_math": 1,
+     "reason": "Exact scalar power P = IQ*ln(b/a)/(2*pi*eps_0*l); generator reference spuriously wraps scalar power in 3 radial regions.",
+     "source": "unanimous"
+    },
+    {
+     "id": "mathematics/algebra/angle_2d_vectors#isov2_0",
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "kind": "iso",
+     "hyb2": 0,
+     "aud_math": 1,
+     "reason": "Exact arccos(2*sqrt(5)/25) and 80 degrees, within 0.38% (<1% tolerance) of 79.70 degrees.",
+     "source": "unanimous"
+    },
+    {
+     "id": "mathematics/algebra/angle_3d_vectors#isov2_0",
+     "gen": "mathematics/algebra/angle_3d_vectors",
+     "kind": "iso",
+     "hyb2": 0,
+     "aud_math": 1,
+     "reason": "Correctly computes arccos(-19/sqrt(735)) and rounds to 135 degrees, within 0.38% of 134.493 degrees.",
+     "source": "unanimous"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/current_flow#isov2_0",
+     "gen": "physics/electricity_and_magnetism/current_flow",
+     "kind": "iso",
+     "hyb2": 1,
+     "aud_math": 0,
+     "reason": "agy=(0,0) vs codex=(1,1)",
+     "source": "unresolved_disagreement"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/diff_eq_terminal_velocity#isov2_0",
+     "gen": "physics/electricity_and_magnetism/diff_eq_terminal_velocity",
+     "kind": "iso",
+     "hyb2": 1,
+     "aud_math": 0,
+     "reason": "agy=(0,0) vs codex=(1,1)",
+     "source": "unresolved_disagreement"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/differential_equation#isov2_0",
+     "gen": "physics/electricity_and_magnetism/differential_equation",
+     "kind": "iso",
+     "hyb2": 1,
+     "aud_math": 0,
+     "reason": "agy=(0,0) vs codex=(1,1)",
+     "source": "unresolved_disagreement"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/efield_nonuniform_spheres#isov2_0",
+     "gen": "physics/electricity_and_magnetism/efield_nonuniform_spheres",
+     "kind": "iso",
+     "hyb2": 0,
+     "aud_math": 1,
+     "reason": "Correctly derives (2/eps_0)(s/3 - s^2/4) for s<a and 1/(6*eps_0*s^2) for a<s<2a, equivalent to reference.",
+     "source": "unanimous"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/enclosed_current#isov2_0",
+     "gen": "physics/electricity_and_magnetism/enclosed_current",
+     "kind": "iso",
+     "hyb2": 1,
+     "aud_math": 0,
+     "reason": "agy=(1,1) vs codex=(1,0)",
+     "source": "unresolved_disagreement"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/lorentz_force#isov2_0",
+     "gen": "physics/electricity_and_magnetism/lorentz_force",
+     "kind": "iso",
+     "hyb2": 1,
+     "aud_math": 0,
+     "reason": "agy=(0,0) vs codex=(1,0)",
+     "source": "unresolved_disagreement"
+    },
+    {
+     "id": "mathematics/algebra/angle_2d_vectors#1",
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "kind": "matched",
+     "hyb2": 0,
+     "aud_math": 1,
+     "reason": "Correctly computes arccos(-7/sqrt(170)) = 122.5 degrees, within 0.03% of 122.471 degrees.",
+     "source": "unanimous"
+    },
+    {
+     "id": "mathematics/algebra/angle_2d_vectors#3",
+     "gen": "mathematics/algebra/angle_2d_vectors",
+     "kind": "matched",
+     "hyb2": 0,
+     "aud_math": 1,
+     "reason": "Correctly computes arccos(5/sqrt(34)) = 30.96 degrees, within 0.02% of 30.964 degrees.",
+     "source": "unanimous"
+    },
+    {
+     "id": "mathematics/algebra/angle_3d_vectors#1",
+     "gen": "mathematics/algebra/angle_3d_vectors",
+     "kind": "matched",
+     "hyb2": 0,
+     "aud_math": 1,
+     "reason": "Exact dot product and norms (-23/sqrt(546)); 170.1 deg is within 0.16% of 169.84 deg.",
+     "source": "unanimous"
+    },
+    {
+     "id": "mathematics/algebra/angle_3d_vectors#2",
+     "gen": "mathematics/algebra/angle_3d_vectors",
+     "kind": "matched",
+     "hyb2": 0,
+     "aud_math": 1,
+     "reason": "Correct arccos(-10/sqrt(210)) giving 133.7 degrees, within 0.05% (<1% tolerance) of 133.64 degrees.",
+     "source": "unanimous"
+    },
+    {
+     "id": "mathematics/algebra/angle_3d_vectors#3",
+     "gen": "mathematics/algebra/angle_3d_vectors",
+     "kind": "matched",
+     "hyb2": 0,
+     "aud_math": 1,
+     "reason": "Exact arccos(-3/sqrt(87)) and 109 degrees, within 0.22% (<1% tolerance) of 108.76 degrees.",
+     "source": "unanimous"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/current_flow#1",
+     "gen": "physics/electricity_and_magnetism/current_flow",
+     "kind": "matched",
+     "hyb2": 1,
+     "aud_math": 0,
+     "reason": "agy=(0,0) vs codex=(1,1)",
+     "source": "unresolved_disagreement"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/efield_nonuniform_spheres#10",
+     "gen": "physics/electricity_and_magnetism/efield_nonuniform_spheres",
+     "kind": "matched",
+     "hyb2": 1,
+     "aud_math": 0,
+     "reason": "agy=(0,0) vs codex=(0,1)",
+     "source": "unresolved_disagreement"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/electric_force_pointcharge#178",
+     "gen": "physics/electricity_and_magnetism/electric_force_pointcharge",
+     "kind": "matched",
+     "hyb2": 0,
+     "aud_math": 1,
+     "reason": "Exact magnitude 3.003 N/C and right direction (away from positive charge); reference wrongly says towards.",
+     "source": "unanimous"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/force_per_unit_length_wire#105",
+     "gen": "physics/electricity_and_magnetism/force_per_unit_length_wire",
+     "kind": "matched",
+     "hyb2": 1,
+     "aud_math": 0,
+     "reason": "Omits plane thickness l, replaces variable z with J, and converts 74 Å to 74e-10 A.",
+     "source": "unanimous"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/force_per_unit_length_wire#150",
+     "gen": "physics/electricity_and_magnetism/force_per_unit_length_wire",
+     "kind": "matched",
+     "hyb2": 0,
+     "aud_math": 1,
+     "reason": "agy=(0,1) vs codex=(1,1)",
+     "source": "unresolved_disagreement"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/induced_current#1",
+     "gen": "physics/electricity_and_magnetism/induced_current",
+     "kind": "matched",
+     "hyb2": 0,
+     "aud_math": 1,
+     "reason": "Question asks total system current including battery, so (s - dep)/i is physically correct; reference gives only dep/i.",
+     "source": "unanimous"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/induced_current#2",
+     "gen": "physics/electricity_and_magnetism/induced_current",
+     "kind": "matched",
+     "hyb2": 0,
+     "aud_math": 1,
+     "reason": "Reference gives induced current bfj/l, while model gives net system current (c-fbj)/l matching stated prompt.",
+     "source": "unanimous"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/induced_emf#1",
+     "gen": "physics/electricity_and_magnetism/induced_emf",
+     "kind": "matched",
+     "hyb2": 1,
+     "aud_math": 0,
+     "reason": "Used undefined B instead of given magnetic field d, and gave net emf instead of induced emf.",
+     "source": "unanimous"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/induced_emf#2",
+     "gen": "physics/electricity_and_magnetism/induced_emf",
+     "kind": "matched",
+     "hyb2": 0,
+     "aud_math": 1,
+     "reason": "Question omits 'induced' and asks for system emf; c - bjf is physically right while reference has -bfj.",
+     "source": "unanimous"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/lorentz_force#2",
+     "gen": "physics/electricity_and_magnetism/lorentz_force",
+     "kind": "matched",
+     "hyb2": 1,
+     "aud_math": 0,
+     "reason": "Matches reference magnitude and -j direction, but physically force on bar bridging rails must act along +/-i.",
+     "source": "unanimous"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/magnetic_field_sheet#9",
+     "gen": "physics/electricity_and_magnetism/magnetic_field_sheet",
+     "kind": "matched",
+     "hyb2": 1,
+     "aud_math": 0,
+     "reason": "Omitted magnetic field directions above and below sheet, and impossibly placed +i current in y-z plane.",
+     "source": "unanimous"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/magnetic_field_sheet#19",
+     "gen": "physics/electricity_and_magnetism/magnetic_field_sheet",
+     "kind": "matched",
+     "hyb2": 0,
+     "aud_math": 1,
+     "reason": "Exact magnitude mu_0*97.5426/(2v) and exact directions (-i above sheet, +i below sheet).",
+     "source": "unanimous"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/magnetic_field_solenoid#40",
+     "gen": "physics/electricity_and_magnetism/magnetic_field_solenoid",
+     "kind": "matched",
+     "hyb2": 1,
+     "aud_math": 0,
+     "reason": "agy=(0,0) vs codex=(1,1)",
+     "source": "unresolved_disagreement"
+    },
+    {
+     "id": "physics/electricity_and_magnetism/magnetic_field_wire#23",
+     "gen": "physics/electricity_and_magnetism/magnetic_field_wire",
+     "kind": "matched",
+     "hyb2": 0,
+     "aud_math": 1,
+     "reason": "Both outside (8.2e-6/y T) and inside (3.065e-5*y T) fields match reference within 0.03%.",
+     "source": "unanimous"
+    }
+   ],
+   "metrics": {
+    "HYB2_phi4": {
+     "orig_acc": 51.11,
+     "iso_acc": 53.33,
+     "matched_acc": 51.11,
+     "orig_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 51.11,
+      "other_acc_pct": 51.11,
+      "diff_pp": 0.0,
+      "lo": -8.15,
+      "hi": 8.89
+     },
+     "orig_minus_iso_v2": {
+      "n_gens": 45,
+      "orig_acc_pct": 51.11,
+      "other_acc_pct": 53.33,
+      "diff_pp": -2.22,
+      "lo": -11.11,
+      "hi": 4.44
+     },
+     "iso_v2_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 53.33,
+      "other_acc_pct": 51.11,
+      "diff_pp": 2.22,
+      "lo": -5.93,
+      "hi": 11.85
+     }
+    },
+    "AUDITED_REF": {
+     "orig_acc": 53.33,
+     "iso_acc": 51.11,
+     "matched_acc": 48.89,
+     "orig_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 53.33,
+      "other_acc_pct": 48.89,
+      "diff_pp": 4.44,
+      "lo": -3.7,
+      "hi": 12.59
+     },
+     "orig_minus_iso_v2": {
+      "n_gens": 45,
+      "orig_acc_pct": 53.33,
+      "other_acc_pct": 51.11,
+      "diff_pp": 2.22,
+      "lo": -6.67,
+      "hi": 13.33
+     },
+     "iso_v2_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 51.11,
+      "other_acc_pct": 48.89,
+      "diff_pp": 2.22,
+      "lo": -7.41,
+      "hi": 12.59
+     }
+    },
+    "AUDITED_MATH": {
+     "orig_acc": 55.56,
+     "iso_acc": 48.89,
+     "matched_acc": 54.81,
+     "orig_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 55.56,
+      "other_acc_pct": 54.81,
+      "diff_pp": 0.74,
+      "lo": -8.15,
+      "hi": 10.37
+     },
+     "orig_minus_iso_v2": {
+      "n_gens": 45,
+      "orig_acc_pct": 55.56,
+      "other_acc_pct": 48.89,
+      "diff_pp": 6.67,
+      "lo": -2.22,
+      "hi": 17.78
+     },
+     "iso_v2_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 48.89,
+      "other_acc_pct": 54.81,
+      "diff_pp": -5.93,
+      "lo": -14.81,
+      "hi": 2.96
+     }
+    },
+    "AGY_MATH": {
+     "orig_acc": 57.78,
+     "iso_acc": 51.11,
+     "matched_acc": 56.3,
+     "orig_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 57.78,
+      "other_acc_pct": 56.3,
+      "diff_pp": 1.48,
+      "lo": -7.41,
+      "hi": 11.11
+     },
+     "orig_minus_iso_v2": {
+      "n_gens": 45,
+      "orig_acc_pct": 57.78,
+      "other_acc_pct": 51.11,
+      "diff_pp": 6.67,
+      "lo": -4.44,
+      "hi": 17.78
+     },
+     "iso_v2_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 51.11,
+      "other_acc_pct": 56.3,
+      "diff_pp": -5.19,
+      "lo": -14.81,
+      "hi": 5.19
+     }
+    },
+    "CODEX_MATH": {
+     "orig_acc": 55.56,
+     "iso_acc": 55.56,
+     "matched_acc": 60.0,
+     "orig_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 55.56,
+      "other_acc_pct": 60.0,
+      "diff_pp": -4.44,
+      "lo": -14.81,
+      "hi": 5.93
+     },
+     "orig_minus_iso_v2": {
+      "n_gens": 45,
+      "orig_acc_pct": 55.56,
+      "other_acc_pct": 55.56,
+      "diff_pp": 0.0,
+      "lo": -6.67,
+      "hi": 6.67
+     },
+     "iso_v2_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 55.56,
+      "other_acc_pct": 60.0,
+      "diff_pp": -4.44,
+      "lo": -12.59,
+      "hi": 4.44
+     }
+    },
+    "OR_REF": {
+     "orig_acc": 55.56,
+     "iso_acc": 60.0,
+     "matched_acc": 53.33,
+     "orig_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 55.56,
+      "other_acc_pct": 53.33,
+      "diff_pp": 2.22,
+      "lo": -6.67,
+      "hi": 11.85
+     },
+     "orig_minus_iso_v2": {
+      "n_gens": 45,
+      "orig_acc_pct": 55.56,
+      "other_acc_pct": 60.0,
+      "diff_pp": -4.44,
+      "lo": -11.11,
+      "hi": 0.0
+     },
+     "iso_v2_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 60.0,
+      "other_acc_pct": 53.33,
+      "diff_pp": 6.67,
+      "lo": -3.7,
+      "hi": 17.78
+     }
+    },
+    "OR_MATH": {
+     "orig_acc": 57.78,
+     "iso_acc": 57.78,
+     "matched_acc": 61.48,
+     "orig_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 57.78,
+      "other_acc_pct": 61.48,
+      "diff_pp": -3.7,
+      "lo": -14.07,
+      "hi": 7.41
+     },
+     "orig_minus_iso_v2": {
+      "n_gens": 45,
+      "orig_acc_pct": 57.78,
+      "other_acc_pct": 57.78,
+      "diff_pp": 0.0,
+      "lo": -8.89,
+      "hi": 8.89
+     },
+     "iso_v2_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 57.78,
+      "other_acc_pct": 61.48,
+      "diff_pp": -3.7,
+      "lo": -13.33,
+      "hi": 6.67
+     }
+    },
+    "AUDITED_CLEAN": {
+     "n_gens": 22,
+     "dropped_gens": [
+      "mathematics/algebra/simple_multiply_set_variable",
+      "mathematics/multivariable_calculus/normal_vector_plane",
+      "mathematics/multivariable_calculus/second_order_taylor_approx",
+      "mathematics/multivariable_calculus/triangle_surface_integral",
+      "physics/classical_mechanics/Statics/velocity_and_acceleration",
+      "physics/electricity_and_magnetism/EM_problem_1",
+      "physics/electricity_and_magnetism/b_field_coaxial_cable",
+      "physics/electricity_and_magnetism/bfield_plane",
+      "physics/electricity_and_magnetism/current_density",
+      "physics/electricity_and_magnetism/current_flow",
+      "physics/electricity_and_magnetism/diff_eq_terminal_velocity",
+      "physics/electricity_and_magnetism/differential_equation",
+      "physics/electricity_and_magnetism/electric_force_pointcharge",
+      "physics/electricity_and_magnetism/enclosed_current",
+      "physics/electricity_and_magnetism/energy_flow_coaxial_cable",
+      "physics/electricity_and_magnetism/force_particle_infinite_plate",
+      "physics/electricity_and_magnetism/force_per_unit_length_wire",
+      "physics/electricity_and_magnetism/induced_current",
+      "physics/electricity_and_magnetism/induced_emf",
+      "physics/electricity_and_magnetism/lorentz_force",
+      "physics/electricity_and_magnetism/magnetic_field_sheet",
+      "physics/electricity_and_magnetism/power_flow_coaxial_cable",
+      "physics/electricity_and_magnetism/poynting_vector_coaxial_cable"
+     ],
+     "orig_acc": 81.82,
+     "iso_acc": 86.36,
+     "matched_acc": 77.27,
+     "orig_minus_matched": {
+      "n_gens": 22,
+      "orig_acc_pct": 81.82,
+      "other_acc_pct": 77.27,
+      "diff_pp": 4.55,
+      "lo": -1.52,
+      "hi": 10.61
+     },
+     "orig_minus_iso_v2": {
+      "n_gens": 22,
+      "orig_acc_pct": 81.82,
+      "other_acc_pct": 86.36,
+      "diff_pp": -4.55,
+      "lo": -13.64,
+      "hi": 0.0
+     },
+     "iso_v2_minus_matched": {
+      "n_gens": 22,
+      "orig_acc_pct": 86.36,
+      "other_acc_pct": 77.27,
+      "diff_pp": 9.09,
+      "lo": 0.0,
+      "hi": 21.21
+     }
+    }
+   }
+  },
+  "qwen3_8b_4096": {
+   "n_rows": 225,
+   "n_flips_ref": 0,
+   "n_flips_math": 0,
+   "flips_ref_by_kind": {},
+   "flips_math_by_kind": {},
+   "flips_ref": [],
+   "flips_math": [],
+   "metrics": {
+    "AUDITED_REF": {
+     "orig_acc": 48.89,
+     "iso_acc": 48.89,
+     "matched_acc": 40.74,
+     "orig_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 48.89,
+      "other_acc_pct": 40.74,
+      "diff_pp": 8.15,
+      "lo": 0.0,
+      "hi": 17.04
+     },
+     "orig_minus_iso_v2": {
+      "n_gens": 45,
+      "orig_acc_pct": 48.89,
+      "other_acc_pct": 48.89,
+      "diff_pp": 0.0,
+      "lo": -13.33,
+      "hi": 11.11
+     },
+     "iso_v2_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 48.89,
+      "other_acc_pct": 40.74,
+      "diff_pp": 8.15,
+      "lo": -2.96,
+      "hi": 20.0
+     }
+    },
+    "AUDITED_MATH": {
+     "orig_acc": 48.89,
+     "iso_acc": 51.11,
+     "matched_acc": 42.96,
+     "orig_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 48.89,
+      "other_acc_pct": 42.96,
+      "diff_pp": 5.93,
+      "lo": -1.48,
+      "hi": 14.81
+     },
+     "orig_minus_iso_v2": {
+      "n_gens": 45,
+      "orig_acc_pct": 48.89,
+      "other_acc_pct": 51.11,
+      "diff_pp": -2.22,
+      "lo": -15.56,
+      "hi": 11.11
+     },
+     "iso_v2_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 51.11,
+      "other_acc_pct": 42.96,
+      "diff_pp": 8.15,
+      "lo": -2.96,
+      "hi": 20.0
+     }
+    },
+    "AGY_MATH": {
+     "orig_acc": 51.11,
+     "iso_acc": 51.11,
+     "matched_acc": 42.96,
+     "orig_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 51.11,
+      "other_acc_pct": 42.96,
+      "diff_pp": 8.15,
+      "lo": 0.0,
+      "hi": 17.78
+     },
+     "orig_minus_iso_v2": {
+      "n_gens": 45,
+      "orig_acc_pct": 51.11,
+      "other_acc_pct": 51.11,
+      "diff_pp": 0.0,
+      "lo": -13.33,
+      "hi": 13.33
+     },
+     "iso_v2_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 51.11,
+      "other_acc_pct": 42.96,
+      "diff_pp": 8.15,
+      "lo": -2.96,
+      "hi": 20.0
+     }
+    },
+    "CODEX_MATH": {
+     "orig_acc": 48.89,
+     "iso_acc": 53.33,
+     "matched_acc": 46.67,
+     "orig_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 48.89,
+      "other_acc_pct": 46.67,
+      "diff_pp": 2.22,
+      "lo": -6.67,
+      "hi": 11.85
+     },
+     "orig_minus_iso_v2": {
+      "n_gens": 45,
+      "orig_acc_pct": 48.89,
+      "other_acc_pct": 53.33,
+      "diff_pp": -4.44,
+      "lo": -17.78,
+      "hi": 8.89
+     },
+     "iso_v2_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 53.33,
+      "other_acc_pct": 46.67,
+      "diff_pp": 6.67,
+      "lo": -4.44,
+      "hi": 17.78
+     }
+    },
+    "OR_REF": {
+     "orig_acc": 51.11,
+     "iso_acc": 48.89,
+     "matched_acc": 44.44,
+     "orig_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 51.11,
+      "other_acc_pct": 44.44,
+      "diff_pp": 6.67,
+      "lo": -2.96,
+      "hi": 17.04
+     },
+     "orig_minus_iso_v2": {
+      "n_gens": 45,
+      "orig_acc_pct": 51.11,
+      "other_acc_pct": 48.89,
+      "diff_pp": 2.22,
+      "lo": -11.11,
+      "hi": 15.56
+     },
+     "iso_v2_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 48.89,
+      "other_acc_pct": 44.44,
+      "diff_pp": 4.44,
+      "lo": -6.67,
+      "hi": 16.3
+     }
+    },
+    "OR_MATH": {
+     "orig_acc": 51.11,
+     "iso_acc": 53.33,
+     "matched_acc": 46.67,
+     "orig_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 51.11,
+      "other_acc_pct": 46.67,
+      "diff_pp": 4.44,
+      "lo": -5.19,
+      "hi": 14.81
+     },
+     "orig_minus_iso_v2": {
+      "n_gens": 45,
+      "orig_acc_pct": 51.11,
+      "other_acc_pct": 53.33,
+      "diff_pp": -2.22,
+      "lo": -15.56,
+      "hi": 11.11
+     },
+     "iso_v2_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 53.33,
+      "other_acc_pct": 46.67,
+      "diff_pp": 6.67,
+      "lo": -4.44,
+      "hi": 17.78
+     }
+    },
+    "AUDITED_CLEAN": {
+     "n_gens": 22,
+     "dropped_gens": [
+      "mathematics/algebra/simple_multiply_set_variable",
+      "mathematics/multivariable_calculus/normal_vector_plane",
+      "mathematics/multivariable_calculus/second_order_taylor_approx",
+      "mathematics/multivariable_calculus/triangle_surface_integral",
+      "physics/classical_mechanics/Statics/velocity_and_acceleration",
+      "physics/electricity_and_magnetism/EM_problem_1",
+      "physics/electricity_and_magnetism/b_field_coaxial_cable",
+      "physics/electricity_and_magnetism/bfield_plane",
+      "physics/electricity_and_magnetism/current_density",
+      "physics/electricity_and_magnetism/current_flow",
+      "physics/electricity_and_magnetism/diff_eq_terminal_velocity",
+      "physics/electricity_and_magnetism/differential_equation",
+      "physics/electricity_and_magnetism/electric_force_pointcharge",
+      "physics/electricity_and_magnetism/enclosed_current",
+      "physics/electricity_and_magnetism/energy_flow_coaxial_cable",
+      "physics/electricity_and_magnetism/force_particle_infinite_plate",
+      "physics/electricity_and_magnetism/force_per_unit_length_wire",
+      "physics/electricity_and_magnetism/induced_current",
+      "physics/electricity_and_magnetism/induced_emf",
+      "physics/electricity_and_magnetism/lorentz_force",
+      "physics/electricity_and_magnetism/magnetic_field_sheet",
+      "physics/electricity_and_magnetism/power_flow_coaxial_cable",
+      "physics/electricity_and_magnetism/poynting_vector_coaxial_cable"
+     ],
+     "orig_acc": 72.73,
+     "iso_acc": 77.27,
+     "matched_acc": 69.7,
+     "orig_minus_matched": {
+      "n_gens": 22,
+      "orig_acc_pct": 72.73,
+      "other_acc_pct": 69.7,
+      "diff_pp": 3.03,
+      "lo": 0.0,
+      "hi": 7.58
+     },
+     "orig_minus_iso_v2": {
+      "n_gens": 22,
+      "orig_acc_pct": 72.73,
+      "other_acc_pct": 77.27,
+      "diff_pp": -4.55,
+      "lo": -18.18,
+      "hi": 9.09
+     },
+     "iso_v2_minus_matched": {
+      "n_gens": 22,
+      "orig_acc_pct": 77.27,
+      "other_acc_pct": 69.7,
+      "diff_pp": 7.58,
+      "lo": -7.58,
+      "hi": 24.24
+     }
+    }
+   }
+  }
+ },
+ "h11a_verdict": "qwen8b_gap_collapses_under_audit"
+}

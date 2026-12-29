@@ -1,0 +1,272 @@
+{"blind_id": "BLIND_0001", "matches_ref": 0, "math_correct": 0, "short_reason": "Omits requested D<N and D>q regions (where b=0); only gives N<D<q."}
+{"blind_id": "BLIND_0002", "matches_ref": 1, "math_correct": 1, "short_reason": "Exact dot product -19 matches reference and is mathematically correct."}
+{"blind_id": "BLIND_0003", "matches_ref": 0, "math_correct": 0, "short_reason": "Omits motional back-emf term -KuL/R and orients bar vector parallel to velocity."}
+{"blind_id": "BLIND_0004", "matches_ref": 1, "math_correct": 1, "short_reason": "Gives all three regions accurately; H/(2*pi*eps_0*D*V) equals reference constant times H/(V*D)."}
+{"blind_id": "BLIND_0005", "matches_ref": 0, "math_correct": 0, "short_reason": "Replaces given width o with undefined w, leaves I unexpanded, and puts B normal to sheet."}
+{"blind_id": "BLIND_0006", "matches_ref": 0, "math_correct": 0, "short_reason": "Does not specify exact vector direction above vs below and falsely states B is perpendicular to sheet."}
+{"blind_id": "BLIND_0007", "matches_ref": 0, "math_correct": 0, "short_reason": "Omits vector directions above and below sheet and falsely states B is perpendicular to sheet."}
+{"blind_id": "BLIND_0008", "matches_ref": 0, "math_correct": 0, "short_reason": "Treats speed p(t) as position, drops battery emf s, sets o=0, leaves u undetermined, and truncates."}
+{"blind_id": "BLIND_0009", "matches_ref": 0, "math_correct": 1, "short_reason": "Reference gives induced current bfj/l, while model gives net system current (c-fbj)/l matching stated prompt."}
+{"blind_id": "BLIND_0010", "matches_ref": 0, "math_correct": 0, "short_reason": "Computes net loop emf instead of requested induced emf -bvw."}
+{"blind_id": "BLIND_0011", "matches_ref": 0, "math_correct": 0, "short_reason": "Arithmetic error (-8/4 = -4) makes answer off by a factor of 2 (-8*pi*71^4 vs -4*pi*71^4)."}
+{"blind_id": "BLIND_0012", "matches_ref": 1, "math_correct": 1, "short_reason": "Correctly gives f=0 for W<o and W>x, and mu_0*T/(2*pi*W) = 2e-7*T/W for o<W<x."}
+{"blind_id": "BLIND_0013", "matches_ref": 0, "math_correct": 0, "short_reason": "Converts 5 A to 5e-18 A (wrong power of 10), renames n to N, and misidentifies inner hole."}
+{"blind_id": "BLIND_0014", "matches_ref": 0, "math_correct": 0, "short_reason": "Omits slab thickness h, uses KL^2, and adds opposite-direction wire and plane currents with same sign."}
+{"blind_id": "BLIND_0015", "matches_ref": 0, "math_correct": 0, "short_reason": "Omits slab thickness m, uses gh^2, and assumes impossible loop geometry inside slab yet enclosing wire below."}
+{"blind_id": "BLIND_0016", "matches_ref": 0, "math_correct": 0, "short_reason": "Converts 10 A to 1e-9 A, evaluates wire field at fixed r, contradicts wire axis, omits region below."}
+{"blind_id": "BLIND_0017", "matches_ref": 1, "math_correct": 1, "short_reason": "Exact arccos(-19/sqrt(735)); rounded 134.7 deg is within 0.16% (<1% tolerance) of 134.493 deg."}
+{"blind_id": "BLIND_0018", "matches_ref": 0, "math_correct": 0, "short_reason": "Omits slab thickness h, treats magnetic force as constant linear acceleration, loops, and truncates without final answer."}
+{"blind_id": "BLIND_0019", "matches_ref": 1, "math_correct": 1, "short_reason": "KLh is algebraically identical to reference hKL and physically right for Amperian loop straddling slab."}
+{"blind_id": "BLIND_0020", "matches_ref": 0, "math_correct": 0, "short_reason": "Treats speed t(t) as position, enters repetition loop, and truncates mid-equation without finding constants."}
+{"blind_id": "BLIND_0021", "matches_ref": 0, "math_correct": 1, "short_reason": "Reference gives induced emf -dep, while model gives net system emf s-dep matching stated prompt."}
+{"blind_id": "BLIND_0022", "matches_ref": 0, "math_correct": 1, "short_reason": "Correctly proves integral diverges at y=0; reference -oo - 255*I*pi/4 is a SymPy branch-cut artifact."}
+{"blind_id": "BLIND_0023", "matches_ref": 0, "math_correct": 0, "short_reason": "Fails to substitute explicitly required numerical values of b and c into final electric field formulas."}
+{"blind_id": "BLIND_0024", "matches_ref": 0, "math_correct": 0, "short_reason": "Omits slab thickness d, converts 10 A to 1e-9 A, and adds opposite-direction currents with same sign."}
+{"blind_id": "BLIND_0025", "matches_ref": 1, "math_correct": 0, "short_reason": "Final constants x, y, z match reference, but requested boxed differential equation has wrong force sign."}
+{"blind_id": "BLIND_0026", "matches_ref": 0, "math_correct": 0, "short_reason": "Converts 75 A to 75e-10 A (wrong power of 10), factor-of-2 arithmetic error, and renames i to r."}
+{"blind_id": "BLIND_0027", "matches_ref": 0, "math_correct": 0, "short_reason": "Invalid derivation gives 2md/(qs), missing permeability mu_0, height e, and given symbols p and i."}
+{"blind_id": "BLIND_0028", "matches_ref": 0, "math_correct": 0, "short_reason": "Misinterprets radial distance D as displacement field, uses undefined r, and omits D<N and D>q regions."}
+{"blind_id": "BLIND_0029", "matches_ref": 0, "math_correct": 0, "short_reason": "Drops variables d and p completely, expanding x^7*y^6 around (x_0, y_0) instead."}
+{"blind_id": "BLIND_0030", "matches_ref": 0, "math_correct": 0, "short_reason": "Omits slab thickness m, puts wire B-field along current (+i), and omits region below plane."}
+{"blind_id": "BLIND_0031", "matches_ref": 0, "math_correct": 1, "short_reason": "Magnitude 3.006 N/C is within 0.1% and direction away from positive charge is right; reference direction is wrong."}
+{"blind_id": "BLIND_0032", "matches_ref": 0, "math_correct": 0, "short_reason": "Omits slab thickness s and sets curvature radius r_c = h instead of h/2 (off by factor 2)."}
+{"blind_id": "BLIND_0033", "matches_ref": 1, "math_correct": 1, "short_reason": "Dot product -17 != 0; correctly concludes vectors are not perpendicular."}
+{"blind_id": "BLIND_0034", "matches_ref": 0, "math_correct": 0, "short_reason": "Defines I=8e-10 A (wrong power of 10), leaves I unexpanded, and includes central hole in q<R."}
+{"blind_id": "BLIND_0035", "matches_ref": 1, "math_correct": 1, "short_reason": "134.5 deg matches 134.493 deg within 0.005% (<1% tolerance) and is mathematically right."}
+{"blind_id": "BLIND_0036", "matches_ref": 1, "math_correct": 1, "short_reason": "Exact 2*pi*2313441 equals 4626882*pi (and decimal 14523240.6 is within 0.09%)."}
+{"blind_id": "BLIND_0037", "matches_ref": 0, "math_correct": 0, "short_reason": "Conclusion omits requested D<N and D>q regions (where b=0), answering only N<D<q."}
+{"blind_id": "BLIND_0038", "matches_ref": 0, "math_correct": 0, "short_reason": "Uses undefined r instead of W, omits outside/inside regions, and conflates charge c with speed of light."}
+{"blind_id": "BLIND_0039", "matches_ref": 1, "math_correct": 1, "short_reason": "Minimum distance 1.633 matches 1.63358 within 0.04% (<1% tolerance) via valid cubic optimization."}
+{"blind_id": "BLIND_0040", "matches_ref": 0, "math_correct": 0, "short_reason": "Drops factor of 2 in denominator for both regions (off by 2x) and replaces variable o with r."}
+{"blind_id": "BLIND_0041", "matches_ref": 0, "math_correct": 1, "short_reason": "Correctly proves divergence at z=0 and x=0; reference outputs raw CAS 'nan'."}
+{"blind_id": "BLIND_0042", "matches_ref": 0, "math_correct": 0, "short_reason": "Converts 16 A to 16e-18 A (wrong power of 10) and omits force vector direction."}
+{"blind_id": "BLIND_0043", "matches_ref": 1, "math_correct": 1, "short_reason": "Line integral evaluates cleanly to 2, matching reference."}
+{"blind_id": "BLIND_0044", "matches_ref": 0, "math_correct": 0, "short_reason": "Drops required Lenz's-law minus sign, giving +lht instead of induced loop emf -hlt."}
+{"blind_id": "BLIND_0045", "matches_ref": 0, "math_correct": 0, "short_reason": "Algebra error in beta substitution yields cyl/(f^2*b^2) instead of c/(bf)."}
+{"blind_id": "BLIND_0046", "matches_ref": 0, "math_correct": 0, "short_reason": "Omits slab thickness d, giving jl^2 instead of djl."}
+{"blind_id": "BLIND_0047", "matches_ref": 0, "math_correct": 0, "short_reason": "Fails to substitute explicitly required numerical values of b and c into final expressions."}
+{"blind_id": "BLIND_0048", "matches_ref": 1, "math_correct": 1, "short_reason": "Both regions 2e-6/s (s>0.01) and 2e-2*s (s<0.01) match reference with mu_0 = 4*pi*1e-7."}
+{"blind_id": "BLIND_0049", "matches_ref": 1, "math_correct": 1, "short_reason": "Exact triple integral value 195/8 matches reference."}
+{"blind_id": "BLIND_0050", "matches_ref": 0, "math_correct": 1, "short_reason": "Correct magnitude (1/2)*q*u*mu_0*K*h (q=c) and repulsive direction (+j above xz-plane); reference has attraction sign bug."}
+{"blind_id": "BLIND_0051", "matches_ref": 0, "math_correct": 0, "short_reason": "Fails to substitute explicitly required numerical values of s and b into final expressions."}
+{"blind_id": "BLIND_0052", "matches_ref": 0, "math_correct": 0, "short_reason": "Omits motional back-emf term -bfj/l and sets bar vector parallel to velocity."}
+{"blind_id": "BLIND_0053", "matches_ref": 0, "math_correct": 1, "short_reason": "DC power P=I^2*R into lossless cable with load R is physically exact; differs from reference expression."}
+{"blind_id": "BLIND_0054", "matches_ref": 0, "math_correct": 0, "short_reason": "Exponent error in s > 0.01 region gives 2e-5/s instead of 2e-6/s (off by 10x)."}
+{"blind_id": "BLIND_0055", "matches_ref": 0, "math_correct": 0, "short_reason": "Enters repetition loop and truncates mid-equation without computing final force."}
+{"blind_id": "BLIND_0056", "matches_ref": 1, "math_correct": 1, "short_reason": "108.7 deg matches 108.762 deg within 0.06% (<1% tolerance) with exact dot-product setup."}
+{"blind_id": "BLIND_0057", "matches_ref": 1, "math_correct": 1, "short_reason": "134.7 deg matches 134.493 deg within 0.16% (<1% tolerance) with exact arccos(-19/sqrt(735))."}
+{"blind_id": "BLIND_0058", "matches_ref": 0, "math_correct": 0, "short_reason": "Omits slab thickness d and converts 10 A to 1e-9 A (wrong power of 10)."}
+{"blind_id": "BLIND_0059", "matches_ref": 0, "math_correct": 0, "short_reason": "Omits Lenz's-law minus sign (+KLu vs -KuL) and misidentifies +k as out of rail plane."}
+{"blind_id": "BLIND_0060", "matches_ref": 0, "math_correct": 0, "short_reason": "Omits slab thickness y, converts 16 A to 16e-18 A, and puts plane B-field normal to plane."}
+{"blind_id": "BLIND_0061", "matches_ref": 0, "math_correct": 0, "short_reason": "Misses given width o, leaves w or K unevaluated, and states B is perpendicular to sheet."}
+{"blind_id": "BLIND_0062", "matches_ref": 1, "math_correct": 1, "short_reason": "170 deg matches 169.837 deg within 0.10% (<1% tolerance) from exact arccos(-23/sqrt(546))."}
+{"blind_id": "BLIND_0063", "matches_ref": 0, "math_correct": 0, "short_reason": "Off by factor of 100 in both regions (4e-7/2 = 2e-5 error) and replaces i with r."}
+{"blind_id": "BLIND_0064", "matches_ref": 0, "math_correct": 1, "short_reason": "Correctly proves integral diverges due to y=0 singularity; reference 'oo' is a reversed-bound CAS artifact."}
+{"blind_id": "BLIND_0065", "matches_ref": 0, "math_correct": 0, "short_reason": "Missing rail separation w in terminal speed (gives E/B instead of e/(bw))."}
+{"blind_id": "BLIND_0066", "matches_ref": 0, "math_correct": 0, "short_reason": "Omits slab thickness c and replaces current density l with J."}
+{"blind_id": "BLIND_0067", "matches_ref": 1, "math_correct": 1, "short_reason": "Both regions 2e-6/s (s>0.01) and 2e-2*s (s<0.01) match reference with mu_0 = 4*pi*1e-7."}
+{"blind_id": "BLIND_0068", "matches_ref": 0, "math_correct": 0, "short_reason": "Omits slab thickness h and uses backwards right-hand rule sign for plane magnetic field."}
+{"blind_id": "BLIND_0069", "matches_ref": 0, "math_correct": 0, "short_reason": "Treats 10 A as 10e-10 A giving wrong power of 10 (1e-16 vs 1e-6) and wrong field direction."}
+{"blind_id": "BLIND_0070", "matches_ref": 0, "math_correct": 1, "short_reason": "Correctly shows integral diverges due to 1/y singularity at y=0; reference has SymPy artifact -oo - 255*I*pi/4."}
+{"blind_id": "BLIND_0071", "matches_ref": 0, "math_correct": 0, "short_reason": "Treats 16 A as 16e-10 A, producing a 10^-10 power-of-10 error in force magnitude."}
+{"blind_id": "BLIND_0072", "matches_ref": 1, "math_correct": 1, "short_reason": "Correctly gives 0 for W>x and W<o, and c/(2*pi*eps_0*y*W) for o<W<x, equivalent to reference."}
+{"blind_id": "BLIND_0073", "matches_ref": 0, "math_correct": 0, "short_reason": "Omits slab thickness d in magnetic field and uses radius R=r instead of 2R=r (off by 4/d)."}
+{"blind_id": "BLIND_0074", "matches_ref": 1, "math_correct": 1, "short_reason": "Correctly computes arccos(-7/sqrt(170)) = 122.5 degrees, within 0.03% of 122.471 degrees."}
+{"blind_id": "BLIND_0075", "matches_ref": 0, "math_correct": 0, "short_reason": "Computes total current (E - Bwv)/r with un-substituted symbols instead of requested induced current bvw/r."}
+{"blind_id": "BLIND_0076", "matches_ref": 0, "math_correct": 0, "short_reason": "Omits slab thickness h, treats 10 A as 10e-10 A, and omits region below the plane."}
+{"blind_id": "BLIND_0077", "matches_ref": 0, "math_correct": 0, "short_reason": "Treats 2 A as 2e-10 A giving 4e-17*r/c instead of 4e-7*r/c (wrong power of 10)."}
+{"blind_id": "BLIND_0078", "matches_ref": 0, "math_correct": 0, "short_reason": "Leaves undefined symbols v and J instead of x and l, with wrong interior field formula."}
+{"blind_id": "BLIND_0079", "matches_ref": 0, "math_correct": 0, "short_reason": "Truncated mid-derivation with no final answer and omits slab thickness h."}
+{"blind_id": "BLIND_0080", "matches_ref": 0, "math_correct": 0, "short_reason": "Treats speed t(t) as position, uses wrong force sign, leaves symbols un-substituted, and fails to find p, y."}
+{"blind_id": "BLIND_0081", "matches_ref": 0, "math_correct": 0, "short_reason": "Uses height h instead of thickness s in magnetic field and gives wrong force direction +j."}
+{"blind_id": "BLIND_0082", "matches_ref": 0, "math_correct": 0, "short_reason": "Evaluates E(r) only at r=r_1, erroneously reporting constant 1.469e11 N/C instead of r-dependent fields."}
+{"blind_id": "BLIND_0083", "matches_ref": 0, "math_correct": 0, "short_reason": "Orients bar parallel to rails, giving wrong force direction +k (physically -i along rails; reference says -k)."}
+{"blind_id": "BLIND_0084", "matches_ref": 0, "math_correct": 0, "short_reason": "Stuck in repetition loop and truncated with no final answer."}
+{"blind_id": "BLIND_0085", "matches_ref": 1, "math_correct": 0, "short_reason": "Symbolic (mu_0*I*g*m/2)k matches reference with un-substituted I, but defines I=26e-10 A instead of plugging in 26 A."}
+{"blind_id": "BLIND_0086", "matches_ref": 0, "math_correct": 0, "short_reason": "Omits D<N and D>q zero regions, omits variable D, and uses wrong outward E-field sign for -H."}
+{"blind_id": "BLIND_0087", "matches_ref": 1, "math_correct": 1, "short_reason": "Correctly gives B=0 for D<N and D>q, and mu_0*P/(2*pi*D) = 2e-7*P/D for N<D<q."}
+{"blind_id": "BLIND_0088", "matches_ref": 0, "math_correct": 0, "short_reason": "Omits slab thickness s and uses R=h instead of 2R=h, missing factor 2/s."}
+{"blind_id": "BLIND_0089", "matches_ref": 1, "math_correct": 1, "short_reason": "Correctly computes dot product (1)(-4) + (2)(3) = 2."}
+{"blind_id": "BLIND_0090", "matches_ref": 0, "math_correct": 0, "short_reason": "Arithmetic error in coefficient: computes 3.057e-5/k instead of mu_0*76.3175/(2k) = 4.795e-5/k (36% off)."}
+{"blind_id": "BLIND_0091", "matches_ref": 0, "math_correct": 0, "short_reason": "Discards given function d^7*p^6 around (x,y) and expands x^7*y^6 around (x_0,y_0) instead."}
+{"blind_id": "BLIND_0092", "matches_ref": 1, "math_correct": 1, "short_reason": "Correctly computes arccos(-10/sqrt(210)) = 133.5 degrees, within 0.11% of 133.635 degrees."}
+{"blind_id": "BLIND_0093", "matches_ref": 0, "math_correct": 0, "short_reason": "Wrong magnetic field and force direction (-y instead of +k), and defines I = 10e-10 A."}
+{"blind_id": "BLIND_0094", "matches_ref": 0, "math_correct": 0, "short_reason": "Adds motional emf (s + dep)/i instead of opposing battery or giving induced current dep/i."}
+{"blind_id": "BLIND_0095", "matches_ref": 0, "math_correct": 0, "short_reason": "Truncated mid-calculation while computing g^3 with no final answer."}
+{"blind_id": "BLIND_0096", "matches_ref": 1, "math_correct": 1, "short_reason": "Correctly derives arccos(2*sqrt(5)/25) and rounds to 80 degrees, within 0.39% of 79.695 degrees."}
+{"blind_id": "BLIND_0097", "matches_ref": 0, "math_correct": 1, "short_reason": "Correctly proves triple integral diverges at z=0 and x=0; reference has SymPy artifact nan."}
+{"blind_id": "BLIND_0098", "matches_ref": 0, "math_correct": 0, "short_reason": "Gives total loop current (s - lht)/e instead of requested induced current hlt/e."}
+{"blind_id": "BLIND_0099", "matches_ref": 0, "math_correct": 0, "short_reason": "Gives -g*h^2 instead of g*h*m, omitting slab thickness m."}
+{"blind_id": "BLIND_0100", "matches_ref": 0, "math_correct": 0, "short_reason": "Gives Bvw with uppercase B instead of b, omits Lenz-law minus sign, and calls emf a +k vector."}
+{"blind_id": "BLIND_0101", "matches_ref": 1, "math_correct": 1, "short_reason": "Correctly evaluates line integral of cos(s) + sin(s) on [0, pi/2] to 2."}
+{"blind_id": "BLIND_0102", "matches_ref": 1, "math_correct": 1, "short_reason": "Correctly computes arccos(5/sqrt(34)) = 30.96 degrees, within 0.02% of 30.964 degrees."}
+{"blind_id": "BLIND_0103", "matches_ref": 0, "math_correct": 0, "short_reason": "Drops factor d^2 completely and expands x^6 instead of d^2*x^6."}
+{"blind_id": "BLIND_0104", "matches_ref": 1, "math_correct": 1, "short_reason": "Correctly derives (2/eps_0)(s/3 - s^2/4) for s<a and 1/(6*eps_0*s^2) for a<s<2a, equivalent to reference."}
+{"blind_id": "BLIND_0105", "matches_ref": 0, "math_correct": 0, "short_reason": "Treats 5 A as 5e-18 A giving 2e-24*N/d instead of 1e-6*n/d, with wrong region d<=0.01."}
+{"blind_id": "BLIND_0106", "matches_ref": 0, "math_correct": 0, "short_reason": "Gives (s + lth)/e with wrong sign instead of requested induced current hlt/e."}
+{"blind_id": "BLIND_0107", "matches_ref": 0, "math_correct": 1, "short_reason": "Question omits 'induced' and asks for system emf; c - bjf is physically right while reference has -bfj."}
+{"blind_id": "BLIND_0108", "matches_ref": 0, "math_correct": 0, "short_reason": "Gives total current (E - Bwv)/r with un-substituted symbols instead of requested induced current bvw/r."}
+{"blind_id": "BLIND_0109", "matches_ref": 1, "math_correct": 1, "short_reason": "Correctly computes arccos(-17/(5*sqrt(13))) = 160.3 degrees, within 0.17% of 160.56 degrees."}
+{"blind_id": "BLIND_0110", "matches_ref": 0, "math_correct": 1, "short_reason": "Correctly substitutes I=26 A to get 13*mu_0*g*m (+k); reference left symbol I un-substituted."}
+{"blind_id": "BLIND_0111", "matches_ref": 0, "math_correct": 0, "short_reason": "Replaces given magnetic field symbol K with undefined B throughout all answers."}
+{"blind_id": "BLIND_0112", "matches_ref": 0, "math_correct": 0, "short_reason": "Fails for D>q by giving H/(2*pi*eps_0*D*V) instead of 0 outside the outer conductor."}
+{"blind_id": "BLIND_0113", "matches_ref": 0, "math_correct": 0, "short_reason": "Fails for v>N by giving nonzero B outside outer conductor and replaces l with I."}
+{"blind_id": "BLIND_0114", "matches_ref": 0, "math_correct": 0, "short_reason": "Adds motional emf c + fbj with wrong sign (violating Lenz's law) and differs from reference -bfj."}
+{"blind_id": "BLIND_0115", "matches_ref": 0, "math_correct": 0, "short_reason": "Leaves un-substituted B instead of f in final answer c/(Bb) after invalid dv/dt flux derivation."}
+{"blind_id": "BLIND_0116", "matches_ref": 0, "math_correct": 0, "short_reason": "Omits rail width w and uses un-substituted symbols, giving E/B instead of e/(bw)."}
+{"blind_id": "BLIND_0117", "matches_ref": 0, "math_correct": 0, "short_reason": "Omits thickness d, treats 10 A as 10e-18 A, gives wrong +j direction above, omits below."}
+{"blind_id": "BLIND_0118", "matches_ref": 0, "math_correct": 0, "short_reason": "Truncated mid-equation with no final answer."}
+{"blind_id": "BLIND_0119", "matches_ref": 0, "math_correct": 0, "short_reason": "Boxed differential equation has wrong force sign (exponential growth) and uses E, B instead of e, b."}
+{"blind_id": "BLIND_0120", "matches_ref": 0, "math_correct": 0, "short_reason": "Omits motional back-emf term -b^2*w^2*v/r, leaves E un-substituted, and gives wrong direction +k."}
+{"blind_id": "BLIND_0121", "matches_ref": 0, "math_correct": 0, "short_reason": "Gives j*l^2 instead of d*j*l, omitting slab thickness d."}
+{"blind_id": "BLIND_0122", "matches_ref": 1, "math_correct": 1, "short_reason": "Exact second-order Taylor polynomial of x^3*y^4 with all six coefficients matching reference under h=x-x_0, k=y-y_0."}
+{"blind_id": "BLIND_0123", "matches_ref": 1, "math_correct": 1, "short_reason": "Correctly computes arccos(-19/sqrt(735)) and rounds to 135 degrees, within 0.38% of 134.493 degrees."}
+{"blind_id": "BLIND_0124", "matches_ref": 0, "math_correct": 1, "short_reason": "Correctly shows integral diverges due to 1/y^2 singularity at y=0; reference gives SymPy oriented +oo."}
+{"blind_id": "BLIND_0125", "matches_ref": 0, "math_correct": 0, "short_reason": "Wrong sign on motional emf: gives (s + lht)/e instead of (s - hlt)/e."}
+{"blind_id": "BLIND_0126", "matches_ref": 0, "math_correct": 1, "short_reason": "Correctly shows integral diverges due to 1/y^2 singularity at y=0; reference gives SymPy oriented +oo."}
+{"blind_id": "BLIND_0127", "matches_ref": 0, "math_correct": 0, "short_reason": "Treats 10 A as 10e-10 A giving wrong power of 10 (1e-16 vs 1e-6) and wrong field direction."}
+{"blind_id": "BLIND_0128", "matches_ref": 0, "math_correct": 0, "short_reason": "Power-of-10 error for d>0.01 m: simplifies 4e-6/(2d) to 2e-5/d instead of 2e-6/d."}
+{"blind_id": "BLIND_0129", "matches_ref": 0, "math_correct": 0, "short_reason": "Wrong force sign in ODE, leaves E and B un-substituted, and sets y=1 violating t(0)=0."}
+{"blind_id": "BLIND_0130", "matches_ref": 0, "math_correct": 0, "short_reason": "Omits slab thickness s and misses factor of 4, giving -dp/(i*mu_0*e) instead of 4dp/(mu_0*e*i*s)."}
+{"blind_id": "BLIND_0131", "matches_ref": 0, "math_correct": 0, "short_reason": "Omits given magnetic field symbol d completely, writing undefined B in (s - Bep)/i."}
+{"blind_id": "BLIND_0132", "matches_ref": 0, "math_correct": 0, "short_reason": "Uses undefined E and B instead of s and l, wrong sign +, and wrong force direction +y."}
+{"blind_id": "BLIND_0133", "matches_ref": 0, "math_correct": 0, "short_reason": "Eliminates given outer radius q by inventing D = q - N in final boxed answer."}
+{"blind_id": "BLIND_0134", "matches_ref": 0, "math_correct": 0, "short_reason": "Gives slab magnetic field perpendicular to plane (+z) with identical sign both above and below."}
+{"blind_id": "BLIND_0135", "matches_ref": 0, "math_correct": 0, "short_reason": "Gives nonzero B outside outer conductor (W>x) and replaces o, T with undefined a, E/m."}
+{"blind_id": "BLIND_0136", "matches_ref": 0, "math_correct": 0, "short_reason": "Gives slab magnetic field perpendicular to plane (+y) and omits region below the plane."}
+{"blind_id": "BLIND_0137", "matches_ref": 0, "math_correct": 0, "short_reason": "Wrong power of 10 for inside field (5e-5*r instead of 4.98e-4*o) and replaces variable o with r."}
+{"blind_id": "BLIND_0138", "matches_ref": 1, "math_correct": 1, "short_reason": "Correct dot-product derivation arccos(2*sqrt(5)/25) giving 80 degrees, within 0.38% (<1% tolerance) of 79.70 degrees."}
+{"blind_id": "BLIND_0139", "matches_ref": 0, "math_correct": 0, "short_reason": "Converts 10 Å to 1e-9 A (wrong power of 10) and gives wrong magnetic field direction."}
+{"blind_id": "BLIND_0140", "matches_ref": 0, "math_correct": 0, "short_reason": "Computes net loop emf s - lht (including battery emf s) instead of induced emf -hlt."}
+{"blind_id": "BLIND_0141", "matches_ref": 0, "math_correct": 0, "short_reason": "Wrong field direction: gives +j above xy-plane (violates right-hand rule, should be -j) and mismatches reference (+k/-k)."}
+{"blind_id": "BLIND_0142", "matches_ref": 0, "math_correct": 0, "short_reason": "Wrong coefficient in r_1 < r < r_2 (ag^3/(3*eps_0*r^2) instead of ag^3/(12*eps_0*r^2)) and leaves boxed answers un-evaluated."}
+{"blind_id": "BLIND_0143", "matches_ref": 1, "math_correct": 0, "short_reason": "Matches reference magnitude and -j direction, but physically force on bar bridging rails must act along +/-i."}
+{"blind_id": "BLIND_0144", "matches_ref": 1, "math_correct": 1, "short_reason": "Correct ODE and constants x = E/(Bw), y = -E/(Bw), z = B^2*w^2/(mr) (disambiguating emf e from Euler e)."}
+{"blind_id": "BLIND_0145", "matches_ref": 1, "math_correct": 1, "short_reason": "Exact infinite geometric sum 81/4 = 20.25."}
+{"blind_id": "BLIND_0146", "matches_ref": 0, "math_correct": 0, "short_reason": "Wrong sign on motional emf, wrong force direction (+j), and replaces given variables s, l, t."}
+{"blind_id": "BLIND_0147", "matches_ref": 1, "math_correct": 1, "short_reason": "Correct arccos(-7/sqrt(170)) giving 122.6 degrees, within 0.11% (<1% tolerance) of 122.47 degrees."}
+{"blind_id": "BLIND_0148", "matches_ref": 1, "math_correct": 1, "short_reason": "Exact 6-term second-order Taylor polynomial around (x_0, y_0), algebraically equivalent to reference using increments h, k."}
+{"blind_id": "BLIND_0149", "matches_ref": 0, "math_correct": 1, "short_reason": "Correct magnitude 3.006 N/C (0.09% error) and outward direction for positive charge; reference wrongly says towards particle."}
+{"blind_id": "BLIND_0150", "matches_ref": 0, "math_correct": 0, "short_reason": "Replaces given variables y, z with q, J and gets right-hand-rule sign backwards above xy-plane."}
+{"blind_id": "BLIND_0151", "matches_ref": 0, "math_correct": 0, "short_reason": "Adds motional emf (s + dep)/i violating Lenz's law, and mismatches reference induced current dep/i."}
+{"blind_id": "BLIND_0152", "matches_ref": 0, "math_correct": 0, "short_reason": "Drops factor d^2 completely and expands x^6 instead of d^2*x^6."}
+{"blind_id": "BLIND_0153", "matches_ref": 1, "math_correct": 1, "short_reason": "Exact Bayes' theorem calculation giving 0.675."}
+{"blind_id": "BLIND_0154", "matches_ref": 1, "math_correct": 1, "short_reason": "Exact arccos(2*sqrt(5)/25) and 80 degrees, within 0.38% (<1% tolerance) of 79.70 degrees."}
+{"blind_id": "BLIND_0155", "matches_ref": 1, "math_correct": 1, "short_reason": "Correctly computes zero dot product and concludes the vectors are perpendicular."}
+{"blind_id": "BLIND_0156", "matches_ref": 0, "math_correct": 1, "short_reason": "Question asks total system current including battery, so (s - dep)/i is physically correct; reference gives only dep/i."}
+{"blind_id": "BLIND_0157", "matches_ref": 0, "math_correct": 0, "short_reason": "Computes total current (V - BLu)/R instead of requested induced current KuL/R and replaces K with B."}
+{"blind_id": "BLIND_0158", "matches_ref": 0, "math_correct": 0, "short_reason": "Discards given function variables d and p, expanding x^7*y^6 in x_0, y_0 instead."}
+{"blind_id": "BLIND_0159", "matches_ref": 0, "math_correct": 0, "short_reason": "Drops factor d^2 completely and expands x^6 instead of d^2*x^6."}
+{"blind_id": "BLIND_0160", "matches_ref": 0, "math_correct": 0, "short_reason": "Omits S=0 regions (D < N and D > q), replaces requested variable D with r, and drops -H sign."}
+{"blind_id": "BLIND_0161", "matches_ref": 1, "math_correct": 1, "short_reason": "Correct arccos(2/(5*sqrt(5))) giving 80 degrees, within 0.38% (<1% tolerance) of 79.70 degrees."}
+{"blind_id": "BLIND_0162", "matches_ref": 0, "math_correct": 0, "short_reason": "Missing Faraday/Lenz negative sign (+KLu instead of -KuL) and misstates emf direction."}
+{"blind_id": "BLIND_0163", "matches_ref": 0, "math_correct": 0, "short_reason": "Wrong nonzero field for v > N (ignores outer return current) and v < D (hollow inner cylinder)."}
+{"blind_id": "BLIND_0164", "matches_ref": 0, "math_correct": 0, "short_reason": "Omits plane thickness variable s from magnetic field and current density expression."}
+{"blind_id": "BLIND_0165", "matches_ref": 1, "math_correct": 1, "short_reason": "Correct V = Q/C = 2094.7 V, within 0.01% (<1% tolerance) of 2094.50 V."}
+{"blind_id": "BLIND_0166", "matches_ref": 0, "math_correct": 0, "short_reason": "Omits the explicitly requested regions D < N and D > q where magnetic field is zero."}
+{"blind_id": "BLIND_0167", "matches_ref": 0, "math_correct": 0, "short_reason": "Missing given variables s and l in final answer (leaves undefined symbols E and B)."}
+{"blind_id": "BLIND_0168", "matches_ref": 0, "math_correct": 0, "short_reason": "Converts 5 Å to 5e-10 A, giving wrong power of 10 (2*pi*1e-16*K instead of 2*pi*1e-6*K)."}
+{"blind_id": "BLIND_0169", "matches_ref": 0, "math_correct": 0, "short_reason": "Arithmetic error by factor of 1000, giving 26.892 MV (2.69e7 V) instead of 26892.8 V."}
+{"blind_id": "BLIND_0170", "matches_ref": 0, "math_correct": 0, "short_reason": "Computes net emf V - BLu instead of requested induced emf -KuL and replaces K with B."}
+{"blind_id": "BLIND_0171", "matches_ref": 0, "math_correct": 0, "short_reason": "Omits plane thickness l, replaces variable z with J, and converts 74 Å to 74e-10 A."}
+{"blind_id": "BLIND_0172", "matches_ref": 1, "math_correct": 1, "short_reason": "Correct q = mg/E = 0.4274 C using g=9.81, within 0.09% (<1% tolerance) of reference 0.4270 C."}
+{"blind_id": "BLIND_0173", "matches_ref": 0, "math_correct": 0, "short_reason": "Omits plane thickness variable l from force formula and sets current I = 74e-18 A."}
+{"blind_id": "BLIND_0174", "matches_ref": 0, "math_correct": 0, "short_reason": "Gives wire current 74 A instead of slab Amperian loop enclosed current d*l*z."}
+{"blind_id": "BLIND_0175", "matches_ref": 0, "math_correct": 0, "short_reason": "Falsely claims plane contributes zero enclosed current; gives 26 Å or 0 instead of g*h*m."}
+{"blind_id": "BLIND_0176", "matches_ref": 1, "math_correct": 1, "short_reason": "Correct geometric sum 64/1.128 rounded to 56.696, within 0.073% (<1% tolerance) of 56.738."}
+{"blind_id": "BLIND_0177", "matches_ref": 0, "math_correct": 0, "short_reason": "Omits plane thickness variable l, replaces z with J, and sets I = 74e-18 A."}
+{"blind_id": "BLIND_0178", "matches_ref": 0, "math_correct": 0, "short_reason": "Wrong sign: omits |dk| in unoriented arc-length integral ds, producing negative of true mass."}
+{"blind_id": "BLIND_0179", "matches_ref": 1, "math_correct": 1, "short_reason": "Correct arccos(-10/sqrt(210)) giving 133.7 degrees, within 0.05% (<1% tolerance) of 133.64 degrees."}
+{"blind_id": "BLIND_0180", "matches_ref": 0, "math_correct": 0, "short_reason": "Rejects given turns-per-meter variable o and outputs final answer in terms of n instead."}
+{"blind_id": "BLIND_0181", "matches_ref": 0, "math_correct": 0, "short_reason": "Missing given magnetic field variable K (replaces with undefined symbol B)."}
+{"blind_id": "BLIND_0182", "matches_ref": 0, "math_correct": 0, "short_reason": "Misinterprets geometry and variable z (uses J), adds wire field, and omits field below plane."}
+{"blind_id": "BLIND_0183", "matches_ref": 0, "math_correct": 0, "short_reason": "Missing given radial distance variable o (uses undefined r in both regions)."}
+{"blind_id": "BLIND_0184", "matches_ref": 0, "math_correct": 0, "short_reason": "Drops factor w from integrand p*w (integrating p instead) and alters domain, giving 4*sqrt(51)/3."}
+{"blind_id": "BLIND_0185", "matches_ref": 1, "math_correct": 1, "short_reason": "Exact triangle area 2*sqrt(51) via cross product."}
+{"blind_id": "BLIND_0186", "matches_ref": 0, "math_correct": 0, "short_reason": "Computes total current (s - lht)/e including battery emf instead of requested induced current hlt/e."}
+{"blind_id": "BLIND_0187", "matches_ref": 0, "math_correct": 0, "short_reason": "Uses area o^2 instead of slab cross-section o*y (missing thickness y) and adds wire current 16."}
+{"blind_id": "BLIND_0188", "matches_ref": 0, "math_correct": 0, "short_reason": "Missing given variables s and l in final answer (leaves undefined symbols E and B)."}
+{"blind_id": "BLIND_0189", "matches_ref": 0, "math_correct": 0, "short_reason": "Treats speed u(t) as position with wrong sign and truncates in repetition loop without final answer."}
+{"blind_id": "BLIND_0190", "matches_ref": 0, "math_correct": 0, "short_reason": "Treats speed u(t) as position with wrong sign and truncates in repetition loop without final answer."}
+{"blind_id": "BLIND_0191", "matches_ref": 0, "math_correct": 0, "short_reason": "Missing given magnetic field variable K (replaces with undefined symbol B)."}
+{"blind_id": "BLIND_0192", "matches_ref": 0, "math_correct": 0, "short_reason": "Converts 8 Å to 8e-10 A (wrong power of 10), factor-of-2 error, replaces c with N, wrong radial bounds."}
+{"blind_id": "BLIND_0193", "matches_ref": 0, "math_correct": 0, "short_reason": "Missing Faraday/Lenz negative sign (+Bvw instead of -bvw)."}
+{"blind_id": "BLIND_0194", "matches_ref": 0, "math_correct": 0, "short_reason": "Wrong nonzero field outside coaxial cable (v > N: ignores outer return current) and replaces l with I."}
+{"blind_id": "BLIND_0195", "matches_ref": 0, "math_correct": 0, "short_reason": "Omits thickness h, gives wrong plane field direction (+z), adds wire field, and omits below-plane region."}
+{"blind_id": "BLIND_0196", "matches_ref": 0, "math_correct": 0, "short_reason": "Converts 75 Å to 75e-10 A (wrong power of 10), factor-of-2 arithmetic error, and replaces i with r."}
+{"blind_id": "BLIND_0197", "matches_ref": 1, "math_correct": 1, "short_reason": "Exact electric fields (2/eps_0)*(r/3 - r^2/4) for r < 1 and 1/(6*eps_0*r^2) for 1 < r < 2."}
+{"blind_id": "BLIND_0198", "matches_ref": 0, "math_correct": 0, "short_reason": "Misinterprets speed j(t) as current, deriving homogeneous ODE and erroneous trivial solution j(t) = 0."}
+{"blind_id": "BLIND_0199", "matches_ref": 0, "math_correct": 0, "short_reason": "Converts 97.5426 Å to 9.75426e-9 A (wrong power of 10) and drops factor pi."}
+{"blind_id": "BLIND_0200", "matches_ref": 0, "math_correct": 0, "short_reason": "Adds motional emf (c + fbj)/l violating Lenz's law, and mismatches reference induced current bfj/l."}
+{"blind_id": "BLIND_0201", "matches_ref": 1, "math_correct": 1, "short_reason": "Exact magnitude mu_0*97.5426/(2v) and exact directions (-i above sheet, +i below sheet)."}
+{"blind_id": "BLIND_0202", "matches_ref": 0, "math_correct": 0, "short_reason": "Converts 16 Å to 16e-18 A, giving wrong power of 10 by factor 10^18."}
+{"blind_id": "BLIND_0203", "matches_ref": 0, "math_correct": 0, "short_reason": "Misinterprets speed j(t) as current, deriving homogeneous ODE and erroneous trivial solution j(t) = 0."}
+{"blind_id": "BLIND_0204", "matches_ref": 1, "math_correct": 1, "short_reason": "Exact arccos(-3/sqrt(87)) and 109 degrees, within 0.22% (<1% tolerance) of 108.76 degrees."}
+{"blind_id": "BLIND_0205", "matches_ref": 0, "math_correct": 0, "short_reason": "Dropped battery emf s in ODE; gave wrong o=0 and left u undetermined."}
+{"blind_id": "BLIND_0206", "matches_ref": 0, "math_correct": 0, "short_reason": "Omitted plane thickness l, using full loop area d^2 instead of slab cross-section d*l."}
+{"blind_id": "BLIND_0207", "matches_ref": 0, "math_correct": 0, "short_reason": "Swapped time (10 s) and initial velocity (3 m/s), getting 39 m instead of 130 m."}
+{"blind_id": "BLIND_0208", "matches_ref": 0, "math_correct": 0, "short_reason": "Truncated mid-derivation before solving for constants o, m, and u."}
+{"blind_id": "BLIND_0209", "matches_ref": 0, "math_correct": 1, "short_reason": "Correctly proves integral diverges at z=0 and x=0; generator reference outputs raw SymPy nan."}
+{"blind_id": "BLIND_0210", "matches_ref": 0, "math_correct": 0, "short_reason": "Omitted motional emf term -KuL/R and placed bar parallel to rails."}
+{"blind_id": "BLIND_0211", "matches_ref": 0, "math_correct": 0, "short_reason": "Used undefined B instead of given magnetic field d, and gave net emf instead of induced emf."}
+{"blind_id": "BLIND_0212", "matches_ref": 0, "math_correct": 0, "short_reason": "Omitted plane thickness h and impossibly assumed entire L^2 loop lies inside plane while enclosing wire."}
+{"blind_id": "BLIND_0213", "matches_ref": 0, "math_correct": 0, "short_reason": "Treated 6 A (written Å) as 6e-10 A, giving 10^10 power-of-10 error inside solenoid."}
+{"blind_id": "BLIND_0214", "matches_ref": 0, "math_correct": 0, "short_reason": "Replaced winding count l with N (or 100), used 8e-10 A, and wrong region q < R."}
+{"blind_id": "BLIND_0215", "matches_ref": 0, "math_correct": 1, "short_reason": "Valid solution x=3 for literal unpunctuated chained equation x=b*c*b=a; reference intended comma-separated x=bc, b=a (x=6)."}
+{"blind_id": "BLIND_0216", "matches_ref": 0, "math_correct": 0, "short_reason": "Defined I = 26e-10 A (10^10 error), left ungiven symbol I un-substituted, and omitted +k direction."}
+{"blind_id": "BLIND_0217", "matches_ref": 0, "math_correct": 1, "short_reason": "Exact Poynting vector HP/(4*pi^2*eps_0*r^2*V) z-hat in cable (N<r<q); omits reference variable D and zero regions."}
+{"blind_id": "BLIND_0218", "matches_ref": 0, "math_correct": 0, "short_reason": "Factoring error gave c/(B^2*b^2) instead of c/(f*b), and left B un-substituted for f."}
+{"blind_id": "BLIND_0219", "matches_ref": 0, "math_correct": 0, "short_reason": "Used undefined E and B instead of given e and b; gave net current, not induced."}
+{"blind_id": "BLIND_0220", "matches_ref": 0, "math_correct": 0, "short_reason": "Replaced n with 12.57, treated 5 A as 5e-10 A (10^10 error), and used wrong region d<R."}
+{"blind_id": "BLIND_0221", "matches_ref": 0, "math_correct": 1, "short_reason": "Correctly concludes integral diverges due to 1/y singularity at y=0; reference has spurious complex SymPy artifact."}
+{"blind_id": "BLIND_0222", "matches_ref": 0, "math_correct": 0, "short_reason": "Wrong magnetic field direction (+j/-j claimed perpendicular to sheet instead of parallel +k/-k or -j/+j)."}
+{"blind_id": "BLIND_0223", "matches_ref": 0, "math_correct": 0, "short_reason": "Omitted plane thickness h, directed plane field perpendicular to plane, and treated 10 A as 10e-10 A."}
+{"blind_id": "BLIND_0224", "matches_ref": 0, "math_correct": 0, "short_reason": "Omitted magnetic field directions above and below sheet, and impossibly placed +i current in y-z plane."}
+{"blind_id": "BLIND_0225", "matches_ref": 1, "math_correct": 1, "short_reason": "Exact dot product and norms (-23/sqrt(546)); 170.1 deg is within 0.16% of 169.84 deg."}
+{"blind_id": "BLIND_0226", "matches_ref": 0, "math_correct": 1, "short_reason": "Correct total system current (c - f*b*j)/l for question wording; reference gives only induced current b*f*j/l."}
+{"blind_id": "BLIND_0227", "matches_ref": 0, "math_correct": 1, "short_reason": "Exact Poynting vector QI/(4*pi^2*eps_0*r^2*l) z-hat inside cable (a<r<b), but omits explicit 0 branches in reference."}
+{"blind_id": "BLIND_0228", "matches_ref": 0, "math_correct": 0, "short_reason": "Treated 10 A as 10e-10 A (10^10 error) and gave wrong magnetic field direction (+j/-j)."}
+{"blind_id": "BLIND_0229", "matches_ref": 0, "math_correct": 0, "short_reason": "Gave total current instead of induced current KLu/R, with wrong sign (+KLu) violating Lenz's law."}
+{"blind_id": "BLIND_0230", "matches_ref": 0, "math_correct": 0, "short_reason": "Left both E(r) formulas symbolic without substituting given values of s and b, and truncated."}
+{"blind_id": "BLIND_0231", "matches_ref": 1, "math_correct": 1, "short_reason": "Correctly gives E=0 for D<N and D>q, and E=H/(2*pi*eps_0*D*V) for N<D<q."}
+{"blind_id": "BLIND_0232", "matches_ref": 0, "math_correct": 0, "short_reason": "Unphysical slab field growing linearly with height e/s, and replaced given variables y, z with q, J."}
+{"blind_id": "BLIND_0233", "matches_ref": 0, "math_correct": 0, "short_reason": "Gave net emf instead of induced emf (-bfj) and used wrong sign (+fbj) violating Lenz's law."}
+{"blind_id": "BLIND_0234", "matches_ref": 1, "math_correct": 1, "short_reason": "Exact polar coordinate integration yielding 257049*pi/2."}
+{"blind_id": "BLIND_0235", "matches_ref": 0, "math_correct": 0, "short_reason": "Left both E(r) formulas symbolic without substituting given values of b and c, and truncated."}
+{"blind_id": "BLIND_0236", "matches_ref": 1, "math_correct": 1, "short_reason": "Both outside (8.2e-6/y T) and inside (3.065e-5*y T) fields match reference within 0.03%."}
+{"blind_id": "BLIND_0237", "matches_ref": 0, "math_correct": 1, "short_reason": "Exact Poynting vector QI/(4*pi^2*eps_0*r^2*l) z-hat inside cable (a<r<b), but omits explicit 0 branches in reference."}
+{"blind_id": "BLIND_0238", "matches_ref": 1, "math_correct": 1, "short_reason": "Exact algebraic match in both regions: (2/eps_0)(s/3 - s^2/4) for s<1 and 1/(6*eps_0*s^2) for 1<s<2."}
+{"blind_id": "BLIND_0239", "matches_ref": 0, "math_correct": 0, "short_reason": "Power-of-10 arithmetic error for d < 0.01 m: simplified 2e-6 / 1e-4 to 20*d instead of 0.02*d."}
+{"blind_id": "BLIND_0240", "matches_ref": 0, "math_correct": 0, "short_reason": "Dropped negative sign from Faraday/Lenz induced emf (-d*e*p), and omitted variable I."}
+{"blind_id": "BLIND_0241", "matches_ref": 0, "math_correct": 1, "short_reason": "Exact physical force +(1/2)*mu_0*y*z*s*c k-hat (opposite currents repel upward); generator reference has wrong -k sign."}
+{"blind_id": "BLIND_0242", "matches_ref": 0, "math_correct": 0, "short_reason": "Used undefined symbols E and B instead of given e and b, and placed bar parallel to rails."}
+{"blind_id": "BLIND_0243", "matches_ref": 0, "math_correct": 0, "short_reason": "Treated 10 A as 10e-10 A, got wrong field/force directions, and left ungiven I un-substituted."}
+{"blind_id": "BLIND_0244", "matches_ref": 0, "math_correct": 0, "short_reason": "Eliminated outer radius q by fabricating D = q - N, giving ln(1 + D/N) instead of ln(q/N)."}
+{"blind_id": "BLIND_0245", "matches_ref": 0, "math_correct": 0, "short_reason": "Placed bar length along +i parallel to velocity -i, giving unphysical +k direction (opposite reference -k)."}
+{"blind_id": "BLIND_0246", "matches_ref": 0, "math_correct": 0, "short_reason": "Inconsistent current sign gave F = -((s-lht)hl/e) k-hat, violating Lenz's law (reference also has wrong -i)."}
+{"blind_id": "BLIND_0247", "matches_ref": 0, "math_correct": 1, "short_reason": "Exact Poynting vector QI/(4*pi^2*eps_0*r^2*l) z-hat inside cable (a<r<b), but omits explicit 0 branches in reference."}
+{"blind_id": "BLIND_0248", "matches_ref": 1, "math_correct": 0, "short_reason": "Matches reference exactly, but both wrongly place bar along +i giving sideways force -j instead of +i."}
+{"blind_id": "BLIND_0249", "matches_ref": 0, "math_correct": 0, "short_reason": "Evaluated Region 2 numerically (within 0.1%) but left Region 1 symbolic without substituting given a and g."}
+{"blind_id": "BLIND_0250", "matches_ref": 0, "math_correct": 0, "short_reason": "Replaced given charge variable c with undefined symbol q in final formula."}
+{"blind_id": "BLIND_0251", "matches_ref": 0, "math_correct": 1, "short_reason": "Exact scalar power P = IQ*ln(b/a)/(2*pi*eps_0*l); generator reference spuriously wraps scalar power in 3 radial regions."}
+{"blind_id": "BLIND_0252", "matches_ref": 0, "math_correct": 0, "short_reason": "Omitted plane thickness m and left wire contribution as vague text without below-plane region."}
+{"blind_id": "BLIND_0253", "matches_ref": 0, "math_correct": 0, "short_reason": "Omitted plane thickness l, impossibly placed full d^2 loop inside plane while enclosing wire, and used 74e-10 A."}
+{"blind_id": "BLIND_0254", "matches_ref": 1, "math_correct": 1, "short_reason": "Exact dot product and magnitudes yielding 30.96 deg (within 0.02% of 30.9638 deg)."}
+{"blind_id": "BLIND_0255", "matches_ref": 0, "math_correct": 0, "short_reason": "Algebra error (l^2 instead of l), hit contradiction with j(0)=0, and truncated mid-word."}
+{"blind_id": "BLIND_0256", "matches_ref": 0, "math_correct": 0, "short_reason": "Treated 74 A as 74e-18 A, used contradictory wire geometry, left J for z, and omitted below-plane region."}
+{"blind_id": "BLIND_0257", "matches_ref": 0, "math_correct": 0, "short_reason": "Gave total current instead of induced current KLu/R, with wrong sign (+KLu) violating Lenz's law."}
+{"blind_id": "BLIND_0258", "matches_ref": 1, "math_correct": 1, "short_reason": "Exact ODE derivation and terminal speed a = s/(l*h)."}
+{"blind_id": "BLIND_0259", "matches_ref": 1, "math_correct": 1, "short_reason": "Exact plane normal vector (2, 1, 3)."}
+{"blind_id": "BLIND_0260", "matches_ref": 1, "math_correct": 1, "short_reason": "Exact derivation of terminal speed u = V/(K*L)."}
+{"blind_id": "BLIND_0261", "matches_ref": 0, "math_correct": 0, "short_reason": "Omitted plane thickness y, directed plane B-field perpendicular to plane, and treated 16 A as 16e-18 A."}
+{"blind_id": "BLIND_0262", "matches_ref": 0, "math_correct": 0, "short_reason": "Treated total charge H as linear charge density, omitting cable length V from denominator."}
+{"blind_id": "BLIND_0263", "matches_ref": 0, "math_correct": 0, "short_reason": "Omitted plane thickness l, treated 74 A as 74e-18 A, used contradictory geometry, and omitted below-plane region."}
+{"blind_id": "BLIND_0264", "matches_ref": 0, "math_correct": 0, "short_reason": "Left helper variable B un-substituted instead of given magnetic field d (s/(B*e) vs s/(d*e))."}
+{"blind_id": "BLIND_0265", "matches_ref": 0, "math_correct": 1, "short_reason": "Exact Poynting vector cT/(4*pi^2*eps_0*r^2*y) z-hat for o<r<x (W undefined in question); omits reference's W and 0 branches."}
+{"blind_id": "BLIND_0266", "matches_ref": 0, "math_correct": 0, "short_reason": "Omitted given magnetic field variable K (used undefined B) and placed bar parallel to rails."}
+{"blind_id": "BLIND_0267", "matches_ref": 0, "math_correct": 0, "short_reason": "Treated 97.5426 A as 97.5426e-10 A (10^10 error) and placed current perpendicular to sheet."}
+{"blind_id": "BLIND_0268", "matches_ref": 0, "math_correct": 1, "short_reason": "Exact magnitude 3.003 N/C and right direction (away from positive charge); reference wrongly says towards."}
+{"blind_id": "BLIND_0269", "matches_ref": 1, "math_correct": 1, "short_reason": "Exact dot product 0; correctly concludes vectors are perpendicular."}
+{"blind_id": "BLIND_0270", "matches_ref": 1, "math_correct": 1, "short_reason": "Exact algebraic match in both regions: (2/eps_0)(s/3 - s^2/4) for s<1 and 1/(6*eps_0*s^2) for 1<s<2."}
+{"blind_id": "BLIND_0271", "matches_ref": 0, "math_correct": 0, "short_reason": "Treated 8 A as 8e-10 A (10^10 error), made factor-of-2 error, and replaced l with N."}
+{"blind_id": "BLIND_0272", "matches_ref": 0, "math_correct": 0, "short_reason": "Omitted plane thickness d, treated 10 A as 10e-18 A, gave wrong field sign, and omitted below-plane region."}

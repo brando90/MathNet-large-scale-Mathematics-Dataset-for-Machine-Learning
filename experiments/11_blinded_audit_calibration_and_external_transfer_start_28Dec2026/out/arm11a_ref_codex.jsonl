@@ -1,0 +1,45 @@
+{"ref_id": "REF_01", "status": "VALID", "reason": "The angle is arccos(2/(5√5)) = 79.69515353123397 degrees."}
+{"ref_id": "REF_02", "status": "VALID", "reason": "The angle is arccos(-19/√735) = 134.4932762078594 degrees."}
+{"ref_id": "REF_03", "status": "VALID", "reason": "The common ratio is -1/3, giving the convergent sum 27/(1 + 1/3) = 20.25."}
+{"ref_id": "REF_04", "status": "VALID", "reason": "The dot product is -4 + 4 = 0, confirming perpendicularity."}
+{"ref_id": "REF_05", "status": "VALID", "reason": "The dot product is 1(-4) + 2(3) = 2."}
+{"ref_id": "REF_06", "status": "VALID", "reason": "The dot product is 1(3) + 2(-1) + (-4)(5) = -19."}
+{"ref_id": "REF_07", "status": "AMBIGUOUS_OR_DUP", "reason": "Missing separators allow both x = bc with b = a, giving x = 6, and the chained equality x = bcb = a, giving x = 3."}
+{"ref_id": "REF_08", "status": "VALID", "reason": "The gradient (-10/180, -15/180) dotted with the unit direction (3/5, 4/5) gives -0.1 °C/km."}
+{"ref_id": "REF_09", "status": "VALID", "reason": "Half the magnitude of the edge cross product (20, 20, 4) is √816/2 = 2√51."}
+{"ref_id": "REF_10", "status": "VALID", "reason": "The parametrization has unit speed, so integrating cos(t) + sin(t) from 0 to π/2 gives 2."}
+{"ref_id": "REF_11", "status": "VALID", "reason": "All three vertices satisfy 2x + y + 3z = 6, confirming that (2, 1, 3) is normal to the plane."}
+{"ref_id": "REF_12", "status": "VALID", "reason": "Including the polar Jacobian gives 2π times the integral of 3r³ from 0 to 10, yielding 15000π."}
+{"ref_id": "REF_13", "status": "VALID", "reason": "With h and k implicitly denoting the coordinate increments, the reference correctly retains every term of total degree at most two in (x+h)³(y+k)⁴."}
+{"ref_id": "REF_14", "status": "VALID", "reason": "Separating the integral gives (3/2)(98/3) = 49."}
+{"ref_id": "REF_15", "status": "VALID", "reason": "The three squared-coordinate contributions are 496/3, 304/3, and 256/3, which sum to 352."}
+{"ref_id": "REF_16", "status": "REF_ERROR", "reason": "The specified region x+y>2 is unbounded and the integral diverges to negative infinity, whereas the reference corresponds to x+y<2."}
+{"ref_id": "REF_17", "status": "VALID", "reason": "Bayes' theorem gives 0.05(0.85)/(0.05(0.85)+0.95(0.15)) = 0.2297297297."}
+{"ref_id": "REF_18", "status": "VALID", "reason": "The law of total probability gives 0.2(0.4)+0.3(0.5)+0.5(0.6) = 0.53."}
+{"ref_id": "REF_19", "status": "VALID", "reason": "Linearity of expectation gives 500(0.2)+1500(0.05) = 175 defective items."}
+{"ref_id": "REF_20", "status": "VALID", "reason": "Minimizing (x-2)^2+(x^2+0.5)^2 gives x^3+x-1=0 with unique real root x approximately 0.682328 and minimum distance 1.63358128674171."}
+{"ref_id": "REF_21", "status": "VALID", "reason": "Constant acceleration gives s=vt+at^2/2=30+100=130 m."}
+{"ref_id": "REF_22", "status": "AMBIGUOUS_OR_DUP", "reason": "This is an exact duplicate of REF_21 with the same correct result of 130 m."}
+{"ref_id": "REF_23", "status": "VALID", "reason": "Force balance requires a negative charge with magnitude mg/E=10(9.8)/500=0.196 C."}
+{"ref_id": "REF_24", "status": "VALID", "reason": "Ampère's law gives zero field inside and outside the coaxial conductors and B=μ₀I/(2πr)=2.0×10⁻⁷I/r between them, neglecting end effects."}
+{"ref_id": "REF_25", "status": "AMBIGUOUS_OR_DUP", "reason": "The reference correctly describes the slab's field assuming an upward +k normal, but the question does not specify whether to include the wire's position-dependent field and incorrectly uses Å as a current unit."}
+{"ref_id": "REF_26", "status": "REF_ERROR", "reason": "The magnetic force points away from the plane for positive q, while negative q permits grazing only with J=4mv/(μ₀d|q|r) in the +i direction, contradicting the reference's signed denominator."}
+{"ref_id": "REF_27", "status": "AMBIGUOUS_OR_DUP", "reason": "The reference assumes a magnetic field perpendicular to the rail plane and battery polarity opposing the motional emf, neither of which is specified."}
+{"ref_id": "REF_28", "status": "AMBIGUOUS_OR_DUP", "reason": "The terminal speed is e/(B_perp w) for the magnetically driven configuration, but the rail-plane orientation needed to establish B_perp=b is unspecified."}
+{"ref_id": "REF_29", "status": "AMBIGUOUS_OR_DUP", "reason": "The stated constants solve m dv/dt=(bw/r)(e-bwv) with v(0)=0, but the required rail orientation and battery polarity are unspecified and the requested differential equation is omitted."}
+{"ref_id": "REF_30", "status": "VALID", "reason": "Gauss's law gives E=(2r/3-r^2/2)/ε₀ inside the solid sphere and E=1/(6ε₀r^2) between the spheres, matching the reference with E(0)=0 by continuity."}
+{"ref_id": "REF_31", "status": "REF_ERROR", "reason": "The magnitude kq/d² = 11.235 N/C is correct, but the electric field points away from the positive charge."}
+{"ref_id": "REF_32", "status": "AMBIGUOUS_OR_DUP", "reason": "The loop's position and orientation are unspecified, so the enclosed current depends on how much of the slab and whether the wire are enclosed."}
+{"ref_id": "REF_33", "status": "VALID", "reason": "Gauss's law gives E = Q/(2π ε₀lr) between the cylinders and zero elsewhere, neglecting end effects."}
+{"ref_id": "REF_34", "status": "REF_ERROR", "reason": "Taking +k as upward, the magnetic field above the slab is −(μ₀jd/2)ĵ, so qv × B gives +(μ₀jdqv/2)k̂."}
+{"ref_id": "REF_35", "status": "VALID", "reason": "Interpreting Å as amperes, the antiparallel currents repel, giving an upward force per unit length μ₀Ijd/2."}
+{"ref_id": "REF_36", "status": "AMBIGUOUS_OR_DUP", "reason": "The bar's orientation is unspecified, and the induced current magnitude bvw/r requires the bar to lie parallel to v × B."}
+{"ref_id": "REF_37", "status": "AMBIGUOUS_OR_DUP", "reason": "The bar's orientation and positive loop traversal direction are unspecified, leaving both the motional emf projection and its sign undetermined."}
+{"ref_id": "REF_38", "status": "REF_ERROR", "reason": "For the geometry producing emf bvw, the magnetic force lies along the i axis and its magnitude is bw|e − bvw|/r for opposing emfs."}
+{"ref_id": "REF_39", "status": "AMBIGUOUS_OR_DUP", "reason": "The sheet normal is unspecified, so B_above = (μ₀/2)K × n̂ cannot uniquely be assigned the +k direction."}
+{"ref_id": "REF_40", "status": "VALID", "reason": "Interpreting Å as amperes, Ampère's law gives the ideal infinite solenoid's field magnitude μ₀nI inside and zero outside."}
+{"ref_id": "REF_41", "status": "VALID", "reason": "Interpreting Å as amperes, the ideal toroid has field magnitude μ₀nI/(2πd) within the winding region and zero elsewhere."}
+{"ref_id": "REF_42", "status": "VALID", "reason": "Interpreting Å as amperes, uniform current density gives B = μ₀I/(2πd) outside and B = μ₀Id/(2πR²) inside, with R² = 0.0001 m²."}
+{"ref_id": "REF_43", "status": "VALID", "reason": "The potential difference is Q/C = (10 × 10⁻⁶)/(1000 × 10⁻¹²) = 10000 V."}
+{"ref_id": "REF_44", "status": "REF_ERROR", "reason": "The logarithmic expression gives the integrated power magnitude, but total input power is independent of r and the power enclosed within r > b remains the full value."}
+{"ref_id": "REF_45", "status": "REF_ERROR", "reason": "The magnitude IQ/(4π²ε₀lr²) is correct, but the vector direction is missing and must be opposite the inner conductor's conventional current because the electric field points radially inward."}
