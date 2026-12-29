@@ -7,6 +7,7 @@ Produces:
 import collections
 import json
 import os
+import re
 import sys
 
 import numpy as np
@@ -101,7 +102,8 @@ def analyze_11b():
         refs[rm] = sel
 
     base = json.load(open(os.path.join(cal_dir, "cal_base_E0.json")))
-    res = {"model": base["model"], "device": base["device"], "curves": {}}
+    clean_model = "Qwen/Qwen3-8B" if "Qwen3-8B" in str(base["model"]) else os.path.basename(str(base["model"]))
+    res = {"model": clean_model, "device": base["device"], "curves": {}}
     for target_role in ("orig", "orig_fresh"):
         curve = []
         for ep in (0, 1, 2, 4, 8):
@@ -139,6 +141,38 @@ def analyze_11b():
             }
             curve.append(entry)
         res["curves"][target_role] = curve
+
+    # Paired tests ORIG(E=0) vs ORIG_fresh(E=4) and ORIG_fresh(E=8), plus clean-ref sensitivity
+    e0_rows = json.load(open(os.path.join(cal_dir, "cal_base_E0.json")))["rows"]
+    f4_rows = json.load(open(os.path.join(cal_dir, "cal_orig_fresh_E4.json")))["rows"]
+    f8_rows = json.load(open(os.path.join(cal_dir, "cal_orig_fresh_E8.json")))["rows"]
+    res["paired_floor_tests"] = {
+        "orig_E0_minus_fresh_E4": boot_m(
+            by_gen(e0_rows, "role", "orig", "qr_nll"), by_gen(e0_rows, "role", "matched_eval", "qr_nll"),
+            by_gen(f4_rows, "role", "orig_fresh", "qr_nll"), by_gen(f4_rows, "role", "matched_eval", "qr_nll"),
+        ),
+        "orig_E0_minus_fresh_E8": boot_m(
+            by_gen(e0_rows, "role", "orig", "qr_nll"), by_gen(e0_rows, "role", "matched_eval", "qr_nll"),
+            by_gen(f8_rows, "role", "orig_fresh", "qr_nll"), by_gen(f8_rows, "role", "matched_eval", "qr_nll"),
+        ),
+    }
+    bad_ids = {
+        it["id"]
+        for rkey in ("orig", "orig_fresh", "matched_eval")
+        for it in splits[rkey]
+        if re.search(r"(?<![A-Za-z])(?:nan|oo|zoo|False)(?![A-Za-z])", str(it["reference"]))
+    }
+    dup_gen = "physics/classical_mechanics/Statics/velocity_and_acceleration"
+    clean_sens = {}
+    for label, fn, role in [
+        ("orig_E0", "cal_base_E0.json", "orig"),
+        ("fresh_E0", "cal_base_E0.json", "orig_fresh"),
+        ("fresh_E4", "cal_orig_fresh_E4.json", "orig_fresh"),
+        ("fresh_E8", "cal_orig_fresh_E8.json", "orig_fresh"),
+    ]:
+        r_clean = [r for r in json.load(open(os.path.join(cal_dir, fn)))["rows"] if r["id"] not in bad_ids and r["gen"] != dup_gen]
+        clean_sens[label] = boot_pair(by_gen(r_clean, "role", role, "qr_nll"), by_gen(r_clean, "role", "matched_eval", "qr_nll"))
+    res["clean_ref_sensitivity"] = {"dropped_ref_ids": sorted(bad_ids), "dropped_dup_gen": dup_gen, "qr_nll": clean_sens}
 
     with open(os.path.join(OUT, "arm11b_summary.json"), "w") as fh:
         json.dump(res, fh, indent=1)
@@ -200,6 +234,10 @@ def analyze_11c():
                 "qr_pc": boot_m(
                     by_gen(per_model[tm], "kind", "original", "qr_pc"), by_gen(per_model[tm], "kind", "symbolic", "qr_pc"),
                     by_gen(per_model[rm], "kind", "original", "qr_pc"), by_gen(per_model[rm], "kind", "symbolic", "qr_pc"),
+                ),
+                "q_pc": boot_m(
+                    by_gen(per_model[tm], "kind", "original", "q_pc"), by_gen(per_model[tm], "kind", "symbolic", "q_pc"),
+                    by_gen(per_model[rm], "kind", "original", "q_pc"), by_gen(per_model[rm], "kind", "symbolic", "q_pc"),
                 ),
             }
 

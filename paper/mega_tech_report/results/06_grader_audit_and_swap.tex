@@ -1,0 +1,17 @@
+%% title: Cross-Family Grader Audit, Swapped Accuracy, and GPT-2 Size References (12-14-2026)
+%% result-date: 12-14-2026
+%% result-time: 02:00
+%% experiment: 06_grader_audit_and_number_swap_13Dec2026
+%% headline: Phi-4 agrees with Qwen judge on 88.1\% of rows (gaps +10.1 / +10.8 pp with lower bounds near 0); GPT-2-large/medium replicate GPT-2-XL; recall remains inconclusive
+\subsection*{Bottom line}
+Regrading all 2,811 Study~05 rows with Microsoft Phi-4 (\texttt{J2}) and a strict rule-based extractor (\texttt{R}) yields $88.1\%$ J1--J2 agreement ($\kappa = 0.76$). Matched accuracy gaps under Phi-4 shrink to $+10.1$ [$-0.0, +21.1$] pp (Qwen3-8B) and $+10.8$ [$+0.1, +22.1$] pp (Qwen3-14B), while rule-based and automatic checks include zero. Number-swap accuracy on the 14 eligible generators is underpowered ($+7.4$ [$-9.0, +26.3$] and $+9.1$ [$-7.4, +27.8$]). GPT-2-large and GPT-2-medium reproduce GPT-2-XL's likelihood reference subtraction. Overall assessment remains inconclusive.
+
+\subsection*{Caveats}
+\begin{itemize}
+  \item First Phi-4 pass truncated 15\% of verdicts at 8 tokens and was superseded via Amendment~A1 (512 tokens); GPT-2-large/medium share GPT-2-XL's corpus.
+\end{itemize}
+
+\subsection*{Appendix: methods, harness and model}
+\begin{itemize}
+  \item Source: \texttt{experiments/06\_grader\_audit\_and\_number\_swap\_13Dec2026/results.md}, \texttt{numbers06.json}; commit \texttt{364d221}. Offline vLLM on SNAP \texttt{skampere3}.
+\end{itemize}

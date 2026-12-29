@@ -1,0 +1,56 @@
+\documentclass{article}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{mathtools}
+\usepackage{amsthm}
+\usepackage[pdfsubject={preprint},pdftitle={When Regeneration Misleads: Auditing Memorization Claims in Generator-Based Mathematical Benchmarks}]{hyperref}
+\newcommand{\theHalgorithm}{\arabic{algorithm}}
+\usepackage[preprint]{icml2027}
+
+\makeatletter\g@addto@macro\UrlBreaks{\do\-}\makeatother
+\AtBeginDocument{\hypersetup{pdfsubject={preprint}}}
+\icmltitlerunning{When Regeneration Misleads: Auditing Memorization Claims in Generator-Based Math Benchmarks}
+
+\newif\ifanonymous
+\anonymousfalse
+
+\begin{document}
+
+\twocolumn[
+  \icmltitle{When Regeneration Misleads: Auditing Memorization Claims\\
+    in Generator-Based Mathematical Benchmarks}
+
+  \begin{icmlauthorlist}
+    \icmlauthor{Brando Miranda}{su}
+    \icmlauthor{Elahe Ahmadi}{aff}
+    \icmlauthor{Erick Rod}{aff}
+    \icmlauthor{Hairuo Guo}{aff}
+    \icmlauthor{Theodoros Sechopoulos}{aff}
+    \icmlauthor{Yasmin Siahpoosh}{aff}
+    \icmlauthor{DaMarcus Patterson}{aff}
+    \icmlauthor{Skylar Brooks}{aff}
+    \icmlauthor{Qianli Liao}{aff}
+  \end{icmlauthorlist}
+  \icmlaffiliation{su}{Stanford University}
+  \icmlaffiliation{aff}{Affiliation to be confirmed}
+  \icmlcorrespondingauthor{Brando Miranda}{brando9@stanford.edu}
+  \icmlkeywords{contamination detection, memorization, mathematical reasoning, benchmarks, evaluation, negative log-likelihood}
+  \vskip 0.3in
+]
+\printAffiliationsAndNotice{}
+
+\input{icml2027_body}
+
+\bibliography{refs}
+\bibliographystyle{icml2027}
+
+\newpage
+\appendix
+\onecolumn
+\input{icml2027_appendix}
+\end{document}

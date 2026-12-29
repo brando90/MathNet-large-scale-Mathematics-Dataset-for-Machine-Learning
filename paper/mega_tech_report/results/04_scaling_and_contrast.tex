@@ -1,0 +1,17 @@
+%% title: Scaling and Controlled 100-Copy Original-Instance Memorization Contrast (12-07-2026)
+%% result-date: 12-07-2026
+%% result-time: 15:00
+%% experiment: 04_scaling_and_original_contrast_start_07Dec2026
+%% headline: Injecting 100 copies of each original raises T-small original exact match from 1.2\% to 91.8\% [86.4, 96.3] while regeneration exact match stays 0.8\%
+\subsection*{Bottom line}
+Adding 0, 1, 20, or 100 copies of each seen generator's original problem to the T-small character-Transformer training set demonstrates a clean miniature of deliberate memorization: at 100 copies, exact match on the exposed originals (Condition~B, $n=81$) jumps from $1.2\%$ to $91.8\%$ [$86.4, 96.3$], whereas exact match on unseen regenerations (Condition~A, $n=4{,}050$) barely moves ($0.7\%$ to $0.8\%$ [$0.2, 1.6$]). One copy produces no detectable gap ($0.4\%$ vs $1.2\%$).
+
+\subsection*{Caveats}
+\begin{itemize}
+  \item Character-level from-scratch models demonstrate sufficiency of heavy repetition to create a gap, not a diagnostic calibration for pretrained LLMs.
+\end{itemize}
+
+\subsection*{Appendix: methods, harness and model}
+\begin{itemize}
+  \item Source: \texttt{experiments/04\_scaling\_and\_original\_contrast\_start\_07Dec2026/results.md}; aggregate metrics in \texttt{03/numbers.json}; commit \texttt{4921d40}.
+\end{itemize}

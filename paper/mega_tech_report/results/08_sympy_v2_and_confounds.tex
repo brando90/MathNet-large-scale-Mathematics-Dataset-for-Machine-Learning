@@ -1,0 +1,17 @@
+%% title: Multi-Part, Piecewise, and Vector SymPy Verifier v2 and Structural Confound Audit (12-26-2026)
+%% result-date: 12-26-2026
+%% result-time: 12:00
+%% experiment: 08_multipart_sympy_verifier_26Dec2026
+%% headline: SymPy v2 clears 65--69\% coverage; equal-weighted S2 is +12.5 [+4.3, +22.2] (8B) and +2.6 [-5.0, +10.1] (14B), revealing weighting sensitivity and 21 invalid matched references
+\subsection*{Bottom line}
+Expanding deterministic SymPy verification (\texttt{S2}, 23/23 regression tests passing, 0/937 reflexivity failures) raises coverage to $68.73\%$ (8B) and $65.31\%$ (14B), with 4-rater Fleiss' $\kappa = 0.7832$. Equal-weighted paired \texttt{S2} is $+12.5$ [$+4.3, +22.2$] pp on Qwen3-8B ($n=34$) and $+2.6$ [$-5.0, +10.1$] pp on Qwen3-14B ($n=34$), whereas ratio-of-sums shifts estimates by $-11$ to $-12$ pp due to differential per-generator coverage. Full-benchmark \texttt{HYB2} is $+8.2$ [$-1.0, +18.4$] (8B) and $+12.3$ [$+1.1, +24.3$] (14B). Exp~08 also uncovered 21 asymmetric invalid/divergent references (0 original vs 13 matched and 8 unmatched).
+
+\subsection*{Caveats}
+\begin{itemize}
+  \item Locked verdict: \texttt{grader\_objection\_inconclusive\_s2\_and\_hyb2\_mixed}. Motivated Exp~09's direct variable-renaming test.
+\end{itemize}
+
+\subsection*{Appendix: methods, harness and model}
+\begin{itemize}
+  \item Source: \texttt{experiments/08\_multipart\_sympy\_verifier\_26Dec2026/results.md}, \texttt{numbers08.json}; commit \texttt{b01ffcd}. CPU-only deterministic verifier.
+\end{itemize}

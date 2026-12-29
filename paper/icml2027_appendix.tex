@@ -1,0 +1,196 @@
+\section{Legacy MathNet Census and Character-Level Reconstruction (Studies 01--04)}
+\label{app:legacy}
+
+MathNet~\citep{mathnet2017} is a 2017 library of 128 hand-written Python problem generators subclassing \texttt{QAGen}.
+Because no accuracy or perplexity metrics were recorded in the 2017 repository alongside its saved character-level GRU weights, Studies~02--04 established a reproducible census and character-level baseline on newly generated splits before evaluating modern large language models.
+
+\paragraph{Generator census (Study 02).}
+Executing all 128 legacy modules unmodified under Python~3.12 and SymPy~1.14 yields 98 usable generators (reproducing the \texttt{debug=True} original instance and generating at least 100 distinct regenerations; 98 originals and 98{,}000 regenerations at 1{,}000 per generator): 8 algebra, 5 linear algebra, 3 single-variable calculus, 25 multivariable calculus, 3 probability, 17 classical mechanics, and 37 electricity and magnetism.
+Usability checks execution and string distinctness only, not mathematical correctness of references (audited in Studies~08 and~11A).
+
+\paragraph{Character-level reconstruction and 100-copy contrast (Studies 03--04).}
+Splitting the 98 usable generators into 81 seen and 17 held-out generators ($\mathrm{sha256}(\text{id}) \bmod 5 = 0$), models train on seen-generator regenerations (non-test seeds) and are evaluated on unseen regenerations of seen generators (Condition~A, $n=4{,}050$), original instances of seen generators (Condition~B, $n=81$), and unseen regenerations of held-out generators (Condition~C, $n=850$).
+Table~\ref{tab:app_chars} summarizes three-seed results ($B=2{,}000$ generator-level bootstrap draws), and Table~\ref{tab:app_contrast} reports Study~04's deliberate-memorization miniature: adding 100 copies of each seen generator's original raises T-small original exact match from $1.2\%$ to $91.8\%$ [$86.4, 96.3$] while regeneration exact match stays $0.8\%$ [$0.2, 1.6$].
+
+\begin{table}[h]
+\caption{Character-level reconstruction on MathNet (Study~03, 3 seeds, 95\% generator-level bootstrap CIs, $B=2{,}000$). G17 evaluates on 72-character lowercased targets per the 2017 pipeline; GA and Transformers evaluate on full strings. Held-out originals (Condition~D, $n=17$) have $0.0\%$ EM and skeleton match for all models.}
+\label{tab:app_chars}
+\centering\small
+\begin{tabular}{lccccc}
+\toprule
+Model & EM (A) & Skeleton (A) & Within 1\% (A) & EM (B) & EM / Skel. (C) \\
+\midrule
+Copy question & 0.0 [0.0, 0.0] & 0.0 [0.0, 0.0] & 0.0 & 0.0 [0.0, 0.0] & 0.0 / 0.0 \\
+Skeleton lookup & 0.3 [0.0, 0.9] & 19.5 [13.4, 25.6] & 0.0 & 0.0 [0.0, 0.0] & 0.0 / 0.0 \\
+2017 GRU (all, G17) & 1.2 [0.0, 3.7] & 2.0 [0.0, 5.3] & 0.0 & 0.0 [0.0, 0.0] & 0.0 / 0.0 \\
+GRU + attention (GA) & 2.9 [0.9, 5.8] & 27.6 [21.1, 34.3] & 13.3 & 0.4 [0.0, 1.2] & 0.0 / 0.0 \\
+T-small ($d=256$, 4+4L) & 0.7 [0.2, 1.4] & 18.4 [12.8, 24.7] & 7.5 & 1.2 [0.0, 3.7] & 0.0 / 0.0 \\
+T-base ($d=512$, 6+6L) & 0.8 [0.1, 1.7] & 20.3 [14.5, 26.6] & 7.5 & 1.2 [0.0, 3.7] & 0.0 / 0.0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[h]
+\caption{Controlled copy-injection contrast in T-small (Study~04, 3 seeds, 95\% generator bootstrap CIs, $B=2{,}000$). Adding 100 copies of each original to training creates a $+91.0$ pp original-minus-regeneration exact-match gap with no transfer to unseen regenerations.}
+\label{tab:app_contrast}
+\centering\small
+\begin{tabular}{lcc}
+\toprule
+Copies of each original added & EM on original (B, $n=81$) & EM on regenerations (A, $n=4{,}050$) \\
+\midrule
+0 (baseline) & 1.2 [0.0, 3.7] & 0.7 [0.2, 1.4] \\
+1 & 0.4 [0.0, 1.2] & 0.7 [0.1, 1.5] \\
+20 & 20.6 [13.6, 28.4] & 0.8 [0.2, 1.5] \\
+100 & 91.8 [86.4, 96.3] & 0.8 [0.2, 1.6] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Initial open-weight LLM evaluation (Study 01).}
+Across all 98 originals and 980 unmatched regenerations (temperature~0, offline vLLM, Qwen3-32B judge; $B=2{,}000$ generator bootstrap), five open-weight models showed raw gaps of $+11.3$ [$+3.9, +18.4$] (\texttt{gpt-oss-120b}: $75.5\%$ vs $64.2\%$), $+13.2$ [$+5.4, +21.3$] (\texttt{Llama-3.1-8B-Instruct}: $33.7\%$ vs $20.5\%$), $+18.5$ [$+11.1, +26.4$] (\texttt{Qwen3.6-27B}: $37.8\%$ vs $19.3\%$), $+26.2$ [$+17.3, +36.0$] (\texttt{Qwen3-14B}: $60.2\%$ vs $34.0\%$), and $+27.1$ [$+17.1, +36.7$] pp (\texttt{Qwen3-8B}: $52.0\%$ vs $24.9\%$).
+Post-hoc diagnostics uncovered severe number-size confounding ($81\%$ of originals have all numbers $\le 10$ vs $26\%$ of regenerations) and asymmetric thinking-mode truncation ($18$--$60\%$ cut on originals vs $47$--$79\%$ on regenerations for Qwen models), motivating the number-matched non-thinking protocol of Studies~05--11.
+
+\section{Grader Reliability, Weighting Sensitivity, and Symbolic Verifier Evolution (Studies 05--08)}
+\label{app:graders}
+
+Studies~05--08 evaluated the 45 digit-count-matched generators ($45$ originals, $442$ matched regenerations) on Qwen3-8B, Qwen3-14B, and the 10-epoch LoRA positive control using three independent open LLM judges (\texttt{J1}: Qwen3-32B; \texttt{J2}: Phi-4; \texttt{J3}: Mistral-Small-24B) and two iterations of a deterministic SymPy verifier (\texttt{S1} in Study~07; multi-part/piecewise/vector \texttt{S2} in Study~08, 23/23 unit tests passing, 0/937 reflexivity failures).
+Table~\ref{tab:app_graders} consolidates Study~05's outputs across all graders and weighting schemes (recomputed with $B=10{,}000$, seed~42 in Study~10 Arm~0 CPU cleanup; original Studies~05--07 used $B=2{,}000$ ratio-of-sums).
+Two methodological findings stand out:
+(1)~Ratio-of-sums pooling overweights easy scalar generators where SymPy coverage is high (8--10/10 matched rows) relative to harder symbolic physics generators (1--7/10 matched rows), shifting \texttt{S2} gaps by $-11$ to $-12$ pp relative to equal-weighted generator pairing.
+(2)~Study~08 identified 21 asymmetric invalid/divergent reference rows containing \texttt{NaN}/\texttt{oo}/\texttt{False}: 0 among originals versus 13 among matched and 8 among unmatched regenerations.
+
+\begin{table}[h]
+\caption{Study~05 accuracy gaps (\texttt{ORIG $-$ MATCHED}, pp, 95\% generator bootstrap CI, $B=10{,}000$) on all 45 generators ($442$ matched rows) by grader and weighting scheme (recomputed in Study~10 Arm~0). Positive control (10-epoch LoRA on 98 originals) exceeds $+63$ pp under every grader.}
+\label{tab:app_graders}
+\centering\small
+\begin{tabular}{llcc}
+\toprule
+Grader & Weighting & Qwen3-8B & Qwen3-14B \\
+\midrule
+\texttt{J1} (Qwen3-32B judge) & Equal-weighted & $+12.39$ [$+2.39, +22.56$] & $+18.67$ [$+7.33, +30.44$] \\
+\texttt{J1} (Qwen3-32B judge) & Ratio-of-sums & $+11.54$ [$+1.35, +21.87$] & $+17.94$ [$+6.64, +29.61$] \\
+\texttt{J2} (Phi-4 judge) & Equal-weighted & $+11.11$ [$+0.67, +22.22$] & $+11.78$ [$+1.33, +22.89$] \\
+\texttt{J3} (Mistral-Small-24B judge) & Equal-weighted & $+16.61$ [$+5.50, +27.94$] & $+14.44$ [$+4.00, +25.56$] \\
+\texttt{MAJ3} (3-judge majority) & Equal-weighted & $+11.94$ [$+2.39, +21.94$] & $+18.22$ [$+6.89, +30.22$] \\
+\texttt{S2} (SymPy v2, $n=34$ gens) & Equal-weighted & $+12.51$ [$+4.27, +22.21$] & $+2.60$ [$-4.95, +10.10$] \\
+\texttt{S2} (SymPy v2, $n=34$ gens) & Ratio-of-sums & $-0.13$ [$-10.67, +11.44$] & $-8.60$ [$-17.35, +0.41$] \\
+\texttt{HYB2\_phi4} (\texttt{S2} else \texttt{J2}) & Equal-weighted & $+9.56$ [$-1.11, +20.89$] & $+12.22$ [$+2.00, +23.11$] \\
+\texttt{AU} (Automatic number check) & Equal-weighted & $+8.40$ [$-2.89, +19.99$] & $+9.78$ [$-3.33, +23.11$] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Sensitivity Analyses, OLS Regressions, and Corpus-Overlap Details (Studies 09--10)}
+\label{app:exp10_details}
+
+\paragraph{Same-pass NLL verification and per-character sensitivity.}
+In Study~10, rescoring the 45 Study~09 \texttt{ISO} items did not exactly reproduce Study~09's saved bf16 values across different GPU architectures (Pythia-6.9B max $|\Delta| = 0.1373$).
+All reported Study~10 NLL numbers therefore come from single-process same-pass GPU scoring (\texttt{out/samepass/}), where internal repeat consistency on the 45 Study~09 \texttt{ISO} items has max $|\Delta| = 0.0000$ across all 7 models.
+Whereas per-token Pythia-6.9B subtraction yields CIs containing zero for 4/5 targets, per-character Pythia-6.9B subtraction stays negative for all 5 targets ($-0.0134$ to $-0.0334$ nats/char), and per-token GPT-2-XL subtraction stays negative for 4/5 targets ($-0.0731$ to $-0.1959$ nats/token), demonstrating that reference subtraction is sensitive to both reference choice and tokenization scale.
+
+\paragraph{Fixed-effects OLS regression (Study 10).}
+Regressing \texttt{HYB2\_phi4} correctness on \texttt{is\_original}, \texttt{is\_iso}, question length per 100 characters, maximum digit count, and full-rank model and generator fixed effects (generator-clustered standard errors) yields \texttt{is\_original} coefficients of $+6.10$ pp (SE $4.58$, $n=450$, rank $50/50$) for Qwen3-8B+14B, $+0.42$ pp (SE $4.24$, $n=675$, rank $51/51$) for the three non-Qwen models, and $+2.69$ pp (SE $3.23$, $n=1{,}125$, rank $53/53$) pooled across all five models.
+
+\paragraph{Corpus-overlap audit (Study 10 Arm C).}
+Querying 5 Infini-gram indexes~\citep{liu2024infinigram} (\texttt{v4\_piletrain\_llama}, \texttt{v4\_pileval\_llama}, \texttt{v4\_rpj\_llama\_s4}, \texttt{v4\_dolma-v1\_7\_llama}, \texttt{v4\_c4train\_llama}; $9{,}825/9{,}825$ valid integer counts after requerying 34 null responses, $225/225$ full-question queries) and scanning all 80 shards of OpenWebText ($8{,}013{,}769$ documents) found \textbf{0/45 exact full-question copies} in every queried corpus.
+Number-bearing 12-word span hits occurred for at most 3/45 originals (\texttt{area\_triangle\_cross\_product}, \texttt{EM\_problem\_1}, \texttt{bfield\_plane} in Dolma-v1.7; 1 in Pile-train and RedPajama; 0 in Pile-val and C4-train), and OpenWebText contained one generic 8-word physics phrase (``the magnitude and direction of the electric field'') in 2 documents.
+
+\paragraph{Cross-run non-Qwen reproducibility control (Study 10).}
+On the 29 \texttt{var\_rename} \texttt{ISO} questions kept byte-identical between Study~09 and Study~10, greedy responses changed across hardware runs on 22/29 (Llama-3.1), 21/29 (DeepSeek-Math), and 24/29 (Mistral-7B), changing \texttt{HYB2\_phi4} grades on 3, 4, and 2 of 29 items respectively; non-Qwen \texttt{ORIG $-$ ISO\_v2} is therefore documented as a cross-run contrast.
+
+\section{Experiment 11 Arm 11A: Dual-Family Reference Audit, Control Diagnostic, and GSM-Symbolic Normalizations}
+\label{app:exp11a}
+
+Table~\ref{tab:app_ref_audit} lists all 14 generators unanimously flagged as defective (\texttt{REF\_ERROR}) or ambiguous/duplicated (\texttt{AMBIGUOUS\_OR\_DUP}) by both independent frontier auditors (Gemini Carbon High and OpenAI Codex GPT-6.3-Astra, $77.78\%$ agreement, $\kappa = 0.6114$ across all 45 generators).
+In addition, 9 generators had single-family flags (primarily hardcoded SI numeric constants in unitless symbolic references such as \texttt{2.0e-7} or unstated rail-plane normal orientation), leaving 22 unanimously \texttt{VALID}, non-duplicate generators for the \texttt{AUDITED\_CLEAN} sensitivity analysis.
+
+\paragraph{Unanimous \texttt{S2 == J2} control diagnostic ($n=30$, held strictly separate from main estimators).}
+Among 30 stratified unanimous (\texttt{S2 == J2}) control packets sampled from \texttt{qwen3-8b} primary ($10$ \texttt{ORIG}, $10$ \texttt{ISO\_v2}, $10$ \texttt{MATCHED}), both blind auditors agreed with \texttt{HYB2\_phi4} on $29/30$ ($96.7\%$) for \texttt{matches\_ref} and $27/30$ ($90.0\%$) for \texttt{math\_correct}.
+The three \texttt{math\_correct} divergences comprised one erroneous physics reference (\texttt{power\_flow\_coaxial\_cable}, wrong piecewise/$0$ sign), one algebra-separator ambiguity (\texttt{simple\_multiply\_set\_variable}, chained equality vs separate equations), and one piecewise last-box extraction miss (\texttt{efield\_nonuniform\_spheres}, where both blind auditors agreed the full response matched the reference mathematically despite \texttt{S2}=\texttt{J2}=0).
+Because this 30-row diagnostic samples conditions at unequal rates ($30.3\%$ \texttt{ORIG}, $35.7\%$ \texttt{ISO\_v2}, $12.5\%$ \texttt{MATCHED}), it is excluded from all main accuracy estimators on non-\texttt{REF\_ERROR} generators in Table~\ref{tab:arm11a} to prevent selection bias (on the 7 unanimous \texttt{REF\_ERROR} generators, 100\% of rows—105/105—are audited, reusing 5 already-graded blind rows by content hash with uniform inclusion probability $1.0$).
+
+\begin{table}[h]
+\caption{The 14/45 MathNet matched-set generators unanimously flagged as defective or ambiguous/duplicated by both Gemini Carbon High and OpenAI Codex GPT-6.3-Astra (Study~11, Arm~11A).}
+\label{tab:app_ref_audit}
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.34\linewidth}>{\raggedright\arraybackslash}p{0.17\linewidth}>{\raggedright\arraybackslash}p{0.41\linewidth}}
+\toprule
+Generator module & Consensus class & Defect / ambiguity summary \\
+\midrule
+\texttt{triangle\_surface\_integral} & \texttt{REF\_ERROR} (both) & Region $x+y>2$ is unbounded (integral diverges); ref assumes $x+y<2$. \\
+\texttt{current\_density} & \texttt{REF\_ERROR} (both) & Sign/direction error in $\vec{J}$ repels charge away from plate. \\
+\texttt{electric\_force\_pointcharge} & \texttt{REF\_ERROR} (both) & States field of $+5\text{ nC}$ points \emph{towards} charge instead of away. \\
+\texttt{force\_particle\_infinite\_plate} & \texttt{REF\_ERROR} (both) & Magnetic force sign reversed ($\langle -k\rangle$ vs repulsive $\langle +k\rangle$). \\
+\texttt{lorentz\_force} & \texttt{REF\_ERROR} (both) & Assigns magnetic force on sliding bar to $\langle +k\rangle$ instead of along rails. \\
+\texttt{power\_flow\_coaxial\_cable} & \texttt{REF\_ERROR} (both) & Reports total power as piecewise $0$ for $r>b$ with wrong DC sign. \\
+\texttt{poynting\_vector\_coaxial\_cable} & \texttt{REF\_ERROR} (both) & Omits vector direction (scalar magnitude) and reverses DC sign. \\
+\texttt{bfield\_plane} & \texttt{REF\_ERROR} / \texttt{AMBIG} & Omits suspended wire's field; writes \AA{} for amperes; unstated normal. \\
+\texttt{Statics/velocity\_and\_\allowbreak acceleration} & \texttt{AMBIG\_OR\_DUP} (both) & Exact duplicate of \texttt{Kinematics/velocity\_and\_\allowbreak acceleration}. \\
+\texttt{simple\_multiply\_set\_variable} & \texttt{AMBIG\_OR\_DUP} (both) & Missing separators allow chained equality ($x=3$) or split ($x=6$). \\
+\texttt{current\_flow} & \texttt{AMBIG\_OR\_DUP} (both) & Unspecified rail orientation and battery polarity (aiding vs opposing). \\
+\texttt{enclosed\_current} & \texttt{AMBIG\_OR\_DUP} (both) & Amperian loop position/orientation unspecified relative to slab and wire. \\
+\texttt{induced\_emf} & \texttt{AMBIG\_OR\_DUP} (both) & Bar orientation and loop normal unspecified (sign/projection ambiguous). \\
+\texttt{magnetic\_field\_sheet} & \texttt{AMBIG\_OR\_DUP} (both) & Sheet coordinate plane unspecified; writes \AA{} for amperes. \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Full Arm 11C GSM-Symbolic normalization sensitivity.}
+Table~\ref{tab:app_gsmsym_full} reports all four reference-subtracted normalizations on GSM-Symbolic (question+answer vs question-only, per-token vs per-character, against both GPT-2-XL and Pythia-6.9B).
+While 0/5 post-2021 targets are significantly negative on Q+A under either reference (per-token or per-character), question-only subtraction yields significantly negative residuals for 1/5 targets per-token against GPT-2-XL (Llama-3.1-8B: $-0.0577$ [$-0.0910, -0.0246$]) and for 3/5 targets per-character against GPT-2-XL (Llama-3.1-8B, Mistral-7B-v0.2, Qwen3-8B-Base) and 1/5 against Pythia-6.9B (Mistral-7B-v0.2: $-0.0103$ [$-0.0189, -0.0023$]), confirming reference and normalization sensitivity on GSM-Symbolic as well as MathNet.
+
+\begin{table}[h]
+\caption{Full Arm~11C GSM-Symbolic reference-subtracted residuals $M^{(r)}$ across all four normalizations (100 originals vs 300 variants, 95\% generator bootstrap CI).}
+\label{tab:app_gsmsym_full}
+\centering\scriptsize\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{llcccc}
+\toprule
+Target model & Reference & Q+A per-tok & Q+A per-char & Q-only per-tok & Q-only per-char \\
+\midrule
+Qwen3-8B-Base & GPT-2-XL & $+0.0166$ [$-.013,+.045$] & $+0.0042$ [$-.004,+.012$] & $-0.0254$ [$-.070,+.018$] & $-0.0107$ [$-.022,-.000$] \\
+Qwen3-8B-Base & Pythia-6.9B & $+0.0154$ [$-.012,+.041$] & $-0.0001$ [$-.007,+.007$] & $+0.0266$ [$-.016,+.067$] & $+0.0007$ [$-.009,+.010$] \\
+Qwen3-14B & GPT-2-XL & $+0.0680$ [$+.032,+.104$] & $+0.0152$ [$+.006,+.025$] & $+0.0098$ [$-.050,+.070$] & $-0.0044$ [$-.019,+.010$] \\
+Qwen3-14B & Pythia-6.9B & $+0.0667$ [$+.034,+.100$] & $+0.0109$ [$+.003,+.019$] & $+0.0617$ [$+.006,+.118$] & $+0.0070$ [$-.006,+.020$] \\
+Llama-3.1-8B & GPT-2-XL & $-0.0046$ [$-.025,+.016$] & $+0.0092$ [$+.004,+.014$] & $-0.0577$ [$-.091,-.025$] & $-0.0113$ [$-.018,-.005$] \\
+Llama-3.1-8B & Pythia-6.9B & $-0.0058$ [$-.026,+.014$] & $+0.0050$ [$+.000,+.010$] & $-0.0058$ [$-.037,+.024$] & $+0.0001$ [$-.006,+.006$] \\
+DeepSeek-Math-7B & GPT-2-XL & $+0.0479$ [$+.015,+.081$] & $+0.0058$ [$-.003,+.014$] & $+0.0133$ [$-.047,+.075$] & $-0.0132$ [$-.029,+.002$] \\
+DeepSeek-Math-7B & Pythia-6.9B & $+0.0467$ [$+.013,+.080$] & $+0.0016$ [$-.007,+.009$] & $+0.0652$ [$+.006,+.126$] & $-0.0018$ [$-.016,+.013$] \\
+Mistral-7B-v0.2 & GPT-2-XL & $+0.0768$ [$+.042,+.111$] & $+0.0074$ [$-.002,+.017$] & $-0.0125$ [$-.058,+.031$] & $-0.0218$ [$-.031,-.013$] \\
+Mistral-7B-v0.2 & Pythia-6.9B & $+0.0756$ [$+.041,+.110$] & $+0.0032$ [$-.006,+.012$] & $+0.0394$ [$-.004,+.080$] & $-0.0103$ [$-.019,-.002$] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Pre-Registration Record, Protocol Deviations, and Artifact Provenance}
+\label{app:ledger}
+
+Studies~02--06, 10, and~11 committed \texttt{PROTOCOL.md} in a separate commit strictly preceding any evaluation output; Studies~07--09 committed their protocols alongside results and are therefore noted as non-locked protocols.
+Table~\ref{tab:app_ledger} summarizes each study's mechanical verdict alongside its post-QA scientific reading.
+\textbf{Study~11 protocol deviations:}
+(i)~Arm~11A reports override-free dual-family intersection (\texttt{BOTH}), union (\texttt{OR}), and single-family (\texttt{AGY}, \texttt{CDX}) estimators rather than writing post-hoc manual overrides on the 10 reference disagreements and 47 total grade disagreements (41 in the initial 272 packets, 6 in the 62 extra packets); one initial-pass response exceeding 12{,}000 characters ($12{,}448$ chars) underwent middle truncation in the Codex batch script; after dual-family QA caught unaudited rows on \texttt{REF\_ERROR} generators and changed \texttt{fallback4096} \texttt{S2=False} rows, 62 deduplicated extra blind packets (covering all 66 remaining row instances) were audited identically under blinding and all runs were unified by exact content hash.
+(ii)~Arm~11B trained with batch size 4 (protocol specified 8) and evaluated NLL plus 16-token verbatim continuation without re-decoding greedy accuracy across the 9 LoRA adapters; \texttt{H11B-2}'s joint $<10\%$ verbatim threshold was not met at $E=2$ on \texttt{ORIG} ($15.6\%$ verbatim).
+
+\begin{table}[h]
+\caption{Chronological verdict ledger across Studies~05--11. Mechanical locked labels are preserved verbatim beside post-QA scientific readings.}
+\label{tab:app_ledger}
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.06\linewidth}>{\raggedright\arraybackslash}p{0.23\linewidth}>{\raggedright\arraybackslash}p{0.31\linewidth}>{\raggedright\arraybackslash}p{0.30\linewidth}}
+\toprule
+Study & Focus & Mechanical / protocol verdict & Post-QA scientific reading \\
+\midrule
+05 & Digit-matched Qwen3 + LoRA control (pre-reg.) & H2 \texttt{confirmed} (Qwen3-8B/14B) & Inconclusive (Addendum~A1 GPT-2-XL swap check; 0\% verbatim) \\
+06 & Phi-4 judge, swaps, GPT-2-L/M (pre-reg.) & 14B robust, 8B grader-dep.; overall unchanged & Inconclusive; 14B Phi-4 lower bound $+0.135$ pp; swaps underpowered \\
+07 & SymPy v1 + Mistral-24B (proto w/ results) & \texttt{grader\_objection\_\allowbreak partially\_resolved} & \texttt{S1} $<60\%$ cov.; crosses zero on 25-gen subset \\
+08 & SymPy v2, 65--69\% cov. (proto w/ results) & \texttt{grader\_objection\_\allowbreak inconclusive} & Equal-wt \texttt{S2} $+12.5$ (8B) vs $+2.6$ (14B); 21 invalid refs (13 matched, 8 unmatched) \\
+09 & Isomorphic pert. + NLL (proto w/ results) & \texttt{naturalness\_and\_surface\_\allowbreak confound\_dominant} (4/5) & \texttt{mixed\_or\_family\_\allowbreak specific\_signal} (rule permissive; 6 ISO bugs) \\
+10 & Repaired \texttt{ISO\_v2}, non-think Qwen3 (pre-reg.) & \texttt{naturalness\_and\_surface\_\allowbreak confound\_dominant} (5/5) & \texttt{mixed\_or\_family\_\allowbreak specific\_signal}; 14B $+0.00$, 8B grade-sensitive \\
+11 & Blind audit (11A), LoRA calib. (11B), GSM-Symbolic (11C) (pre-reg.) & H11A \texttt{qwen8b\_gap\_\allowbreak collapses\_under\_audit}; H11B-1 partial (NLL/verb); H11C-1 confirmed & Uniform blind audit collapses Qwen3-8B \texttt{ORIG $-$ ISO\_v2} at both budgets; \texttt{ORIG $-$ MATCHED} policy-dependent; naturalness confound generalizes to GSM-Symbolic \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\ifanonymous
+All code, protocols, blinded audit packets, per-row graded JSONL files, same-pass NLL logs, and verification scripts will be released in an anonymized supplementary archive upon submission.
+\else
+All code, protocols, blinded audit packets, per-row graded JSONL files, same-pass NLL logs, and verification scripts are publicly available on branch \texttt{main} of \url{https://github.com/brando90/MathNet-large-scale-Mathematics-Dataset-for-Machine-Learning}.
+\fi

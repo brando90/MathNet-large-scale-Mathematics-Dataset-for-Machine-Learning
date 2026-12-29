@@ -1,0 +1,62 @@
+{"blind_id": "EXTRA_001", "matches_ref": 0, "math_correct": 0, "short_reason": "The explicit quadratic Taylor polynomial is missing, and the computed second derivative is incorrect."}
+{"blind_id": "EXTRA_002", "matches_ref": 0, "math_correct": 0, "short_reason": "The unjustified current conversion introduces an erroneous factor of 10^-18 in both magnetic fields."}
+{"blind_id": "EXTRA_003", "matches_ref": 0, "math_correct": 0, "short_reason": "The response discards the negative sign of the induced emf despite being asked for the signed emf."}
+{"blind_id": "EXTRA_004", "matches_ref": 0, "math_correct": 0, "short_reason": "The current conversion introduces an erroneous factor of 10^-10, and the radial boundaries are incorrect."}
+{"blind_id": "EXTRA_005", "matches_ref": 0, "math_correct": 0, "short_reason": "The expression omits slab thickness, uses the wrong grazing radius, and overlooks the required force direction."}
+{"blind_id": "EXTRA_006", "matches_ref": 0, "math_correct": 0, "short_reason": "The incorrect current conversion makes the interior magnetic field too small by a factor of 10^10."}
+{"blind_id": "EXTRA_007", "matches_ref": 1, "math_correct": 1, "short_reason": "All three regions are correct, with a denoting the inner radius o and the coefficient matching Gauss's law."}
+{"blind_id": "EXTRA_008", "matches_ref": 0, "math_correct": 0, "short_reason": "The expression omits thickness c and uses incorrect magnetic field and grazing radius formulas."}
+{"blind_id": "EXTRA_009", "matches_ref": 0, "math_correct": 1, "short_reason": "The stated unbounded domain makes the integral diverge to negative infinity, contradicting the finite reference."}
+{"blind_id": "EXTRA_010", "matches_ref": 0, "math_correct": 0, "short_reason": "Subtracting resistor dissipation gives zero for an ideal cable, whereas the transmitted power is wP."}
+{"blind_id": "EXTRA_011", "matches_ref": 1, "math_correct": 1, "short_reason": "Step 2 explicitly gives all three correct fields in v. The summary relabels the radial distance as a."}
+{"blind_id": "EXTRA_012", "matches_ref": 0, "math_correct": 0, "short_reason": "The response arbitrarily sets g to one, changes the integrand, and incorrectly evaluates the improper integral."}
+{"blind_id": "EXTRA_013", "matches_ref": 0, "math_correct": 1, "short_reason": "The magnitude is correct, and a positive charge produces an outward electric field. The reference reverses the direction."}
+{"blind_id": "EXTRA_014", "matches_ref": 0, "math_correct": 0, "short_reason": "The response uses the wrong slab cross-sectional area and incorrectly adds an assumed opposing wire current."}
+{"blind_id": "EXTRA_015", "matches_ref": 0, "math_correct": 0, "short_reason": "The answer omits the cable length x from the denominator and fails to specify both zero-field regions."}
+{"blind_id": "EXTRA_016", "matches_ref": 0, "math_correct": 0, "short_reason": "The motional emf opposes battery-driven motion, giving (s-dep)/i. The response incorrectly adds it."}
+{"blind_id": "EXTRA_017", "matches_ref": 0, "math_correct": 0, "short_reason": "The Poynting vector is axial, not radial. Both zero-field regions are omitted."}
+{"blind_id": "EXTRA_018", "matches_ref": 0, "math_correct": 1, "short_reason": "Magnitude is within tolerance. A positive charge produces an outward field, contrary to the reference."}
+{"blind_id": "EXTRA_019", "matches_ref": 0, "math_correct": 0, "short_reason": "Equal and opposite currents cancel outside the cable, giving zero magnetic field there."}
+{"blind_id": "EXTRA_020", "matches_ref": 0, "math_correct": 0, "short_reason": "The magnetic field sign is reversed. The force points away from the slab for positive charge."}
+{"blind_id": "EXTRA_021", "matches_ref": 0, "math_correct": 0, "short_reason": "Treats total charge H as linear charge density, omitting the required factor 1/V and both zero-field regions."}
+{"blind_id": "EXTRA_022", "matches_ref": 0, "math_correct": 0, "short_reason": "Both positive and negative contributions diverge, so the claimed positive infinity is unjustified. The integrand also omits d."}
+{"blind_id": "EXTRA_023", "matches_ref": 0, "math_correct": 1, "short_reason": "Magnitude is within tolerance. The outward direction is physically correct for a positive charge."}
+{"blind_id": "EXTRA_024", "matches_ref": 1, "math_correct": 0, "short_reason": "Matches the reference, but antiparallel motion produces an upward magnetic force for positive charge, not downward."}
+{"blind_id": "EXTRA_025", "matches_ref": 0, "math_correct": 1, "short_reason": "Correct magnitude and outward direction for a positive charge. The reference reverses the direction."}
+{"blind_id": "EXTRA_026", "matches_ref": 0, "math_correct": 0, "short_reason": "The stated geometry makes x the slab normal, inconsistent with the assumed magnetic field and resulting force direction."}
+{"blind_id": "EXTRA_027", "matches_ref": 0, "math_correct": 0, "short_reason": "The response omits d and claims positive infinity despite divergent contributions of both signs."}
+{"blind_id": "EXTRA_028", "matches_ref": 0, "math_correct": 1, "short_reason": "The magnitude is accurate within tolerance, and the positive charge produces an outward electric field."}
+{"blind_id": "EXTRA_029", "matches_ref": 0, "math_correct": 0, "short_reason": "Correct surface element, but the integral remains unevaluated and convergence is unaddressed."}
+{"blind_id": "EXTRA_030", "matches_ref": 0, "math_correct": 0, "short_reason": "Replaces b with c without justification, establishing divergence for a different integrand."}
+{"blind_id": "EXTRA_031", "matches_ref": 0, "math_correct": 0, "short_reason": "Incorrectly converts angstroms to amperes, introducing an unjustified factor of 10^-10 in the interior field."}
+{"blind_id": "EXTRA_032", "matches_ref": 0, "math_correct": 0, "short_reason": "Correct axial field between conductors, but omits the zero Poynting vector inside the inner cylinder and outside the cable."}
+{"blind_id": "EXTRA_033", "matches_ref": 0, "math_correct": 0, "short_reason": "The response omits w. Since w is negative throughout the specified region, the integral diverges to negative infinity."}
+{"blind_id": "EXTRA_034", "matches_ref": 0, "math_correct": 1, "short_reason": "Pw correctly gives total transmitted power, although the reference additionally specifies spatial regions."}
+{"blind_id": "EXTRA_035", "matches_ref": 0, "math_correct": 0, "short_reason": "The expression omits thickness c and incorrectly sets the grazing radius equal to b instead of b/2."}
+{"blind_id": "EXTRA_036", "matches_ref": 0, "math_correct": 1, "short_reason": "C²R correctly gives total transmitted power for a lossless cable, although the reference specifies separate spatial regions."}
+{"blind_id": "EXTRA_037", "matches_ref": 0, "math_correct": 1, "short_reason": "Pw is physically correct for total transmitted power but omits the reference's spatial cases."}
+{"blind_id": "EXTRA_038", "matches_ref": 0, "math_correct": 0, "short_reason": "The response adds the motional emf without justification. For battery-driven motion, the induced emf opposes the battery."}
+{"blind_id": "EXTRA_039", "matches_ref": 0, "math_correct": 0, "short_reason": "The response arbitrarily replaces b with one, evaluating the wrong integrand despite correctly identifying divergence."}
+{"blind_id": "EXTRA_040", "matches_ref": 0, "math_correct": 0, "short_reason": "The bar spans the rails perpendicular to its motion. The response uses incorrect bar orientation and force direction."}
+{"blind_id": "EXTRA_041", "matches_ref": 0, "math_correct": 0, "short_reason": "Although lr gives total power, the response fails to express it using the explicitly requested variables."}
+{"blind_id": "EXTRA_042", "matches_ref": 0, "math_correct": 0, "short_reason": "The response is truncated without a final answer. The specified surface integral diverges to negative infinity."}
+{"blind_id": "EXTRA_043", "matches_ref": 0, "math_correct": 0, "short_reason": "The response leaves the integral unevaluated and fails to substitute the third coordinate for g or establish divergence."}
+{"blind_id": "EXTRA_044", "matches_ref": 0, "math_correct": 1, "short_reason": "The magnitude is correct, and positive charges produce outward electric fields. The reference reverses the direction."}
+{"blind_id": "EXTRA_045", "matches_ref": 0, "math_correct": 0, "short_reason": "Grazing requires a circular radius R/2, giving twice the proposed current density magnitude when bending toward the plane."}
+{"blind_id": "EXTRA_046", "matches_ref": 0, "math_correct": 0, "short_reason": "The response invents a turn density and incorrectly converts angstroms into amperes, producing an invalid interior magnetic field."}
+{"blind_id": "EXTRA_047", "matches_ref": 0, "math_correct": 1, "short_reason": "The magnitude is within tolerance, and the positive charge produces an outward field. The reference direction is incorrect."}
+{"blind_id": "EXTRA_048", "matches_ref": 0, "math_correct": 1, "short_reason": "T²m correctly gives total power transmitted through the lossless cable, although the reference includes separate spatial cases."}
+{"blind_id": "EXTRA_049", "matches_ref": 0, "math_correct": 1, "short_reason": "The magnitude is correct. A positive charge produces an outward electric field, contrary to the reference."}
+{"blind_id": "EXTRA_050", "matches_ref": 1, "math_correct": 0, "short_reason": "The magnitude and regions match, but the negative inner charge requires an inward electric field, reversing the stated cross product."}
+{"blind_id": "EXTRA_051", "matches_ref": 0, "math_correct": 0, "short_reason": "The response drops the factor d without justification and establishes divergence only for the modified integrand."}
+{"blind_id": "EXTRA_052", "matches_ref": 0, "math_correct": 1, "short_reason": "Current times battery voltage gives the correct total transmitted power. The reference incorrectly makes total power radius-dependent."}
+{"blind_id": "EXTRA_053", "matches_ref": 0, "math_correct": 1, "short_reason": "For a lossless cable, total input power equals the resistor dissipation l²i. The reference imposes inappropriate radial conditions."}
+{"blind_id": "EXTRA_054", "matches_ref": 0, "math_correct": 0, "short_reason": "The response assumes additive motional emf without establishing battery polarity. The intended back emf has the opposite sign."}
+{"blind_id": "EXTRA_055", "matches_ref": 0, "math_correct": 1, "short_reason": "The magnitude is correct, and the positive charge produces an outward field. The reference reverses the direction."}
+{"blind_id": "EXTRA_056", "matches_ref": 0, "math_correct": 0, "short_reason": "Above the slab, the magnetic field points along negative j, giving a positive k force for positive charge."}
+{"blind_id": "EXTRA_057", "matches_ref": 0, "math_correct": 1, "short_reason": "Coulomb’s law gives approximately 11.24 N/C directed away from the positive particle. The reference direction is incorrect."}
+{"blind_id": "EXTRA_058", "matches_ref": 0, "math_correct": 0, "short_reason": "Scalar arc-length integration is orientation-independent. Reversing traversal cannot negate the mass integral."}
+{"blind_id": "EXTRA_059", "matches_ref": 0, "math_correct": 1, "short_reason": "The integrated Poynting flux correctly gives total power. The reference additionally specifies physically inappropriate radius-dependent zero cases."}
+{"blind_id": "EXTRA_060", "matches_ref": 0, "math_correct": 1, "short_reason": "The logarithmic expression correctly gives total transmitted power. The reference incorrectly conditions total power on radial position."}
+{"blind_id": "EXTRA_061", "matches_ref": 0, "math_correct": 0, "short_reason": "The response incorrectly converts angstroms into amperes, introducing an erroneous factor of 10⁻¹⁰ into the intended current."}
+{"blind_id": "EXTRA_062", "matches_ref": 0, "math_correct": 0, "short_reason": "The response arbitrarily sets b equal to one, so its divergence argument addresses a different integrand."}

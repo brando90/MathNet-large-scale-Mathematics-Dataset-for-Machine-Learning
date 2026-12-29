@@ -1,0 +1,29 @@
+%% title: Open-Weight Language Model Evaluation on Originals vs Regenerations (12-04-2026)
+%% result-date: 12-04-2026
+%% result-time: 12:00
+%% experiment: 01_frontier_llm_eval_start_04Dec2026
+%% headline: Raw ORIG minus REGEN accuracy gaps +11.3 to +27.1 pp across 5 open-weight models, confounded by number size and truncation
+\subsection*{Bottom line}
+Across 98 usable MathNet generators (98 originals and 980 unmatched regenerations, temperature~0, offline vLLM), all five open-weight models scored higher on original instances than on regenerations by $+11.3$ to $+27.1$ percentage points (pp) under a Qwen3-32B judge. Post-hoc checks revealed severe number-size confounds (81\% of originals use numbers $\le 10$ vs 26\% of regenerations), differential token-limit truncation for Qwen thinking models (18--60\% cut on originals vs 47--79\% on regenerations), and unaudited references. The gap is therefore retained strictly as motivation, not as recall evidence.
+
+\subsection*{Results}
+\FitWidth{\begin{tabular}{@{}l r r r@{}}
+\toprule
+Model & Original ($n=98$) & Regeneration ($n=980$) & Gap [95\% CI] (pp) \\ \midrule
+\texttt{gpt-oss-120b} & 75.5\% & 64.2\% & $+11.3$ [$+3.9, +18.4$] \\
+\texttt{Qwen3-14B} & 56.1\% & 34.0\% & $+22.1$ [$+11.9, +32.0$] \\
+\texttt{Qwen3-8B} & 52.0\% & 24.9\% & $+27.1$ [$+17.1, +36.7$] \\
+\texttt{Llama-3.1-8B-Instruct} & 35.7\% & 20.5\% & $+15.2$ [$+5.5, +24.7$] \\
+\texttt{Qwen3.6-27B} & 40.8\% & 19.3\% & $+21.5$ [$+11.8, +31.3$] \\
+\bottomrule
+\end{tabular}}
+
+\subsection*{Caveats}
+\begin{itemize}
+  \item No closed frontier model was evaluated; number sizes, thinking truncation, and unaudited generator references confound raw accuracy gaps.
+\end{itemize}
+
+\subsection*{Appendix: methods, harness and model}
+\begin{itemize}
+  \item Source: \texttt{experiments/01\_frontier\_llm\_eval\_start\_04Dec2026/results.md}, \texttt{numbers.json}, \texttt{posthoc.json}; commit \texttt{d19aeac}. No internet during evaluation (recorded condition).
+\end{itemize}

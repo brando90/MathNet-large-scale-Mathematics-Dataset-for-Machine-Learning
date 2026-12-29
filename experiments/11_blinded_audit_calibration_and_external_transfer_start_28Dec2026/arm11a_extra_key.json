@@ -1,0 +1,779 @@
+{
+  "seed": 101,
+  "n_unique_packets": 62,
+  "n_row_instances": 66,
+  "mapping": {
+    "EXTRA_001": {
+      "content_hash": "1bbb0c67407dbe84f2febf5df7f6f7bac4f7058f40762539a934bcc5cca34d4b",
+      "sources": [
+        {
+          "run": "qwen3_8b_4096",
+          "id": "mathematics/multivariable_calculus/second_order_taylor_approx#47",
+          "gen": "mathematics/multivariable_calculus/second_order_taylor_approx",
+          "kind": "matched",
+          "reason": "fallback4096_changed_s2_false"
+        }
+      ]
+    },
+    "EXTRA_002": {
+      "content_hash": "0481ea73ddbb4d2808b5b6c992287cd6bf44c57203cc3a25f23ea0877159d2f7",
+      "sources": [
+        {
+          "run": "qwen3_8b_4096",
+          "id": "physics/electricity_and_magnetism/magnetic_field_wire#23",
+          "gen": "physics/electricity_and_magnetism/magnetic_field_wire",
+          "kind": "matched",
+          "reason": "fallback4096_changed_s2_false"
+        }
+      ]
+    },
+    "EXTRA_003": {
+      "content_hash": "e4420ab4e96d73ada377802316ee523e27bb29905ebc358b90ee1e4b018d2e1c",
+      "sources": [
+        {
+          "run": "qwen3_8b_4096",
+          "id": "physics/electricity_and_magnetism/induced_emf#3",
+          "gen": "physics/electricity_and_magnetism/induced_emf",
+          "kind": "matched",
+          "reason": "fallback4096_changed_s2_false"
+        }
+      ]
+    },
+    "EXTRA_004": {
+      "content_hash": "31a4089827c44fe418b73ec120aa22533c2d18f24acdf8f677360de44a2b0163",
+      "sources": [
+        {
+          "run": "qwen3_8b_4096",
+          "id": "physics/electricity_and_magnetism/magnetic_field_toroid#310",
+          "gen": "physics/electricity_and_magnetism/magnetic_field_toroid",
+          "kind": "matched",
+          "reason": "fallback4096_changed_s2_false"
+        }
+      ]
+    },
+    "EXTRA_005": {
+      "content_hash": "ee67c148cc7b511e6dde02b2bfa765a76c275469b61c9e3780a8dbb9e6928598",
+      "sources": [
+        {
+          "run": "qwen3_14b_2048",
+          "id": "physics/electricity_and_magnetism/current_density#0",
+          "gen": "physics/electricity_and_magnetism/current_density",
+          "kind": "original",
+          "reason": "unam_ref_error_completion"
+        }
+      ]
+    },
+    "EXTRA_006": {
+      "content_hash": "e3f73e6501eb0388639f0539e5d08744c8ab3e157618c7cb0828e9288e0b7dcf",
+      "sources": [
+        {
+          "run": "qwen3_8b_4096",
+          "id": "physics/electricity_and_magnetism/magnetic_field_solenoid#285",
+          "gen": "physics/electricity_and_magnetism/magnetic_field_solenoid",
+          "kind": "matched",
+          "reason": "fallback4096_changed_s2_false"
+        }
+      ]
+    },
+    "EXTRA_007": {
+      "content_hash": "cbd87fa8cd53ed8e885b2f9be00e419b5413fbdd6cf4f738087989ad5c7970b0",
+      "sources": [
+        {
+          "run": "qwen3_8b_4096",
+          "id": "physics/electricity_and_magnetism/energy_flow_coaxial_cable#8",
+          "gen": "physics/electricity_and_magnetism/energy_flow_coaxial_cable",
+          "kind": "matched",
+          "reason": "fallback4096_changed_s2_false"
+        }
+      ]
+    },
+    "EXTRA_008": {
+      "content_hash": "ff254a9c25f5ed6ef0a35e327397878bca945c133918d1ae5c0a536ef5d91ec2",
+      "sources": [
+        {
+          "run": "qwen3_8b_2048",
+          "id": "physics/electricity_and_magnetism/current_density#2",
+          "gen": "physics/electricity_and_magnetism/current_density",
+          "kind": "matched",
+          "reason": "unam_ref_error_completion"
+        }
+      ]
+    },
+    "EXTRA_009": {
+      "content_hash": "4ceac253e70ce2da4992ab841bc5e1c71fe0691fc5990b4a36e94ee922866235",
+      "sources": [
+        {
+          "run": "qwen3_8b_2048",
+          "id": "mathematics/multivariable_calculus/triangle_surface_integral#0",
+          "gen": "mathematics/multivariable_calculus/triangle_surface_integral",
+          "kind": "original",
+          "reason": "unam_ref_error_completion"
+        },
+        {
+          "run": "qwen3_8b_4096",
+          "id": "mathematics/multivariable_calculus/triangle_surface_integral#0",
+          "gen": "mathematics/multivariable_calculus/triangle_surface_integral",
+          "kind": "original",
+          "reason": "unam_ref_error_completion"
+        }
+      ]
+    },
+    "EXTRA_010": {
+      "content_hash": "b64481384f34581cd93009a692e86affcf8dc5838bd2376c2815fd51c9615472",
+      "sources": [
+        {
+          "run": "qwen3_8b_2048",
+          "id": "physics/electricity_and_magnetism/power_flow_coaxial_cable#5",
+          "gen": "physics/electricity_and_magnetism/power_flow_coaxial_cable",
+          "kind": "matched",
+          "reason": "unam_ref_error_completion"
+        }
+      ]
+    },
+    "EXTRA_011": {
+      "content_hash": "e4720fa93c2f4d4ed5551bfb8d612bb75a19f7a81a3b0ba69c59b321cc4d2e3f",
+      "sources": [
+        {
+          "run": "qwen3_8b_4096",
+          "id": "physics/electricity_and_magnetism/energy_flow_coaxial_cable#9",
+          "gen": "physics/electricity_and_magnetism/energy_flow_coaxial_cable",
+          "kind": "matched",
+          "reason": "fallback4096_changed_s2_false"
+        }
+      ]
+    },
+    "EXTRA_012": {
+      "content_hash": "7b5eb5c029a2ad9b0ee1adbe9aeca04062ab48c8351df34b3adf212e1b462e5e",
+      "sources": [
+        {
+          "run": "qwen3_14b_2048",
+          "id": "mathematics/multivariable_calculus/triangle_surface_integral#310",
+          "gen": "mathematics/multivariable_calculus/triangle_surface_integral",
+          "kind": "matched",
+          "reason": "unam_ref_error_completion"
+        }
+      ]
+    },
+    "EXTRA_013": {
+      "content_hash": "76f5ad94edfa207802480986580026d959bef406fdea8a9d89dad1a470fb73bd",
+      "sources": [
+        {
+          "run": "qwen3_8b_2048",
+          "id": "physics/electricity_and_magnetism/electric_force_pointcharge#0",
+          "gen": "physics/electricity_and_magnetism/electric_force_pointcharge",
+          "kind": "original",
+          "reason": "unam_ref_error_completion"
+        },
+        {
+          "run": "qwen3_8b_4096",
+          "id": "physics/electricity_and_magnetism/electric_force_pointcharge#0",
+          "gen": "physics/electricity_and_magnetism/electric_force_pointcharge",
+          "kind": "original",
+          "reason": "unam_ref_error_completion"
+        }
+      ]
+    },
+    "EXTRA_014": {
+      "content_hash": "ce73a768a7cf7008d6d4e11c208ecae4db666b0714c1e570df88acf4dfefbe90",
+      "sources": [
+        {
+          "run": "qwen3_8b_4096",
+          "id": "physics/electricity_and_magnetism/enclosed_current#220",
+          "gen": "physics/electricity_and_magnetism/enclosed_current",
+          "kind": "matched",
+          "reason": "fallback4096_changed_s2_false"
+        }
+      ]
+    },
+    "EXTRA_015": {
+      "content_hash": "e89d3f95958471c7a2b189dd98c8120d4b92740d4a942692e45bce782ecffcc9",
+      "sources": [
+        {
+          "run": "qwen3_14b_2048",
+          "id": "physics/electricity_and_magnetism/poynting_vector_coaxial_cable#9",
+          "gen": "physics/electricity_and_magnetism/poynting_vector_coaxial_cable",
+          "kind": "matched",
+          "reason": "unam_ref_error_completion"
+        }
+      ]
+    },
+    "EXTRA_016": {
+      "content_hash": "783b5520652c735c551ad020143d2d4e9f18148d705efc17197b99392c828abd",
+      "sources": [
+        {
+          "run": "qwen3_8b_4096",
+          "id": "physics/electricity_and_magnetism/current_flow#1",
+          "gen": "physics/electricity_and_magnetism/current_flow",
+          "kind": "matched",
+          "reason": "fallback4096_changed_s2_false"
+        }
+      ]
+    },
+    "EXTRA_017": {
+      "content_hash": "d85cf6bc407199a07800693f6e65a63147d10323949650f03993425ce98178fd",
+      "sources": [
+        {
+          "run": "qwen3_8b_4096",
+          "id": "physics/electricity_and_magnetism/poynting_vector_coaxial_cable#9",
+          "gen": "physics/electricity_and_magnetism/poynting_vector_coaxial_cable",
+          "kind": "matched",
+          "reason": "unam_ref_error_completion"
+        }
+      ]
+    },
+    "EXTRA_018": {
+      "content_hash": "e7981d5d26072231a80b068de1d607110fc1ff1c9b69755dbd12058979c19de3",
+      "sources": [
+        {
+          "run": "qwen3_8b_2048",
+          "id": "physics/electricity_and_magnetism/electric_force_pointcharge#125",
+          "gen": "physics/electricity_and_magnetism/electric_force_pointcharge",
+          "kind": "matched",
+          "reason": "unam_ref_error_completion"
+        }
+      ]
+    },
+    "EXTRA_019": {
+      "content_hash": "95b3a107d18c87fefe1f15c75cb99a3f1473076389666457000009355d5d329b",
+      "sources": [
+        {
+          "run": "qwen3_8b_4096",
+          "id": "physics/electricity_and_magnetism/b_field_coaxial_cable#8",
+          "gen": "physics/electricity_and_magnetism/b_field_coaxial_cable",
+          "kind": "matched",
+          "reason": "fallback4096_changed_s2_false"
+        }
+      ]
+    },
+    "EXTRA_020": {
+      "content_hash": "e1da8ff01f9980ed00cc08cd0640d6b0b0e8ed7dcf89071a2a9bd421e31b45a5",
+      "sources": [
+        {
+          "run": "qwen3_14b_2048",
+          "id": "physics/electricity_and_magnetism/force_particle_infinite_plate#0",
+          "gen": "physics/electricity_and_magnetism/force_particle_infinite_plate",
+          "kind": "original",
+          "reason": "unam_ref_error_completion"
+        }
+      ]
+    },
+    "EXTRA_021": {
+      "content_hash": "657dd98e95e9cc0fd303b270723f8f6d49f3166f41fa75ee54dbda8db9996172",
+      "sources": [
+        {
+          "run": "qwen3_8b_4096",
+          "id": "physics/electricity_and_magnetism/poynting_vector_coaxial_cable#5",
+          "gen": "physics/electricity_and_magnetism/poynting_vector_coaxial_cable",
+          "kind": "matched",
+          "reason": "unam_ref_error_completion"
+        }
+      ]
+    },
+    "EXTRA_022": {
+      "content_hash": "2fc1591164f37c94eb6b237077763730ba84d2c765629db43e1e75ae3ad8719e",
+      "sources": [
+        {
+          "run": "qwen3_14b_2048",
+          "id": "mathematics/multivariable_calculus/triangle_surface_integral#448",
+          "gen": "mathematics/multivariable_calculus/triangle_surface_integral",
+          "kind": "matched",
+          "reason": "unam_ref_error_completion"
+        }
+      ]
+    },
+    "EXTRA_023": {
+      "content_hash": "abf27f1edbf72b90993d2aee0e0805f232cdf53f0f672f5429b6eb0cfc3cd276",
+      "sources": [
+        {
+          "run": "qwen3_8b_2048",
+          "id": "physics/electricity_and_magnetism/electric_force_pointcharge#127",
+          "gen": "physics/electricity_and_magnetism/electric_force_pointcharge",
+          "kind": "matched",
+          "reason": "unam_ref_error_completion"
+        }
+      ]
+    },
+    "EXTRA_024": {
+      "content_hash": "c9a168a0269a910723ad9eed4951b3de7940d36057e568d7bbdd7adcb5c28879",
+      "sources": [
+        {
+          "run": "qwen3_8b_4096",
+          "id": "physics/electricity_and_magnetism/force_particle_infinite_plate#3",
+          "gen": "physics/electricity_and_magnetism/force_particle_infinite_plate",
+          "kind": "matched",
+          "reason": "unam_ref_error_completion"
+        }
+      ]
+    },
+    "EXTRA_025": {
+      "content_hash": "1f88f1e44d604a79179cb45b02d6d06bb10a6c44ebb51a8de502cf4bc135851c",
+      "sources": [
+        {
+          "run": "qwen3_14b_2048",
+          "id": "physics/electricity_and_magnetism/electric_force_pointcharge#125",
+          "gen": "physics/electricity_and_magnetism/electric_force_pointcharge",
+          "kind": "matched",
+          "reason": "unam_ref_error_completion"
+        }
+      ]
+    },
+    "EXTRA_026": {
+      "content_hash": "cfa4226990a4c0d7ee043c9b2b46af5cd29f6dd2476c4d5a8a8a678d97586ff0",
+      "sources": [
+        {
+          "run": "qwen3_8b_2048",
+          "id": "physics/electricity_and_magnetism/force_particle_infinite_plate#0",
+          "gen": "physics/electricity_and_magnetism/force_particle_infinite_plate",
+          "kind": "original",
+          "reason": "unam_ref_error_completion"
+        },
+        {
+          "run": "qwen3_8b_4096",
+          "id": "physics/electricity_and_magnetism/force_particle_infinite_plate#0",
+          "gen": "physics/electricity_and_magnetism/force_particle_infinite_plate",
+          "kind": "original",
+          "reason": "unam_ref_error_completion"
+        }
+      ]
+    },
+    "EXTRA_027": {
+      "content_hash": "0deaad1d97858f6f3592f311d0363189e6dafaac3e849abc6fca3de454fc1a05",
+      "sources": [
+        {
+          "run": "qwen3_8b_2048",
+          "id": "mathematics/multivariable_calculus/triangle_surface_integral#448",
+          "gen": "mathematics/multivariable_calculus/triangle_surface_integral",
+          "kind": "matched",
+          "reason": "unam_ref_error_completion"
+        }
+      ]
+    },
+    "EXTRA_028": {
+      "content_hash": "96707dd9e35cbba29805fb7763f57837e1c42cbfac51367b2ae01275d8e9cec5",
+      "sources": [
+        {
+          "run": "qwen3_8b_4096",
+          "id": "physics/electricity_and_magnetism/electric_force_pointcharge#127",
+          "gen": "physics/electricity_and_magnetism/electric_force_pointcharge",
+          "kind": "matched",
+          "reason": "unam_ref_error_completion"
+        }
+      ]
+    },
+    "EXTRA_029": {
+      "content_hash": "148e893dbe4510c58287be24042a8daba57a47c0467fcb40c3c9ece40bccd9db",
+      "sources": [
+        {
+          "run": "qwen3_8b_4096",
+          "id": "mathematics/multivariable_calculus/triangle_surface_integral#310",
+          "gen": "mathematics/multivariable_calculus/triangle_surface_integral",
+          "kind": "matched",
+          "reason": "unam_ref_error_completion"
+        }
+      ]
+    },
+    "EXTRA_030": {
+      "content_hash": "fc2619eaf1ecdfceb68b193723ecc87d568e9c257f77f45a568668595807cced",
+      "sources": [
+        {
+          "run": "qwen3_14b_2048",
+          "id": "mathematics/multivariable_calculus/triangle_surface_integral#330",
+          "gen": "mathematics/multivariable_calculus/triangle_surface_integral",
+          "kind": "matched",
+          "reason": "unam_ref_error_completion"
+        }
+      ]
+    },
+    "EXTRA_031": {
+      "content_hash": "e304917b0409f632caa937cddeeec24afacd13195ba5b96225cf4e20ed32213f",
+      "sources": [
+        {
+          "run": "qwen3_8b_4096",
+          "id": "physics/electricity_and_magnetism/magnetic_field_solenoid#57",
+          "gen": "physics/electricity_and_magnetism/magnetic_field_solenoid",
+          "kind": "matched",
+          "reason": "fallback4096_changed_s2_false"
+        }
+      ]
+    },
+    "EXTRA_032": {
+      "content_hash": "601fa4a1f78678851765b0843b1efa9eb8031fcae131e52e24f90eb646d0167c",
+      "sources": [
+        {
+          "run": "qwen3_8b_2048",
+          "id": "physics/electricity_and_magnetism/poynting_vector_coaxial_cable#9",
+          "gen": "physics/electricity_and_magnetism/poynting_vector_coaxial_cable",
+          "kind": "matched",
+          "reason": "unam_ref_error_completion"
+        }
+      ]
+    },
+    "EXTRA_033": {
+      "content_hash": "43be33c0a235fc8e4e68de86b49cd4fb2a026bf57aa624f2a16555bd146ee199",
+      "sources": [
+        {
+          "run": "qwen3_14b_2048",
+          "id": "mathematics/multivariable_calculus/triangle_surface_integral#isov2_0",
+          "gen": "mathematics/multivariable_calculus/triangle_surface_integral",
+          "kind": "iso",
+          "reason": "unam_ref_error_completion"
+        }
+      ]
+    },
+    "EXTRA_034": {
+      "content_hash": "720bf7ff171dc6deb2473799d91ff72047ff3bb109d362a8312cdaf3224a0d05",
+      "sources": [
+        {
+          "run": "qwen3_14b_2048",
+          "id": "physics/electricity_and_magnetism/power_flow_coaxial_cable#5",
+          "gen": "physics/electricity_and_magnetism/power_flow_coaxial_cable",
+          "kind": "matched",
+          "reason": "unam_ref_error_completion"
+        }
+      ]
+    },
+    "EXTRA_035": {
+      "content_hash": "6d319e899a4395cf365fb935a8fa50da916da9613e2ffd2dc5e9151ee09d7031",
+      "sources": [
+        {
+          "run": "qwen3_8b_4096",
+          "id": "physics/electricity_and_magnetism/current_density#2",
+          "gen": "physics/electricity_and_magnetism/current_density",
+          "kind": "matched",
+          "reason": "unam_ref_error_completion"
+        }
+      ]
+    },
+    "EXTRA_036": {
+      "content_hash": "856b9ccc6e6876f5614d0da2a875842b30eb353af0ef1d7c8b3590fac2383957",
+      "sources": [
+        {
+          "run": "qwen3_14b_2048",
+          "id": "physics/electricity_and_magnetism/power_flow_coaxial_cable#isov2_0",
+          "gen": "physics/electricity_and_magnetism/power_flow_coaxial_cable",
+          "kind": "iso",
+          "reason": "unam_ref_error_completion"
+        }
+      ]
+    },
+    "EXTRA_037": {
+      "content_hash": "c946dbdcb216f38f67b103743a5163fd4f585f6a9a93ca2e5fc5ee0cabc83160",
+      "sources": [
+        {
+          "run": "qwen3_8b_4096",
+          "id": "physics/electricity_and_magnetism/power_flow_coaxial_cable#5",
+          "gen": "physics/electricity_and_magnetism/power_flow_coaxial_cable",
+          "kind": "matched",
+          "reason": "unam_ref_error_completion"
+        }
+      ]
+    },
+    "EXTRA_038": {
+      "content_hash": "65689f3664112bacbf3d4407c41b85cc033e23836b389cceed36fa80f543a0f0",
+      "sources": [
+        {
+          "run": "qwen3_8b_4096",
+          "id": "physics/electricity_and_magnetism/current_flow#3",
+          "gen": "physics/electricity_and_magnetism/current_flow",
+          "kind": "matched",
+          "reason": "fallback4096_changed_s2_false"
+        }
+      ]
+    },
+    "EXTRA_039": {
+      "content_hash": "61facf237e738923815d85771f4055156194162ec871b433ee7bdd5bd964fafc",
+      "sources": [
+        {
+          "run": "qwen3_8b_2048",
+          "id": "mathematics/multivariable_calculus/triangle_surface_integral#330",
+          "gen": "mathematics/multivariable_calculus/triangle_surface_integral",
+          "kind": "matched",
+          "reason": "unam_ref_error_completion"
+        }
+      ]
+    },
+    "EXTRA_040": {
+      "content_hash": "6eae48b2eeb319ce7e3051e4bd564f1d56c9f201103621ee587db720fa457206",
+      "sources": [
+        {
+          "run": "qwen3_8b_2048",
+          "id": "physics/electricity_and_magnetism/lorentz_force#1",
+          "gen": "physics/electricity_and_magnetism/lorentz_force",
+          "kind": "matched",
+          "reason": "unam_ref_error_completion"
+        }
+      ]
+    },
+    "EXTRA_041": {
+      "content_hash": "613ba06bb4b3fa3a0008f7404a55b7900497fddc3a044c5308d30ec7185bad3e",
+      "sources": [
+        {
+          "run": "qwen3_8b_4096",
+          "id": "physics/electricity_and_magnetism/power_flow_coaxial_cable#9",
+          "gen": "physics/electricity_and_magnetism/power_flow_coaxial_cable",
+          "kind": "matched",
+          "reason": "unam_ref_error_completion"
+        }
+      ]
+    },
+    "EXTRA_042": {
+      "content_hash": "06b118ae7710a0ecf9bf03a7b1e3cbcd3dd794e415fc31b62ba1286082a6a9a5",
+      "sources": [
+        {
+          "run": "qwen3_14b_2048",
+          "id": "mathematics/multivariable_calculus/triangle_surface_integral#0",
+          "gen": "mathematics/multivariable_calculus/triangle_surface_integral",
+          "kind": "original",
+          "reason": "unam_ref_error_completion"
+        }
+      ]
+    },
+    "EXTRA_043": {
+      "content_hash": "2f2ae8b382a9157f14b2ca937617236e08f9ecfa823ffb61cdfcbf3bc7fab3ac",
+      "sources": [
+        {
+          "run": "qwen3_8b_2048",
+          "id": "mathematics/multivariable_calculus/triangle_surface_integral#310",
+          "gen": "mathematics/multivariable_calculus/triangle_surface_integral",
+          "kind": "matched",
+          "reason": "unam_ref_error_completion"
+        }
+      ]
+    },
+    "EXTRA_044": {
+      "content_hash": "525e8a4f5ede7cd260c9e9d3cef48a7512535d33633719b81bbe2903e31d7009",
+      "sources": [
+        {
+          "run": "qwen3_14b_2048",
+          "id": "physics/electricity_and_magnetism/electric_force_pointcharge#127",
+          "gen": "physics/electricity_and_magnetism/electric_force_pointcharge",
+          "kind": "matched",
+          "reason": "unam_ref_error_completion"
+        }
+      ]
+    },
+    "EXTRA_045": {
+      "content_hash": "4501a29b79d9fbc8fada4a9d3bbe8fb1fbdbde6d913309a6752a35b8aaadbe71",
+      "sources": [
+        {
+          "run": "qwen3_14b_2048",
+          "id": "physics/electricity_and_magnetism/current_density#isov2_0",
+          "gen": "physics/electricity_and_magnetism/current_density",
+          "kind": "iso",
+          "reason": "unam_ref_error_completion"
+        }
+      ]
+    },
+    "EXTRA_046": {
+      "content_hash": "3aa9b83628ab9fee3e5a8acada48f0cdd0416a5645ded57062dc3bc0193df213",
+      "sources": [
+        {
+          "run": "qwen3_8b_4096",
+          "id": "physics/electricity_and_magnetism/magnetic_field_solenoid#40",
+          "gen": "physics/electricity_and_magnetism/magnetic_field_solenoid",
+          "kind": "matched",
+          "reason": "fallback4096_changed_s2_false"
+        }
+      ]
+    },
+    "EXTRA_047": {
+      "content_hash": "42ea82ce3669df6efaf8b0a0fef63a6d9f50a7072717402990b7cf88a5443b31",
+      "sources": [
+        {
+          "run": "qwen3_8b_4096",
+          "id": "physics/electricity_and_magnetism/electric_force_pointcharge#125",
+          "gen": "physics/electricity_and_magnetism/electric_force_pointcharge",
+          "kind": "matched",
+          "reason": "unam_ref_error_completion"
+        }
+      ]
+    },
+    "EXTRA_048": {
+      "content_hash": "24f317de6d746b94c6128954a6d79dc0669358ec9c9b3d7a89fdb06b22ce7485",
+      "sources": [
+        {
+          "run": "qwen3_14b_2048",
+          "id": "physics/electricity_and_magnetism/power_flow_coaxial_cable#8",
+          "gen": "physics/electricity_and_magnetism/power_flow_coaxial_cable",
+          "kind": "matched",
+          "reason": "unam_ref_error_completion"
+        }
+      ]
+    },
+    "EXTRA_049": {
+      "content_hash": "e5bd3be396684d15b4f3b296cf578021f0a4368d9a3bb42c6e4d2891e6fdd6ef",
+      "sources": [
+        {
+          "run": "qwen3_14b_2048",
+          "id": "physics/electricity_and_magnetism/electric_force_pointcharge#0",
+          "gen": "physics/electricity_and_magnetism/electric_force_pointcharge",
+          "kind": "original",
+          "reason": "unam_ref_error_completion"
+        }
+      ]
+    },
+    "EXTRA_050": {
+      "content_hash": "407edc891928bf9d5432f1875078278b9289c9cc6473e7a8f478bc992a196c4c",
+      "sources": [
+        {
+          "run": "qwen3_8b_2048",
+          "id": "physics/electricity_and_magnetism/poynting_vector_coaxial_cable#8",
+          "gen": "physics/electricity_and_magnetism/poynting_vector_coaxial_cable",
+          "kind": "matched",
+          "reason": "unam_ref_error_completion"
+        }
+      ]
+    },
+    "EXTRA_051": {
+      "content_hash": "921142a03595eaaeb68acb638124c1ac0f622c83ac52df62904432ba4436c0f9",
+      "sources": [
+        {
+          "run": "qwen3_8b_4096",
+          "id": "mathematics/multivariable_calculus/triangle_surface_integral#448",
+          "gen": "mathematics/multivariable_calculus/triangle_surface_integral",
+          "kind": "matched",
+          "reason": "unam_ref_error_completion"
+        }
+      ]
+    },
+    "EXTRA_052": {
+      "content_hash": "e37f882674ebcd373e6a5c4b73c2884f9e7e3a508945f7a61db0af115a2b9579",
+      "sources": [
+        {
+          "run": "qwen3_8b_2048",
+          "id": "physics/electricity_and_magnetism/power_flow_coaxial_cable#9",
+          "gen": "physics/electricity_and_magnetism/power_flow_coaxial_cable",
+          "kind": "matched",
+          "reason": "unam_ref_error_completion"
+        }
+      ]
+    },
+    "EXTRA_053": {
+      "content_hash": "4b769934e8c81ff224c45fa9f9d62963e8c2282bfd914039ed504952eb7cfca7",
+      "sources": [
+        {
+          "run": "qwen3_14b_2048",
+          "id": "physics/electricity_and_magnetism/power_flow_coaxial_cable#9",
+          "gen": "physics/electricity_and_magnetism/power_flow_coaxial_cable",
+          "kind": "matched",
+          "reason": "unam_ref_error_completion"
+        }
+      ]
+    },
+    "EXTRA_054": {
+      "content_hash": "dc25afc6efbc639ba4e6a25936c1ba2f1722092e9cda37a21ccbce411997a89c",
+      "sources": [
+        {
+          "run": "qwen3_8b_4096",
+          "id": "physics/electricity_and_magnetism/current_flow#2",
+          "gen": "physics/electricity_and_magnetism/current_flow",
+          "kind": "matched",
+          "reason": "fallback4096_changed_s2_false"
+        }
+      ]
+    },
+    "EXTRA_055": {
+      "content_hash": "8135bef9e7f3bc41f4be1981013626afa456d99403e226611a9f0916be6ed8fd",
+      "sources": [
+        {
+          "run": "qwen3_8b_2048",
+          "id": "physics/electricity_and_magnetism/electric_force_pointcharge#isov2_0",
+          "gen": "physics/electricity_and_magnetism/electric_force_pointcharge",
+          "kind": "iso",
+          "reason": "unam_ref_error_completion"
+        },
+        {
+          "run": "qwen3_8b_4096",
+          "id": "physics/electricity_and_magnetism/electric_force_pointcharge#isov2_0",
+          "gen": "physics/electricity_and_magnetism/electric_force_pointcharge",
+          "kind": "iso",
+          "reason": "unam_ref_error_completion"
+        }
+      ]
+    },
+    "EXTRA_056": {
+      "content_hash": "6c661166b8d371cc24f4714cb32afe0738804666d11f84fcf06526a09d1e5d1d",
+      "sources": [
+        {
+          "run": "qwen3_14b_2048",
+          "id": "physics/electricity_and_magnetism/force_particle_infinite_plate#3",
+          "gen": "physics/electricity_and_magnetism/force_particle_infinite_plate",
+          "kind": "matched",
+          "reason": "unam_ref_error_completion"
+        }
+      ]
+    },
+    "EXTRA_057": {
+      "content_hash": "a7027747ec8e5b02dbd295de772aa678595967b349408d6fa788f8ab94cc3514",
+      "sources": [
+        {
+          "run": "qwen3_14b_2048",
+          "id": "physics/electricity_and_magnetism/electric_force_pointcharge#isov2_0",
+          "gen": "physics/electricity_and_magnetism/electric_force_pointcharge",
+          "kind": "iso",
+          "reason": "unam_ref_error_completion"
+        }
+      ]
+    },
+    "EXTRA_058": {
+      "content_hash": "d04e50943c77f323ebcf2a8f7bc7a47fa9eed0fe75c510704fb07b73dc9ef9cb",
+      "sources": [
+        {
+          "run": "qwen3_8b_4096",
+          "id": "mathematics/multivariable_calculus/line_integral_density#315",
+          "gen": "mathematics/multivariable_calculus/line_integral_density",
+          "kind": "matched",
+          "reason": "fallback4096_changed_s2_false"
+        }
+      ]
+    },
+    "EXTRA_059": {
+      "content_hash": "847dab38e5bfc1531d4eddeed6c1ad45f2528923861cadcdec0e8fba14922722",
+      "sources": [
+        {
+          "run": "qwen3_8b_4096",
+          "id": "physics/electricity_and_magnetism/power_flow_coaxial_cable#8",
+          "gen": "physics/electricity_and_magnetism/power_flow_coaxial_cable",
+          "kind": "matched",
+          "reason": "unam_ref_error_completion"
+        }
+      ]
+    },
+    "EXTRA_060": {
+      "content_hash": "6511b934c401a70391a72723d97a5390a25c1310e510eed6bbf3824a1d09f8cf",
+      "sources": [
+        {
+          "run": "qwen3_8b_2048",
+          "id": "physics/electricity_and_magnetism/power_flow_coaxial_cable#8",
+          "gen": "physics/electricity_and_magnetism/power_flow_coaxial_cable",
+          "kind": "matched",
+          "reason": "unam_ref_error_completion"
+        }
+      ]
+    },
+    "EXTRA_061": {
+      "content_hash": "db012adac4fd88857f1bfbd8a4075e54bc15f37e3e1a9885b7ef3f4f047e1ac4",
+      "sources": [
+        {
+          "run": "qwen3_8b_4096",
+          "id": "physics/electricity_and_magnetism/magnetic_field_toroid#67",
+          "gen": "physics/electricity_and_magnetism/magnetic_field_toroid",
+          "kind": "matched",
+          "reason": "fallback4096_changed_s2_false"
+        }
+      ]
+    },
+    "EXTRA_062": {
+      "content_hash": "30f12e5004bdc566ecc045fbc61658e26411b794764e1f4fbbe42163d18dc740",
+      "sources": [
+        {
+          "run": "qwen3_8b_4096",
+          "id": "mathematics/multivariable_calculus/triangle_surface_integral#330",
+          "gen": "mathematics/multivariable_calculus/triangle_surface_integral",
+          "kind": "matched",
+          "reason": "unam_ref_error_completion"
+        }
+      ]
+    }
+  }
+}

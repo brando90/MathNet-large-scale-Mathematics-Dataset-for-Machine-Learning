@@ -1,0 +1,17 @@
+%% title: Repaired ISO\_v2, Non-Thinking Qwen3 Rerun, Same-Pass NLL, and Corpus-Overlap Audit (12-27-2026)
+%% result-date: 12-27-2026
+%% result-time: 18:00
+%% experiment: 10_repaired_iso_matched_qwen_and_corpus_audit_27Dec2026
+%% headline: Qwen3-14B gap vanishes (+0.00 [-8.15, +8.89] pp); Qwen3-8B stays +11.11/+13.33 pp (grade-sensitive); same-pass NLL gap holds on all 7 models; 0/45 exact corpus hits
+\subsection*{Bottom line}
+Repairing all 45/45 isomorphic perturbations (\texttt{ISO\_v2}), rerunning Qwen3-8B and Qwen3-14B under a single non-thinking 2,048-token prompt (0 \texttt{<think>} tags), rescoring all 7 models in single-process same-pass NLL, and auditing 5 Infini-gram indexes plus 8,013,769 OpenWebText documents yielded: (i)~0/45 exact full-question copies in any queried corpus; (ii)~same-pass \texttt{ORIG - MATCHED} NLL strictly below 0 on all 7 models (Pythia-6.9B $-0.3661$, targets $-0.3395$ to $-0.4624$), with \texttt{ISO\_v2} explaining 21.8--31.7\% of target NLL gaps; (iii)~Qwen3-14B accuracy gap vanishes to $+0.00$ [$-8.15, +8.89$] pp; and (iv)~Qwen3-8B retains $+11.11$ [$+2.22, +20.74$] pp (\texttt{ORIG - MATCHED}) and $+13.33$ [$+4.44, +24.44$] pp (\texttt{ORIG - ISO\_v2}) under \texttt{HYB2\_phi4}, but post-QA spot checks showed sensitivity to a single Phi-4 false positive ($+8.89$ [$-0.74, +19.26$]). Post-QA reading: \texttt{mixed\_or\_family\_specific\_signal}.
+
+\subsection*{Caveats}
+\begin{itemize}
+  \item Qwen3-8B 4,096-token fallback lacked Phi-4 grades; non-Qwen \texttt{ORIG - ISO\_v2} is cross-run; grading and reference errors motivated Exp~11's exhaustive blinded audit.
+\end{itemize}
+
+\subsection*{Appendix: methods, harness and model}
+\begin{itemize}
+  \item Source: \texttt{experiments/10\_repaired\_iso\_matched\_qwen\_and\_corpus\_audit\_27Dec2026/results.md}, \texttt{numbers10.json}, \texttt{qa/CONSENSUS.md}; commit \texttt{d08ae42}. Free SNAP \texttt{mercury2} GPUs, \$0 paid API.
+\end{itemize}

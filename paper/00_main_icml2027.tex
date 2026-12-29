@@ -1,0 +1,47 @@
+\documentclass{article}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{mathtools}
+\usepackage{amsthm}
+\usepackage{hyperref}
+\newcommand{\theHalgorithm}{\arabic{algorithm}}
+\usepackage{icml2027}
+
+\makeatletter\g@addto@macro\UrlBreaks{\do\-}\makeatother
+\icmltitlerunning{When Regeneration Misleads: Auditing Memorization Claims in Generator-Based Math Benchmarks}
+
+\newif\ifanonymous
+\anonymoustrue
+
+\begin{document}
+
+\twocolumn[
+  \icmltitle{When Regeneration Misleads: Auditing Memorization Claims\\
+    in Generator-Based Mathematical Benchmarks}
+
+  \icmlsetsymbol{equal}{*}
+  \begin{icmlauthorlist}
+    \icmlauthor{Anonymous Authors}{anon}
+  \end{icmlauthorlist}
+  \icmlaffiliation{anon}{Anonymous Institution}
+  \icmlcorrespondingauthor{Anonymous}{anonymous@example.com}
+  \icmlkeywords{contamination detection, memorization, mathematical reasoning, benchmarks, evaluation, negative log-likelihood}
+  \vskip 0.3in
+]
+\printAffiliationsAndNotice{}
+
+\input{icml2027_body}
+
+\bibliography{refs_anon}
+\bibliographystyle{icml2027}
+
+\newpage
+\appendix
+\onecolumn
+\input{icml2027_appendix}
+\end{document}

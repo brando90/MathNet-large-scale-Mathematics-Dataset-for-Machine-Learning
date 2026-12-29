@@ -1,0 +1,17 @@
+%% title: Generator Census and Reproducible MathNet Dataset Construction (12-07-2026)
+%% result-date: 12-07-2026
+%% result-time: 10:00
+%% experiment: 02_generator_census_and_dataset_start_07Dec2026
+%% headline: 98 of 128 legacy 2017 MathNet generators execute cleanly on Python 3.12 / SymPy 1.14, yielding 98 originals and 98,000 regenerations
+\subsection*{Bottom line}
+Running all 128 original 2017 MathNet generator modules unmodified on Python~3.12 and SymPy~1.14 found 98 usable generators (reproducing the original instance under \texttt{debug=True} and generating at least 100 distinct seeded regenerations, capped at 1,000 kept pairs per generator). The resulting benchmark comprises 98 original problems and 98,000 regenerations across seven undergraduate math and physics topics.
+
+\subsection*{Caveats}
+\begin{itemize}
+  \item Usability verifies execution and distinct output strings, not mathematical or physical correctness of generated references (later audited in Exps 08 and 11). Thirty generators failed execution or distinctness criteria.
+\end{itemize}
+
+\subsection*{Appendix: methods, harness and model}
+\begin{itemize}
+  \item Source: \texttt{experiments/02\_generator\_census\_and\_dataset\_start\_07Dec2026/results.md}, \texttt{census.json}; commit \texttt{847af5d}. Local SymPy generation (no model evaluation).
+\end{itemize}

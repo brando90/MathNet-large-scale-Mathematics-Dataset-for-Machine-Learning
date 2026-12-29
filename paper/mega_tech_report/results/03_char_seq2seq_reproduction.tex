@@ -1,0 +1,17 @@
+%% title: Character-Level Seq2Seq and Transformer Reconstruction (12-07-2026)
+%% result-date: 12-07-2026
+%% result-time: 14:00
+%% experiment: 03_char_seq2seq_transformer_reproduction_start_07Dec2026
+%% headline: Character-level models reach at most 2.9\% [0.9, 5.8] exact match (GRU+attention) on unseen regenerations and 0.0\% on held-out generators
+\subsection*{Bottom line}
+Because the 2017 MathNet repository recorded no benchmark metrics alongside its saved GRU weights, we reconstructed the character-level sequence-to-sequence task on newly generated splits (81 seen generators, 17 held-out generators; 3 seeds each). On unseen regenerations of seen generators (Condition~A, $n=4{,}050$), GRU with attention achieved the highest exact match at $2.9\%$ [$0.9, 5.8$] and skeleton match at $27.6\%$ [$20.1, 35.4$], outperforming both character-level Transformers (T-small $0.7\%$, T-base $0.8\%$). On held-out generators (Condition~C, $n=850$), exact and skeleton match were $0.0\%$ for all models.
+
+\subsection*{Caveats}
+\begin{itemize}
+  \item Fixed schedules (20,000--30,000 steps) without hyperparameter tuning; G17 metrics evaluate on 72-character lowercased targets, so G17 does not isolate architecture.
+\end{itemize}
+
+\subsection*{Appendix: methods, harness and model}
+\begin{itemize}
+  \item Source: \texttt{experiments/03\_char\_seq2seq\_transformer\_reproduction\_start\_07Dec2026/results.md}, \texttt{numbers.json}; commit \texttt{4921d40}.
+\end{itemize}

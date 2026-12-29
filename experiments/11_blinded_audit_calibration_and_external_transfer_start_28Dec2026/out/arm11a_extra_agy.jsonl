@@ -1,0 +1,62 @@
+{"blind_id": "EXTRA_001", "matches_ref": 0, "math_correct": 0, "short_reason": "Unexpanded generic Taylor formula with wrong second-derivative algebra; does not expand c^7 l^8."}
+{"blind_id": "EXTRA_002", "matches_ref": 0, "math_correct": 0, "short_reason": "Misconverts 41 A (written Å) to 41e-18 A, giving magnetic field off by 10^-18."}
+{"blind_id": "EXTRA_003", "matches_ref": 0, "math_correct": 0, "short_reason": "Drops required Lenz's law minus sign by falsely assuming magnitude was asked."}
+{"blind_id": "EXTRA_004", "matches_ref": 0, "math_correct": 0, "short_reason": "Treats ångström typo as 10^-10 A, making interior magnetic field off by 10^-10."}
+{"blind_id": "EXTRA_005", "matches_ref": 0, "math_correct": 0, "short_reason": "Omits slab thickness d and uses cyclotron radius r instead of r/2."}
+{"blind_id": "EXTRA_006", "matches_ref": 0, "math_correct": 0, "short_reason": "Treats ångström typo as 10^-10 A, making interior magnetic field off by 10^-10."}
+{"blind_id": "EXTRA_007", "matches_ref": 0, "math_correct": 0, "short_reason": "Replaces given inner radius o with undefined symbol a in piecewise region bounds."}
+{"blind_id": "EXTRA_008", "matches_ref": 0, "math_correct": 0, "short_reason": "Omits slab thickness c and misses factor of 4 from field and grazing radius."}
+{"blind_id": "EXTRA_009", "matches_ref": 0, "math_correct": 1, "short_reason": "Integral truly diverges on stated unbounded domain x+y>2; reference used x+y<2."}
+{"blind_id": "EXTRA_010", "matches_ref": 0, "math_correct": 0, "short_reason": "Incorrectly subtracts load resistor dissipation w^2/S from battery power wP."}
+{"blind_id": "EXTRA_011", "matches_ref": 0, "math_correct": 0, "short_reason": "Replaces radial variable v with output variable a in formula and region bounds."}
+{"blind_id": "EXTRA_012", "matches_ref": 0, "math_correct": 0, "short_reason": "Drops variable g and wrongly concludes +infinity despite both positive and negative infinite parts."}
+{"blind_id": "EXTRA_013", "matches_ref": 0, "math_correct": 1, "short_reason": "Correct magnitude (within 0.1%) and outward direction; reference has wrong direction for positive charge."}
+{"blind_id": "EXTRA_014", "matches_ref": 0, "math_correct": 0, "short_reason": "Omits slab thickness y, ignores opposite current signs, and treats 16 Å as 16e-10 A."}
+{"blind_id": "EXTRA_015", "matches_ref": 0, "math_correct": 0, "short_reason": "Omits cable length x, uses r instead of v, and omits exterior zero regions."}
+{"blind_id": "EXTRA_016", "matches_ref": 0, "math_correct": 0, "short_reason": "Wrong sign on motional back-emf: adds d*e*p to battery emf instead of subtracting."}
+{"blind_id": "EXTRA_017", "matches_ref": 0, "math_correct": 0, "short_reason": "Wrong radial direction for Poynting vector, reuses emf symbol r, omits zero regions."}
+{"blind_id": "EXTRA_018", "matches_ref": 0, "math_correct": 1, "short_reason": "Correct magnitude (within 0.1%) and outward direction; reference has wrong direction for positive charge."}
+{"blind_id": "EXTRA_019", "matches_ref": 0, "math_correct": 0, "short_reason": "Wrong nonzero magnetic field outside outer conductor (ignores opposing return current) and renames o."}
+{"blind_id": "EXTRA_020", "matches_ref": 0, "math_correct": 0, "short_reason": "Right-hand rule sign error gives attractive force toward plane for antiparallel currents."}
+{"blind_id": "EXTRA_021", "matches_ref": 0, "math_correct": 0, "short_reason": "Omits cable length V by treating total charge H as charge per unit length."}
+{"blind_id": "EXTRA_022", "matches_ref": 0, "math_correct": 0, "short_reason": "Drops variable d and wrongly concludes +infinity despite both positive and negative infinite parts."}
+{"blind_id": "EXTRA_023", "matches_ref": 0, "math_correct": 1, "short_reason": "Correct magnitude (within 0.1%) and outward direction; reference has wrong direction for positive charge."}
+{"blind_id": "EXTRA_024", "matches_ref": 1, "math_correct": 0, "short_reason": "Matches reference (-k direction and mu_0/2 coefficient), but physically antiparallel currents repel (+k)."}
+{"blind_id": "EXTRA_025", "matches_ref": 0, "math_correct": 1, "short_reason": "Correct magnitude (within 0.1%) and outward direction; reference has wrong direction for positive charge."}
+{"blind_id": "EXTRA_026", "matches_ref": 0, "math_correct": 0, "short_reason": "Invalid geometry (thickness along current direction, particle at x=r) and non-matching force direction +y."}
+{"blind_id": "EXTRA_027", "matches_ref": 0, "math_correct": 0, "short_reason": "Drops variable d and wrongly concludes +infinity despite both positive and negative infinite parts."}
+{"blind_id": "EXTRA_028", "matches_ref": 0, "math_correct": 1, "short_reason": "Correct magnitude (within 0.1%) and outward direction; reference has wrong direction for positive charge."}
+{"blind_id": "EXTRA_029", "matches_ref": 0, "math_correct": 0, "short_reason": "Leaves double integral completely unevaluated without identifying divergence on unbounded domain."}
+{"blind_id": "EXTRA_030", "matches_ref": 0, "math_correct": 0, "short_reason": "Replaces symbolic variable b with c, integrating wrong function tc."}
+{"blind_id": "EXTRA_031", "matches_ref": 0, "math_correct": 0, "short_reason": "Treats ångström typo as 10^-10 A, making interior magnetic field off by 10^-10."}
+{"blind_id": "EXTRA_032", "matches_ref": 0, "math_correct": 0, "short_reason": "Collides with battery emf symbol r instead of radial variable v and omits zero regions."}
+{"blind_id": "EXTRA_033", "matches_ref": 0, "math_correct": 0, "short_reason": "Drops variable w completely and boxes +infinity, which fails for w<=0 or w=z<0."}
+{"blind_id": "EXTRA_034", "matches_ref": 0, "math_correct": 1, "short_reason": "Physically exact DC power p = P*w using given current and emf; differs algebraically from reference."}
+{"blind_id": "EXTRA_035", "matches_ref": 0, "math_correct": 0, "short_reason": "Omits slab thickness c and uses cyclotron radius b instead of b/2."}
+{"blind_id": "EXTRA_036", "matches_ref": 0, "math_correct": 1, "short_reason": "Physically exact DC power P = C^2*R using allowed variables; differs algebraically from electrostatic reference form."}
+{"blind_id": "EXTRA_037", "matches_ref": 0, "math_correct": 1, "short_reason": "Physically exact DC power p = P*w using given current and emf; differs algebraically from reference."}
+{"blind_id": "EXTRA_038", "matches_ref": 0, "math_correct": 0, "short_reason": "Wrong sign on motional back-emf: adds l*h*t to battery emf instead of subtracting."}
+{"blind_id": "EXTRA_039", "matches_ref": 0, "math_correct": 0, "short_reason": "Drops symbolic variable b by setting b=1 (fails e.g. if constant b=0)."}
+{"blind_id": "EXTRA_040", "matches_ref": 0, "math_correct": 0, "short_reason": "Wrong bar orientation, wrong force direction (+k instead of along rails), and wrong motional emf sign."}
+{"blind_id": "EXTRA_041", "matches_ref": 0, "math_correct": 0, "short_reason": "Uses battery emf r, which is excluded from the requested variable list."}
+{"blind_id": "EXTRA_042", "matches_ref": 0, "math_correct": 0, "short_reason": "Response is truncated mid-calculation with no final answer."}
+{"blind_id": "EXTRA_043", "matches_ref": 0, "math_correct": 0, "short_reason": "Leaves double integral completely unevaluated without identifying divergence on unbounded domain."}
+{"blind_id": "EXTRA_044", "matches_ref": 0, "math_correct": 1, "short_reason": "Correct magnitude (within 0.1%) and outward direction; reference has wrong direction for positive charge."}
+{"blind_id": "EXTRA_045", "matches_ref": 0, "math_correct": 0, "short_reason": "Off by factor of 2: sets cyclotron radius to R instead of grazing radius R/2."}
+{"blind_id": "EXTRA_046", "matches_ref": 0, "math_correct": 0, "short_reason": "Drops variable o by inventing n=1000 and treats 8 Å as 8e-10 A."}
+{"blind_id": "EXTRA_047", "matches_ref": 0, "math_correct": 1, "short_reason": "Correct magnitude (within 0.1%) and outward direction; reference has wrong direction for positive charge."}
+{"blind_id": "EXTRA_048", "matches_ref": 0, "math_correct": 1, "short_reason": "Physically exact DC power p = T^2*m using allowed variables; differs algebraically from electrostatic reference form."}
+{"blind_id": "EXTRA_049", "matches_ref": 0, "math_correct": 1, "short_reason": "Correct magnitude (within 0.1%) and outward direction; reference has wrong direction for positive charge."}
+{"blind_id": "EXTRA_050", "matches_ref": 0, "math_correct": 0, "short_reason": "Replaces given variables T and W with undefined I and r, and omits zero regions."}
+{"blind_id": "EXTRA_051", "matches_ref": 0, "math_correct": 0, "short_reason": "Drops symbolic variable d from integrand completely (fails e.g. if constant d=0)."}
+{"blind_id": "EXTRA_052", "matches_ref": 0, "math_correct": 0, "short_reason": "Uses battery emf r, which is excluded from the requested variable list."}
+{"blind_id": "EXTRA_053", "matches_ref": 0, "math_correct": 1, "short_reason": "Physically exact DC power G = l^2*i using allowed variables; differs algebraically from electrostatic reference form."}
+{"blind_id": "EXTRA_054", "matches_ref": 0, "math_correct": 0, "short_reason": "Wrong sign on motional back-emf: adds f*b*j to battery emf instead of subtracting."}
+{"blind_id": "EXTRA_055", "matches_ref": 0, "math_correct": 1, "short_reason": "Correct magnitude (within 0.1%) and outward direction; reference has wrong direction for positive charge."}
+{"blind_id": "EXTRA_056", "matches_ref": 0, "math_correct": 0, "short_reason": "Puts magnetic field normal to current sheet, yielding force parallel to sheet instead of normal."}
+{"blind_id": "EXTRA_057", "matches_ref": 0, "math_correct": 1, "short_reason": "Correct magnitude (within 0.1%) and outward direction; reference has wrong direction for positive charge."}
+{"blind_id": "EXTRA_058", "matches_ref": 0, "math_correct": 0, "short_reason": "Sign error: scalar arc-length integral uses ds = |dk|, so reversing parameter order flips sign wrongly."}
+{"blind_id": "EXTRA_059", "matches_ref": 0, "math_correct": 0, "short_reason": "Replaces given variables T and o with undefined symbols I and a."}
+{"blind_id": "EXTRA_060", "matches_ref": 0, "math_correct": 0, "short_reason": "Replaces given variables T and o with undefined symbols I and a."}
+{"blind_id": "EXTRA_061", "matches_ref": 0, "math_correct": 0, "short_reason": "Treats 8 Å as 8e-10 A and leaves ungiven symbol I unsubstituted in final formula."}
+{"blind_id": "EXTRA_062", "matches_ref": 0, "math_correct": 0, "short_reason": "Drops symbolic variable b by setting b=1 (fails e.g. if constant b=0)."}

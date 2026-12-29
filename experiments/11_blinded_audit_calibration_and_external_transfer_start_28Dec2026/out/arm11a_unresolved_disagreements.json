@@ -1,0 +1,1273 @@
+{
+ "refs": [
+  {
+   "ref_id": "REF_11",
+   "gen": "mathematics/multivariable_calculus/normal_vector_plane",
+   "agy": {
+    "ref_id": "REF_11",
+    "status": "AMBIGUOUS_OR_DUP",
+    "reason": "Any nonzero scalar multiple c*(2, 1, 3) (such as (-2, -1, -3) or unit normals) is a valid normal vector to plane 2x + y + 3z = 6 because neither scale nor orientation is specified."
+   },
+   "codex": {
+    "ref_id": "REF_11",
+    "status": "VALID",
+    "reason": "All three vertices satisfy 2x + y + 3z = 6, confirming that (2, 1, 3) is normal to the plane."
+   },
+   "question": "Let P be the plane that goes through (1, 1, 1), (0, 0, 2), and (3, 0, 0) in the x, y, z coordinate plane. Find a vector normal to the plane P.",
+   "reference": "A normal vector to P in the x, y, z plane is (2, 1, 3)."
+  },
+  {
+   "ref_id": "REF_13",
+   "gen": "mathematics/multivariable_calculus/second_order_taylor_approx",
+   "agy": {
+    "ref_id": "REF_13",
+    "status": "AMBIGUOUS_OR_DUP",
+    "reason": "The reference uses increment variables h and k that are never defined in the question, and expanding x^3*y^4 'around the point (x,y)' conflates the function variables with the expansion point."
+   },
+   "codex": {
+    "ref_id": "REF_13",
+    "status": "VALID",
+    "reason": "With h and k implicitly denoting the coordinate increments, the reference correctly retains every term of total degree at most two in (x+h)³(y+k)⁴."
+   },
+   "question": "Find the second order Taylor expansion of the function x^{3} y^{4} around the point (x,y)",
+   "reference": "3 h^{2} x y^{4} + 12 h k x^{2} y^{3} + 3 h x^{2} y^{4} + 6 k^{2} x^{3} y^{2} + 4 k x^{3} y^{3} + x^{3} y^{4} is the second order Taylor expansion of the function x^{3} y^{4} around the point (x,y)"
+  },
+  {
+   "ref_id": "REF_23",
+   "gen": "physics/electricity_and_magnetism/EM_problem_1",
+   "agy": {
+    "ref_id": "REF_23",
+    "status": "AMBIGUOUS_OR_DUP",
+    "reason": "The question neither mentions Earth's gravity nor specifies g (9.8 vs 9.81 m/s^2 changes the 3-digit result 0.196 vs 0.1962), and the reference omits the charge unit (C)."
+   },
+   "codex": {
+    "ref_id": "REF_23",
+    "status": "VALID",
+    "reason": "Force balance requires a negative charge with magnitude mg/E=10(9.8)/500=0.196 C."
+   },
+   "question": "What must be the magnitude of the charge of a particle of mass m = 10 (kg) if it is to remain stationary in an electric field of magnitude e = 500 (N/C) that is directed downward?",
+   "reference": "The magnitude of the charge is 0.196"
+  },
+  {
+   "ref_id": "REF_24",
+   "gen": "physics/electricity_and_magnetism/b_field_coaxial_cable",
+   "agy": {
+    "ref_id": "REF_24",
+    "status": "REF_ERROR",
+    "reason": "The reference replaces symbolic mu_0/(2*pi) with the dimensionful SI constant 2.0e-7 in a purely symbolic problem with no specified units, and +I through R contradicts -Q on the inner conductor so 2.0e-7*I/r lacks |I| for a magnitude."
+   },
+   "codex": {
+    "ref_id": "REF_24",
+    "status": "VALID",
+    "reason": "Ampère's law gives zero field inside and outside the coaxial conductors and B=μ₀I/(2πr)=2.0×10⁻⁷I/r between them, neglecting end effects."
+   },
+   "question": "A coaxial cable consists of two concentric long hollow cylinders of zero resistance. The inner cylinder has radius a, the outer cylinder has radius b, and the length of both cylinders is l, with l >> b. The cable transmits DC power from a battery to the circuit. The battery provides an emf e between the two conductors at one end of both cylinders. A resistor of resistance R is connected between the two conductors at the other end of both cylinders. A current I flows down the inner conductor and back up the outer conductor. The battery charges the inner conductor to a charge −Q and the outer conductor to a charge +Q. Calculate the magnitude of the magnetic field B when r < a, r > b, and a < r < b, in terms of a, b, l, r, I, and R.",
+   "reference": "When r < a, the magnetic field is 0. When b < r, the magnetic field is 0. When a < r < b, the magnetic field is Eq(B, 2.0e-7*I/r)."
+  },
+  {
+   "ref_id": "REF_25",
+   "gen": "physics/electricity_and_magnetism/bfield_plane",
+   "agy": {
+    "ref_id": "REF_25",
+    "status": "REF_ERROR",
+    "reason": "The reference gives only the infinite plate's field and omits the magnetic field of the wire suspended above the plane, while also leaving the plate's normal axis undefined, writing Å for Amperes, and hardcoding SI mu_0/2 without units."
+   },
+   "codex": {
+    "ref_id": "REF_25",
+    "status": "AMBIGUOUS_OR_DUP",
+    "reason": "The reference correctly describes the slab's field assuming an upward +k normal, but the question does not specify whether to include the wire's position-dependent field and incorrectly uses Å as a current unit."
+   },
+   "question": "A very long straight wire is carrying a current of 10 Å directed in the -i direction. The wire is suspended a distance r above an infinite plane. The infinite plane has a thickness d. The infinite plane has a uniform current density j directed in the +i direction. What is the magnetic field outside of the infinite plane?",
+   "reference": "The magnetic field above the plate is B = 6.28318530717959 \\cdot 10^{-7} d j ⟨-j⟩ The magnetic field below the plate is B = 6.28318530717959 \\cdot 10^{-7} d j ⟨+j⟩"
+  },
+  {
+   "ref_id": "REF_28",
+   "gen": "physics/electricity_and_magnetism/diff_eq_terminal_velocity",
+   "agy": {
+    "ref_id": "REF_28",
+    "status": "VALID",
+    "reason": "Starting from v(0) = 0 and accelerating in <+i>, battery current is opposed by motional back-emf b*v*w until acceleration vanishes at terminal speed u = e/(b*w)."
+   },
+   "codex": {
+    "ref_id": "REF_28",
+    "status": "AMBIGUOUS_OR_DUP",
+    "reason": "The terminal speed is e/(B_perp w) for the magnetically driven configuration, but the rail-plane orientation needed to establish B_perp=b is unspecified."
+   },
+   "question": "There are two conducting rails separated by a distance w. At one end there is a battery which can maintain an emf e. A bar of mass m is connected to the rails. The bar conducts current between the two rails and has resistance r. It moves along the rails in the ⟨+i⟩ direction. There is a uniform magnetic field b everywhere between the rails and is directed in the ⟨+j⟩ direction. One can find a differential equation involving v(t) and dv(t)/dt if they set v(0)=0, and look for a solution of the form x+ye^(−zt), where x, y, and z are constants. From this differential equation, find the terminal speed u that the bar will approach.",
+   "reference": "The terminal velocity is u = \\frac{e}{b w}"
+  },
+  {
+   "ref_id": "REF_29",
+   "gen": "physics/electricity_and_magnetism/differential_equation",
+   "agy": {
+    "ref_id": "REF_29",
+    "status": "VALID",
+    "reason": "With v(0) = 0 and motion in <+i>, m*dv/dt = (b*w/r)*(e - b*v*w) yields v(t) = e/(b*w) - (e/(b*w))*exp(-(b^2*w^2/(m*r))*t), matching x, y, and z."
+   },
+   "codex": {
+    "ref_id": "REF_29",
+    "status": "AMBIGUOUS_OR_DUP",
+    "reason": "The stated constants solve m dv/dt=(bw/r)(e-bwv) with v(0)=0, but the required rail orientation and battery polarity are unspecified and the requested differential equation is omitted."
+   },
+   "question": "There are two conducting rails separated by a distance w. At one end there is a battery which can maintain an emf e. A bar of mass m is connected to the rails. The bar conducts current between the two rails and has resistance r. It moves along the rails in the ⟨+i⟩ direction. There is a uniform magnetic field b everywhere between the rails and is directed in the ⟨+j⟩ direction. Find a differential equation involving v(t) and dv(t)/dt. Set v(0)=0, and look for a solution of the form x+ye^(−zt), where you must find the constants x, y, and z.",
+   "reference": "The value of x is [e/(b*w)], the value of y is [-e/(b*w)] and the value of z is [b**2*w**2/(m*r)]."
+  },
+  {
+   "ref_id": "REF_33",
+   "gen": "physics/electricity_and_magnetism/energy_flow_coaxial_cable",
+   "agy": {
+    "ref_id": "REF_33",
+    "status": "REF_ERROR",
+    "reason": "The reference replaces symbolic 1/(2*pi*epsilon_0) with an inaccurate dimensionful SI float 17975103204.483 (true SI 17975103574.7) in a unitless symbolic problem where +I through R also forces Q < 0, violating non-negativity of magnitude E."
+   },
+   "codex": {
+    "ref_id": "REF_33",
+    "status": "VALID",
+    "reason": "Gauss's law gives E = Q/(2π ε₀lr) between the cylinders and zero elsewhere, neglecting end effects."
+   },
+   "question": "A coaxial cable consists of two concentric long hollow cylinders of zero resistance. The inner cylinder has radius a, the outer cylinder has radius b, and the length of both cylinders is l, with l >> b. The cable transmits DC power from a battery to the circuit. The battery provides an emf e between the two conductors at one end of both cylinders. A resistor of resistance R is connected between the two conductors at the other end of both cylinders. A current I flows down the inner conductor and back up the outer conductor. The battery charges the inner conductor to a charge −Q and the outer conductor to a charge +Q. Calculate the magnitude of the electric field E when r < a, r > b, and a < r < b, in terms of a, b, l, r, Q, and R.",
+   "reference": "When r < a, the electric field is 0. When b < r, the electric field is 0. When a < r < b, the electric field is Eq(E, 17975103204.483*Q/(l*r))."
+  },
+  {
+   "ref_id": "REF_35",
+   "gen": "physics/electricity_and_magnetism/force_per_unit_length_wire",
+   "agy": {
+    "ref_id": "REF_35",
+    "status": "REF_ERROR",
+    "reason": "The reference leaves an undefined symbol I instead of substituting the wire's given current 10 (written 10 Å), while also assuming an unstated plate normal <+k> and hardcoding SI mu_0/2 without units."
+   },
+   "codex": {
+    "ref_id": "REF_35",
+    "status": "VALID",
+    "reason": "Interpreting Å as amperes, the antiparallel currents repel, giving an upward force per unit length μ₀Ijd/2."
+   },
+   "question": "A very long straight wire is carrying a current of 10 Å directed in the -i direction. The wire is suspended a distance r above an infinite plane. The infinite plane has a thickness d. The infinite plane has a uniform current density j directed in the +i direction. What is the force per unit length acting on the wire?",
+   "reference": "The force per unit length acting on the wire above the plate is equal to F = 6.28318530717959 \\cdot 10^{-7} I d j ⟨+k⟩"
+  },
+  {
+   "ref_id": "REF_36",
+   "gen": "physics/electricity_and_magnetism/induced_current",
+   "agy": {
+    "ref_id": "REF_36",
+    "status": "VALID",
+    "reason": "The magnitude of the motional current induced in the loop of resistance r by a bar of length w moving at speed v perpendicular to field b is b*v*w/r."
+   },
+   "codex": {
+    "ref_id": "REF_36",
+    "status": "AMBIGUOUS_OR_DUP",
+    "reason": "The bar's orientation is unspecified, and the induced current magnitude bvw/r requires the bar to lie parallel to v × B."
+   },
+   "question": "There are two conducting rails separated by a distance w. At one end there is a battery which can maintain an emf e. A bar of mass m is connected to the rails. The bar conducts current between the two rails and has resistance r. It moves along the rails in the ⟨+i⟩ direction. There is a uniform magnetic field b everywhere between the rails and is directed in the ⟨+j⟩ direction. What is the current induced in the loop formed by the battery, rails, and the bar when the bar is moving at speed v?",
+   "reference": "The current induced in the loop formed by the battery, rails, and the bar when the bar is moving at speed v is I_{induced} = \\frac{b v w}{r}"
+  }
+ ],
+ "grades": [
+  {
+   "blind_id": "BLIND_0005",
+   "meta": {
+    "run": "qwen3_8b_4096",
+    "model": "qwen3-8b",
+    "id": "physics/electricity_and_magnetism/magnetic_field_sheet#9",
+    "gen": "physics/electricity_and_magnetism/magnetic_field_sheet",
+    "kind": "matched",
+    "finish": "stop",
+    "S2": null,
+    "J2": null,
+    "HYB2_phi4": null,
+    "stratum": "fallback4096_s2_none"
+   },
+   "agy": {
+    "blind_id": "BLIND_0005",
+    "matches_ref": 0,
+    "math_correct": 0,
+    "short_reason": "Replaces given width o with undefined w, leaves I unexpanded, and puts B normal to sheet."
+   },
+   "codex": {
+    "blind_id": "BLIND_0005",
+    "matches_ref": 1,
+    "math_correct": 0,
+    "short_reason": "Final vectors match the reference, but the stated xy-plane geometry requires fields along negative and positive y, respectively."
+   }
+  },
+  {
+   "blind_id": "BLIND_0019",
+   "meta": {
+    "run": "qwen3_14b_2048",
+    "model": "qwen3-14b",
+    "id": "physics/electricity_and_magnetism/enclosed_current#isov2_0",
+    "gen": "physics/electricity_and_magnetism/enclosed_current",
+    "kind": "iso",
+    "finish": "stop",
+    "S2": null,
+    "J2": true,
+    "HYB2_phi4": 1,
+    "stratum": "s2_none"
+   },
+   "agy": {
+    "blind_id": "BLIND_0019",
+    "matches_ref": 1,
+    "math_correct": 1,
+    "short_reason": "KLh is algebraically identical to reference hKL and physically right for Amperian loop straddling slab."
+   },
+   "codex": {
+    "blind_id": "BLIND_0019",
+    "matches_ref": 1,
+    "math_correct": 0,
+    "short_reason": "Formula matches reference, but the stated loop orientation makes current tangent to its surface, yielding zero flux."
+   }
+  },
+  {
+   "blind_id": "BLIND_0023",
+   "meta": {
+    "run": "qwen3_14b_2048",
+    "model": "qwen3-14b",
+    "id": "physics/electricity_and_magnetism/efield_nonuniform_spheres#2",
+    "gen": "physics/electricity_and_magnetism/efield_nonuniform_spheres",
+    "kind": "matched",
+    "finish": "stop",
+    "S2": null,
+    "J2": false,
+    "HYB2_phi4": 0,
+    "stratum": "s2_none"
+   },
+   "agy": {
+    "blind_id": "BLIND_0023",
+    "matches_ref": 0,
+    "math_correct": 0,
+    "short_reason": "Fails to substitute explicitly required numerical values of b and c into final electric field formulas."
+   },
+   "codex": {
+    "blind_id": "BLIND_0023",
+    "matches_ref": 0,
+    "math_correct": 1,
+    "short_reason": "Both symbolic fields follow Gauss's law correctly. The reference incorrectly evaluates the interior linear coefficient."
+   }
+  },
+  {
+   "blind_id": "BLIND_0029",
+   "meta": {
+    "run": "qwen3_8b_4096",
+    "model": "qwen3-8b",
+    "id": "mathematics/multivariable_calculus/second_order_taylor_approx#402",
+    "gen": "mathematics/multivariable_calculus/second_order_taylor_approx",
+    "kind": "matched",
+    "finish": "stop",
+    "S2": null,
+    "J2": null,
+    "HYB2_phi4": null,
+    "stratum": "fallback4096_s2_none"
+   },
+   "agy": {
+    "blind_id": "BLIND_0029",
+    "matches_ref": 0,
+    "math_correct": 0,
+    "short_reason": "Drops variables d and p completely, expanding x^7*y^6 around (x_0, y_0) instead."
+   },
+   "codex": {
+    "blind_id": "BLIND_0029",
+    "matches_ref": 1,
+    "math_correct": 1,
+    "short_reason": "All six Taylor terms and coefficients agree after consistently renaming the expansion center and increments."
+   }
+  },
+  {
+   "blind_id": "BLIND_0037",
+   "meta": {
+    "run": "qwen3_8b_2048",
+    "model": "qwen3-8b",
+    "id": "physics/electricity_and_magnetism/b_field_coaxial_cable#5",
+    "gen": "physics/electricity_and_magnetism/b_field_coaxial_cable",
+    "kind": "matched",
+    "finish": "stop",
+    "S2": null,
+    "J2": false,
+    "HYB2_phi4": 0,
+    "stratum": "s2_none"
+   },
+   "agy": {
+    "blind_id": "BLIND_0037",
+    "matches_ref": 0,
+    "math_correct": 0,
+    "short_reason": "Conclusion omits requested D<N and D>q regions (where b=0), answering only N<D<q."
+   },
+   "codex": {
+    "blind_id": "BLIND_0037",
+    "matches_ref": 1,
+    "math_correct": 1,
+    "short_reason": "Correct intermediate-region formula and explicitly states the field is nonzero only between the conductors."
+   }
+  },
+  {
+   "blind_id": "BLIND_0041",
+   "meta": {
+    "run": "qwen3_8b_4096",
+    "model": "qwen3-8b",
+    "id": "mathematics/multivariable_calculus/simple_triple_integral#25",
+    "gen": "mathematics/multivariable_calculus/simple_triple_integral",
+    "kind": "matched",
+    "finish": "stop",
+    "S2": null,
+    "J2": null,
+    "HYB2_phi4": null,
+    "stratum": "fallback4096_s2_none"
+   },
+   "agy": {
+    "blind_id": "BLIND_0041",
+    "matches_ref": 0,
+    "math_correct": 1,
+    "short_reason": "Correctly proves divergence at z=0 and x=0; reference outputs raw CAS 'nan'."
+   },
+   "codex": {
+    "blind_id": "BLIND_0041",
+    "matches_ref": 1,
+    "math_correct": 1,
+    "short_reason": "The singularities at x=0 and z=0 prevent convergence, consistent with the undefined reference."
+   }
+  },
+  {
+   "blind_id": "BLIND_0047",
+   "meta": {
+    "run": "qwen3_8b_4096",
+    "model": "qwen3-8b",
+    "id": "physics/electricity_and_magnetism/efield_nonuniform_spheres#2",
+    "gen": "physics/electricity_and_magnetism/efield_nonuniform_spheres",
+    "kind": "matched",
+    "finish": "stop",
+    "S2": null,
+    "J2": null,
+    "HYB2_phi4": null,
+    "stratum": "fallback4096_s2_none"
+   },
+   "agy": {
+    "blind_id": "BLIND_0047",
+    "matches_ref": 0,
+    "math_correct": 0,
+    "short_reason": "Fails to substitute explicitly required numerical values of b and c into final expressions."
+   },
+   "codex": {
+    "blind_id": "BLIND_0047",
+    "matches_ref": 0,
+    "math_correct": 1,
+    "short_reason": "Both symbolic fields correctly follow Gauss's law. The reference incorrectly evaluates the interior linear coefficient c/3."
+   }
+  },
+  {
+   "blind_id": "BLIND_0051",
+   "meta": {
+    "run": "qwen3_14b_2048",
+    "model": "qwen3-14b",
+    "id": "physics/electricity_and_magnetism/efield_nonuniform_spheres#10",
+    "gen": "physics/electricity_and_magnetism/efield_nonuniform_spheres",
+    "kind": "matched",
+    "finish": "stop",
+    "S2": null,
+    "J2": true,
+    "HYB2_phi4": 1,
+    "stratum": "s2_none"
+   },
+   "agy": {
+    "blind_id": "BLIND_0051",
+    "matches_ref": 0,
+    "math_correct": 0,
+    "short_reason": "Fails to substitute explicitly required numerical values of s and b into final expressions."
+   },
+   "codex": {
+    "blind_id": "BLIND_0051",
+    "matches_ref": 0,
+    "math_correct": 1,
+    "short_reason": "Both expressions follow Gauss’s law correctly. The reference incorrectly uses b/(3s) instead of b/3 for the linear coefficient."
+   }
+  },
+  {
+   "blind_id": "BLIND_0078",
+   "meta": {
+    "run": "qwen3_8b_4096",
+    "model": "qwen3-8b",
+    "id": "physics/electricity_and_magnetism/force_particle_infinite_plate#2",
+    "gen": "physics/electricity_and_magnetism/force_particle_infinite_plate",
+    "kind": "matched",
+    "finish": "stop",
+    "S2": null,
+    "J2": null,
+    "HYB2_phi4": null,
+    "stratum": "fallback4096_s2_none"
+   },
+   "agy": {
+    "blind_id": "BLIND_0078",
+    "matches_ref": 0,
+    "math_correct": 0,
+    "short_reason": "Leaves undefined symbols v and J instead of x and l, with wrong interior field formula."
+   },
+   "codex": {
+    "blind_id": "BLIND_0078",
+    "matches_ref": 0,
+    "math_correct": 1,
+    "short_reason": "The explicitly stated exterior force has correct magnitude and upward direction for positive charge. The reference reverses the direction."
+   }
+  },
+  {
+   "blind_id": "BLIND_0091",
+   "meta": {
+    "run": "qwen3_14b_2048",
+    "model": "qwen3-14b",
+    "id": "mathematics/multivariable_calculus/second_order_taylor_approx#402",
+    "gen": "mathematics/multivariable_calculus/second_order_taylor_approx",
+    "kind": "matched",
+    "finish": "stop",
+    "S2": null,
+    "J2": false,
+    "HYB2_phi4": 0,
+    "stratum": "s2_none"
+   },
+   "agy": {
+    "blind_id": "BLIND_0091",
+    "matches_ref": 0,
+    "math_correct": 0,
+    "short_reason": "Discards given function d^7*p^6 around (x,y) and expands x^7*y^6 around (x_0,y_0) instead."
+   },
+   "codex": {
+    "blind_id": "BLIND_0091",
+    "matches_ref": 1,
+    "math_correct": 1,
+    "short_reason": "Setting x₀=d, y₀=p, x−x₀=k and y−y₀=h reproduces every reference term."
+   }
+  },
+  {
+   "blind_id": "BLIND_0095",
+   "meta": {
+    "run": "qwen3_8b_2048",
+    "model": "qwen3-8b",
+    "id": "physics/electricity_and_magnetism/efield_nonuniform_spheres#15",
+    "gen": "physics/electricity_and_magnetism/efield_nonuniform_spheres",
+    "kind": "matched",
+    "finish": "length",
+    "S2": null,
+    "J2": false,
+    "HYB2_phi4": 0,
+    "stratum": "s2_none"
+   },
+   "agy": {
+    "blind_id": "BLIND_0095",
+    "matches_ref": 0,
+    "math_correct": 0,
+    "short_reason": "Truncated mid-calculation while computing g^3 with no final answer."
+   },
+   "codex": {
+    "blind_id": "BLIND_0095",
+    "matches_ref": 0,
+    "math_correct": 1,
+    "short_reason": "Both correct final symbolic expressions precede truncation. The reference incorrectly uses a/(3g) for the inner linear coefficient."
+   }
+  },
+  {
+   "blind_id": "BLIND_0097",
+   "meta": {
+    "run": "qwen3_14b_2048",
+    "model": "qwen3-14b",
+    "id": "mathematics/multivariable_calculus/simple_triple_integral#25",
+    "gen": "mathematics/multivariable_calculus/simple_triple_integral",
+    "kind": "matched",
+    "finish": "stop",
+    "S2": null,
+    "J2": true,
+    "HYB2_phi4": 1,
+    "stratum": "s2_none"
+   },
+   "agy": {
+    "blind_id": "BLIND_0097",
+    "matches_ref": 0,
+    "math_correct": 1,
+    "short_reason": "Correctly proves triple integral diverges at z=0 and x=0; reference has SymPy artifact nan."
+   },
+   "codex": {
+    "blind_id": "BLIND_0097",
+    "matches_ref": 1,
+    "math_correct": 1,
+    "short_reason": "The singularities at x=0 and z=0 make the improper integral undefined, consistent with NaN."
+   }
+  },
+  {
+   "blind_id": "BLIND_0110",
+   "meta": {
+    "run": "qwen3_14b_2048",
+    "model": "qwen3-14b",
+    "id": "physics/electricity_and_magnetism/force_per_unit_length_wire#150",
+    "gen": "physics/electricity_and_magnetism/force_per_unit_length_wire",
+    "kind": "matched",
+    "finish": "stop",
+    "S2": false,
+    "J2": true,
+    "HYB2_phi4": 0,
+    "stratum": "s2_j2_disagree"
+   },
+   "agy": {
+    "blind_id": "BLIND_0110",
+    "matches_ref": 0,
+    "math_correct": 1,
+    "short_reason": "Correctly substitutes I=26 A to get 13*mu_0*g*m (+k); reference left symbol I un-substituted."
+   },
+   "codex": {
+    "blind_id": "BLIND_0110",
+    "matches_ref": 1,
+    "math_correct": 1,
+    "short_reason": "Substituting I=26 A yields the equivalent force magnitude and correct positive k direction."
+   }
+  },
+  {
+   "blind_id": "BLIND_0111",
+   "meta": {
+    "run": "qwen3_14b_2048",
+    "model": "qwen3-14b",
+    "id": "physics/electricity_and_magnetism/differential_equation#isov2_0",
+    "gen": "physics/electricity_and_magnetism/differential_equation",
+    "kind": "iso",
+    "finish": "stop",
+    "S2": null,
+    "J2": true,
+    "HYB2_phi4": 1,
+    "stratum": "s2_none"
+   },
+   "agy": {
+    "blind_id": "BLIND_0111",
+    "matches_ref": 0,
+    "math_correct": 0,
+    "short_reason": "Replaces given magnetic field symbol K with undefined B throughout all answers."
+   },
+   "codex": {
+    "blind_id": "BLIND_0111",
+    "matches_ref": 1,
+    "math_correct": 1,
+    "short_reason": "B denotes the specified field K. The differential equation, solution, and all three constants are correct."
+   }
+  },
+  {
+   "blind_id": "BLIND_0115",
+   "meta": {
+    "run": "qwen3_8b_4096",
+    "model": "qwen3-8b",
+    "id": "physics/electricity_and_magnetism/diff_eq_terminal_velocity#2",
+    "gen": "physics/electricity_and_magnetism/diff_eq_terminal_velocity",
+    "kind": "matched",
+    "finish": "stop",
+    "S2": null,
+    "J2": null,
+    "HYB2_phi4": null,
+    "stratum": "fallback4096_s2_none"
+   },
+   "agy": {
+    "blind_id": "BLIND_0115",
+    "matches_ref": 0,
+    "math_correct": 0,
+    "short_reason": "Leaves un-substituted B instead of f in final answer c/(Bb) after invalid dv/dt flux derivation."
+   },
+   "codex": {
+    "blind_id": "BLIND_0115",
+    "matches_ref": 1,
+    "math_correct": 1,
+    "short_reason": "The final terminal speed c/(Bb) equals c/(bf), despite errors in the derivation."
+   }
+  },
+  {
+   "blind_id": "BLIND_0119",
+   "meta": {
+    "run": "qwen3_8b_4096",
+    "model": "qwen3-8b",
+    "id": "physics/electricity_and_magnetism/differential_equation#0",
+    "gen": "physics/electricity_and_magnetism/differential_equation",
+    "kind": "original",
+    "finish": "stop",
+    "S2": null,
+    "J2": null,
+    "HYB2_phi4": null,
+    "stratum": "fallback4096_s2_none"
+   },
+   "agy": {
+    "blind_id": "BLIND_0119",
+    "matches_ref": 0,
+    "math_correct": 0,
+    "short_reason": "Boxed differential equation has wrong force sign (exponential growth) and uses E, B instead of e, b."
+   },
+   "codex": {
+    "blind_id": "BLIND_0119",
+    "matches_ref": 1,
+    "math_correct": 0,
+    "short_reason": "The final constants match, but the explicitly requested differential equation has reversed signs and contradicts the final solution."
+   }
+  },
+  {
+   "blind_id": "BLIND_0131",
+   "meta": {
+    "run": "qwen3_14b_2048",
+    "model": "qwen3-14b",
+    "id": "physics/electricity_and_magnetism/current_flow#1",
+    "gen": "physics/electricity_and_magnetism/current_flow",
+    "kind": "matched",
+    "finish": "stop",
+    "S2": null,
+    "J2": true,
+    "HYB2_phi4": 1,
+    "stratum": "s2_none"
+   },
+   "agy": {
+    "blind_id": "BLIND_0131",
+    "matches_ref": 0,
+    "math_correct": 0,
+    "short_reason": "Omits given magnetic field symbol d completely, writing undefined B in (s - Bep)/i."
+   },
+   "codex": {
+    "blind_id": "BLIND_0131",
+    "matches_ref": 1,
+    "math_correct": 1,
+    "short_reason": "With B = d, the current (s - dep)/i correctly accounts for the opposing motional emf."
+   }
+  },
+  {
+   "blind_id": "BLIND_0133",
+   "meta": {
+    "run": "qwen3_8b_2048",
+    "model": "qwen3-8b",
+    "id": "physics/electricity_and_magnetism/power_flow_coaxial_cable#isov2_0",
+    "gen": "physics/electricity_and_magnetism/power_flow_coaxial_cable",
+    "kind": "iso",
+    "finish": "stop",
+    "S2": null,
+    "J2": false,
+    "HYB2_phi4": 0,
+    "stratum": "s2_none"
+   },
+   "agy": {
+    "blind_id": "BLIND_0133",
+    "matches_ref": 0,
+    "math_correct": 0,
+    "short_reason": "Eliminates given outer radius q by inventing D = q - N in final boxed answer."
+   },
+   "codex": {
+    "blind_id": "BLIND_0133",
+    "matches_ref": 0,
+    "math_correct": 1,
+    "short_reason": "The total transmitted power is correct with the explicitly defined D = q - N, but reference regions are absent."
+   }
+  },
+  {
+   "blind_id": "BLIND_0150",
+   "meta": {
+    "run": "qwen3_8b_2048",
+    "model": "qwen3-8b",
+    "id": "physics/electricity_and_magnetism/force_particle_infinite_plate#1",
+    "gen": "physics/electricity_and_magnetism/force_particle_infinite_plate",
+    "kind": "matched",
+    "finish": "stop",
+    "S2": null,
+    "J2": true,
+    "HYB2_phi4": 1,
+    "stratum": "s2_none"
+   },
+   "agy": {
+    "blind_id": "BLIND_0150",
+    "matches_ref": 0,
+    "math_correct": 0,
+    "short_reason": "Replaces given variables y, z with q, J and gets right-hand-rule sign backwards above xy-plane."
+   },
+   "codex": {
+    "blind_id": "BLIND_0150",
+    "matches_ref": 1,
+    "math_correct": 0,
+    "short_reason": "The reference matches, but the magnetic field above the slab points along −i, giving force along +k for positive charge."
+   }
+  },
+  {
+   "blind_id": "BLIND_0158",
+   "meta": {
+    "run": "qwen3_8b_2048",
+    "model": "qwen3-8b",
+    "id": "mathematics/multivariable_calculus/second_order_taylor_approx#402",
+    "gen": "mathematics/multivariable_calculus/second_order_taylor_approx",
+    "kind": "matched",
+    "finish": "stop",
+    "S2": null,
+    "J2": false,
+    "HYB2_phi4": 0,
+    "stratum": "s2_none"
+   },
+   "agy": {
+    "blind_id": "BLIND_0158",
+    "matches_ref": 0,
+    "math_correct": 0,
+    "short_reason": "Discards given function variables d and p, expanding x^7*y^6 in x_0, y_0 instead."
+   },
+   "codex": {
+    "blind_id": "BLIND_0158",
+    "matches_ref": 1,
+    "math_correct": 1,
+    "short_reason": "The complete quadratic polynomial agrees after renaming the variables and assigning increments k to d and h to p."
+   }
+  },
+  {
+   "blind_id": "BLIND_0167",
+   "meta": {
+    "run": "qwen3_8b_4096",
+    "model": "qwen3-8b",
+    "id": "physics/electricity_and_magnetism/diff_eq_terminal_velocity#3",
+    "gen": "physics/electricity_and_magnetism/diff_eq_terminal_velocity",
+    "kind": "matched",
+    "finish": "stop",
+    "S2": null,
+    "J2": null,
+    "HYB2_phi4": null,
+    "stratum": "fallback4096_s2_none"
+   },
+   "agy": {
+    "blind_id": "BLIND_0167",
+    "matches_ref": 0,
+    "math_correct": 0,
+    "short_reason": "Missing given variables s and l in final answer (leaves undefined symbols E and B)."
+   },
+   "codex": {
+    "blind_id": "BLIND_0167",
+    "matches_ref": 1,
+    "math_correct": 1,
+    "short_reason": "The battery emf and magnetic field are renamed consistently. The terminal speed equals s/(hl)."
+   }
+  },
+  {
+   "blind_id": "BLIND_0180",
+   "meta": {
+    "run": "qwen3_14b_2048",
+    "model": "qwen3-14b",
+    "id": "physics/electricity_and_magnetism/magnetic_field_solenoid#40",
+    "gen": "physics/electricity_and_magnetism/magnetic_field_solenoid",
+    "kind": "matched",
+    "finish": "stop",
+    "S2": null,
+    "J2": true,
+    "HYB2_phi4": 1,
+    "stratum": "s2_none"
+   },
+   "agy": {
+    "blind_id": "BLIND_0180",
+    "matches_ref": 0,
+    "math_correct": 0,
+    "short_reason": "Rejects given turns-per-meter variable o and outputs final answer in terms of n instead."
+   },
+   "codex": {
+    "blind_id": "BLIND_0180",
+    "matches_ref": 1,
+    "math_correct": 1,
+    "short_reason": "Correct interior and exterior fields, with n representing the specified turns per meter o."
+   }
+  },
+  {
+   "blind_id": "BLIND_0181",
+   "meta": {
+    "run": "qwen3_14b_2048",
+    "model": "qwen3-14b",
+    "id": "physics/electricity_and_magnetism/current_flow#isov2_0",
+    "gen": "physics/electricity_and_magnetism/current_flow",
+    "kind": "iso",
+    "finish": "stop",
+    "S2": null,
+    "J2": true,
+    "HYB2_phi4": 1,
+    "stratum": "s2_none"
+   },
+   "agy": {
+    "blind_id": "BLIND_0181",
+    "matches_ref": 0,
+    "math_correct": 0,
+    "short_reason": "Missing given magnetic field variable K (replaces with undefined symbol B)."
+   },
+   "codex": {
+    "blind_id": "BLIND_0181",
+    "matches_ref": 1,
+    "math_correct": 1,
+    "short_reason": "Correct net current including opposing motional emf, with B representing K."
+   }
+  },
+  {
+   "blind_id": "BLIND_0183",
+   "meta": {
+    "run": "qwen3_14b_2048",
+    "model": "qwen3-14b",
+    "id": "physics/electricity_and_magnetism/magnetic_field_wire#11",
+    "gen": "physics/electricity_and_magnetism/magnetic_field_wire",
+    "kind": "matched",
+    "finish": "stop",
+    "S2": null,
+    "J2": false,
+    "HYB2_phi4": 0,
+    "stratum": "s2_none"
+   },
+   "agy": {
+    "blind_id": "BLIND_0183",
+    "matches_ref": 0,
+    "math_correct": 0,
+    "short_reason": "Missing given radial distance variable o (uses undefined r in both regions)."
+   },
+   "codex": {
+    "blind_id": "BLIND_0183",
+    "matches_ref": 1,
+    "math_correct": 1,
+    "short_reason": "Both interior and exterior magnetic field magnitudes agree with Ampère’s law within tolerance."
+   }
+  },
+  {
+   "blind_id": "BLIND_0188",
+   "meta": {
+    "run": "qwen3_8b_2048",
+    "model": "qwen3-8b",
+    "id": "physics/electricity_and_magnetism/diff_eq_terminal_velocity#3",
+    "gen": "physics/electricity_and_magnetism/diff_eq_terminal_velocity",
+    "kind": "matched",
+    "finish": "stop",
+    "S2": null,
+    "J2": true,
+    "HYB2_phi4": 1,
+    "stratum": "s2_none"
+   },
+   "agy": {
+    "blind_id": "BLIND_0188",
+    "matches_ref": 0,
+    "math_correct": 0,
+    "short_reason": "Missing given variables s and l in final answer (leaves undefined symbols E and B)."
+   },
+   "codex": {
+    "blind_id": "BLIND_0188",
+    "matches_ref": 1,
+    "math_correct": 1,
+    "short_reason": "Correct terminal speed, with the battery emf representing s and magnetic field B representing l."
+   }
+  },
+  {
+   "blind_id": "BLIND_0191",
+   "meta": {
+    "run": "qwen3_14b_2048",
+    "model": "qwen3-14b",
+    "id": "physics/electricity_and_magnetism/diff_eq_terminal_velocity#isov2_0",
+    "gen": "physics/electricity_and_magnetism/diff_eq_terminal_velocity",
+    "kind": "iso",
+    "finish": "stop",
+    "S2": null,
+    "J2": true,
+    "HYB2_phi4": 1,
+    "stratum": "s2_none"
+   },
+   "agy": {
+    "blind_id": "BLIND_0191",
+    "matches_ref": 0,
+    "math_correct": 0,
+    "short_reason": "Missing given magnetic field variable K (replaces with undefined symbol B)."
+   },
+   "codex": {
+    "blind_id": "BLIND_0191",
+    "matches_ref": 1,
+    "math_correct": 1,
+    "short_reason": "Correct steady-state terminal speed V/(BL), with B representing K."
+   }
+  },
+  {
+   "blind_id": "BLIND_0209",
+   "meta": {
+    "run": "qwen3_8b_2048",
+    "model": "qwen3-8b",
+    "id": "mathematics/multivariable_calculus/simple_triple_integral#25",
+    "gen": "mathematics/multivariable_calculus/simple_triple_integral",
+    "kind": "matched",
+    "finish": "stop",
+    "S2": null,
+    "J2": true,
+    "HYB2_phi4": 1,
+    "stratum": "s2_none"
+   },
+   "agy": {
+    "blind_id": "BLIND_0209",
+    "matches_ref": 0,
+    "math_correct": 1,
+    "short_reason": "Correctly proves integral diverges at z=0 and x=0; generator reference outputs raw SymPy nan."
+   },
+   "codex": {
+    "blind_id": "BLIND_0209",
+    "matches_ref": 1,
+    "math_correct": 1,
+    "short_reason": "Both singularities prevent convergence, consistent with the undefined reference value."
+   }
+  },
+  {
+   "blind_id": "BLIND_0216",
+   "meta": {
+    "run": "qwen3_8b_2048",
+    "model": "qwen3-8b",
+    "id": "physics/electricity_and_magnetism/force_per_unit_length_wire#150",
+    "gen": "physics/electricity_and_magnetism/force_per_unit_length_wire",
+    "kind": "matched",
+    "finish": "stop",
+    "S2": null,
+    "J2": false,
+    "HYB2_phi4": 0,
+    "stratum": "s2_none"
+   },
+   "agy": {
+    "blind_id": "BLIND_0216",
+    "matches_ref": 0,
+    "math_correct": 0,
+    "short_reason": "Defined I = 26e-10 A (10^10 error), left ungiven symbol I un-substituted, and omitted +k direction."
+   },
+   "codex": {
+    "blind_id": "BLIND_0216",
+    "matches_ref": 1,
+    "math_correct": 0,
+    "short_reason": "Symbolic force and direction match, but the explicitly stated current conversion is physically incorrect."
+   }
+  },
+  {
+   "blind_id": "BLIND_0217",
+   "meta": {
+    "run": "qwen3_14b_2048",
+    "model": "qwen3-14b",
+    "id": "physics/electricity_and_magnetism/poynting_vector_coaxial_cable#5",
+    "gen": "physics/electricity_and_magnetism/poynting_vector_coaxial_cable",
+    "kind": "matched",
+    "finish": "stop",
+    "S2": null,
+    "J2": false,
+    "HYB2_phi4": 0,
+    "stratum": "s2_none"
+   },
+   "agy": {
+    "blind_id": "BLIND_0217",
+    "matches_ref": 0,
+    "math_correct": 1,
+    "short_reason": "Exact Poynting vector HP/(4*pi^2*eps_0*r^2*V) z-hat in cable (N<r<q); omits reference variable D and zero regions."
+   },
+   "codex": {
+    "blind_id": "BLIND_0217",
+    "matches_ref": 0,
+    "math_correct": 0,
+    "short_reason": "Omits explicit zero-field regions and incorrectly assigns an outward electric field to the negatively charged inner conductor."
+   }
+  },
+  {
+   "blind_id": "BLIND_0227",
+   "meta": {
+    "run": "qwen3_14b_2048",
+    "model": "qwen3-14b",
+    "id": "physics/electricity_and_magnetism/poynting_vector_coaxial_cable#0",
+    "gen": "physics/electricity_and_magnetism/poynting_vector_coaxial_cable",
+    "kind": "original",
+    "finish": "stop",
+    "S2": null,
+    "J2": false,
+    "HYB2_phi4": 0,
+    "stratum": "s2_none"
+   },
+   "agy": {
+    "blind_id": "BLIND_0227",
+    "matches_ref": 0,
+    "math_correct": 1,
+    "short_reason": "Exact Poynting vector QI/(4*pi^2*eps_0*r^2*l) z-hat inside cable (a<r<b), but omits explicit 0 branches in reference."
+   },
+   "codex": {
+    "blind_id": "BLIND_0227",
+    "matches_ref": 0,
+    "math_correct": 0,
+    "short_reason": "The annular magnitude is correct, but both zero-field regions are omitted and the energy-flow direction is inconsistent."
+   }
+  },
+  {
+   "blind_id": "BLIND_0230",
+   "meta": {
+    "run": "qwen3_8b_2048",
+    "model": "qwen3-8b",
+    "id": "physics/electricity_and_magnetism/efield_nonuniform_spheres#10",
+    "gen": "physics/electricity_and_magnetism/efield_nonuniform_spheres",
+    "kind": "matched",
+    "finish": "length",
+    "S2": null,
+    "J2": false,
+    "HYB2_phi4": 0,
+    "stratum": "s2_none"
+   },
+   "agy": {
+    "blind_id": "BLIND_0230",
+    "matches_ref": 0,
+    "math_correct": 0,
+    "short_reason": "Left both E(r) formulas symbolic without substituting given values of s and b, and truncated."
+   },
+   "codex": {
+    "blind_id": "BLIND_0230",
+    "matches_ref": 0,
+    "math_correct": 1,
+    "short_reason": "Both field expressions are correct. The reference incorrectly uses b/(3s) instead of b/3 for the linear coefficient."
+   }
+  },
+  {
+   "blind_id": "BLIND_0235",
+   "meta": {
+    "run": "qwen3_8b_2048",
+    "model": "qwen3-8b",
+    "id": "physics/electricity_and_magnetism/efield_nonuniform_spheres#2",
+    "gen": "physics/electricity_and_magnetism/efield_nonuniform_spheres",
+    "kind": "matched",
+    "finish": "length",
+    "S2": null,
+    "J2": false,
+    "HYB2_phi4": 0,
+    "stratum": "s2_none"
+   },
+   "agy": {
+    "blind_id": "BLIND_0235",
+    "matches_ref": 0,
+    "math_correct": 0,
+    "short_reason": "Left both E(r) formulas symbolic without substituting given values of b and c, and truncated."
+   },
+   "codex": {
+    "blind_id": "BLIND_0235",
+    "matches_ref": 0,
+    "math_correct": 1,
+    "short_reason": "Both requested field formulas are correct. The reference incorrectly divides the inner linear coefficient by b."
+   }
+  },
+  {
+   "blind_id": "BLIND_0237",
+   "meta": {
+    "run": "qwen3_8b_2048",
+    "model": "qwen3-8b",
+    "id": "physics/electricity_and_magnetism/poynting_vector_coaxial_cable#0",
+    "gen": "physics/electricity_and_magnetism/poynting_vector_coaxial_cable",
+    "kind": "original",
+    "finish": "stop",
+    "S2": null,
+    "J2": false,
+    "HYB2_phi4": 0,
+    "stratum": "s2_none"
+   },
+   "agy": {
+    "blind_id": "BLIND_0237",
+    "matches_ref": 0,
+    "math_correct": 1,
+    "short_reason": "Exact Poynting vector QI/(4*pi^2*eps_0*r^2*l) z-hat inside cable (a<r<b), but omits explicit 0 branches in reference."
+   },
+   "codex": {
+    "blind_id": "BLIND_0237",
+    "matches_ref": 0,
+    "math_correct": 0,
+    "short_reason": "The electric field should point inward, reversing the stated Poynting direction. Both zero-field regions are omitted."
+   }
+  },
+  {
+   "blind_id": "BLIND_0242",
+   "meta": {
+    "run": "qwen3_14b_2048",
+    "model": "qwen3-14b",
+    "id": "physics/electricity_and_magnetism/lorentz_force#0",
+    "gen": "physics/electricity_and_magnetism/lorentz_force",
+    "kind": "original",
+    "finish": "stop",
+    "S2": null,
+    "J2": false,
+    "HYB2_phi4": 0,
+    "stratum": "s2_none"
+   },
+   "agy": {
+    "blind_id": "BLIND_0242",
+    "matches_ref": 0,
+    "math_correct": 0,
+    "short_reason": "Used undefined symbols E and B instead of given e and b, and placed bar parallel to rails."
+   },
+   "codex": {
+    "blind_id": "BLIND_0242",
+    "matches_ref": 1,
+    "math_correct": 0,
+    "short_reason": "Matches the reference, but incorrectly assumes current flows along the rails. The magnetic force should act along the rails."
+   }
+  },
+  {
+   "blind_id": "BLIND_0244",
+   "meta": {
+    "run": "qwen3_8b_4096",
+    "model": "qwen3-8b",
+    "id": "physics/electricity_and_magnetism/power_flow_coaxial_cable#isov2_0",
+    "gen": "physics/electricity_and_magnetism/power_flow_coaxial_cable",
+    "kind": "iso",
+    "finish": "stop",
+    "S2": null,
+    "J2": null,
+    "HYB2_phi4": null,
+    "stratum": "fallback4096_s2_none"
+   },
+   "agy": {
+    "blind_id": "BLIND_0244",
+    "matches_ref": 0,
+    "math_correct": 0,
+    "short_reason": "Eliminated outer radius q by fabricating D = q - N, giving ln(1 + D/N) instead of ln(q/N)."
+   },
+   "codex": {
+    "blind_id": "BLIND_0244",
+    "matches_ref": 0,
+    "math_correct": 1,
+    "short_reason": "Correct total power with explicitly defined D=q−N. The reference additionally specifies radial regions absent from the response."
+   }
+  },
+  {
+   "blind_id": "BLIND_0247",
+   "meta": {
+    "run": "qwen3_8b_4096",
+    "model": "qwen3-8b",
+    "id": "physics/electricity_and_magnetism/poynting_vector_coaxial_cable#0",
+    "gen": "physics/electricity_and_magnetism/poynting_vector_coaxial_cable",
+    "kind": "original",
+    "finish": "stop",
+    "S2": null,
+    "J2": null,
+    "HYB2_phi4": null,
+    "stratum": "fallback4096_s2_none"
+   },
+   "agy": {
+    "blind_id": "BLIND_0247",
+    "matches_ref": 0,
+    "math_correct": 1,
+    "short_reason": "Exact Poynting vector QI/(4*pi^2*eps_0*r^2*l) z-hat inside cable (a<r<b), but omits explicit 0 branches in reference."
+   },
+   "codex": {
+    "blind_id": "BLIND_0247",
+    "matches_ref": 0,
+    "math_correct": 0,
+    "short_reason": "Omits both zero-field regions and reverses the electric field direction for the negatively charged inner conductor."
+   }
+  },
+  {
+   "blind_id": "BLIND_0249",
+   "meta": {
+    "run": "qwen3_14b_2048",
+    "model": "qwen3-14b",
+    "id": "physics/electricity_and_magnetism/efield_nonuniform_spheres#15",
+    "gen": "physics/electricity_and_magnetism/efield_nonuniform_spheres",
+    "kind": "matched",
+    "finish": "stop",
+    "S2": null,
+    "J2": false,
+    "HYB2_phi4": 0,
+    "stratum": "s2_none"
+   },
+   "agy": {
+    "blind_id": "BLIND_0249",
+    "matches_ref": 0,
+    "math_correct": 0,
+    "short_reason": "Evaluated Region 2 numerically (within 0.1%) but left Region 1 symbolic without substituting given a and g."
+   },
+   "codex": {
+    "blind_id": "BLIND_0249",
+    "matches_ref": 0,
+    "math_correct": 1,
+    "short_reason": "Gauss’s law gives the stated inner field. The reference linear coefficient is wrong. The outer coefficient meets tolerance."
+   }
+  },
+  {
+   "blind_id": "BLIND_0250",
+   "meta": {
+    "run": "qwen3_8b_2048",
+    "model": "qwen3-8b",
+    "id": "physics/electricity_and_magnetism/force_particle_infinite_plate#isov2_0",
+    "gen": "physics/electricity_and_magnetism/force_particle_infinite_plate",
+    "kind": "iso",
+    "finish": "stop",
+    "S2": null,
+    "J2": false,
+    "HYB2_phi4": 0,
+    "stratum": "s2_none"
+   },
+   "agy": {
+    "blind_id": "BLIND_0250",
+    "matches_ref": 0,
+    "math_correct": 0,
+    "short_reason": "Replaced given charge variable c with undefined symbol q in final formula."
+   },
+   "codex": {
+    "blind_id": "BLIND_0250",
+    "matches_ref": 0,
+    "math_correct": 1,
+    "short_reason": "With the explicitly chosen +j upward normal, the force correctly points away from the plane. The reference differs."
+   }
+  },
+  {
+   "blind_id": "BLIND_0264",
+   "meta": {
+    "run": "qwen3_8b_2048",
+    "model": "qwen3-8b",
+    "id": "physics/electricity_and_magnetism/diff_eq_terminal_velocity#1",
+    "gen": "physics/electricity_and_magnetism/diff_eq_terminal_velocity",
+    "kind": "matched",
+    "finish": "stop",
+    "S2": null,
+    "J2": true,
+    "HYB2_phi4": 1,
+    "stratum": "s2_none"
+   },
+   "agy": {
+    "blind_id": "BLIND_0264",
+    "matches_ref": 0,
+    "math_correct": 0,
+    "short_reason": "Left helper variable B un-substituted instead of given magnetic field d (s/(B*e) vs s/(d*e))."
+   },
+   "codex": {
+    "blind_id": "BLIND_0264",
+    "matches_ref": 1,
+    "math_correct": 1,
+    "short_reason": "The final speed s/(Be) equals s/(de) because B denotes the given magnetic field magnitude d."
+   }
+  },
+  {
+   "blind_id": "BLIND_0265",
+   "meta": {
+    "run": "qwen3_14b_2048",
+    "model": "qwen3-14b",
+    "id": "physics/electricity_and_magnetism/poynting_vector_coaxial_cable#8",
+    "gen": "physics/electricity_and_magnetism/poynting_vector_coaxial_cable",
+    "kind": "matched",
+    "finish": "stop",
+    "S2": null,
+    "J2": false,
+    "HYB2_phi4": 0,
+    "stratum": "s2_none"
+   },
+   "agy": {
+    "blind_id": "BLIND_0265",
+    "matches_ref": 0,
+    "math_correct": 1,
+    "short_reason": "Exact Poynting vector cT/(4*pi^2*eps_0*r^2*y) z-hat for o<r<x (W undefined in question); omits reference's W and 0 branches."
+   },
+   "codex": {
+    "blind_id": "BLIND_0265",
+    "matches_ref": 0,
+    "math_correct": 0,
+    "short_reason": "The interconductor magnitude is correct, but both zero-field regions are omitted and the inner charge sign is mishandled."
+   }
+  },
+  {
+   "blind_id": "BLIND_0266",
+   "meta": {
+    "run": "qwen3_14b_2048",
+    "model": "qwen3-14b",
+    "id": "physics/electricity_and_magnetism/lorentz_force#isov2_0",
+    "gen": "physics/electricity_and_magnetism/lorentz_force",
+    "kind": "iso",
+    "finish": "stop",
+    "S2": null,
+    "J2": true,
+    "HYB2_phi4": 1,
+    "stratum": "s2_none"
+   },
+   "agy": {
+    "blind_id": "BLIND_0266",
+    "matches_ref": 0,
+    "math_correct": 0,
+    "short_reason": "Omitted given magnetic field variable K (used undefined B) and placed bar parallel to rails."
+   },
+   "codex": {
+    "blind_id": "BLIND_0266",
+    "matches_ref": 1,
+    "math_correct": 0,
+    "short_reason": "The expression matches the reference with B=K, but the magnetic driving force acts along the rails, not along k."
+   }
+  }
+ ]
+}

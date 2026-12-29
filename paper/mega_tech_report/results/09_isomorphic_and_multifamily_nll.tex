@@ -1,0 +1,17 @@
+%% title: Isomorphic Variable-Renaming Perturbation and Independent-Corpus Multi-Family NLL (12-26-2026)
+%% result-date: 12-26-2026
+%% result-time: 20:00
+%% experiment: 09_isomorphic_perturbation_and_multifamily_nll_26Dec2026
+%% headline: Pythia-6.9B (-0.3631) and GPT-2-XL (-0.2665) share MathNet's ORIG minus MATCHED NLL gap; non-Qwen accuracy gaps are compatible with zero (+1.73 [-5.43, +9.14] pp)
+\subsection*{Bottom line}
+Across 4 open-weight target families (Qwen3, Llama-3.1, DeepSeek-Math, Mistral-7B) and 2 independent-corpus reference models (Pythia-6.9B on The Pile; GPT-2-XL on WebText), all 7 models assign substantially lower per-token NLL to MathNet originals than to matched regenerations, including Pythia-6.9B ($-0.3631$ [$-0.4614, -0.2695$]) and GPT-2-XL ($-0.2665$ [$-0.3632, -0.1699$]). Subtracting Pythia-6.9B shrinks per-token target $|\Delta\text{NLL}|$ by $78.6$--$98.2\%$, though residuals remain reference- and normalization-dependent (negative for 4/5 under GPT-2-XL and 5/5 per-character). Pooled non-Qwen accuracy gap is $+1.73$ [$-5.43, +9.14$] pp. Post-QA reading: \texttt{mixed\_or\_family\_specific\_signal}.
+
+\subsection*{Caveats}
+\begin{itemize}
+  \item 6/35 ISO items had symbol-collision defects, 7/10 wording controls were prefix-only, and Qwen3 ran in thinking mode (60--69\% length stops); all three were repaired in Exp~10.
+\end{itemize}
+
+\subsection*{Appendix: methods, harness and model}
+\begin{itemize}
+  \item Source: \texttt{experiments/09\_isomorphic\_perturbation\_and\_multifamily\_nll\_26Dec2026/results.md}, \texttt{numbers09.json}; commit \texttt{719c774}. Free SNAP GPUs, \$0 paid API.
+\end{itemize}

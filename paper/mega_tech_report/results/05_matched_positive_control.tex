@@ -1,0 +1,17 @@
+%% title: Number-Matched Regenerations, Recall Tests, and LoRA Positive Control (12-13-2026)
+%% result-date: 12-13-2026
+%% result-time: 22:00
+%% experiment: 05_matched_recall_positive_control_start_13Dec2026
+%% headline: LoRA 10-epoch positive control yields +81.7 pp gap and 87\% verbatim recall; pretrained Qwen3 gaps (+11.5 / +17.9 pp) meet locked rule but post-hoc GPT-2-XL number-swap check makes recall inconclusive
+\subsection*{Bottom line}
+Restricting to 45 generators with digit-count-matched regenerations (45 originals, 442 matched items) in non-thinking mode (2,048 tokens), the LoRA positive control (Qwen3-8B fine-tuned 10 epochs on 98 originals) produces an $+81.7$ [$+72.7, +89.3$] pp accuracy gap, $-1.596$ nats/token $\Delta\text{NLL}$, and $87\%$ 16-token verbatim continuation. Pretrained Qwen3-8B and Qwen3-14B show $+11.5$ [$+1.4, +22.3$] and $+17.9$ [$+6.5, +29.7$] pp gaps under the Qwen3-32B judge and negative base-model $\Delta\text{NLL}$ ($-0.364$, $-0.488$), meeting the locked rule, yet show $0\%$ verbatim continuation; Addendum~A1 reveals that GPT-2-XL shares the number-swap likelihood gap ($D = -26.35$ nats/question), leaving reference-adjusted $M$ null for Qwen3-14B-Base ($+0.63$ [$-1.61, +3.62$]) and small for Qwen3-8B-Base ($-5.58$ [$-8.24, -3.06$]).
+
+\subsection*{Caveats}
+\begin{itemize}
+  \item Digit-count matching does not fix magnitudes (89\% of originals vs 71\% of matched have all numbers $\le 10$); judge vs automatic check agreement is 60--63\%.
+\end{itemize}
+
+\subsection*{Appendix: methods, harness and model}
+\begin{itemize}
+  \item Source: \texttt{experiments/05\_matched\_recall\_positive\_control\_start\_13Dec2026/results.md}, \texttt{numbers05.json}, \texttt{a1\_numbers.json}; commit \texttt{240f46f}. Offline vLLM on SNAP \texttt{skampere3}.
+\end{itemize}

@@ -1,0 +1,17 @@
+%% title: Deterministic SymPy Verifier v1, 3rd Judge (Mistral-Small-24B), and Dispute Audit (12-21-2026)
+%% result-date: 12-21-2026
+%% result-time: 12:00
+%% experiment: 07_symbolic_verifier_and_disputed_audit_20Dec2026
+%% headline: 3-judge majority and hybrid gaps stay positive (+11.0/+17.5 pp MAJ3; +11.0/+16.3 pp HYB), but SymPy v1 covers <60\% and crosses zero (+2.9/+4.4 pp)
+\subsection*{Bottom line}
+Adding a third open judge (\texttt{Mistral-Small-24B-Instruct-2501}, \texttt{J3}) and a deterministic SymPy verifier (\texttt{S}, 0/937 reflexivity errors) on all 2,811 Study~05 rows gives high inter-rater reliability (4-rater Fleiss' $\kappa = 0.796$ on pooled 8B+14B). Full-benchmark \texttt{MAJ3} gaps remain $+11.0$ [$+1.6, +20.6$] (8B) and $+17.5$ [$+5.7, +29.6$] (14B), and hybrid \texttt{HYB} gaps $+11.0$ and $+16.3$. However, SymPy v1 covers only $57.5\%$ (8B) and $54.4\%$ (14B) of rows (abstaining on multi-part physics generators where most of the gap resides) and its 25-generator subset crosses zero ($+2.9$ [$-3.7, +9.8$], $+4.4$ [$-0.4, +10.4$]).
+
+\subsection*{Caveats}
+\begin{itemize}
+  \item Superseded by Exp~08's expanded multi-part SymPy verifier v2 (\texttt{S2}).
+\end{itemize}
+
+\subsection*{Appendix: methods, harness and model}
+\begin{itemize}
+  \item Source: \texttt{experiments/07\_symbolic\_verifier\_and\_disputed\_audit\_20Dec2026/results.md}, \texttt{numbers07.json}; commit \texttt{daff6c4}. Offline vLLM + local SymPy.
+\end{itemize}
