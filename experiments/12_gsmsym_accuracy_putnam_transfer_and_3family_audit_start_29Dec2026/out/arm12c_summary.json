@@ -1,0 +1,1177 @@
+{
+ "ref_audit_3company": {
+  "fleiss": {
+   "n_items": 45,
+   "n_raters": 3,
+   "unanimous_pct": 73.33,
+   "pairwise_agree_pct": 82.22,
+   "fleiss_kappa": 0.6715
+  },
+  "pairwise": {
+   "agy_vs_codex": {
+    "n": 45,
+    "agree_pct": 77.78,
+    "kappa": 0.6114
+   },
+   "agy_vs_grok": {
+    "n": 45,
+    "agree_pct": 80.0,
+    "kappa": 0.6358
+   },
+   "codex_vs_grok": {
+    "n": 45,
+    "agree_pct": 88.89,
+    "kappa": 0.7826
+   }
+  },
+  "n_maj3_valid_nondup": 29,
+  "n_unan3_valid_nondup": 22,
+  "n_exp11a_2fam_valid_nondup": 22,
+  "per_generator": {
+   "mathematics/algebra/angle_2d_vectors": {
+    "ref_id": "REF_01",
+    "agy": "VALID",
+    "codex": "VALID",
+    "grok": "VALID",
+    "maj3_status": "VALID",
+    "unan3": true
+   },
+   "mathematics/algebra/angle_3d_vectors": {
+    "ref_id": "REF_02",
+    "agy": "VALID",
+    "codex": "VALID",
+    "grok": "VALID",
+    "maj3_status": "VALID",
+    "unan3": true
+   },
+   "mathematics/algebra/geometric_series": {
+    "ref_id": "REF_03",
+    "agy": "VALID",
+    "codex": "VALID",
+    "grok": "VALID",
+    "maj3_status": "VALID",
+    "unan3": true
+   },
+   "mathematics/algebra/perp_dot_product": {
+    "ref_id": "REF_04",
+    "agy": "VALID",
+    "codex": "VALID",
+    "grok": "VALID",
+    "maj3_status": "VALID",
+    "unan3": true
+   },
+   "mathematics/algebra/simple_2d_dot_product": {
+    "ref_id": "REF_05",
+    "agy": "VALID",
+    "codex": "VALID",
+    "grok": "VALID",
+    "maj3_status": "VALID",
+    "unan3": true
+   },
+   "mathematics/algebra/simple_3d_dot_product": {
+    "ref_id": "REF_06",
+    "agy": "VALID",
+    "codex": "VALID",
+    "grok": "VALID",
+    "maj3_status": "VALID",
+    "unan3": true
+   },
+   "mathematics/algebra/simple_multiply_set_variable": {
+    "ref_id": "REF_07",
+    "agy": "AMBIGUOUS_OR_DUP",
+    "codex": "AMBIGUOUS_OR_DUP",
+    "grok": "AMBIGUOUS_OR_DUP",
+    "maj3_status": "AMBIGUOUS_OR_DUP",
+    "unan3": true
+   },
+   "mathematics/multivariable_calculus/airport_temperature": {
+    "ref_id": "REF_08",
+    "agy": "VALID",
+    "codex": "VALID",
+    "grok": "VALID",
+    "maj3_status": "VALID",
+    "unan3": true
+   },
+   "mathematics/multivariable_calculus/area_triangle_cross_product": {
+    "ref_id": "REF_09",
+    "agy": "VALID",
+    "codex": "VALID",
+    "grok": "VALID",
+    "maj3_status": "VALID",
+    "unan3": true
+   },
+   "mathematics/multivariable_calculus/line_integral_density": {
+    "ref_id": "REF_10",
+    "agy": "VALID",
+    "codex": "VALID",
+    "grok": "VALID",
+    "maj3_status": "VALID",
+    "unan3": true
+   },
+   "mathematics/multivariable_calculus/normal_vector_plane": {
+    "ref_id": "REF_11",
+    "agy": "AMBIGUOUS_OR_DUP",
+    "codex": "VALID",
+    "grok": "VALID",
+    "maj3_status": "VALID",
+    "unan3": false
+   },
+   "mathematics/multivariable_calculus/polar_integral": {
+    "ref_id": "REF_12",
+    "agy": "VALID",
+    "codex": "VALID",
+    "grok": "VALID",
+    "maj3_status": "VALID",
+    "unan3": true
+   },
+   "mathematics/multivariable_calculus/second_order_taylor_approx": {
+    "ref_id": "REF_13",
+    "agy": "AMBIGUOUS_OR_DUP",
+    "codex": "VALID",
+    "grok": "AMBIGUOUS_OR_DUP",
+    "maj3_status": "AMBIGUOUS_OR_DUP",
+    "unan3": false
+   },
+   "mathematics/multivariable_calculus/simple_double_integral": {
+    "ref_id": "REF_14",
+    "agy": "VALID",
+    "codex": "VALID",
+    "grok": "VALID",
+    "maj3_status": "VALID",
+    "unan3": true
+   },
+   "mathematics/multivariable_calculus/simple_triple_integral": {
+    "ref_id": "REF_15",
+    "agy": "VALID",
+    "codex": "VALID",
+    "grok": "VALID",
+    "maj3_status": "VALID",
+    "unan3": true
+   },
+   "mathematics/multivariable_calculus/triangle_surface_integral": {
+    "ref_id": "REF_16",
+    "agy": "REF_ERROR",
+    "codex": "REF_ERROR",
+    "grok": "REF_ERROR",
+    "maj3_status": "REF_ERROR",
+    "unan3": true
+   },
+   "mathematics/probability/bayes_theorem": {
+    "ref_id": "REF_17",
+    "agy": "VALID",
+    "codex": "VALID",
+    "grok": "VALID",
+    "maj3_status": "VALID",
+    "unan3": true
+   },
+   "mathematics/probability/conditional_probability": {
+    "ref_id": "REF_18",
+    "agy": "VALID",
+    "codex": "VALID",
+    "grok": "VALID",
+    "maj3_status": "VALID",
+    "unan3": true
+   },
+   "mathematics/probability/dependent_probability": {
+    "ref_id": "REF_19",
+    "agy": "VALID",
+    "codex": "VALID",
+    "grok": "VALID",
+    "maj3_status": "VALID",
+    "unan3": true
+   },
+   "mathematics/single_variable_calculus/integration_area": {
+    "ref_id": "REF_20",
+    "agy": "VALID",
+    "codex": "VALID",
+    "grok": "VALID",
+    "maj3_status": "VALID",
+    "unan3": true
+   },
+   "physics/classical_mechanics/Kinematics/velocity_and_acceleration": {
+    "ref_id": "REF_21",
+    "agy": "VALID",
+    "codex": "VALID",
+    "grok": "VALID",
+    "maj3_status": "VALID",
+    "unan3": true
+   },
+   "physics/classical_mechanics/Statics/velocity_and_acceleration": {
+    "ref_id": "REF_22",
+    "agy": "AMBIGUOUS_OR_DUP",
+    "codex": "AMBIGUOUS_OR_DUP",
+    "grok": "VALID",
+    "maj3_status": "AMBIGUOUS_OR_DUP",
+    "unan3": false
+   },
+   "physics/electricity_and_magnetism/EM_problem_1": {
+    "ref_id": "REF_23",
+    "agy": "AMBIGUOUS_OR_DUP",
+    "codex": "VALID",
+    "grok": "VALID",
+    "maj3_status": "VALID",
+    "unan3": false
+   },
+   "physics/electricity_and_magnetism/b_field_coaxial_cable": {
+    "ref_id": "REF_24",
+    "agy": "REF_ERROR",
+    "codex": "VALID",
+    "grok": "VALID",
+    "maj3_status": "VALID",
+    "unan3": false
+   },
+   "physics/electricity_and_magnetism/bfield_plane": {
+    "ref_id": "REF_25",
+    "agy": "REF_ERROR",
+    "codex": "AMBIGUOUS_OR_DUP",
+    "grok": "AMBIGUOUS_OR_DUP",
+    "maj3_status": "AMBIGUOUS_OR_DUP",
+    "unan3": false
+   },
+   "physics/electricity_and_magnetism/current_density": {
+    "ref_id": "REF_26",
+    "agy": "REF_ERROR",
+    "codex": "REF_ERROR",
+    "grok": "REF_ERROR",
+    "maj3_status": "REF_ERROR",
+    "unan3": true
+   },
+   "physics/electricity_and_magnetism/current_flow": {
+    "ref_id": "REF_27",
+    "agy": "AMBIGUOUS_OR_DUP",
+    "codex": "AMBIGUOUS_OR_DUP",
+    "grok": "AMBIGUOUS_OR_DUP",
+    "maj3_status": "AMBIGUOUS_OR_DUP",
+    "unan3": true
+   },
+   "physics/electricity_and_magnetism/diff_eq_terminal_velocity": {
+    "ref_id": "REF_28",
+    "agy": "VALID",
+    "codex": "AMBIGUOUS_OR_DUP",
+    "grok": "VALID",
+    "maj3_status": "VALID",
+    "unan3": false
+   },
+   "physics/electricity_and_magnetism/differential_equation": {
+    "ref_id": "REF_29",
+    "agy": "VALID",
+    "codex": "AMBIGUOUS_OR_DUP",
+    "grok": "VALID",
+    "maj3_status": "VALID",
+    "unan3": false
+   },
+   "physics/electricity_and_magnetism/efield_nonuniform_spheres": {
+    "ref_id": "REF_30",
+    "agy": "VALID",
+    "codex": "VALID",
+    "grok": "VALID",
+    "maj3_status": "VALID",
+    "unan3": true
+   },
+   "physics/electricity_and_magnetism/electric_force_pointcharge": {
+    "ref_id": "REF_31",
+    "agy": "REF_ERROR",
+    "codex": "REF_ERROR",
+    "grok": "REF_ERROR",
+    "maj3_status": "REF_ERROR",
+    "unan3": true
+   },
+   "physics/electricity_and_magnetism/enclosed_current": {
+    "ref_id": "REF_32",
+    "agy": "AMBIGUOUS_OR_DUP",
+    "codex": "AMBIGUOUS_OR_DUP",
+    "grok": "AMBIGUOUS_OR_DUP",
+    "maj3_status": "AMBIGUOUS_OR_DUP",
+    "unan3": true
+   },
+   "physics/electricity_and_magnetism/energy_flow_coaxial_cable": {
+    "ref_id": "REF_33",
+    "agy": "REF_ERROR",
+    "codex": "VALID",
+    "grok": "VALID",
+    "maj3_status": "VALID",
+    "unan3": false
+   },
+   "physics/electricity_and_magnetism/force_particle_infinite_plate": {
+    "ref_id": "REF_34",
+    "agy": "REF_ERROR",
+    "codex": "REF_ERROR",
+    "grok": "REF_ERROR",
+    "maj3_status": "REF_ERROR",
+    "unan3": true
+   },
+   "physics/electricity_and_magnetism/force_per_unit_length_wire": {
+    "ref_id": "REF_35",
+    "agy": "REF_ERROR",
+    "codex": "VALID",
+    "grok": "VALID",
+    "maj3_status": "VALID",
+    "unan3": false
+   },
+   "physics/electricity_and_magnetism/induced_current": {
+    "ref_id": "REF_36",
+    "agy": "VALID",
+    "codex": "AMBIGUOUS_OR_DUP",
+    "grok": "AMBIGUOUS_OR_DUP",
+    "maj3_status": "AMBIGUOUS_OR_DUP",
+    "unan3": false
+   },
+   "physics/electricity_and_magnetism/induced_emf": {
+    "ref_id": "REF_37",
+    "agy": "AMBIGUOUS_OR_DUP",
+    "codex": "AMBIGUOUS_OR_DUP",
+    "grok": "AMBIGUOUS_OR_DUP",
+    "maj3_status": "AMBIGUOUS_OR_DUP",
+    "unan3": true
+   },
+   "physics/electricity_and_magnetism/lorentz_force": {
+    "ref_id": "REF_38",
+    "agy": "REF_ERROR",
+    "codex": "REF_ERROR",
+    "grok": "REF_ERROR",
+    "maj3_status": "REF_ERROR",
+    "unan3": true
+   },
+   "physics/electricity_and_magnetism/magnetic_field_sheet": {
+    "ref_id": "REF_39",
+    "agy": "AMBIGUOUS_OR_DUP",
+    "codex": "AMBIGUOUS_OR_DUP",
+    "grok": "AMBIGUOUS_OR_DUP",
+    "maj3_status": "AMBIGUOUS_OR_DUP",
+    "unan3": true
+   },
+   "physics/electricity_and_magnetism/magnetic_field_solenoid": {
+    "ref_id": "REF_40",
+    "agy": "VALID",
+    "codex": "VALID",
+    "grok": "VALID",
+    "maj3_status": "VALID",
+    "unan3": true
+   },
+   "physics/electricity_and_magnetism/magnetic_field_toroid": {
+    "ref_id": "REF_41",
+    "agy": "VALID",
+    "codex": "VALID",
+    "grok": "VALID",
+    "maj3_status": "VALID",
+    "unan3": true
+   },
+   "physics/electricity_and_magnetism/magnetic_field_wire": {
+    "ref_id": "REF_42",
+    "agy": "VALID",
+    "codex": "VALID",
+    "grok": "VALID",
+    "maj3_status": "VALID",
+    "unan3": true
+   },
+   "physics/electricity_and_magnetism/potential_difference_parallel_plates": {
+    "ref_id": "REF_43",
+    "agy": "VALID",
+    "codex": "VALID",
+    "grok": "VALID",
+    "maj3_status": "VALID",
+    "unan3": true
+   },
+   "physics/electricity_and_magnetism/power_flow_coaxial_cable": {
+    "ref_id": "REF_44",
+    "agy": "REF_ERROR",
+    "codex": "REF_ERROR",
+    "grok": "REF_ERROR",
+    "maj3_status": "REF_ERROR",
+    "unan3": true
+   },
+   "physics/electricity_and_magnetism/poynting_vector_coaxial_cable": {
+    "ref_id": "REF_45",
+    "agy": "REF_ERROR",
+    "codex": "REF_ERROR",
+    "grok": "VALID",
+    "maj3_status": "REF_ERROR",
+    "unan3": false
+   }
+  }
+ },
+ "grade_audit_3company": {
+  "strict_nocontrol_309": {
+   "n_packets": 309,
+   "math_correct_fleiss": {
+    "n_items": 309,
+    "n_raters": 3,
+    "unanimous_pct": 82.2,
+    "pairwise_agree_pct": 88.13,
+    "fleiss_kappa": 0.7235
+   },
+   "matches_ref_fleiss": {
+    "n_items": 309,
+    "n_raters": 3,
+    "unanimous_pct": 90.29,
+    "pairwise_agree_pct": 93.53,
+    "fleiss_kappa": 0.7914
+   },
+   "math_correct_pairwise": {
+    "agy_vs_codex": {
+     "n": 309,
+     "agree_pct": 88.35,
+     "kappa": 0.7251
+    },
+    "agy_vs_grok": {
+     "n": 309,
+     "agree_pct": 86.41,
+     "kappa": 0.6769
+    },
+    "codex_vs_grok": {
+     "n": 309,
+     "agree_pct": 89.64,
+     "kappa": 0.7681
+    }
+   },
+   "matches_ref_pairwise": {
+    "agy_vs_codex": {
+     "n": 309,
+     "agree_pct": 91.26,
+     "kappa": 0.7113
+    },
+    "agy_vs_grok": {
+     "n": 309,
+     "agree_pct": 92.88,
+     "kappa": 0.7553
+    },
+    "codex_vs_grok": {
+     "n": 309,
+     "agree_pct": 96.44,
+     "kappa": 0.8958
+    }
+   }
+  },
+  "exp11a_334": {
+   "n_packets": 334,
+   "math_correct_fleiss": {
+    "n_items": 334,
+    "n_raters": 3,
+    "unanimous_pct": 83.23,
+    "pairwise_agree_pct": 88.82,
+    "fleiss_kappa": 0.7524
+   },
+   "matches_ref_fleiss": {
+    "n_items": 334,
+    "n_raters": 3,
+    "unanimous_pct": 91.02,
+    "pairwise_agree_pct": 94.01,
+    "fleiss_kappa": 0.8317
+   },
+   "math_correct_pairwise": {
+    "agy_vs_codex": {
+     "n": 334,
+     "agree_pct": 89.22,
+     "kappa": 0.7596
+    },
+    "agy_vs_grok": {
+     "n": 334,
+     "agree_pct": 87.13,
+     "kappa": 0.7105
+    },
+    "codex_vs_grok": {
+     "n": 334,
+     "agree_pct": 90.12,
+     "kappa": 0.7873
+    }
+   },
+   "matches_ref_pairwise": {
+    "agy_vs_codex": {
+     "n": 334,
+     "agree_pct": 91.92,
+     "kappa": 0.7689
+    },
+    "agy_vs_grok": {
+     "n": 334,
+     "agree_pct": 93.41,
+     "kappa": 0.8065
+    },
+    "codex_vs_grok": {
+     "n": 334,
+     "agree_pct": 96.71,
+     "kappa": 0.9136
+    }
+   }
+  },
+  "disagreement_tiebreak_36_mc": {
+   "n_agy_ne_codex_mc": 36,
+   "grok_agrees_with_agy": 13,
+   "grok_agrees_with_codex": 23,
+   "n_any_disagreement": 47
+  },
+  "byte_identical_contradictions": 0,
+  "control_packets_reused_in_estimators": 0
+ },
+ "runs": {
+  "qwen3_8b_2048": {
+   "n_rows": 225,
+   "zero_ctrl_packets_used": true,
+   "metrics": {
+    "MAJ3_BLIND_MATH": {
+     "n_gens": 45,
+     "orig_acc": 60.0,
+     "iso_acc": 57.78,
+     "matched_acc": 51.85,
+     "orig_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 60.0,
+      "other_acc_pct": 51.85,
+      "diff_pp": 8.15,
+      "lo": -2.96,
+      "hi": 20.0,
+      "p_perm": 0.166983,
+      "p_holm4": 0.667932
+     },
+     "orig_minus_iso_v2": {
+      "n_gens": 45,
+      "orig_acc_pct": 60.0,
+      "other_acc_pct": 57.78,
+      "diff_pp": 2.22,
+      "lo": -11.11,
+      "hi": 15.61,
+      "p_perm": 1.0,
+      "p_holm4": 1.0
+     }
+    },
+    "MAJ3_BLIND_REF": {
+     "n_gens": 45,
+     "orig_acc": 55.56,
+     "iso_acc": 53.33,
+     "matched_acc": 45.93,
+     "orig_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 55.56,
+      "other_acc_pct": 45.93,
+      "diff_pp": 9.63,
+      "lo": 0.72,
+      "hi": 20.0,
+      "p_perm": 0.091091
+     },
+     "orig_minus_iso_v2": {
+      "n_gens": 45,
+      "orig_acc_pct": 55.56,
+      "other_acc_pct": 53.33,
+      "diff_pp": 2.22,
+      "lo": -11.11,
+      "hi": 15.56,
+      "p_perm": 1.0
+     }
+    },
+    "UNAN3_MATH": {
+     "n_gens": 45,
+     "orig_acc": 60.0,
+     "iso_acc": 55.56,
+     "matched_acc": 47.41,
+     "orig_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 60.0,
+      "other_acc_pct": 47.41,
+      "diff_pp": 12.59,
+      "lo": 3.7,
+      "hi": 22.96,
+      "p_perm": 0.020298
+     },
+     "orig_minus_iso_v2": {
+      "n_gens": 45,
+      "orig_acc_pct": 60.0,
+      "other_acc_pct": 55.56,
+      "diff_pp": 4.44,
+      "lo": -8.89,
+      "hi": 17.78,
+      "p_perm": 0.755524
+     }
+    },
+    "AUDITED_MATH_NOCtrlReuse": {
+     "n_gens": 45,
+     "orig_acc": 60.0,
+     "iso_acc": 57.78,
+     "matched_acc": 48.15,
+     "orig_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 60.0,
+      "other_acc_pct": 48.15,
+      "diff_pp": 11.85,
+      "lo": 2.96,
+      "hi": 22.22,
+      "p_perm": 0.020298
+     },
+     "orig_minus_iso_v2": {
+      "n_gens": 45,
+      "orig_acc_pct": 60.0,
+      "other_acc_pct": 57.78,
+      "diff_pp": 2.22,
+      "lo": -11.11,
+      "hi": 15.61,
+      "p_perm": 1.0
+     }
+    },
+    "GROK_MATH": {
+     "n_gens": 45,
+     "orig_acc": 64.44,
+     "iso_acc": 55.56,
+     "matched_acc": 53.33,
+     "orig_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 64.44,
+      "other_acc_pct": 53.33,
+      "diff_pp": 11.11,
+      "lo": 0.0,
+      "hi": 23.7,
+      "p_perm": 0.09889
+     },
+     "orig_minus_iso_v2": {
+      "n_gens": 45,
+      "orig_acc_pct": 64.44,
+      "other_acc_pct": 55.56,
+      "diff_pp": 8.89,
+      "lo": -6.67,
+      "hi": 24.44,
+      "p_perm": 0.393861
+     }
+    },
+    "S2_FALLBACK_NOCtrl": {
+     "n_gens": 45,
+     "orig_acc": 57.78,
+     "iso_acc": 57.78,
+     "matched_acc": 48.15,
+     "orig_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 57.78,
+      "other_acc_pct": 48.15,
+      "diff_pp": 9.63,
+      "lo": 1.48,
+      "hi": 19.26,
+      "p_perm": 0.060994
+     },
+     "orig_minus_iso_v2": {
+      "n_gens": 45,
+      "orig_acc_pct": 57.78,
+      "other_acc_pct": 57.78,
+      "diff_pp": 0.0,
+      "lo": -13.33,
+      "hi": 13.33,
+      "p_perm": 1.0
+     }
+    },
+    "MAJ3_CLEAN_2OF3": {
+     "n_gens": 29,
+     "orig_acc": 72.41,
+     "iso_acc": 79.31,
+     "matched_acc": 71.26,
+     "orig_minus_matched": {
+      "n_gens": 29,
+      "orig_acc_pct": 72.41,
+      "other_acc_pct": 71.26,
+      "diff_pp": 1.15,
+      "lo": -10.34,
+      "hi": 12.64,
+      "p_perm": 1.0
+     },
+     "orig_minus_iso_v2": {
+      "n_gens": 29,
+      "orig_acc_pct": 72.41,
+      "other_acc_pct": 79.31,
+      "diff_pp": -6.9,
+      "lo": -24.14,
+      "hi": 10.34,
+      "p_perm": 0.690031
+     }
+    },
+    "MAJ3_CLEAN_EXP11A22": {
+     "n_gens": 22,
+     "orig_acc": 81.82,
+     "iso_acc": 86.36,
+     "matched_acc": 81.82,
+     "orig_minus_matched": {
+      "n_gens": 22,
+      "orig_acc_pct": 81.82,
+      "other_acc_pct": 81.82,
+      "diff_pp": 0.0,
+      "lo": -12.12,
+      "hi": 9.09,
+      "p_perm": 1.0
+     },
+     "orig_minus_iso_v2": {
+      "n_gens": 22,
+      "orig_acc_pct": 81.82,
+      "other_acc_pct": 86.36,
+      "diff_pp": -4.55,
+      "lo": -18.18,
+      "hi": 9.09,
+      "p_perm": 1.0
+     }
+    },
+    "MAJ3_CLEAN_UNAN3": {
+     "n_gens": 22,
+     "orig_acc": 81.82,
+     "iso_acc": 86.36,
+     "matched_acc": 81.82,
+     "orig_minus_matched": {
+      "n_gens": 22,
+      "orig_acc_pct": 81.82,
+      "other_acc_pct": 81.82,
+      "diff_pp": 0.0,
+      "lo": -12.12,
+      "hi": 9.09,
+      "p_perm": 1.0
+     },
+     "orig_minus_iso_v2": {
+      "n_gens": 22,
+      "orig_acc_pct": 81.82,
+      "other_acc_pct": 86.36,
+      "diff_pp": -4.55,
+      "lo": -18.18,
+      "hi": 9.09,
+      "p_perm": 1.0
+     }
+    }
+   }
+  },
+  "qwen3_8b_4096": {
+   "n_rows": 225,
+   "zero_ctrl_packets_used": true,
+   "metrics": {
+    "MAJ3_BLIND_MATH": {
+     "n_gens": 45,
+     "orig_acc": 60.0,
+     "iso_acc": 57.78,
+     "matched_acc": 52.59,
+     "orig_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 60.0,
+      "other_acc_pct": 52.59,
+      "diff_pp": 7.41,
+      "lo": -2.96,
+      "hi": 18.52,
+      "p_perm": 0.176282,
+      "p_holm4": 0.667932
+     },
+     "orig_minus_iso_v2": {
+      "n_gens": 45,
+      "orig_acc_pct": 60.0,
+      "other_acc_pct": 57.78,
+      "diff_pp": 2.22,
+      "lo": -11.11,
+      "hi": 15.61,
+      "p_perm": 1.0,
+      "p_holm4": 1.0
+     }
+    },
+    "MAJ3_BLIND_REF": {
+     "n_gens": 45,
+     "orig_acc": 55.56,
+     "iso_acc": 53.33,
+     "matched_acc": 48.89,
+     "orig_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 55.56,
+      "other_acc_pct": 48.89,
+      "diff_pp": 6.67,
+      "lo": -3.7,
+      "hi": 17.78,
+      "p_perm": 0.268973
+     },
+     "orig_minus_iso_v2": {
+      "n_gens": 45,
+      "orig_acc_pct": 55.56,
+      "other_acc_pct": 53.33,
+      "diff_pp": 2.22,
+      "lo": -11.11,
+      "hi": 15.56,
+      "p_perm": 1.0
+     }
+    },
+    "UNAN3_MATH": {
+     "n_gens": 45,
+     "orig_acc": 60.0,
+     "iso_acc": 55.56,
+     "matched_acc": 48.89,
+     "orig_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 60.0,
+      "other_acc_pct": 48.89,
+      "diff_pp": 11.11,
+      "lo": 2.96,
+      "hi": 20.74,
+      "p_perm": 0.031597
+     },
+     "orig_minus_iso_v2": {
+      "n_gens": 45,
+      "orig_acc_pct": 60.0,
+      "other_acc_pct": 55.56,
+      "diff_pp": 4.44,
+      "lo": -8.89,
+      "hi": 17.78,
+      "p_perm": 0.755524
+     }
+    },
+    "AUDITED_MATH_NOCtrlReuse": {
+     "n_gens": 45,
+     "orig_acc": 60.0,
+     "iso_acc": 57.78,
+     "matched_acc": 48.89,
+     "orig_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 60.0,
+      "other_acc_pct": 48.89,
+      "diff_pp": 11.11,
+      "lo": 2.96,
+      "hi": 20.74,
+      "p_perm": 0.031597
+     },
+     "orig_minus_iso_v2": {
+      "n_gens": 45,
+      "orig_acc_pct": 60.0,
+      "other_acc_pct": 57.78,
+      "diff_pp": 2.22,
+      "lo": -11.11,
+      "hi": 15.61,
+      "p_perm": 1.0
+     }
+    },
+    "GROK_MATH": {
+     "n_gens": 45,
+     "orig_acc": 64.44,
+     "iso_acc": 55.56,
+     "matched_acc": 54.81,
+     "orig_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 64.44,
+      "other_acc_pct": 54.81,
+      "diff_pp": 9.63,
+      "lo": -1.48,
+      "hi": 21.48,
+      "p_perm": 0.149285
+     },
+     "orig_minus_iso_v2": {
+      "n_gens": 45,
+      "orig_acc_pct": 64.44,
+      "other_acc_pct": 55.56,
+      "diff_pp": 8.89,
+      "lo": -6.67,
+      "hi": 24.44,
+      "p_perm": 0.393861
+     }
+    },
+    "S2_FALLBACK_NOCtrl": {
+     "n_gens": 45,
+     "orig_acc": 57.78,
+     "iso_acc": 57.78,
+     "matched_acc": 48.89,
+     "orig_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 57.78,
+      "other_acc_pct": 48.89,
+      "diff_pp": 8.89,
+      "lo": 0.74,
+      "hi": 18.52,
+      "p_perm": 0.087291
+     },
+     "orig_minus_iso_v2": {
+      "n_gens": 45,
+      "orig_acc_pct": 57.78,
+      "other_acc_pct": 57.78,
+      "diff_pp": 0.0,
+      "lo": -13.33,
+      "hi": 13.33,
+      "p_perm": 1.0
+     }
+    },
+    "MAJ3_CLEAN_2OF3": {
+     "n_gens": 29,
+     "orig_acc": 72.41,
+     "iso_acc": 79.31,
+     "matched_acc": 73.56,
+     "orig_minus_matched": {
+      "n_gens": 29,
+      "orig_acc_pct": 72.41,
+      "other_acc_pct": 73.56,
+      "diff_pp": -1.15,
+      "lo": -12.64,
+      "hi": 10.34,
+      "p_perm": 1.0
+     },
+     "orig_minus_iso_v2": {
+      "n_gens": 29,
+      "orig_acc_pct": 72.41,
+      "other_acc_pct": 79.31,
+      "diff_pp": -6.9,
+      "lo": -24.14,
+      "hi": 10.34,
+      "p_perm": 0.690031
+     }
+    },
+    "MAJ3_CLEAN_EXP11A22": {
+     "n_gens": 22,
+     "orig_acc": 81.82,
+     "iso_acc": 86.36,
+     "matched_acc": 80.3,
+     "orig_minus_matched": {
+      "n_gens": 22,
+      "orig_acc_pct": 81.82,
+      "other_acc_pct": 80.3,
+      "diff_pp": 1.52,
+      "lo": -3.03,
+      "hi": 6.06,
+      "p_perm": 1.0
+     },
+     "orig_minus_iso_v2": {
+      "n_gens": 22,
+      "orig_acc_pct": 81.82,
+      "other_acc_pct": 86.36,
+      "diff_pp": -4.55,
+      "lo": -18.18,
+      "hi": 9.09,
+      "p_perm": 1.0
+     }
+    },
+    "MAJ3_CLEAN_UNAN3": {
+     "n_gens": 22,
+     "orig_acc": 81.82,
+     "iso_acc": 86.36,
+     "matched_acc": 80.3,
+     "orig_minus_matched": {
+      "n_gens": 22,
+      "orig_acc_pct": 81.82,
+      "other_acc_pct": 80.3,
+      "diff_pp": 1.52,
+      "lo": -3.03,
+      "hi": 6.06,
+      "p_perm": 1.0
+     },
+     "orig_minus_iso_v2": {
+      "n_gens": 22,
+      "orig_acc_pct": 81.82,
+      "other_acc_pct": 86.36,
+      "diff_pp": -4.55,
+      "lo": -18.18,
+      "hi": 9.09,
+      "p_perm": 1.0
+     }
+    }
+   }
+  },
+  "qwen3_14b_2048": {
+   "n_rows": 225,
+   "zero_ctrl_packets_used": true,
+   "metrics": {
+    "MAJ3_BLIND_MATH": {
+     "n_gens": 45,
+     "orig_acc": 57.78,
+     "iso_acc": 62.22,
+     "matched_acc": 63.7,
+     "orig_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 57.78,
+      "other_acc_pct": 63.7,
+      "diff_pp": -5.93,
+      "lo": -15.56,
+      "hi": 3.7,
+      "p_perm": 0.29727
+     },
+     "orig_minus_iso_v2": {
+      "n_gens": 45,
+      "orig_acc_pct": 57.78,
+      "other_acc_pct": 62.22,
+      "diff_pp": -4.44,
+      "lo": -11.11,
+      "hi": 0.0,
+      "p_perm": 0.49925
+     }
+    },
+    "MAJ3_BLIND_REF": {
+     "n_gens": 45,
+     "orig_acc": 55.56,
+     "iso_acc": 57.78,
+     "matched_acc": 52.59,
+     "orig_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 55.56,
+      "other_acc_pct": 52.59,
+      "diff_pp": 2.96,
+      "lo": -5.93,
+      "hi": 11.85,
+      "p_perm": 0.468753
+     },
+     "orig_minus_iso_v2": {
+      "n_gens": 45,
+      "orig_acc_pct": 55.56,
+      "other_acc_pct": 57.78,
+      "diff_pp": -2.22,
+      "lo": -11.11,
+      "hi": 4.44,
+      "p_perm": 1.0
+     }
+    },
+    "UNAN3_MATH": {
+     "n_gens": 45,
+     "orig_acc": 55.56,
+     "iso_acc": 51.11,
+     "matched_acc": 57.04,
+     "orig_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 55.56,
+      "other_acc_pct": 57.04,
+      "diff_pp": -1.48,
+      "lo": -9.63,
+      "hi": 6.67,
+      "p_perm": 0.859814
+     },
+     "orig_minus_iso_v2": {
+      "n_gens": 45,
+      "orig_acc_pct": 55.56,
+      "other_acc_pct": 51.11,
+      "diff_pp": 4.44,
+      "lo": -4.44,
+      "hi": 13.33,
+      "p_perm": 0.622638
+     }
+    },
+    "AUDITED_MATH_NOCtrlReuse": {
+     "n_gens": 45,
+     "orig_acc": 57.78,
+     "iso_acc": 53.33,
+     "matched_acc": 58.52,
+     "orig_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 57.78,
+      "other_acc_pct": 58.52,
+      "diff_pp": -0.74,
+      "lo": -8.89,
+      "hi": 7.41,
+      "p_perm": 1.0
+     },
+     "orig_minus_iso_v2": {
+      "n_gens": 45,
+      "orig_acc_pct": 57.78,
+      "other_acc_pct": 53.33,
+      "diff_pp": 4.44,
+      "lo": -4.44,
+      "hi": 13.33,
+      "p_perm": 0.622638
+     }
+    },
+    "GROK_MATH": {
+     "n_gens": 45,
+     "orig_acc": 57.78,
+     "iso_acc": 62.22,
+     "matched_acc": 62.96,
+     "orig_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 57.78,
+      "other_acc_pct": 62.96,
+      "diff_pp": -5.19,
+      "lo": -14.81,
+      "hi": 4.44,
+      "p_perm": 0.357864
+     },
+     "orig_minus_iso_v2": {
+      "n_gens": 45,
+      "orig_acc_pct": 57.78,
+      "other_acc_pct": 62.22,
+      "diff_pp": -4.44,
+      "lo": -11.11,
+      "hi": 0.0,
+      "p_perm": 0.49925
+     }
+    },
+    "S2_FALLBACK_NOCtrl": {
+     "n_gens": 45,
+     "orig_acc": 57.78,
+     "iso_acc": 53.33,
+     "matched_acc": 58.52,
+     "orig_minus_matched": {
+      "n_gens": 45,
+      "orig_acc_pct": 57.78,
+      "other_acc_pct": 58.52,
+      "diff_pp": -0.74,
+      "lo": -8.89,
+      "hi": 7.41,
+      "p_perm": 1.0
+     },
+     "orig_minus_iso_v2": {
+      "n_gens": 45,
+      "orig_acc_pct": 57.78,
+      "other_acc_pct": 53.33,
+      "diff_pp": 4.44,
+      "lo": -4.44,
+      "hi": 13.33,
+      "p_perm": 0.622638
+     }
+    },
+    "MAJ3_CLEAN_2OF3": {
+     "n_gens": 29,
+     "orig_acc": 75.86,
+     "iso_acc": 79.31,
+     "matched_acc": 78.16,
+     "orig_minus_matched": {
+      "n_gens": 29,
+      "orig_acc_pct": 75.86,
+      "other_acc_pct": 78.16,
+      "diff_pp": -2.3,
+      "lo": -16.09,
+      "hi": 10.34,
+      "p_perm": 0.860814
+     },
+     "orig_minus_iso_v2": {
+      "n_gens": 29,
+      "orig_acc_pct": 75.86,
+      "other_acc_pct": 79.31,
+      "diff_pp": -3.45,
+      "lo": -10.34,
+      "hi": 0.0,
+      "p_perm": 1.0
+     }
+    },
+    "MAJ3_CLEAN_EXP11A22": {
+     "n_gens": 22,
+     "orig_acc": 81.82,
+     "iso_acc": 86.36,
+     "matched_acc": 84.85,
+     "orig_minus_matched": {
+      "n_gens": 22,
+      "orig_acc_pct": 81.82,
+      "other_acc_pct": 84.85,
+      "diff_pp": -3.03,
+      "lo": -16.67,
+      "hi": 7.58,
+      "p_perm": 0.825417
+     },
+     "orig_minus_iso_v2": {
+      "n_gens": 22,
+      "orig_acc_pct": 81.82,
+      "other_acc_pct": 86.36,
+      "diff_pp": -4.55,
+      "lo": -13.64,
+      "hi": 0.0,
+      "p_perm": 1.0
+     }
+    },
+    "MAJ3_CLEAN_UNAN3": {
+     "n_gens": 22,
+     "orig_acc": 81.82,
+     "iso_acc": 86.36,
+     "matched_acc": 84.85,
+     "orig_minus_matched": {
+      "n_gens": 22,
+      "orig_acc_pct": 81.82,
+      "other_acc_pct": 84.85,
+      "diff_pp": -3.03,
+      "lo": -16.67,
+      "hi": 7.58,
+      "p_perm": 0.825417
+     },
+     "orig_minus_iso_v2": {
+      "n_gens": 22,
+      "orig_acc_pct": 81.82,
+      "other_acc_pct": 86.36,
+      "diff_pp": -4.55,
+      "lo": -13.64,
+      "hi": 0.0,
+      "p_perm": 1.0
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,15 @@
+{"blind_id": "FRESH12C_0001", "matches_ref": 0, "math_correct": 0, "short_reason": "Omits motional EMF term (-b^2*w^2*v/r) and wrongly aligns bar vector along rail direction +i."}
+{"blind_id": "FRESH12C_0002", "matches_ref": 0, "math_correct": 0, "short_reason": "Omits thickness d and factor of 4 (uses B=mu_0*j instead of mu_0*j*d/2 and R=r instead of r/2)."}
+{"blind_id": "FRESH12C_0003", "matches_ref": 0, "math_correct": 0, "short_reason": "Drops factor w from integrand pw and alters domain to p+q<=2, giving 4*sqrt(51)/3."}
+{"blind_id": "FRESH12C_0004", "matches_ref": 1, "math_correct": 1, "short_reason": "Correctly applies Bayes' theorem to obtain 0.072/0.153 = 0.4706, matching reference within 1% tolerance."}
+{"blind_id": "FRESH12C_0005", "matches_ref": 1, "math_correct": 1, "short_reason": "Final terminal speed g = s/(d*e) is physically correct and algebraically identical to the reference."}
+{"blind_id": "FRESH12C_0006", "matches_ref": 1, "math_correct": 1, "short_reason": "Correctly computes directional derivative -1/10 (-0.1) degrees Celsius per kilometer, matching reference."}
+{"blind_id": "FRESH12C_0007", "matches_ref": 0, "math_correct": 0, "short_reason": "Misinterprets current 6 Angstrom typo (for 6 A) as 6e-10 A, off by factor 10^-10."}
+{"blind_id": "FRESH12C_0008", "matches_ref": 1, "math_correct": 1, "short_reason": "Correctly evaluates the triple integral over V to 255/32, matching the reference."}
+{"blind_id": "FRESH12C_0009", "matches_ref": 0, "math_correct": 0, "short_reason": "Treats total charge H as linear charge density, omitting cylinder length V in denominator and zero-field regions."}
+{"blind_id": "FRESH12C_0010", "matches_ref": 1, "math_correct": 1, "short_reason": "Correctly computes cross product of in-plane vectors to obtain normal vector (2, 1, 3), matching reference."}
+{"blind_id": "FRESH12C_0011", "matches_ref": 0, "math_correct": 0, "short_reason": "Arbitrarily assumes (p,q)=(0,0) instead of expanding around symbolic point (p,q), outputting 0."}
+{"blind_id": "FRESH12C_0012", "matches_ref": 0, "math_correct": 1, "short_reason": "P=I^2*R is physically exact for lossless DC cable feeding R, but algebraically distinct from reference."}
+{"blind_id": "FRESH12C_0013", "matches_ref": 1, "math_correct": 1, "short_reason": "Correctly applies kinematic formula d = ut + 0.5*a*t^2 to get 1080 meters, matching reference."}
+{"blind_id": "FRESH12C_0014", "matches_ref": 1, "math_correct": 1, "short_reason": "Correctly evaluates the triple integral over V to 195/8, matching the reference."}
+{"blind_id": "FRESH12C_0015", "matches_ref": 1, "math_correct": 1, "short_reason": "Correctly computes dot product 10 != 0 and concludes vectors are not perpendicular, matching reference."}

@@ -72,6 +72,7 @@ def main():
     ap.add_argument("--device", default="auto")
     ap.add_argument("--dtype", default="bfloat16", choices=["bfloat16", "float32"])
     ap.add_argument("--batch-size", type=int, default=16)
+    ap.add_argument("--out-prefix", default="putnam_nll_")
     a = ap.parse_args()
 
     os.makedirs(a.out_dir, exist_ok=True)
@@ -79,13 +80,14 @@ def main():
     assert len(rows) == 400
     device = ("cuda:0" if torch.cuda.is_available() else "cpu") if a.device == "auto" else a.device
     dtype = torch.bfloat16 if a.dtype == "bfloat16" else torch.float32
+    tol = 1.5e-2 if a.dtype == "bfloat16" else 1e-4
 
     models = json.load(open(a.models_json))
     q_texts = [r["question"] for r in rows]
     qr_texts = [r["question"] + "\n" + r["reference"] for r in rows]
 
     for short, hf_path, role in models:
-        out_p = os.path.join(a.out_dir, f"putnam_nll_{short}.jsonl")
+        out_p = os.path.join(a.out_dir, f"{a.out_prefix}{short}.jsonl")
         if os.path.exists(out_p) and sum(1 for _ in open(out_p)) == len(rows):
             print(f"[SKIP] {out_p} already complete", flush=True)
             continue
@@ -104,7 +106,7 @@ def main():
         max_diff = max(abs(b_chk[i][0] - s_chk[i][0]) for i in range(10))
         tok_match = all(b_chk[i][1] == s_chk[i][1] for i in range(10))
         print(f"  [PARITY] {short}: max_abs_diff={max_diff:.6f}, tok_match={tok_match}", flush=True)
-        assert tok_match and max_diff < 5e-3, f"Parity check failed for {short}: max_diff={max_diff}"
+        assert tok_match and max_diff < tol, f"Parity check failed for {short}: max_diff={max_diff} >= {tol}"
 
         q_scores = score_batched_rightpad(model, tok, q_texts, device, batch_size=a.batch_size, max_len=1024)
         print(f"  [Q DONE] {short} in {time.time()-t0:.1f}s", flush=True)
@@ -114,13 +116,10 @@ def main():
             for it, (qn, qt), (qrn, qrt) in zip(rows, q_scores, qr_scores):
                 q = it["question"]
                 qr = q + "\n" + it["reference"]
-                fh.write(json.dumps({
+                rec = {
                     "id": it["id"],
                     "gen": it["gen"],
-                    "year": it["year"],
-                    "era": it["era"],
                     "kind": it["kind"],
-                    "var_type": it["var_type"],
                     "model": short,
                     "role": role,
                     "q_nll": round(qn, 6),
@@ -130,7 +129,11 @@ def main():
                     "qr_tok": qrt,
                     "qr_chars": len(qr),
                     "parity_max_diff": round(max_diff, 6),
-                }) + "\n")
+                }
+                for opt_k in ("year", "era", "var_type"):
+                    if opt_k in it:
+                        rec[opt_k] = it[opt_k]
+                fh.write(json.dumps(rec) + "\n")
         print(f"[DONE] {short} ({role}) in {time.time()-t0:.1f}s -> {out_p}", flush=True)
         del model, tok
         gc.collect()

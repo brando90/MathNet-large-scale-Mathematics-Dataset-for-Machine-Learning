@@ -1,0 +1,62 @@
+{"blind_id": "EXTRA_001", "matches_ref": 0, "math_correct": 0, "short_reason": "Never computed the second-order expansion of c^7 l^8; only a generic formula."}
+{"blind_id": "EXTRA_002", "matches_ref": 0, "math_correct": 0, "short_reason": "Treated 41 Å as 41e-18 A, so both field magnitudes are wrong by 1e18."}
+{"blind_id": "EXTRA_003", "matches_ref": 0, "math_correct": 0, "short_reason": "Dropped the Faraday minus sign; final emf is +lht instead of signed -hlt."}
+{"blind_id": "EXTRA_004", "matches_ref": 0, "math_correct": 0, "short_reason": "Converted 2 Å to 2e-10 A, so the interior toroid field is numerically wrong."}
+{"blind_id": "EXTRA_005", "matches_ref": 0, "math_correct": 0, "short_reason": "Used sheet B with volume j, omitted thickness d, and gave no direction."}
+{"blind_id": "EXTRA_006", "matches_ref": 0, "math_correct": 0, "short_reason": "Set I=9e-10 A from 9 Å, so the interior solenoid field is wrong."}
+{"blind_id": "EXTRA_007", "matches_ref": 1, "math_correct": 1, "short_reason": "Gauss-law regions and E=c/(2 pi eps0 W y) match the reference field."}
+{"blind_id": "EXTRA_008", "matches_ref": 0, "math_correct": 0, "short_reason": "Used B=mu0 y, omitted thickness c, and the coefficient is incorrect."}
+{"blind_id": "EXTRA_009", "matches_ref": 0, "math_correct": 1, "short_reason": "Domain x+y>2 is unbounded, so the surface integral diverges as stated."}
+{"blind_id": "EXTRA_010", "matches_ref": 0, "math_correct": 0, "short_reason": "Gave wP-w^2/S instead of the transmitted power H P ln(q/N)/(2 pi eps0 V)."}
+{"blind_id": "EXTRA_011", "matches_ref": 1, "math_correct": 1, "short_reason": "Correct coaxial regions and |E|=R/(2 pi eps0 r x) between the cylinders."}
+{"blind_id": "EXTRA_012", "matches_ref": 0, "math_correct": 1, "short_reason": "Unbounded domain r+c>2 makes the surface integral diverge, as concluded."}
+{"blind_id": "EXTRA_013", "matches_ref": 0, "math_correct": 1, "short_reason": "Magnitude 11.24 N/C is correct; positive charge field points away, not toward."}
+{"blind_id": "EXTRA_014", "matches_ref": 0, "math_correct": 0, "short_reason": "Enclosed current is not h o y; used wire current plus h o^2."}
+{"blind_id": "EXTRA_015", "matches_ref": 0, "math_correct": 0, "short_reason": "Poynting magnitude omitted cable length x and the three radial regions."}
+{"blind_id": "EXTRA_016", "matches_ref": 0, "math_correct": 0, "short_reason": "Added motional emf to the battery; relative sign of dep/i is wrong."}
+{"blind_id": "EXTRA_017", "matches_ref": 0, "math_correct": 0, "short_reason": "Poynting vector is axial, not radial; regions and variable v missing."}
+{"blind_id": "EXTRA_018", "matches_ref": 0, "math_correct": 1, "short_reason": "Magnitude within 1%; positive charge field points away, unlike reference."}
+{"blind_id": "EXTRA_019", "matches_ref": 0, "math_correct": 0, "short_reason": "Outside coaxial cable magnetic field must vanish; model keeps nonzero B."}
+{"blind_id": "EXTRA_020", "matches_ref": 0, "math_correct": 0, "short_reason": "Force magnitude ok, but direction is -j instead of the plane normal."}
+{"blind_id": "EXTRA_021", "matches_ref": 0, "math_correct": 0, "short_reason": "Electric field omits cable length V, so Poynting magnitude is wrong."}
+{"blind_id": "EXTRA_022", "matches_ref": 0, "math_correct": 0, "short_reason": "Unbounded signed integrand diverges; the integral is not equal to infinity."}
+{"blind_id": "EXTRA_023", "matches_ref": 0, "math_correct": 1, "short_reason": "Magnitude within 1%; positive charge field points away, unlike reference."}
+{"blind_id": "EXTRA_024", "matches_ref": 1, "math_correct": 0, "short_reason": "Matches reference -k, but Lorentz force for this setup is +k."}
+{"blind_id": "EXTRA_025", "matches_ref": 0, "math_correct": 1, "short_reason": "Magnitude within 1%; positive charge field points away, unlike reference."}
+{"blind_id": "EXTRA_026", "matches_ref": 0, "math_correct": 0, "short_reason": "Force magnitude ok, but direction +y is not the plane-normal force."}
+{"blind_id": "EXTRA_027", "matches_ref": 0, "math_correct": 0, "short_reason": "Unbounded signed integrand diverges; the integral is not equal to infinity."}
+{"blind_id": "EXTRA_028", "matches_ref": 0, "math_correct": 1, "short_reason": "Magnitude within 1%; positive charge field points away, unlike reference."}
+{"blind_id": "EXTRA_029", "matches_ref": 0, "math_correct": 0, "short_reason": "Left an unevaluated integral and treated g as an unknown function."}
+{"blind_id": "EXTRA_030", "matches_ref": 0, "math_correct": 0, "short_reason": "Replaced integrand t b by t c, then reported divergence."}
+{"blind_id": "EXTRA_031", "matches_ref": 0, "math_correct": 0, "short_reason": "Converted 6 A to 6e-10 A; inside field is low by 1e10."}
+{"blind_id": "EXTRA_032", "matches_ref": 0, "math_correct": 0, "short_reason": "Axial magnitude formula omits regions and radial variable v."}
+{"blind_id": "EXTRA_033", "matches_ref": 0, "math_correct": 0, "short_reason": "Integrated p, not p·w; boxed +∞ instead of the surface integral value."}
+{"blind_id": "EXTRA_034", "matches_ref": 0, "math_correct": 1, "short_reason": "Battery power P·w is physically valid total power, unlike the reference field formula."}
+{"blind_id": "EXTRA_035", "matches_ref": 0, "math_correct": 0, "short_reason": "Omitted slab thickness c and used r=b instead of grazing radius b/2."}
+{"blind_id": "EXTRA_036", "matches_ref": 0, "math_correct": 0, "short_reason": "Gave C²R; ignored required D-dependent Poynting power through the cable."}
+{"blind_id": "EXTRA_037", "matches_ref": 0, "math_correct": 1, "short_reason": "P·w equals delivered power; does not match the reference Poynting expression."}
+{"blind_id": "EXTRA_038", "matches_ref": 0, "math_correct": 0, "short_reason": "Added motional emf to battery emf; back-emf must subtract, giving (s−hlt)/e."}
+{"blind_id": "EXTRA_039", "matches_ref": 0, "math_correct": 1, "short_reason": "Stated unbounded region makes the surface integral diverge, as concluded."}
+{"blind_id": "EXTRA_040", "matches_ref": 0, "math_correct": 0, "short_reason": "Used s+dep instead of back-emf difference; force is along rails, not k."}
+{"blind_id": "EXTRA_041", "matches_ref": 0, "math_correct": 0, "short_reason": "Answer l·r ignores requested v-dependent field power and geometry."}
+{"blind_id": "EXTRA_042", "matches_ref": 0, "math_correct": 0, "short_reason": "Response truncates mid-integral and never reaches a final value."}
+{"blind_id": "EXTRA_043", "matches_ref": 0, "math_correct": 0, "short_reason": "Left g unspecified and never evaluated the unbounded surface integral."}
+{"blind_id": "EXTRA_044", "matches_ref": 0, "math_correct": 1, "short_reason": "Magnitude 2.681 N/C is correct; positive charge field points away, not toward."}
+{"blind_id": "EXTRA_045", "matches_ref": 0, "math_correct": 0, "short_reason": "Grazing needs r=R/2, so j is twice the boxed value; B direction also wrong."}
+{"blind_id": "EXTRA_046", "matches_ref": 0, "math_correct": 0, "short_reason": "Invented n=1000 and converted 8 Å to 8e-10 A; inside field is μ0·o·8."}
+{"blind_id": "EXTRA_047", "matches_ref": 0, "math_correct": 1, "short_reason": "Magnitude 0.3654 N/C matches; outward direction is correct for positive charge."}
+{"blind_id": "EXTRA_048", "matches_ref": 0, "math_correct": 0, "short_reason": "T²m omits W-dependent Poynting power required by the stated variables."}
+{"blind_id": "EXTRA_049", "matches_ref": 0, "math_correct": 1, "short_reason": "Magnitude matches within 1%; field points away from positive charge, not towards."}
+{"blind_id": "EXTRA_050", "matches_ref": 0, "math_correct": 0, "short_reason": "Omits zero regions and uses I,r,a; E direction wrong for inner charge -c."}
+{"blind_id": "EXTRA_051", "matches_ref": 0, "math_correct": 1, "short_reason": "Domain is unbounded so integral diverges; reference finite value is incorrect."}
+{"blind_id": "EXTRA_052", "matches_ref": 0, "math_correct": 0, "short_reason": "G=lr ignores requested variables and Poynting power with R,l,N,D,x."}
+{"blind_id": "EXTRA_053", "matches_ref": 0, "math_correct": 0, "short_reason": "G=l^2 i is resistor dissipation, not the requested cable power expression."}
+{"blind_id": "EXTRA_054", "matches_ref": 0, "math_correct": 0, "short_reason": "Motional emf should oppose battery; current is (c-bfj)/l, not (c+bfj)/l."}
+{"blind_id": "EXTRA_055", "matches_ref": 0, "math_correct": 1, "short_reason": "Magnitude 11.24 N/C is correct; positive charge field points away, not towards."}
+{"blind_id": "EXTRA_056", "matches_ref": 0, "math_correct": 0, "short_reason": "B above sheet is along -j, so force is vertical; model wrongly gives -j force."}
+{"blind_id": "EXTRA_057", "matches_ref": 0, "math_correct": 1, "short_reason": "11.24 N/C matches; direction away from positive particle is physically correct."}
+{"blind_id": "EXTRA_058", "matches_ref": 0, "math_correct": 0, "short_reason": "Arc-length mass uses positive ds; model integrated backward and flipped the sign."}
+{"blind_id": "EXTRA_059", "matches_ref": 0, "math_correct": 0, "short_reason": "Power formula uses I and a instead of T and o, and omits W region cases."}
+{"blind_id": "EXTRA_060", "matches_ref": 0, "math_correct": 0, "short_reason": "Power formula uses I and a instead of T and o, and omits W region cases."}
+{"blind_id": "EXTRA_061", "matches_ref": 0, "math_correct": 0, "short_reason": "Converted 8 Å to 8e-10 A; intended current in the field formula is 8."}
+{"blind_id": "EXTRA_062", "matches_ref": 0, "math_correct": 1, "short_reason": "Unbounded domain makes the surface integral diverge; finite reference is wrong."}

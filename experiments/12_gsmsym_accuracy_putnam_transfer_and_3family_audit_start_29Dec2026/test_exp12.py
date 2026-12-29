@@ -89,3 +89,12 @@ def test_arm12c_fresh_packets_strict_blinding():
     assert len(pkts) == 15
     for p in pkts:
         assert set(p.keys()) == {"blind_id", "question", "generator_reference", "model_response_full"}
+
+
+def test_anonymous_supplement_zero_leak_packager(tmp_path):
+    sys.path.insert(0, os.path.join(ROOT, "paper"))
+    from build_anonymous_supplement import build_and_verify
+    out_zip = str(tmp_path / "anon_supp_test.zip")
+    build_and_verify(out_zip)
+    assert os.path.exists(out_zip) and os.path.getsize(out_zip) > 100000
+

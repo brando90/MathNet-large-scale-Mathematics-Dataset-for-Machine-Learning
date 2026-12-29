@@ -1,0 +1,45 @@
+{"ref_id": "REF_01", "status": "VALID", "reason": "cos θ = (v·u)/(|v||u|) = 2/(5√5) gives θ = arccos(2/(5√5)) ≈ 79.69515353123397 degrees, matching the reference."}
+{"ref_id": "REF_02", "status": "VALID", "reason": "v·u = -19 and |v||u| = √735, so θ = arccos(-19/√735) ≈ 134.4932762078594 degrees, matching the reference."}
+{"ref_id": "REF_03", "status": "VALID", "reason": "The common ratio is r = -1/3 with |r| < 1, so the infinite sum is 27/(1-(-1/3)) = 20.25."}
+{"ref_id": "REF_04", "status": "VALID", "reason": "The dot product is 1·(-4)+2·2 = 0, so the vectors are perpendicular and the reference correctly answers Yes."}
+{"ref_id": "REF_05", "status": "VALID", "reason": "The dot product is 1·(-4)+2·3 = 2, matching the reference."}
+{"ref_id": "REF_06", "status": "VALID", "reason": "The dot product is 1·3+2·(-1)+(-4)·5 = -19, matching the reference."}
+{"ref_id": "REF_07", "status": "AMBIGUOUS_OR_DUP", "reason": "The unpunctuated string \"x = b c b = a\" admits multiple parses (for example x=bc with b=a giving 6, or x=b·c·b=a giving 3), so the reference x=6 is not unique."}
+{"ref_id": "REF_08", "status": "VALID", "reason": "At (200,200), ∇f = (-1/18,-1/12) and the unit vector along (3,4) is (3/5,4/5), so the directional derivative is -0.1 °C/km."}
+{"ref_id": "REF_09", "status": "VALID", "reason": "The cross product of edge vectors (-2,2,0) and (-2,0,10) has magnitude 4√51, so the triangle area is 2√51."}
+{"ref_id": "REF_10", "status": "VALID", "reason": "With |r'(t)|=1, the mass is ∫_0^{π/2} (cos t + sin t) dt = 2, matching the reference."}
+{"ref_id": "REF_11", "status": "VALID", "reason": "The cross product of in-plane vectors (-1,-1,1) and (2,-1,-1) is (2,1,3), which is orthogonal to both and hence normal to P."}
+{"ref_id": "REF_12", "status": "VALID", "reason": "In polar coordinates the integral is ∫_0^{2π}∫_0^{10} 3r^3 dr dθ = 15000π, matching the reference."}
+{"ref_id": "REF_13", "status": "AMBIGUOUS_OR_DUP", "reason": "The question never defines the increment variables h and k used in the reference, so the requested expansion is not uniquely specified."}
+{"ref_id": "REF_14", "status": "VALID", "reason": "The integral factors as (∫_1^2 x dx)(∫_3^5 y^2 dy) = (3/2)·(98/3) = 49, matching the reference."}
+{"ref_id": "REF_15", "status": "VALID", "reason": "Integrating x^2+y^2+z^2 over [1,5]×[2,3]×[0,4] yields 1056/3 = 352, matching the reference."}
+{"ref_id": "REF_16", "status": "REF_ERROR", "reason": "The stated region x,y>=0 and x+y>2 is unbounded and xz is negative there, so the scalar surface integral is not the finite triangle value 10*sqrt(51)/3 obtained from x+y<=2."}
+{"ref_id": "REF_17", "status": "VALID", "reason": "Bayes gives P(C|+)=(0.85*0.05)/(0.85*0.05+0.15*0.95)=0.0425/0.185=0.22972972972972974."}
+{"ref_id": "REF_18", "status": "VALID", "reason": "The law of total probability yields 0.2*0.4+0.3*0.5+0.5*0.6=0.53."}
+{"ref_id": "REF_19", "status": "VALID", "reason": "The expected defective count is a*o+b*n=500*0.2+1500*0.05=175."}
+{"ref_id": "REF_20", "status": "VALID", "reason": "Minimizing the distance from (2,-0.5) to (x,x^2) gives x^3+x-1=0 and minimum distance 1.63358128674171."}
+{"ref_id": "REF_21", "status": "VALID", "reason": "Constant-acceleration kinematics give s=vt+(1/2)at^2=3*10+(1/2)*2*10^2=130 m, and the motion does not reverse."}
+{"ref_id": "REF_22", "status": "VALID", "reason": "Constant-acceleration kinematics give s=vt+(1/2)at^2=3*10+(1/2)*2*10^2=130 m, and the motion does not reverse."}
+{"ref_id": "REF_23", "status": "VALID", "reason": "Stationarity requires |q|E=mg, so |q|=10*9.8/500=0.196 C."}
+{"ref_id": "REF_24", "status": "VALID", "reason": "Ampere's law for the coaxial return current gives B=0 for r<a and r>b, and B=mu_0 I/(2 pi r)=2.0e-7 I/r for a<r<b."}
+{"ref_id": "REF_25", "status": "AMBIGUOUS_OR_DUP", "reason": "The observation point is unspecified, the wire current is given in angstroms, and the nonuniform wire field means B outside the plane is not a unique vector."}
+{"ref_id": "REF_26", "status": "REF_ERROR", "reason": "With the stated +i sheet current, B above the plane is along -j, so v=-v i produces an upward force for q>0 and the particle cannot graze; the formula also uses q rather than |q|."}
+{"ref_id": "REF_27", "status": "AMBIGUOUS_OR_DUP", "reason": "The signed loop current is not unique because the positive current sense, battery polarity, and loop orientation relative to B along +j are not defined."}
+{"ref_id": "REF_28", "status": "VALID", "reason": "At terminal speed the back emf cancels the battery, so b u w=e and u=e/(b w)."}
+{"ref_id": "REF_29", "status": "VALID", "reason": "The rail equation m dv/dt=(b w/r)(e-b w v) with v(0)=0 yields v=(e/(b w))(1-exp(-(b^2 w^2/(m r))t)), so x=e/(b w), y=-e/(b w), and z=b^2 w^2/(m r)."}
+{"ref_id": "REF_30", "status": "VALID", "reason": "Gauss's law with a=1 and b=2 gives |E|=(2r/3-r^2/2)/eps_0 for r<1 and |E|=(1/6)/(eps_0 r^2) for 1<r<2, matching the reference expressions."}
+{"ref_id": "REF_31", "status": "REF_ERROR", "reason": "The magnitude 11.235 N/C is consistent with k|q|/d^2, but q is positive so E points away from the particle, not towards it."}
+{"ref_id": "REF_32", "status": "AMBIGUOUS_OR_DUP", "reason": "The Amperian loop is not located or oriented, so the enclosed current is not unique and I = d j l is only one possible special case."}
+{"ref_id": "REF_33", "status": "VALID", "reason": "Gauss’s law gives E = 0 for r < a and r > b and |E| = Q/(2 pi epsilon_0 l r) for a < r < b, matching the stated prefactor."}
+{"ref_id": "REF_34", "status": "REF_ERROR", "reason": "Above the sheet B = -(mu_0 j d / 2) j-hat, so F = q v x B is along +k for q > 0, opposite the stated -k direction."}
+{"ref_id": "REF_35", "status": "VALID", "reason": "Antiparallel currents repel, and the force per unit length is (mu_0/2) I (j d) along +k, matching the given coefficient and direction."}
+{"ref_id": "REF_36", "status": "AMBIGUOUS_OR_DUP", "reason": "The rail plane relative to B along +j is unspecified, and with a battery present the induced current b v w / r is not distinguished from the net loop current."}
+{"ref_id": "REF_37", "status": "AMBIGUOUS_OR_DUP", "reason": "The motional emf magnitude is b v w only if B is normal to the loop, and the overall minus sign is undefined without a stated loop orientation."}
+{"ref_id": "REF_38", "status": "REF_ERROR", "reason": "A magnitude cannot be the signed quantity b w (-b v w / r + e / r), and with B along +j the Lorentz force on the sliding bar cannot lie along +k."}
+{"ref_id": "REF_39", "status": "AMBIGUOUS_OR_DUP", "reason": "The sheet orientation and the meaning of above/below relative to k are not defined, so the stated +/-k field directions are not uniquely determined."}
+{"ref_id": "REF_40", "status": "VALID", "reason": "An ideal long solenoid has B = mu_0 n I = mu_0 n * 5 inside, independent of d, and B = 0 outside."}
+{"ref_id": "REF_41", "status": "VALID", "reason": "Ampere’s law for a tightly wound toroid gives B = mu_0 n I /(2 pi d) inside the coils and B = 0 outside them."}
+{"ref_id": "REF_42", "status": "VALID", "reason": "For uniform current, B = mu_0 I /(2 pi d) outside and B = mu_0 I d /(2 pi R^2) inside, and R^2 = 0.0001 m^2."}
+{"ref_id": "REF_43", "status": "VALID", "reason": "V = Q/C with C = 1000 pF = 10^{-9} F and Q = 10 µC = 10^{-5} C gives 10000 V."}
+{"ref_id": "REF_44", "status": "REF_ERROR", "reason": "The power delivered into the cable is the single value I Q ln(b/a)/(2 pi epsilon_0 l), not a piecewise function that vanishes for r < a or r > b."}
+{"ref_id": "REF_45", "status": "VALID", "reason": "S = 0 outside the gap, and for a < r < b the axial magnitude E B / mu_0 equals I Q /(4 pi^2 epsilon_0 l r^2), matching the given prefactor."}

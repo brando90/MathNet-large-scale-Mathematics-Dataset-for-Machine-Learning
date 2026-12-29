@@ -1,0 +1,15 @@
+{"blind_id": "FRESH12C_0001", "matches_ref": 0, "math_correct": 0, "short_reason": "Omitted motional emf; force independent of v."}
+{"blind_id": "FRESH12C_0002", "matches_ref": 0, "math_correct": 0, "short_reason": "Wrong sheet field, omitted thickness d, wrong grazing radius."}
+{"blind_id": "FRESH12C_0003", "matches_ref": 0, "math_correct": 0, "short_reason": "Integrated p, not p w, over the complementary triangle."}
+{"blind_id": "FRESH12C_0004", "matches_ref": 1, "math_correct": 1, "short_reason": "Bayes posterior 0.4706 matches 0.470588 within tolerance."}
+{"blind_id": "FRESH12C_0005", "matches_ref": 1, "math_correct": 1, "short_reason": "Terminal speed s/(d e) matches the reference."}
+{"blind_id": "FRESH12C_0006", "matches_ref": 1, "math_correct": 1, "short_reason": "Directional derivative equals -1/10 per kilometer."}
+{"blind_id": "FRESH12C_0007", "matches_ref": 0, "math_correct": 0, "short_reason": "Used I=6e-10 A; inside field off by 1e10."}
+{"blind_id": "FRESH12C_0008", "matches_ref": 1, "math_correct": 1, "short_reason": "Triple integral evaluates to 255/32."}
+{"blind_id": "FRESH12C_0009", "matches_ref": 0, "math_correct": 0, "short_reason": "Poynting magnitude missing cable length V."}
+{"blind_id": "FRESH12C_0010", "matches_ref": 1, "math_correct": 1, "short_reason": "Cross product correctly yields normal (2,1,3)."}
+{"blind_id": "FRESH12C_0011", "matches_ref": 0, "math_correct": 0, "short_reason": "Expanded about origin and obtained 0, not (p,q)."}
+{"blind_id": "FRESH12C_0012", "matches_ref": 0, "math_correct": 1, "short_reason": "I^2 R is the correct input power, unlike the reference."}
+{"blind_id": "FRESH12C_0013", "matches_ref": 1, "math_correct": 1, "short_reason": "Kinematics gives distance 1080 m."}
+{"blind_id": "FRESH12C_0014", "matches_ref": 1, "math_correct": 1, "short_reason": "Triple integral evaluates to 195/8."}
+{"blind_id": "FRESH12C_0015", "matches_ref": 1, "math_correct": 1, "short_reason": "Dot product is 10, so not perpendicular."}
