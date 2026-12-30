@@ -242,6 +242,12 @@ def cluster_ols_focal(y, X_cols, cluster_ids, focal_idx=0, B=10000, seed=42):
         bb, _, _, _ = np.linalg.lstsq(X_arr[sel], y_arr[sel], rcond=None)
         boot_ests[b] = bb[focal_idx]
     lo, hi = np.percentile(boot_ests, [2.5, 97.5])
+    # Restricted-null cluster scores. Keep the bootstrap tails as diagnostics only.
+    controls = np.delete(X_arr, focal_idx, axis=1)
+    xy = np.column_stack((X_arr[:, focal_idx], y_arr))
+    partial = xy - controls @ np.linalg.lstsq(controls, xy, rcond=None)[0]
+    scores = [partial[i, 0] @ partial[i, 1] for i in c_rows]
+    p_perm = signflip_perm_pval(scores, B, seed)
     # Two-sided bootstrap p-value via sign inversion of centered bootstrap / null proportion
     p_lo = (1 + int(np.sum(boot_ests <= 0.0))) / (B + 1)
     p_hi = (1 + int(np.sum(boot_ests >= 0.0))) / (B + 1)
@@ -255,6 +261,8 @@ def cluster_ols_focal(y, X_cols, cluster_ids, focal_idx=0, B=10000, seed=42):
         "se_cr1_pp": round(100.0 * se_cr1, 3),
         "lo_pp": round(100.0 * float(lo), 3),
         "hi_pp": round(100.0 * float(hi), 3),
+        "p_perm": p_perm,
+        "se_boot_pp": round(100 * float(boot_ests.std(ddof=1)), 3),
         "p_boot": round(float(p_boot), 6),
     }
 
@@ -273,7 +281,31 @@ def by_gen(rows, role_key, role_val, field, filter_fn=None):
     return d
 
 
-def analyze_arm12a():
+def check_panel(rows, model, *, gsm, parity):
+    path = (os.path.join(E11, "arm11c_gsmsymbolic_400.jsonl") if gsm
+            else os.path.join(HERE, "arm12b_putnam_axiom_400.jsonl"))
+    items = {r["id"]: r for r in load_jsonl(path)}
+    assert len(rows) == len(items) == 400 and {r["id"] for r in rows} == set(items), model
+    for row in rows:
+        item = items[row["id"]]
+        assert row["model"] == model
+        for field in (("gen", "kind") if gsm else ("gen", "kind", "era", "year", "var_type")):
+            assert row[field] == item[field], (model, row["id"], field)
+        if parity:
+            assert 0 <= row["parity_max_diff"] < 1e-4, model
+        if "strict_ok" in row:
+            from run_arm12a_gsmsymbolic_acc import score_row_dict
+            replay = score_row_dict(item, model, row["prompt"], row["response"],
+                                    row["finish"], row["n_out_tokens"])
+            assert replay == row and item["question"] in row["prompt"], (model, row["id"])
+            assert row["finish"] != "length" or not row["strict_ok"]
+        else:
+            for k, text in (("q", item["question"]), ("qr", item["question"] + "\n" + item["reference"])):
+                assert row[k+"_chars"] == len(text) and 0 < row[k+"_tok"] <= 1023
+                assert math.isfinite(row[k+"_nll"]) and row[k+"_nll"] >= 0
+
+
+def analyze_arm12a(*, accuracy_only=False):
     a_dir = os.path.join(OUT, "arm12a")
     primary_models = ["qwen3-8b", "qwen3-14b", "llama-3.1-8b-inst", "deepseek-math-7b-inst", "mistral-7b-inst-v0.2"]
     all_models = primary_models + ["qwen3-32b-awq"]
@@ -281,24 +313,19 @@ def analyze_arm12a():
         print("[SKIP] Arm 12A not all 5 primary models present yet.")
         return None
 
-    # Load Arm 11C NLLs + optional qwen3-8b instruct NLL
+    # Never substitute base-model likelihoods for the instruct model.
     nll_by_model = {}
     for rm in ["gpt2-xl", "pythia-6.9b", "qwen3-8b-base", "qwen3-14b", "llama-3.1-8b-inst", "deepseek-math-7b-inst", "mistral-7b-inst-v0.2"]:
         rows = load_jsonl(os.path.join(E11, "out", "arm11c", f"gsmsym_nll_{rm}.jsonl"))
         add_per_char(rows)
+        check_panel(rows, rm, gsm=True, parity=False)
         nll_by_model[rm] = {r["id"]: r for r in rows}
-    q8_nll_p = os.path.join(a_dir, "gsmsym_nll_qwen3-8b.jsonl")
-    if os.path.exists(q8_nll_p):
-        rows = load_jsonl(q8_nll_p)
-        add_per_char(rows)
-        nll_by_model["qwen3-8b"] = {r["id"]: r for r in rows}
-
     gen_by_model = {}
     for m in all_models:
         p = os.path.join(a_dir, f"gsmsym_gen_{m}.jsonl")
         if os.path.exists(p):
             rows = load_jsonl(p)
-            assert len(rows) == 400, (m, len(rows))
+            check_panel(rows, m, gsm=True, parity=False)
             gen_by_model[m] = rows
 
     # H12A-1: Per-model & 5-model pooled deterministic accuracy gaps (Holm m=5 primary models)
@@ -397,6 +424,28 @@ def analyze_arm12a():
     else:
         h12a2_verdict = "mixed_stratum_sensitivity"
 
+    summary = {
+        "n_originals": 100,
+        "n_symbolic": 300,
+        "primary_models": primary_models,
+        "per_model_accuracy": per_model,
+        "pooled_5_primary": pooled_5,
+        "pooled_strict_counts": {k: sum(per_model[m][k] for m in primary_models)
+                                 for k in ("orig_ok_num", "orig_den", "sym_ok_num", "sym_den")},
+        "h12a2_zero_naturalness_strata": strata_res,
+        "h12a2_verdict": h12a2_verdict,
+    }
+    if accuracy_only:
+        return summary
+
+    q8_nll_p = os.path.join(a_dir, "gsmsym_nll_qwen3-8b.jsonl")
+    if not os.path.exists(q8_nll_p):
+        raise FileNotFoundError(q8_nll_p)
+    rows = load_jsonl(q8_nll_p)
+    check_panel(rows, "qwen3-8b", gsm=True, parity=True)
+    add_per_char(rows)
+    nll_by_model["qwen3-8b"] = {r["id"]: r for r in rows}
+
     # H12A-3: Paired within-template regression across 5 primary models x 300 pairs = 1,500 pairs
     y_vec = []
     clusters = []
@@ -408,8 +457,7 @@ def analyze_arm12a():
 
     for mi, m in enumerate(primary_models):
         rmap = {r["id"]: r for r in gen_by_model[m]}
-        nll_key = "qwen3-8b" if (m == "qwen3-8b" and "qwen3-8b" in nll_by_model) else ("qwen3-8b-base" if m == "qwen3-8b" else m)
-        tmap = nll_by_model[nll_key]
+        tmap = nll_by_model[m]
         pmap = nll_by_model["pythia-6.9b"]
         gmap = nll_by_model["gpt2-xl"]
 
@@ -452,7 +500,7 @@ def analyze_arm12a():
         X = np.column_stack([np.asarray(fvec, dtype=float), ctrl_mat])
         out_r = cluster_ols_focal(y_vec, X, clusters, focal_idx=0)
         reg_res[fname] = out_r
-        pvals_h3.append(out_r["p_boot"])
+        pvals_h3.append(out_r["p_perm"])
     for (fname, _), ph in zip(focal_specs, holm_bonferroni(pvals_h3)):
         reg_res[fname]["p_holm4"] = ph
 
@@ -477,18 +525,11 @@ def analyze_arm12a():
             ),
         }
 
-    summary = {
-        "n_originals": 100,
-        "n_symbolic": 300,
-        "primary_models": primary_models,
-        "per_model_accuracy": per_model,
-        "pooled_5_primary": pooled_5,
-        "h12a2_zero_naturalness_strata": strata_res,
-        "h12a2_verdict": h12a2_verdict,
+    summary.update({
         "h12a3_clustered_regressions": reg_res,
         "h12a3_joint_horserace": joint_res,
         "qwen3_8b_instruct_nll": q8_instruct_nll,
-    }
+    })
     with open(os.path.join(OUT, "arm12a_summary.json"), "w") as fh:
         json.dump(summary, fh, indent=1, ensure_ascii=False)
     print("=== ARM 12A GSM-SYMBOLIC ACCURACY VS NATURALNESS COMPLETE ===")
@@ -516,10 +557,10 @@ def analyze_arm12b():
     max_parity = {}
     for m in all_7:
         rows = load_jsonl(os.path.join(b_dir, f"putnam_nll_{m}.jsonl"))
-        assert len(rows) == 400, (m, len(rows))
+        check_panel(rows, m, gsm=False, parity=True)
         add_per_char(rows)
         per_model_rows[m] = rows
-        max_parity[m] = max(float(r.get("parity_max_diff", 0.0)) for r in rows)
+        max_parity[m] = max(float(r["parity_max_diff"]) for r in rows)
 
     models_summary = {}
     for m in all_7:
@@ -710,6 +751,9 @@ def analyze_arm12c():
     gc_f = {r["blind_id"]: r for r in load_jsonl(os.path.join(c_dir, "arm12c_fresh15_codex.jsonl"))}
     gg_f = {r["blind_id"]: r for r in load_jsonl(os.path.join(c_dir, "arm12c_fresh15_grok.jsonl"))}
 
+    control_ids = {bid for bid, meta in key_init.items() if meta["stratum"].startswith("unanimous_ctrl_")}
+    assert len(control_ids) == 30
+    used_ids = set()
     by_hash_nocontrol = {}
     non_ctrl_records = []
     all_334_records = []
@@ -804,20 +848,18 @@ def analyze_arm12c():
         j2_map = {r["id"]: bool(r["j2_ok"]) for r in load_jsonl(j2_file)} if j2_file else {}
 
         rows = []
-        used_ctrl_count = 0
+        selected = []
         for r in gen_rows:
             rid = r["id"]
             g = r["gen"]
             sv = s2_map[rid]
             ch = content_hash(r["question"], r["reference"], r.get("response") or "")
             use_blind = (g in unam2_ref_err) or (ch in by_hash_nocontrol and ch not in fresh_referr_hashes)
-            if g in unam2_ref_err or ch in by_hash_nocontrol:
-                # Note: fresh_referr_hashes are ONLY on unam2_ref_err generators!
-                pass
             if use_blind:
                 assert ch in by_hash_nocontrol, f"Missing nocontrol blind grade for {(run_tag, rid, g)}"
                 adj = by_hash_nocontrol[ch]
                 assert not adj["stratum"].startswith("unanimous_ctrl_"), "Control packet leaked!"
+                selected.append(adj["blind_id"])
                 maj3_mc = adj["maj3_mc"]
                 maj3_mr = adj["maj3_mr"]
                 unan3_mc = adj["unan3_mc"]
@@ -840,6 +882,11 @@ def analyze_arm12c():
                 "S2_FALLBACK_NOCtrl": s2_fb_noc,
             })
 
+        used_ids.update(selected)
+        used_ctrl_count = len(control_ids.intersection(selected))
+        assert used_ctrl_count == 0
+        assert len(rows) == len({r["id"] for r in rows}) == 225
+
         def summarize_col(col, allowed_gens=None):
             o = by_gen10(rows, "original", col, allowed_gens)
             i = by_gen10(rows, "iso", col, allowed_gens)
@@ -852,6 +899,8 @@ def analyze_arm12c():
             oi["p_perm"] = signflip_perm_pval(list(d_oi.values()))
             return {
                 "n_gens": len(o),
+                "correct": [int(sum(map(sum, d.values()))) for d in (o, i, m)],
+                "attempted": [sum(map(len, d.values())) for d in (o, i, m)],
                 "orig_acc": round(100.0 * float(np.mean([np.mean(v) for v in o.values()])), 2),
                 "iso_acc": round(100.0 * float(np.mean([np.mean(v) for v in i.values()])), 2),
                 "matched_acc": round(100.0 * float(np.mean([np.mean(v) for v in m.values()])), 2),
@@ -865,7 +914,7 @@ def analyze_arm12c():
         metrics["MAJ3_CLEAN_2OF3"] = summarize_col("MAJ3_BLIND_MATH", maj3_clean_gens)
         metrics["MAJ3_CLEAN_EXP11A22"] = summarize_col("MAJ3_BLIND_MATH", exp11a_clean22)
         metrics["MAJ3_CLEAN_UNAN3"] = summarize_col("MAJ3_BLIND_MATH", clean22_gens)
-        return {"n_rows": len(rows), "zero_ctrl_packets_used": (used_ctrl_count == 0), "metrics": metrics}, rows
+        return {"n_rows": len(rows), "blind_rows": len(selected), "symbolic_rows": len(rows)-len(selected), "zero_ctrl_packets_used": (used_ctrl_count == 0), "metrics": metrics}, rows
 
     r8, rows8 = eval_run_3fam(
         "qwen3_8b_2048",
@@ -891,8 +940,8 @@ def analyze_arm12c():
         1 for r in rows8fb
         if r["ch"] == m8_by_id[r["id"]]["ch"] and r["MAJ3_BLIND_MATH"] != m8_by_id[r["id"]]["MAJ3_BLIND_MATH"]
     )
+    assert len(non_ctrl_records) == 309
     assert n_contra == 0
-
     # H12C-1 Holm m=4 across {O-I, O-M} x {2048, 4096} on MAJ3_BLIND_MATH
     h12c_list = [
         (r8["metrics"]["MAJ3_BLIND_MATH"]["orig_minus_iso_v2"], "8b_2048_OI"),
@@ -922,7 +971,7 @@ def analyze_arm12c():
                 "n_any_disagreement": len(dis47),
             },
             "byte_identical_contradictions": n_contra,
-            "control_packets_reused_in_estimators": 0,
+            "control_packets_reused_in_estimators": len(control_ids & used_ids),
         },
         "runs": {
             "qwen3_8b_2048": r8,

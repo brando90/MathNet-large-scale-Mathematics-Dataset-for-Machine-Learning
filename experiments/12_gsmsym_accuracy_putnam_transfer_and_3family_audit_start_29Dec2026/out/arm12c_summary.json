@@ -505,10 +505,22 @@
  "runs": {
   "qwen3_8b_2048": {
    "n_rows": 225,
+   "blind_rows": 105,
+   "symbolic_rows": 120,
    "zero_ctrl_packets_used": true,
    "metrics": {
     "MAJ3_BLIND_MATH": {
      "n_gens": 45,
+     "correct": [
+      27,
+      26,
+      70
+     ],
+     "attempted": [
+      45,
+      45,
+      135
+     ],
      "orig_acc": 60.0,
      "iso_acc": 57.78,
      "matched_acc": 51.85,
@@ -535,6 +547,16 @@
     },
     "MAJ3_BLIND_REF": {
      "n_gens": 45,
+     "correct": [
+      25,
+      24,
+      62
+     ],
+     "attempted": [
+      45,
+      45,
+      135
+     ],
      "orig_acc": 55.56,
      "iso_acc": 53.33,
      "matched_acc": 45.93,
@@ -559,6 +581,16 @@
     },
     "UNAN3_MATH": {
      "n_gens": 45,
+     "correct": [
+      27,
+      25,
+      64
+     ],
+     "attempted": [
+      45,
+      45,
+      135
+     ],
      "orig_acc": 60.0,
      "iso_acc": 55.56,
      "matched_acc": 47.41,
@@ -583,6 +615,16 @@
     },
     "AUDITED_MATH_NOCtrlReuse": {
      "n_gens": 45,
+     "correct": [
+      27,
+      26,
+      65
+     ],
+     "attempted": [
+      45,
+      45,
+      135
+     ],
      "orig_acc": 60.0,
      "iso_acc": 57.78,
      "matched_acc": 48.15,
@@ -607,6 +649,16 @@
     },
     "GROK_MATH": {
      "n_gens": 45,
+     "correct": [
+      29,
+      25,
+      72
+     ],
+     "attempted": [
+      45,
+      45,
+      135
+     ],
      "orig_acc": 64.44,
      "iso_acc": 55.56,
      "matched_acc": 53.33,
@@ -631,6 +683,16 @@
     },
     "S2_FALLBACK_NOCtrl": {
      "n_gens": 45,
+     "correct": [
+      26,
+      26,
+      65
+     ],
+     "attempted": [
+      45,
+      45,
+      135
+     ],
      "orig_acc": 57.78,
      "iso_acc": 57.78,
      "matched_acc": 48.15,
@@ -655,6 +717,16 @@
     },
     "MAJ3_CLEAN_2OF3": {
      "n_gens": 29,
+     "correct": [
+      21,
+      23,
+      62
+     ],
+     "attempted": [
+      29,
+      29,
+      87
+     ],
      "orig_acc": 72.41,
      "iso_acc": 79.31,
      "matched_acc": 71.26,
@@ -679,6 +751,16 @@
     },
     "MAJ3_CLEAN_EXP11A22": {
      "n_gens": 22,
+     "correct": [
+      18,
+      19,
+      54
+     ],
+     "attempted": [
+      22,
+      22,
+      66
+     ],
      "orig_acc": 81.82,
      "iso_acc": 86.36,
      "matched_acc": 81.82,
@@ -703,6 +785,16 @@
     },
     "MAJ3_CLEAN_UNAN3": {
      "n_gens": 22,
+     "correct": [
+      18,
+      19,
+      54
+     ],
+     "attempted": [
+      22,
+      22,
+      66
+     ],
      "orig_acc": 81.82,
      "iso_acc": 86.36,
      "matched_acc": 81.82,
@@ -729,10 +821,22 @@
   },
   "qwen3_8b_4096": {
    "n_rows": 225,
+   "blind_rows": 118,
+   "symbolic_rows": 107,
    "zero_ctrl_packets_used": true,
    "metrics": {
     "MAJ3_BLIND_MATH": {
      "n_gens": 45,
+     "correct": [
+      27,
+      26,
+      71
+     ],
+     "attempted": [
+      45,
+      45,
+      135
+     ],
      "orig_acc": 60.0,
      "iso_acc": 57.78,
      "matched_acc": 52.59,
@@ -759,6 +863,16 @@
     },
     "MAJ3_BLIND_REF": {
      "n_gens": 45,
+     "correct": [
+      25,
+      24,
+      66
+     ],
+     "attempted": [
+      45,
+      45,
+      135
+     ],
      "orig_acc": 55.56,
      "iso_acc": 53.33,
      "matched_acc": 48.89,
@@ -783,6 +897,16 @@
     },
     "UNAN3_MATH": {
      "n_gens": 45,
+     "correct": [
+      27,
+      25,
+      66
+     ],
+     "attempted": [
+      45,
+      45,
+      135
+     ],
      "orig_acc": 60.0,
      "iso_acc": 55.56,
      "matched_acc": 48.89,
@@ -807,6 +931,16 @@
     },
     "AUDITED_MATH_NOCtrlReuse": {
      "n_gens": 45,
+     "correct": [
+      27,
+      26,
+      66
+     ],
+     "attempted": [
+      45,
+      45,
+      135
+     ],
      "orig_acc": 60.0,
      "iso_acc": 57.78,
      "matched_acc": 48.89,
@@ -831,6 +965,16 @@
     },
     "GROK_MATH": {
      "n_gens": 45,
+     "correct": [
+      29,
+      25,
+      74
+     ],
+     "attempted": [
+      45,
+      45,
+      135
+     ],
      "orig_acc": 64.44,
      "iso_acc": 55.56,
      "matched_acc": 54.81,
@@ -855,6 +999,16 @@
     },
     "S2_FALLBACK_NOCtrl": {
      "n_gens": 45,
+     "correct": [
+      26,
+      26,
+      66
+     ],
+     "attempted": [
+      45,
+      45,
+      135
+     ],
      "orig_acc": 57.78,
      "iso_acc": 57.78,
      "matched_acc": 48.89,
@@ -879,6 +1033,16 @@
     },
     "MAJ3_CLEAN_2OF3": {
      "n_gens": 29,
+     "correct": [
+      21,
+      23,
+      64
+     ],
+     "attempted": [
+      29,
+      29,
+      87
+     ],
      "orig_acc": 72.41,
      "iso_acc": 79.31,
      "matched_acc": 73.56,
@@ -903,6 +1067,16 @@
     },
     "MAJ3_CLEAN_EXP11A22": {
      "n_gens": 22,
+     "correct": [
+      18,
+      19,
+      53
+     ],
+     "attempted": [
+      22,
+      22,
+      66
+     ],
      "orig_acc": 81.82,
      "iso_acc": 86.36,
      "matched_acc": 80.3,
@@ -927,6 +1101,16 @@
     },
     "MAJ3_CLEAN_UNAN3": {
      "n_gens": 22,
+     "correct": [
+      18,
+      19,
+      53
+     ],
+     "attempted": [
+      22,
+      22,
+      66
+     ],
      "orig_acc": 81.82,
      "iso_acc": 86.36,
      "matched_acc": 80.3,
@@ -953,10 +1137,22 @@
   },
   "qwen3_14b_2048": {
    "n_rows": 225,
+   "blind_rows": 107,
+   "symbolic_rows": 118,
    "zero_ctrl_packets_used": true,
    "metrics": {
     "MAJ3_BLIND_MATH": {
      "n_gens": 45,
+     "correct": [
+      26,
+      28,
+      86
+     ],
+     "attempted": [
+      45,
+      45,
+      135
+     ],
      "orig_acc": 57.78,
      "iso_acc": 62.22,
      "matched_acc": 63.7,
@@ -981,6 +1177,16 @@
     },
     "MAJ3_BLIND_REF": {
      "n_gens": 45,
+     "correct": [
+      25,
+      26,
+      71
+     ],
+     "attempted": [
+      45,
+      45,
+      135
+     ],
      "orig_acc": 55.56,
      "iso_acc": 57.78,
      "matched_acc": 52.59,
@@ -1005,6 +1211,16 @@
     },
     "UNAN3_MATH": {
      "n_gens": 45,
+     "correct": [
+      25,
+      23,
+      77
+     ],
+     "attempted": [
+      45,
+      45,
+      135
+     ],
      "orig_acc": 55.56,
      "iso_acc": 51.11,
      "matched_acc": 57.04,
@@ -1029,6 +1245,16 @@
     },
     "AUDITED_MATH_NOCtrlReuse": {
      "n_gens": 45,
+     "correct": [
+      26,
+      24,
+      79
+     ],
+     "attempted": [
+      45,
+      45,
+      135
+     ],
      "orig_acc": 57.78,
      "iso_acc": 53.33,
      "matched_acc": 58.52,
@@ -1053,6 +1279,16 @@
     },
     "GROK_MATH": {
      "n_gens": 45,
+     "correct": [
+      26,
+      28,
+      85
+     ],
+     "attempted": [
+      45,
+      45,
+      135
+     ],
      "orig_acc": 57.78,
      "iso_acc": 62.22,
      "matched_acc": 62.96,
@@ -1077,6 +1313,16 @@
     },
     "S2_FALLBACK_NOCtrl": {
      "n_gens": 45,
+     "correct": [
+      26,
+      24,
+      79
+     ],
+     "attempted": [
+      45,
+      45,
+      135
+     ],
      "orig_acc": 57.78,
      "iso_acc": 53.33,
      "matched_acc": 58.52,
@@ -1101,6 +1347,16 @@
     },
     "MAJ3_CLEAN_2OF3": {
      "n_gens": 29,
+     "correct": [
+      22,
+      23,
+      68
+     ],
+     "attempted": [
+      29,
+      29,
+      87
+     ],
      "orig_acc": 75.86,
      "iso_acc": 79.31,
      "matched_acc": 78.16,
@@ -1125,6 +1381,16 @@
     },
     "MAJ3_CLEAN_EXP11A22": {
      "n_gens": 22,
+     "correct": [
+      18,
+      19,
+      56
+     ],
+     "attempted": [
+      22,
+      22,
+      66
+     ],
      "orig_acc": 81.82,
      "iso_acc": 86.36,
      "matched_acc": 84.85,
@@ -1149,6 +1415,16 @@
     },
     "MAJ3_CLEAN_UNAN3": {
      "n_gens": 22,
+     "correct": [
+      18,
+      19,
+      56
+     ],
+     "attempted": [
+      22,
+      22,
+      66
+     ],
      "orig_acc": 81.82,
      "iso_acc": 86.36,
      "matched_acc": 84.85,

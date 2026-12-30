@@ -57,7 +57,6 @@ def test_gsm_numeric_parser_and_negative_controls():
     assert is_equiv(extract_pred_numbers("Total = $1,250.50\n#### $1,250.50")[1], Fraction(2501, 2))
     assert is_equiv(extract_pred_numbers("We obtain \\boxed{\\dfrac{15}{3}}.")[1], Fraction(5, 1))
     assert is_equiv(extract_pred_numbers("<think>#### 999</think>\nStep 1: 2+2=4\n#### 4")[1], Fraction(4, 1))
-    # Negative controls: wrong answer or unparsed text must score False
     assert not is_equiv(extract_pred_numbers("#### 999")[1], Fraction(694, 1))
     assert not is_equiv(extract_pred_numbers("I cannot solve this.")[1], Fraction(4, 1))
 
@@ -65,9 +64,7 @@ def test_gsm_numeric_parser_and_negative_controls():
 def test_holm_bonferroni_and_exact_signflip():
     raw = [0.04, 0.005, 0.20, 0.015]
     adj = holm_bonferroni(raw)
-    # Sorted: 0.005*4=0.020, 0.015*3=0.045, 0.04*2=0.080, 0.20*1=0.200
     assert adj == [0.08, 0.02, 0.2, 0.045]
-    # Exact sign-flip for n=10 all positive must be 2 / 1024 = 0.001953
     assert abs(signflip_perm_pval([1.0] * 10) - (2.0 / 1024.0)) < 1e-6
     assert signflip_perm_pval([0.0] * 10) == 1.0
 
@@ -91,6 +88,38 @@ def test_arm12c_fresh_packets_strict_blinding():
         assert set(p.keys()) == {"blind_id", "question", "generator_reference", "model_response_full"}
 
 
+def test_arm12c_zero_control_reuse_and_summary_invariants():
+    c_path = os.path.join(HERE, "out", "arm12c_summary.json")
+    assert os.path.exists(c_path)
+    c12 = json.load(open(c_path))
+    assert c12["grade_audit_3company"]["control_packets_reused_in_estimators"] == 0
+    assert c12["grade_audit_3company"]["byte_identical_contradictions"] == 0
+    assert c12["grade_audit_3company"]["strict_nocontrol_309"]["n_packets"] == 309
+    assert c12["ref_audit_3company"]["n_unan3_valid_nondup"] == 22
+    assert c12["ref_audit_3company"]["n_exp11a_2fam_valid_nondup"] == 22
+    assert c12["ref_audit_3company"]["n_maj3_valid_nondup"] == 29
+    for rtag in ("qwen3_8b_2048", "qwen3_8b_4096", "qwen3_14b_2048"):
+        assert c12["runs"][rtag]["zero_ctrl_packets_used"] is True
+        assert c12["runs"][rtag]["n_rows"] == 225
+
+
+def test_completed_arms_12a_12b_if_present():
+    a_path = os.path.join(HERE, "out", "arm12a_summary.json")
+    if os.path.exists(a_path):
+        a12 = json.load(open(a_path))
+        assert a12["n_originals"] == 100 and a12["n_symbolic"] == 300
+        for m in a12["primary_models"]:
+            st = a12["per_model_accuracy"][m]["strict_marker"]
+            assert st["lo"] <= st["diff"] <= st["hi"]
+            assert st["p_holm5"] >= st["p_perm"] - 1e-9
+    b_path = os.path.join(HERE, "out", "arm12b_summary.json")
+    if os.path.exists(b_path):
+        b12 = json.load(open(b_path))
+        assert b12["era_counts"] == {"pre_pile_le2019": 85, "boundary_2020": 2, "post_pile_ge2021": 13}
+        for m, md in b12["models"].items():
+            assert md["parity_max_diff"] < 1e-4, f"Parity drift on {m}: {md['parity_max_diff']}"
+
+
 def test_anonymous_supplement_zero_leak_packager(tmp_path):
     sys.path.insert(0, os.path.join(ROOT, "paper"))
     from build_anonymous_supplement import build_and_verify
@@ -98,3 +127,21 @@ def test_anonymous_supplement_zero_leak_packager(tmp_path):
     build_and_verify(out_zip)
     assert os.path.exists(out_zip) and os.path.getsize(out_zip) > 100000
 
+
+def test_recovery_parity_gate_and_duplicate_detection():
+    import pytest
+    from analyze12 import check_panel, load_jsonl
+    rows = load_jsonl(os.path.join(HERE, "out", "arm12b", "putnam_nll_gpt2-xl.jsonl"))
+    check_panel(rows, "gpt2-xl", gsm=False, parity=True)
+    for bad in (rows[1], {**rows[0], "parity_max_diff": 1e-4},
+                {**rows[0], "qr_nll": float("nan")}):
+        with pytest.raises(AssertionError):
+            check_panel([bad, *rows[1:]], "gpt2-xl", gsm=False, parity=True)
+
+
+def test_remote_timeout_is_isolated(monkeypatch):
+    import harvest_snap_exp12 as harvest
+    def timeout(*args, **kwargs):
+        raise harvest.subprocess.TimeoutExpired('ssh', 30)
+    monkeypatch.setattr(harvest.subprocess, "run", timeout)
+    assert harvest.remote_line_counts("host", "*.jsonl") == {}
