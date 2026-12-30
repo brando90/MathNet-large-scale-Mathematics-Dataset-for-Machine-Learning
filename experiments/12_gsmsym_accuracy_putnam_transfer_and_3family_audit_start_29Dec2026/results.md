@@ -1,7 +1,10 @@
 # Experiment 12 Results: Deterministic GSM-Symbolic Accuracy-vs-Naturalness Test, Putnam-AXIOM Temporal Replication, and Three-Company Blinded Audit Completion
 
-**Status:** RUNNING — Arm 12C COMPLETE; Arms 12A & 12B RUNNING on SNAP (started 12-29-2026 15:10 CST)
-**Last updated:** 12-29-2026 15:33 CST
+**Status:** RUNNING (started 12-29-2026). As of 12-30-2026, six generation panels and seven Putnam panels are local. Only GPT-2-XL passed the locked Putnam tolerance. One GSM likelihood panel failed before writing. Recovery follows the dated amendment in PREREG.md.
+**Last updated:** 12-30-2026
+
+### Historical snapshot from 12-29-2026 (superseded)
+
 **Protocol:** `PREREG.md` / `PROTOCOL.md` (locked in standalone pre-registration commit `5304ef9` on `origin/main` prior to any evaluation run; `$0.00` paid API spend; **no internet** during all solver, NLL, and blind grading runs)
 
 ## Phase Table
