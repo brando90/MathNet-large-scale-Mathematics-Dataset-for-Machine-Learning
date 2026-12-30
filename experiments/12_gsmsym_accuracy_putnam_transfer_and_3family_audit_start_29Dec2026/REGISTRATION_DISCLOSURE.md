@@ -1,0 +1,21 @@
+# Study 12 registration and disclosure, 12-30-2026
+
+As of 12-30-2026, the original [repository plan](https://github.com/brando90/MathNet-large-scale-Mathematics-Dataset-for-Machine-Learning/blob/5304ef9/experiments/12_gsmsym_accuracy_putnam_transfer_and_3family_audit_start_29Dec2026/PREREG.md) and [recovery amendment](PREREG.md#7-dated-recovery-amendment-12-30-2026-before-replacement-scores) have different scopes. The following text supersedes the prospective wording in sections 5 and 6 for any posting now.
+
+## Submission form
+
+**Yes.** We analyze newly generated mathematics problems, model responses, likelihoods and model-generated grades. Several studies used earlier outcomes to design later controls. Studies 02–06 and 10–12 have separate repository protocol commits. Studies 07–09 included results in their protocol commits. We make no prospective claim for Study 01. For Study 12 we fixed the input sets, comparisons and correction families before the new runs. After observing initial outputs, we documented a numerical recovery procedure and specified the regression permutation implementation before replacement scoring. We disclose these changes and earlier deviations in the appendix. We have no verified anonymous registry link. We did not collect human judgments for these tests.
+
+## Anonymous OSF or AsPredicted text
+
+**Title** — Can original-versus-regenerated math comparisons identify training exposure?
+
+**Timing** — Retrospective record of a sequential study. Earlier likelihoods and two sets of ratings existed before the extension. New observations and initial audit results already exist at the time of this posting. The original repository plan preceded extension data collection. An amendment after initial collection preceded the replacement likelihood runs. This posting cannot establish prospective registration.
+
+**Design** — We ask whether solver accuracy favors originals under deterministic numeric scoring, whether older models also assign them higher likelihood, and whether blinded majority grading changes the estimated advantage. GSM-Symbolic and Putnam-AXIOM each supply 100 original problems and three variant rows per template. The MathNet audit uses 45 references and 309 non-control responses. We retain a repeated Putnam variant wording in one template. All 30 control grades and ten fresh decoys are excluded from the primary MathNet estimates.
+
+**Models and collection** — The five primary GSM solvers are Qwen3-8B and 14B, Llama-3.1-8B-Instruct, DeepSeek-Math-7B-Instruct and Mistral-7B-Instruct-v0.2. Qwen3-32B-AWQ is auxiliary. Greedy decoding uses a 384-token limit or 512 for the two served Qwen3 models. The frozen solver template and blind prompts accompany the archive in the Study 12 runner files. The Putnam panel uses Qwen3-8B-Base in place of the 8B instruction model and adds GPT-2-XL and Pythia-6.9B. We score questions alone and with reference answers up to 1,024 tokens. Three automated auditor families are Gemini, Codex and Grok. The fresh Codex call did not pin a backend version.
+
+**Analysis** — We weight templates equally, use 95% percentile intervals from 10,000 cluster bootstrap draws and two-sided sign flips with seed 42. We enumerate all signs for 13 later Putnam templates. Era comparisons use two independent samples and 10,000 label permutations. We control familywise error at 0.05 using Holm within the five solver tests, four reference subsets, four regression predictors, four later-era reference tests, five target residuals and four MathNet contrasts. The regression flips null score contributions at template level after removing nuisance effects. Pooled estimates, the joint regression, parser changes, scale checks and alternative voting rules are descriptive.
+
+**Deviations** — The initial reduced-precision numerical cutoff was too loose. Six of seven Putnam panels failed the planned cutoff and one GSM likelihood attempt produced no scores. We specified a single-precision repair for those panels only. The analysis retains all frozen items. Earlier audits included a truncated response and five overlapping control grades. The extension replaces those grades while retaining the texts. These are automated judgments with no human validation.
