@@ -82,6 +82,8 @@ What is present, which is the setup and not a result:
 
 ## Current work (Dec 2026)
 
+Study 13 tests whether disputed automated grades could reverse the original-wording advantage at both token limits. [Locked analysis plan](experiments/13_blind_adjudication_bounds_start_30Dec2026/PREREG.md)
+
 Study 12 tests whether original wording predicts higher accuracy when older reference models prefer a regeneration. Its likelihood checks separate numerical error from evidence about exposure.
 
 MathNet has been audited across eleven completed sequential studies (`experiments/01` through `experiments/11`; seven separately pre-registered: Studies 02–06, 10, and 11) alongside an external replication on `apple/GSM-Symbolic` to test whether original-versus-regeneration accuracy and likelihood gaps reliably identify pretraining memorization. Pre-registered Study 12 (`experiments/12_gsmsym_accuracy_putnam_transfer_and_3family_audit_start_29Dec2026/`, `PREREG.md`, results in progress) directly tests this identification goal across deterministic GSM-Symbolic accuracy-versus-naturalness (`400` items), Olympiad `Putnam-AXIOM` pre-2020 versus post-2021 temporal reference NLL (`400` items), and three-company blind majority grading (`Google + OpenAI + xAI`, `0/30` control reuse). The manuscript preprint (`paper/00_main_arxiv.pdf`, `paper/main.pdf`), chronological technical report (`paper/mega_tech_report/mega_tech_report.pdf`), and honest readiness assessment (`paper/qa/HONEST_ICML2027_READINESS_AND_AWARD_ASSESSMENT_12-28-2026.md`) all live on `main`.

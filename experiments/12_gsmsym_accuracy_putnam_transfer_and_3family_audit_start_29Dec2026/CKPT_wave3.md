@@ -7,3 +7,5 @@ Existing gateway sockets worked at 12:48 CST. No prior Study 12 workers found. N
 From this directory, collect with `python3 harvest_snap_exp12.py --recovery-dir /tmp/mathnet_wave3_9a946a2` and run `python3 analyze12.py` once complete. No regeneration or judge calls. Use the existing dated Google Doc. Codex owns the single completion notice.
 
 At 13:31 CST, 7/7 numerical checks and all question-only passes completed. GSM instruct recovery (400/400) and the registered regressions finished. Await six complete Putnam panels. The original summary and repaired analysis agree on the accuracy-only fields.
+
+On 12-30-2026 Wave 4 retrieved the final 400-row Qwen3-14B output from the existing skampere2 recovery directory. Remote and local SHA-256 matched d59bc073a95f77084bd60d4e13b288b9d07041efd5b1fea124e93e89d982a2b9. The other five replacement files were already local. Arm 12B analysis completed offline on all 2,800 rows. No further harvest, model runs or separate notification needed. See results.md and the Study 13 checkpoint.
