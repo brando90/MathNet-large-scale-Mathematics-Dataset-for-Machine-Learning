@@ -82,6 +82,8 @@ What is present, which is the setup and not a result:
 
 ## Current work, 12-30-2026
 
+[Study 15](experiments/15_blinded_adjudication_intake_start_31Dec2026/PROTOCOL.md) checks whether blinded human-review records can be joined consistently before testing whether the original-wording advantage survives independent adjudication and reference eligibility checks.
+
 **Two disputed grading decisions can reverse the original-wording advantage over renamed questions at both token limits.** In [Study 14](experiments/14_repeated_vote_sensitivity_start_30Dec2026/results.md), Qwen3-8B answered 27/45 originals and 26/45 renamed questions correctly at both 2,048 and 4,096 tokens under the Study 12 rule. Resolving disagreements can move the gap from +2.22 percentage points to as low as −2.22 or as high as +11.11. The digit-matched comparison stays positive on this panel but can reverse if disputed reference validity changes generator inclusion.
 
 A MathNet original uses the generator's description mode. A regeneration uses another seed. Changing the seed can change numbers, phrasing and grading difficulty. A gap alone cannot identify pretraining exposure. On 13 problems from the 2021 and 2023 Putnam exams, both reference models favored the original wording even though the exams postdate the corpora. On GSM-Symbolic, the five primary solvers got 374/500 originals and 1,034/1,500 variants correct. [Study 12](experiments/12_gsmsym_accuracy_putnam_transfer_and_3family_audit_start_29Dec2026/results.md) reports all corrected tests.
