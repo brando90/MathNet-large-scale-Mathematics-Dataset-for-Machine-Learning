@@ -30,7 +30,7 @@ def content_id(question, ref, answer):
     return hashlib.sha256("\0".join((question, str(ref), answer or "")).encode()).hexdigest()
 
 
-def load_votes():
+def eligible_votes():
     """Reconstruct the Study 12C non-control lookup. Never pool votes across versions."""
     base = E12 / "out/arm12c"
     init = json.loads((E11 / "arm11a_blind_key.json").read_text())["mapping"]
@@ -43,7 +43,7 @@ def load_votes():
         (E11 / "arm11a_extra_packets.jsonl", E11 / "out/arm11a_extra", "grade_extra", 62),
         (E12 / "arm12c_fresh_referr_packets.jsonl", base / "arm12c_fresh15", "fresh15", 5),
     ]
-    votes, new, first, conflicts = {}, set(), {}, []
+    records, new = [], set()
     for path, stem, batch, expected in batches:
         packets = indexed(path, "blind_id")
         graders = [indexed(f, "blind_id") for f in (
@@ -64,20 +64,28 @@ def load_votes():
                 new.add(key)
             vote = tuple(g[i]["math_correct"] for g in graders)
             require(all(x in (0, 1) for x in vote), "Nonbinary vote")
-            if votes.setdefault(key, vote) != vote:
-                conflicts.append((first[key], i, votes[key], vote))
-            first.setdefault(key, i)
+            records.append((batch, key, i, vote))
             kept += 1
         require(kept == expected, f"Wrong non-control count for {batch}")
+    return records, new
+
+
+def load_votes():
+    records, new = eligible_votes()
+    votes, first, conflicts = {}, {}, []
+    for _, key, i, vote in records:
+        if votes.setdefault(key, vote) != vote:
+            conflicts.append((first[key], i, votes[key], vote))
+        first.setdefault(key, i)
     require(not conflicts, f"Conflicting votes for identical content: {conflicts}")
     return votes, new
 
 
-def panels():
+def panels(vote_loader=load_votes):
     prior = json.loads((E12 / "out/arm12c_summary.json").read_text())
     refs = prior["ref_audit_3company"]["per_generator"]
     require(len(refs) == 45 and DUPLICATE in refs, "Reference scope")
-    votes, new = load_votes()
+    votes, new = vote_loader()
     data, counts, used, examples, owners, labels = {}, {}, {}, {}, {}, {}
     for cap in CAPS:
         folder = E10 / "out" / ("fallback4096" if cap == 4096 else "")
@@ -195,7 +203,10 @@ def export_private(pool, dest):
 
 
 def analyze():
-    data, refs, counts, disputed, examples = panels()
+    return compute(*panels())
+
+
+def compute(data, refs, counts, disputed, examples):
     validity = {g: sum(r[f] == "VALID" for f in ("agy", "codex", "grok"))
                 for g, r in refs.items() if g != DUPLICATE}
     mandatory = {g for g, n in validity.items() if n == 3}

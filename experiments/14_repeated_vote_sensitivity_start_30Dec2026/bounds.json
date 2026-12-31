@@ -1,0 +1,247 @@
+{
+  "budgets": [
+    2048,
+    4096
+  ],
+  "counts": {
+    "2048": {
+      "attempted": [
+        45,
+        45,
+        135
+      ],
+      "audited": 105,
+      "correct": [
+        27,
+        26,
+        70
+      ],
+      "symbolic": 120
+    },
+    "4096": {
+      "attempted": [
+        45,
+        45,
+        135
+      ],
+      "audited": 118,
+      "correct": [
+        27,
+        26,
+        71
+      ],
+      "symbolic": 107
+    }
+  },
+  "denominator": 135,
+  "eligible_content": {
+    "conflicting": 3,
+    "keys": 282,
+    "majority_changed": 1,
+    "packets": 309,
+    "repeated": 27
+  },
+  "generators": 45,
+  "human_ratings": 0,
+  "iso": {
+    "2048": {
+      "bounds_pp": [
+        -2.222222,
+        11.111111
+      ],
+      "bounds_units": [
+        -3,
+        15
+      ],
+      "disputed_keys": 6,
+      "majority_pp": 2.222222,
+      "majority_units": 3,
+      "reference_bounds_pp": [
+        -12.5,
+        11.538462
+      ]
+    },
+    "4096": {
+      "bounds_pp": [
+        -2.222222,
+        11.111111
+      ],
+      "bounds_units": [
+        -3,
+        15
+      ],
+      "disputed_keys": 6,
+      "majority_pp": 2.222222,
+      "majority_units": 3,
+      "reference_bounds_pp": [
+        -12.5,
+        11.538462
+      ]
+    },
+    "negative": {
+      "flips": 2,
+      "witness_units": [
+        -3,
+        -3
+      ]
+    },
+    "nonpositive": {
+      "flips": 1,
+      "witness_units": [
+        0,
+        0
+      ]
+    },
+    "robust_positive": false,
+    "unique_impact_keys": 6
+  },
+  "kinds": [
+    "original",
+    "iso",
+    "matched"
+  ],
+  "mandatory": 22,
+  "matched": {
+    "2048": {
+      "bounds_pp": [
+        2.962963,
+        19.259259
+      ],
+      "bounds_units": [
+        4,
+        26
+      ],
+      "disputed_keys": 16,
+      "majority_pp": 8.148148,
+      "majority_units": 11,
+      "reference_bounds_pp": [
+        -5.333333,
+        19.230769
+      ]
+    },
+    "4096": {
+      "bounds_pp": [
+        2.962963,
+        17.777778
+      ],
+      "bounds_units": [
+        4,
+        24
+      ],
+      "disputed_keys": 14,
+      "majority_pp": 7.407407,
+      "majority_units": 10,
+      "reference_bounds_pp": [
+        -6.666667,
+        17.948718
+      ]
+    },
+    "negative": null,
+    "nonpositive": null,
+    "robust_positive": true,
+    "unique_impact_keys": 26
+  },
+  "model": "Qwen3-8B",
+  "optional": 10,
+  "pool": {
+    "disputed": 29,
+    "mask": 29,
+    "reference": 45
+  },
+  "selected_packet_only": {
+    "disputed_keys": 28,
+    "iso": {
+      "2048": {
+        "bounds_pp": [
+          0.0,
+          11.111111
+        ],
+        "bounds_units": [
+          0,
+          15
+        ],
+        "disputed_keys": 5,
+        "majority_pp": 2.222222,
+        "majority_units": 3,
+        "reference_bounds_pp": [
+          -12.5,
+          11.538462
+        ]
+      },
+      "4096": {
+        "bounds_pp": [
+          0.0,
+          11.111111
+        ],
+        "bounds_units": [
+          0,
+          15
+        ],
+        "disputed_keys": 5,
+        "majority_pp": 2.222222,
+        "majority_units": 3,
+        "reference_bounds_pp": [
+          -12.5,
+          11.538462
+        ]
+      },
+      "negative": null,
+      "nonpositive": {
+        "flips": 1,
+        "witness_units": [
+          0,
+          0
+        ]
+      },
+      "robust_positive": false,
+      "unique_impact_keys": 5
+    },
+    "matched": {
+      "2048": {
+        "bounds_pp": [
+          2.962963,
+          19.259259
+        ],
+        "bounds_units": [
+          4,
+          26
+        ],
+        "disputed_keys": 16,
+        "majority_pp": 8.148148,
+        "majority_units": 11,
+        "reference_bounds_pp": [
+          -5.333333,
+          19.230769
+        ]
+      },
+      "4096": {
+        "bounds_pp": [
+          2.962963,
+          17.777778
+        ],
+        "bounds_units": [
+          4,
+          24
+        ],
+        "disputed_keys": 14,
+        "majority_pp": 7.407407,
+        "majority_units": 10,
+        "reference_bounds_pp": [
+          -6.666667,
+          17.948718
+        ]
+      },
+      "negative": null,
+      "nonpositive": null,
+      "robust_positive": true,
+      "unique_impact_keys": 26
+    }
+  },
+  "used_content": {
+    "conflicting": 3,
+    "keys": 175,
+    "majority_changed": 1,
+    "packets": 202,
+    "repeated": 27
+  }
+}
