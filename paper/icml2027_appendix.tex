@@ -48,7 +48,7 @@ Copies of each original added & EM on original (B, $n=81$) & EM on regenerations
 
 \paragraph{Initial open-weight LLM evaluation (Study 01).}
 Across all 98 originals and 980 unmatched regenerations (temperature~0, offline vLLM, Qwen3-32B judge; $B=2{,}000$ generator bootstrap), five open-weight models showed raw gaps of $+11.3$ [$+3.9, +18.4$] (\texttt{gpt-oss-120b}: $75.5\%$ vs $64.2\%$), $+13.2$ [$+5.4, +21.3$] (\texttt{Llama-3.1-8B-Instruct}: $33.7\%$ vs $20.5\%$), $+18.5$ [$+11.1, +26.4$] (\texttt{Qwen3.6-27B}: $37.8\%$ vs $19.3\%$), $+26.2$ [$+17.3, +36.0$] (\texttt{Qwen3-14B}: $60.2\%$ vs $34.0\%$), and $+27.1$ [$+17.1, +36.7$] pp (\texttt{Qwen3-8B}: $52.0\%$ vs $24.9\%$).
-Post-hoc diagnostics uncovered severe number-size confounding ($81\%$ of originals have all numbers $\le 10$ vs $26\%$ of regenerations) and asymmetric thinking-mode truncation ($18$--$60\%$ cut on originals vs $47$--$79\%$ on regenerations for Qwen models), motivating the number-matched non-thinking protocol of Studies~05--11.
+Post-hoc diagnostics uncovered severe number-size confounding ($81\%$ of originals have all numbers $\le 10$ vs $26\%$ of regenerations) and asymmetric thinking-mode truncation ($18$--$60\%$ cut on originals vs $47$--$79\%$ on regenerations for Qwen models), motivating the number-matched non-thinking protocol of Studies~05--12.
 
 \section{Grader Reliability, Weighting Sensitivity, and Symbolic Verifier Evolution (Studies 05--08)}
 \label{app:graders}
@@ -104,13 +104,13 @@ On the 29 \texttt{var\_rename} \texttt{ISO} questions kept byte-identical betwee
 Table~\ref{tab:app_ref_audit} lists all 14 generators unanimously flagged as defective (\texttt{REF\_ERROR}) or ambiguous/duplicated (\texttt{AMBIGUOUS\_OR\_DUP}) by both independent frontier auditors (Gemini Carbon High and OpenAI Codex GPT-6.3-Astra, $77.78\%$ agreement, $\kappa = 0.6114$ across all 45 generators).
 In addition, 9 generators had single-family flags (primarily hardcoded SI numeric constants in unitless symbolic references such as \texttt{2.0e-7} or unstated rail-plane normal orientation), leaving 22 unanimously \texttt{VALID}, non-duplicate generators for the \texttt{AUDITED\_CLEAN} sensitivity analysis.
 
-\paragraph{Unanimous \texttt{S2 == J2} control diagnostic ($n=30$, held strictly separate from main estimators).}
+\paragraph{Unanimous \texttt{S2 == J2} control diagnostic ($n=30$, five overlaps in Study~11).}
 Among 30 stratified unanimous (\texttt{S2 == J2}) control packets sampled from \texttt{qwen3-8b} primary ($10$ \texttt{ORIG}, $10$ \texttt{ISO\_v2}, $10$ \texttt{MATCHED}), both blind auditors agreed with \texttt{HYB2\_phi4} on $29/30$ ($96.7\%$) for \texttt{matches\_ref} and $27/30$ ($90.0\%$) for \texttt{math\_correct}.
 The three \texttt{math\_correct} divergences comprised one erroneous physics reference (\texttt{power\_flow\_coaxial\_cable}, wrong piecewise/$0$ sign), one algebra-separator ambiguity (\texttt{simple\_multiply\_set\_variable}, chained equality vs separate equations), and one piecewise last-box extraction miss (\texttt{efield\_nonuniform\_spheres}, where both blind auditors agreed the full response matched the reference mathematically despite \texttt{S2}=\texttt{J2}=0).
 Because this 30-row diagnostic samples conditions at unequal rates ($30.3\%$ \texttt{ORIG}, $35.7\%$ \texttt{ISO\_v2}, $12.5\%$ \texttt{MATCHED}), it is excluded from all main accuracy estimators on non-\texttt{REF\_ERROR} generators in Table~\ref{tab:arm11a} to prevent selection bias (on the 7 unanimous \texttt{REF\_ERROR} generators, 100\% of rows—105/105—are audited, reusing 5 already-graded blind rows by content hash with uniform inclusion probability $1.0$).
 
 \begin{table}[h]
-\caption{The 14/45 MathNet matched-set generators unanimously flagged as defective or ambiguous/duplicated by both Gemini Carbon High and OpenAI Codex GPT-6.3-Astra (Study~11, Arm~11A).}
+\caption{The 14/45 MathNet matched-set generators unanimously flagged as defective or ambiguous/duplicated by both Gemini Carbon High and OpenAI Codex (Study~11, Arm~11A).}
 \label{tab:app_ref_audit}
 \centering\footnotesize\setlength{\tabcolsep}{4pt}
 \begin{tabular}{>{\raggedright\arraybackslash}p{0.34\linewidth}>{\raggedright\arraybackslash}p{0.17\linewidth}>{\raggedright\arraybackslash}p{0.41\linewidth}}
@@ -164,14 +164,14 @@ Mistral-7B-v0.2 & Pythia-6.9B & $+0.0756$ [$+.041,+.110$] & $+0.0032$ [$-.006,+.
 \section{Pre-Registration Record, Protocol Deviations, and Artifact Provenance}
 \label{app:ledger}
 
-Studies~02--06, 10, and~11 committed \texttt{PROTOCOL.md} in a separate commit strictly preceding any evaluation output; Studies~07--09 committed their protocols alongside results and are therefore noted as non-locked protocols.
+Studies~02--06, 10, 11, and~12 committed \texttt{PROTOCOL.md} in a separate commit strictly preceding any evaluation output; Studies~07--09 committed their protocols alongside results and are therefore noted as non-locked protocols.
 Table~\ref{tab:app_ledger} summarizes each study's mechanical verdict alongside its post-QA scientific reading.
 \textbf{Study~11 protocol deviations:}
 (i)~Arm~11A reports override-free dual-family intersection (\texttt{BOTH}), union (\texttt{OR}), and single-family (\texttt{AGY}, \texttt{CDX}) estimators rather than writing post-hoc manual overrides on the 10 reference disagreements and 47 total grade disagreements (41 in the initial 272 packets, 6 in the 62 extra packets); one initial-pass response exceeding 12{,}000 characters ($12{,}448$ chars) underwent middle truncation in the Codex batch script; after dual-family QA caught unaudited rows on \texttt{REF\_ERROR} generators and changed \texttt{fallback4096} \texttt{S2=False} rows, 62 deduplicated extra blind packets (covering all 66 remaining row instances) were audited identically under blinding and all runs were unified by exact content hash.
 (ii)~Arm~11B trained with batch size 4 (protocol specified 8) and evaluated NLL plus 16-token verbatim continuation without re-decoding greedy accuracy across the 9 LoRA adapters; \texttt{H11B-2}'s joint $<10\%$ verbatim threshold was not met at $E=2$ on \texttt{ORIG} ($15.6\%$ verbatim).
 
 \begin{table}[h]
-\caption{Chronological verdict ledger across Studies~05--11. Mechanical locked labels are preserved verbatim beside post-QA scientific readings.}
+\caption{Chronological verdict ledger across Studies~05--14. Mechanical locked labels are preserved verbatim beside post-QA scientific readings.}
 \label{tab:app_ledger}
 \centering\footnotesize\setlength{\tabcolsep}{4pt}
 \begin{tabular}{>{\raggedright\arraybackslash}p{0.06\linewidth}>{\raggedright\arraybackslash}p{0.23\linewidth}>{\raggedright\arraybackslash}p{0.31\linewidth}>{\raggedright\arraybackslash}p{0.30\linewidth}}
@@ -185,12 +185,188 @@ Study & Focus & Mechanical / protocol verdict & Post-QA scientific reading \\
 09 & Isomorphic pert. + NLL (proto w/ results) & \texttt{naturalness\_and\_surface\_\allowbreak confound\_dominant} (4/5) & \texttt{mixed\_or\_family\_\allowbreak specific\_signal} (rule permissive; 6 ISO bugs) \\
 10 & Repaired \texttt{ISO\_v2}, non-think Qwen3 (pre-reg.) & \texttt{naturalness\_and\_surface\_\allowbreak confound\_dominant} (5/5) & \texttt{mixed\_or\_family\_\allowbreak specific\_signal}; 14B $+0.00$, 8B grade-sensitive \\
 11 & Blind audit (11A), LoRA calib. (11B), GSM-Symbolic (11C) (pre-reg.) & H11A \texttt{qwen8b\_gap\_\allowbreak collapses\_under\_audit}; H11B-1 partial (NLL/verb); H11C-1 confirmed & Uniform blind audit collapses Qwen3-8B \texttt{ORIG $-$ ISO\_v2} at both budgets; \texttt{ORIG $-$ MATCHED} policy-dependent; naturalness confound generalizes to GSM-Symbolic \\
+12 & Numeric grading, temporal split and third auditor & Mixed strata. No adjusted MathNet contrasts pass. & A measurable average gap leaves its cause unresolved. \\
+13 & Repeated responses & Stopped before estimation & Three raw vote conflicts, one majority change. \\
+14 & Joint sensitivity & Renaming can reverse. Matching stays positive on the fixed panel. & Reference eligibility affects the sign. No human ratings. \\
 \bottomrule
 \end{tabular}
 \end{table}
 
+\paragraph{Study~12.}
+A separate repository registration preceded the new observations. We had already seen the Study~11 measurements. A dated amendment after initial collection specified how to recover failed likelihood checks and implement the regression permutation test. We claim no external registry timestamp. See Appendix~\ref{app:study12} for settings and deviations.
+
 \ifanonymous
-All code, protocols, blinded audit packets, per-row graded JSONL files, same-pass NLL logs, and verification scripts will be released in an anonymized supplementary archive upon submission.
+The anonymous supplement contains the inputs and replay code for Studies~12--14. The Study~13 script reproduces the recorded stop.
 \else
 All code, protocols, blinded audit packets, per-row graded JSONL files, same-pass NLL logs, and verification scripts are publicly available on branch \texttt{main} of \url{https://github.com/brando90/MathNet-large-scale-Mathematics-Dataset-for-Machine-Learning}.
 \fi
+
+\section{Study 12. Grading, accuracy and likelihood across three benchmarks}
+\label{app:study12}
+
+All differences subtract the variant from the original. We average variants within each template, then give each template equal weight. Brackets denote marginal 95\% percentile intervals from 10,000 template bootstrap samples (seed 42). Two-sided tests flip template signs, enumerating all patterns for 13 templates and otherwise using 10,000 draws with the plus-one correction. We adjust within the registered families by Holm's procedure at 0.05. A marginal interval can exclude zero while a corrected test fails.
+
+\paragraph{MathNet.}
+We retained 242 initial non-control packets and 62 additions. Three auditors independently regraded five responses previously covered only by control grades, shuffled among ten decoys. Replacing ratings leaves the underlying response text unchanged. The three panels use blind votes on 105, 118 and 107 of 225 rows respectively. Remaining rows use the symbolic verifier. We hide solver and condition labels. Wording can still reveal a condition.
+Fleiss' $\kappa$ was 0.6715 on 45 reference classifications and 0.7235 on 309 binary correctness ratings per auditor. Pairwise Cohen's $\kappa$ values (Gemini/Codex, Gemini/Grok, Codex/Grok) were 0.6114, 0.6358, 0.7826 for references and 0.7251, 0.6769, 0.7681 for correctness. The original two raters disagreed on 36 correctness decisions in the 334 old packets. Grok agreed with Gemini on 13 and Codex on 23. Of 45 references, 29 passed the majority validity and nonduplicate filter and 22 passed unanimously.
+
+\begin{table}[htbp]
+\centering\footnotesize
+\caption{Qwen3 accuracy (\%) by size and token limit. Original (O), renamed (I) and matched (M) denominators are 45, 45, 135 or 22, 22, 66 for the unanimous subset. Holm-adjusted $p$ for 8B is 1.000 for O minus I and 0.668 for O minus M at both limits.}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Run & Voting rule & O & I & M & O minus M (points) & O minus I (points) \\
+\midrule
+8B/2048 & \texttt{MAJ3\_BLIND\_MATH} (3-co.) & 60.00 & 57.78 & 51.85 & $+8.15$ [$-2.96, +20.00$] & $+2.22$ [$-11.11, +15.61$] \\
+8B/2048 & \texttt{MAJ3\_CLEAN\_UNAN3} ($n=22$) & 81.82 & 86.36 & 81.82 & $+0.00$ [$-12.12, +9.09$] & $-4.55$ [$-18.18, +9.09$] \\
+8B/4096 & \texttt{MAJ3\_BLIND\_MATH} (3-co.) & 60.00 & 57.78 & 52.59 & $+7.41$ [$-2.96, +18.52$] & $+2.22$ [$-11.11, +15.61$] \\
+8B/4096 & \texttt{MAJ3\_CLEAN\_UNAN3} ($n=22$) & 81.82 & 86.36 & 80.30 & $+1.52$ [$-3.03, +6.06$] & $-4.55$ [$-18.18, +9.09$] \\
+14B/2048 & \texttt{MAJ3\_BLIND\_MATH} (3-co.) & 57.78 & 62.22 & 63.70 & $-5.93$ [$-15.56, +3.70$] & $-4.44$ [$-11.11, +0.00$] \\
+14B/2048 & \texttt{MAJ3\_CLEAN\_UNAN3} ($n=22$) & 81.82 & 86.36 & 84.85 & $-3.03$ [$-16.67, +7.58$] & $-4.55$ [$-13.64, +0.00$] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{GSM-Symbolic.}
+Each solver produced one greedy response per item. We requested a numeric answer after four hash marks and scored the last marked answer, then boxed answers and explicit answer phrases in priority order. We used relative tolerance $10^{-6}\max(1,|g|)$ for gold value $g$, scoring parsing failures as incorrect. Hugging Face generation used 384 tokens and the two served Qwen3 models (14B and 32B) used 512. The 32B quantized scale check is separate. For the subset tests we first select variants with NLL no higher than the original, then average within templates and across the five primary solvers.
+
+\begin{table}[htbp]
+\centering\footnotesize
+\caption{Deterministic scoring on 100 templates. Misses count unparsed responses (original/variant). Lenient scoring accepts a final unmarked number. Gaps are percentage points.}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Solver & Original & Variant & Strict gap & $p_{\rm Holm}$ & Misses & Lenient \\
+\midrule
+Qwen3-8B & 90/100 & 263/300 & $+2.33$ [$-2.67, +7.33$] & 0.712128 & 0/0 & +2.33 \\
+Qwen3-14B & 96/100 & 281/300 & $+2.33$ [$-0.67, +6.00$] & 0.712128 & 0/0 & +2.33 \\
+Llama-3.1-8B-Inst. & 81/100 & 211/300 & $+10.67$ [$+3.33, +18.00$] & 0.034995 & 6/32 & +6.67 \\
+DeepSeek-Math-7B-Inst. & 77/100 & 219/300 & $+4.00$ [$-2.67, +11.33$] & 0.712128 & 0/2 & +4.00 \\
+Mistral-7B-Inst.-v0.2 & 30/100 & 60/300 & $+10.00$ [$+0.33, +19.67$] & 0.21598 & 30/83 & +8.67 \\
+Qwen3-32B-AWQ & 97/100 & 275/300 & $+5.33$ [$+2.00, +9.33$] & --- & 0/0 & +5.33 \\
+Five primary & 374/500 & 1034/1500 & $+5.87$ [$+2.40, +9.67$] & --- & --- & --- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering\footnotesize
+\caption{Pooled accuracy differences when older models prefer the variant or tie. Q denotes question alone and Q+A includes the reference solution.}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Reference & Text & Pairs / 300 & Templates / 100 & Gap (points) & $p_{\rm Holm}$ \\
+\midrule
+Pythia-6.9B & Q+A & 70 & 41 & $+3.74$ [$-0.65, +8.21$] & 0.232576 \\
+GPT-2-XL & Q+A & 74 & 45 & $+4.52$ [$+0.15, +8.89$] & 0.162285 \\
+Pythia-6.9B & Q & 38 & 23 & $+4.20$ [$-1.16, +9.42$] & 0.232576 \\
+GPT-2-XL & Q & 56 & 37 & $+7.21$ [$+1.71, +14.06$] & 0.063192 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% Provenance: 12/out/arm12a_summary.json, h12a3_clustered_regressions.
+\paragraph{Predicting the accuracy difference.}
+Across 100 templates, three variants and five solvers we regress original minus variant correctness on one predictor at a time. We control for solver, change in log answer magnitude and change in question length. A positive predictor denotes a likelihood advantage for the original. For residuals we subtract Pythia's original advantage from the target's. We flip the signs of template-level score contributions under the restricted null after removing nuisance regressors, using common sign draws. Intervals use template bootstrap samples. No individual test passes the four-test correction.
+
+\begin{table}[htbp]
+\centering\small
+\caption{GSM-Symbolic regression coefficients in percentage points per nat per token, with 95\% intervals. Q is the question and Q+A includes its answer.}
+\begin{tabular}{@{}llrr@{}}
+\toprule
+Likelihood predictor & Text & Coefficient & Holm $p$ \\
+\midrule
+Pythia-6.9B & Q & $-6.284$ [$-18.073, +3.782$] & 0.720828 \\
+GPT-2-XL & Q & $-4.149$ [$-16.005, +6.634$] & 0.826518 \\
+Target residual & Q+A & $+13.530$ [$-2.929, +31.079$] & 0.492352 \\
+Target residual & Q & $+2.811$ [$-3.441, +9.969$] & 0.826518 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% Provenance: 12/out/arm12b_summary.json, models, reference_subtracted and temporal_era_shifts.
+\paragraph{Putnam-AXIOM.}
+All seven panels contain 100 originals and 300 variant rows. One template repeats a variant wording. We kept the original weighting. Both reference corpora predate the later exams. We score the question or the question with the reference solution up to 1,024 tokens. Only the two references and two text choices on the 13 later problems enter the four-test family. Exact two-sided sign flips enumerate all 8,192 patterns. The five target residual tests form a separate family.
+
+\begin{table}[htbp]
+\centering\footnotesize
+\caption{Original minus variant negative log likelihood, in nats per token. Negative values favor originals. The last column uses 13 problems from 2021 and 2023.}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Model & All 100, Q & All 100, Q+A & Later 13, Q+A \\
+\midrule
+GPT-2-XL & $-0.1949$ [$-0.2377, -0.1532$] & $-0.0753$ [$-0.0918, -0.0608$] & $-0.1068$ [$-0.1455, -0.0678$] \\
+Pythia-6.9B & $-0.2785$ [$-0.3296, -0.2295$] & $-0.0963$ [$-0.1133, -0.0812$] & $-0.1510$ [$-0.1993, -0.1042$] \\
+Qwen3-8B-Base & $-0.5058$ [$-0.5822, -0.4337$] & $-0.1248$ [$-0.1461, -0.1050$] & $-0.1965$ [$-0.2659, -0.1316$] \\
+Qwen3-14B & $-0.3421$ [$-0.4073, -0.2792$] & $-0.0779$ [$-0.0937, -0.0629$] & $-0.1355$ [$-0.1810, -0.0895$] \\
+Llama-3.1-8B-Inst. & $-0.2821$ [$-0.3333, -0.2317$] & $-0.0905$ [$-0.1077, -0.0749$] & $-0.1067$ [$-0.1393, -0.0745$] \\
+DeepSeek-Math-7B-Inst. & $-0.3593$ [$-0.4185, -0.3023$] & $-0.0929$ [$-0.1099, -0.0766$] & $-0.1495$ [$-0.1895, -0.1105$] \\
+Mistral-7B-Inst.-v0.2 & $-0.3296$ [$-0.3779, -0.2840$] & $-0.0975$ [$-0.1123, -0.0831$] & $-0.1507$ [$-0.2023, -0.1078$] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering\small
+\caption{Later-exam likelihood tests (top) and target residuals relative to Pythia across all templates (bottom). Each block has its own Holm correction.}
+\begin{tabular}{@{}llrr@{}}
+\toprule
+Model & Text & Difference (95\% interval) & Holm $p$ \\
+\midrule
+GPT-2-XL & Q & $-0.3094$ [$-0.4304, -0.1936$] & 0.002931 \\
+GPT-2-XL & Q+A & $-0.1068$ [$-0.1455, -0.0678$] & 0.002931 \\
+Pythia-6.9B & Q & $-0.4292$ [$-0.5771, -0.2788$] & 0.002931 \\
+Pythia-6.9B & Q+A & $-0.1510$ [$-0.1993, -0.1042$] & 0.000976 \\
+\midrule
+Qwen3-8B-Base & Q+A & $-0.0285$ [$-0.0441, -0.0137$] & 0.000500 \\
+Qwen3-14B & Q+A & $+0.0184$ [$+0.0047, +0.0333$] & 0.042396 \\
+Llama-3.1-8B-Inst. & Q+A & $+0.0058$ [$-0.0037, +0.0151$] & 0.702231 \\
+DeepSeek-Math-7B-Inst. & Q+A & $+0.0034$ [$-0.0077, +0.0153$] & 1.000000 \\
+Mistral-7B-Inst.-v0.2 & Q+A & $-0.0012$ [$-0.0143, +0.0127$] & 1.000000 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+We compare 85 problems from 2019 or earlier with the 13 later problems. The two from 2020 enter only the full sample. For Q+A the earlier minus later difference in the mean residual across five targets is $-0.0048$ [$-0.0264, +0.0170$] (10,000 era-label permutations, unadjusted $p=0.743226$). The reference gaps alone shift by $+0.0350$ [$-0.0071, +0.0776$] for GPT-2-XL and $+0.0632$ [$+0.0142, +0.1146$] for Pythia. These unadjusted comparisons mix date with topic and style.
+
+\paragraph{Deviations and network access.}
+The initial reduced-precision runner allowed a difference below 0.015 nats/token on ten batched versus individual scores. Six Putnam panels exceeded the registered $10^{-4}$ tolerance. The Qwen3-8B GSM likelihood attempt failed before writing. We retained GPT-2-XL and repeated only those seven failed panels in single precision with the original tolerance. These are amended analyses. The prior runs specified no internet, but independent enforcement was not recorded. Recovery used local weights and blocked network sockets. The fresh Codex runner did not pin the backend model version. One inherited Study~11 rating used a shortened response.
+
+\clearpage
+\section{Can the same decisions reverse both estimates?}
+\label{app:bounds}
+% Provenance: 13/results.md and 14/bounds.json. Exact optimization on the fixed Study 12C records.
+\paragraph{Why the first analysis stopped.}
+Study~13 required consistent raw votes on repeated content. In the initial batch, three of 27 repeated triples received conflicting votes. In grader order Gemini, Codex, Grok, the pairs were $(0,0,1)$ and $(0,0,0)$, $(0,0,0)$ and $(0,0,1)$, and $(1,1,0)$ and $(0,1,0)$. Only the last pair changed majority. We stopped before estimating bounds. Study~14 fixed the treatment of disagreements in a separate plan after seeing these conflicts. Both plans use existing records, with no new model calls or human ratings. We performed the analysis with no internet.
+
+\paragraph{Units.}
+The 309 non-control packets represent 282 distinct triples. The two Qwen3-8B panels use 202 of these packets for 175 distinct audited triples, including all 27 repeats. At 2,048 tokens, 105 of 225 grades came from the audit and 120 from symbolic scoring. At 4,096 tokens these counts were 118 and 107. We reproduce the Study~12 rule by choosing the lowest initial packet identifier per triple before applying the additional and replacement grades. This leaves 28 triples with a split vote. Using all votes adds one more. An audited triple is uncertain whenever at least one eligible vote differs from another. We leave all other grades fixed. This cannot detect shared mistakes.
+
+\paragraph{Exact bounds.}
+Let $k$ index a distinct triple of question, generator reference and full response. For each comparison and budget $b$, sum the weights of all occurrences of $k$ to obtain $w_{bk}$. An original carries $+3$, a renamed response $-3$, and each matched response $-1$ in its respective comparison. With $y_k$ the baseline binary grade and $z_k$ indicating a change, the gap in percentage points is
+\[
+ D_b(z) = \frac{100}{135}\sum_k w_{bk}\big[y_k + (1-2y_k)z_k\big].
+\]
+Set $z_k=0$ for fixed grades. Taking the smaller or larger contribution for each remaining key gives the marginal extrema. For joint thresholds, keep the minimum number of changes reaching each pair of integer sums. Starting from the baseline sums, each key either leaves the pair unchanged or adds $(1-2y_k)(w_{2048,k},w_{4096,k})$ at cost one. A shared decision therefore cannot change one copy while leaving another unaffected. We also enumerate all assignments for the renaming comparison and each marginal range.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Exact sensitivity ranges in percentage points. The majority estimate and both grade-only ranges use all 45 generators. The last column also varies eligibility. These are finite-panel extrema, without sampling intervals or significance tests.}
+\label{tab:bounds}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Comparison & Tokens & Majority & Selected votes & All votes & Eligibility varies \\
+\midrule
+Renamed & 2,048 & $+2.22$ & $[0.00, +11.11]$ & $[-2.22, +11.11]$ & $[-12.50, +11.54]$ \\
+Renamed & 4,096 & $+2.22$ & $[0.00, +11.11]$ & $[-2.22, +11.11]$ & $[-12.50, +11.54]$ \\
+Matched & 2,048 & $+8.15$ & $[+2.96, +19.26]$ & $[+2.96, +19.26]$ & $[-5.33, +19.23]$ \\
+Matched & 4,096 & $+7.41$ & $[+2.96, +17.78]$ & $[+2.96, +17.78]$ & $[-6.67, +17.95]$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Joint reversals and inclusion.}
+For renaming, one change reaches $(0,0)$ and two reach $(-3,-3)$ in integer units. Under the selected votes alone, a tie is possible but reversal is impossible. For matching, 26 distinct keys matter across budgets and the smallest numerator at either budget is four. These conclusions condition on all generators being eligible. To vary eligibility, we remove a known duplicate, retain 22 generators with three valid-reference votes and allow any subset of the ten with one or two votes. We exclude those with no valid vote. No disputed key spans generators. At each subset size we take the smallest individual minima or the largest maxima of the optional generators and optimize the resulting mean across sizes. Both voting rules yield the same eligibility ranges. Inclusion refers to the original reference alone. Independent verification of the variants remains necessary.

@@ -1,0 +1,32 @@
+%% title: Joint sensitivity to disputed grades (12-30-2026)
+%% result-date: 12-30-2026
+%% result-time: 21:33
+%% experiment: 14_repeated_vote_sensitivity_start_30Dec2026
+%% headline: Two decisions can reverse both renaming gaps. The matched gap remains positive on the fixed panel.
+
+\subsection*{How many decisions change the conclusion?}
+As of 12-30-2026, Qwen3-8B solved 27/45 originals and 26/45 renamed problems under Study 12 majority grading at both 2,048 and 4,096 tokens. It solved 70/135 and 71/135 matched variants. The 309 non-control packets contain 282 distinct triples, including 27 repeats. The two runs use 175 distinct audited triples. Retaining every eligible vote makes 29 triples disputed, versus 28 with the previously selected packet alone.
+
+\begin{center}
+\includegraphics[width=.76\linewidth]{../fig3_adjudication.pdf}
+\end{center}
+The gray bars are 95\% generator bootstrap intervals from Study 12. Teal and orange bars are exact extrema for the saved responses, without sampling intervals or $p$-values. In percentage points the corresponding bounds are
+
+\FitWidth{\begin{tabular}{lrrrr}
+\toprule
+Comparison & Tokens & Majority & All disputed grades & Grades and inclusion\\
+\midrule
+Renamed & 2,048 & $+2.22$ & $[-2.22,+11.11]$ & $[-12.50,+11.54]$\\
+Renamed & 4,096 & $+2.22$ & $[-2.22,+11.11]$ & $[-12.50,+11.54]$\\
+Matched & 2,048 & $+8.15$ & $[+2.96,+19.26]$ & $[-5.33,+19.23]$\\
+Matched & 4,096 & $+7.41$ & $[+2.96,+17.78]$ & $[-6.67,+17.95]$\\
+\bottomrule
+\end{tabular}}
+
+Each distinct answer gets one decision across both token limits. One change can give two ties on renaming. Two can reverse both gaps. Using only the selected packet limits the range to $[0,+11.11]$ for renaming and leaves matching unchanged. For the last column, we removed the known duplicate and varied inclusion of ten disputed generators alongside 22 unanimously accepted references. Both voting rules give these same eligibility ranges. Unanimous and symbolic scores may themselves be wrong.
+
+\subsection*{Scope and follow-up}
+We locked the analysis at \texttt{05d09ca} after observing Study 13's conflicts. Dynamic programming and independent enumeration agree. The unassigned pool contains 29 disputed responses, 29 masking responses and 45 references. No human data, no internet, \$0.00 paid spend.
+
+\href{https://github.com/brando90/MathNet-large-scale-Mathematics-Dataset-for-Machine-Learning/blob/main/experiments/14_repeated_vote_sensitivity_start_30Dec2026/results.md}{Study 14 results and replay instructions} $\cdot$
+\href{https://docs.google.com/document/d/1_DgUgqdpSC1Trx12VKFXmt2_DCp7RyLPWgNURRr5Gk4/edit}{Companion document}.

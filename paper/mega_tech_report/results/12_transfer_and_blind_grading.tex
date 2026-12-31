@@ -1,0 +1,45 @@
+%% title: Numeric accuracy, temporal controls and blind grading (12-29-2026)
+%% result-date: 12-29-2026
+%% result-time: 15:34
+%% experiment: 12_gsmsym_accuracy_putnam_transfer_and_3family_audit_start_29Dec2026
+%% headline: GSM originals lead by 5.87 points across five models. No reference-conditioned test or primary MathNet blind contrast survives Holm correction.
+
+\subsection*{What changes when we regenerate a problem?}
+As of 12-30-2026, the five primary solvers answered 374/500 original GSM8K questions and 1,034/1,500 GSM-Symbolic variants correctly. The difference was $+5.87$ percentage points (95\% interval $+2.40$ to $+9.67$). Llama-3.1-8B-Instruct alone passed Holm correction across models. It answered 81/100 originals and 211/300 variants correctly. Its advantage fell from 10.67 points to 6.67 with the more permissive parser.
+
+\FitWidth{\begin{tabular}{lrrrl}
+\toprule
+Reference and text & Pairs & Templates & Gap in points (95\% interval) & Adjusted $p$\\
+\midrule
+Pythia, question and answer &70&41& $+3.74$ [$-0.65,+8.21$] & 0.233\\
+GPT-2-XL, question and answer &74&45& $+4.52$ [$+0.15,+8.89$] & 0.162\\
+Pythia, question &38&23& $+4.20$ [$-1.16,+9.42$] & 0.233\\
+GPT-2-XL, question &56&37& $+7.21$ [$+1.71,+14.06$] & 0.063\\
+\bottomrule
+\end{tabular}}
+
+Each row restricts the comparison to variants at least as likely as the original under the reference. None passes correction. Two marginal intervals exclude zero. The preregistered rules distinguish neither persistence nor disappearance of the accuracy gap.
+
+\subsection*{Do independent graders change the MathNet result?}
+For Qwen3-8B at 2,048 and 4,096 tokens, majority grading of audited responses and symbolic grading elsewhere yield 27/45 originals and 26/45 renamed problems correct ($+2.22$ points, $[-11.11,+15.61]$). Matched scores are 70/135 and 71/135 ($+8.15$ and $+7.41$ points for originals). None of the four tests passes Holm correction. Three automated auditors rated 45 references and 309 non-control packets (Fleiss' $\kappa=0.6715$ and 0.7235 respectively). They agreed on 22 valid, nonduplicate references. Replacing five grades leaves 0/30 control grades in the analysis. Agreement cannot establish human validity.
+\subsection*{Do reference models favor originals from later exams?}
+All seven Putnam-AXIOM panels passed the registered numerical check after recovery (2,800 rows, maximum discrepancy 0.000003 nats per token). Of 100 problems with three variant rows each, 13 came from exams held after the reference corpora were assembled. Both references prefer the originals on average. Exact two-sided sign flips across those 13 templates give the following results after Holm correction. Negative differences favor originals.
+
+\FitWidth{\begin{tabular}{llrr}
+\toprule
+Model & Text & Difference in nats per token (95\% interval) & Holm $p$\\
+\midrule
+GPT-2-XL & Question & $-0.3094$ [$-0.4304,-0.1936$] & 0.002931\\
+GPT-2-XL & Question and answer & $-0.1068$ [$-0.1455,-0.0678$] & 0.002931\\
+Pythia-6.9B & Question & $-0.4292$ [$-0.5771,-0.2788$] & 0.002931\\
+Pythia-6.9B & Question and answer & $-0.1510$ [$-0.1993,-0.1042$] & 0.000976\\
+\bottomrule
+\end{tabular}}
+
+On all 100 problems, the question-and-answer gap after subtracting Pythia's gap is negative for Qwen3-8B-Base and positive for Qwen3-14B after correction. The other three tests are inconclusive. For the mean residual across five targets, 85 earlier problems minus 13 later ones gives $-0.0048$ [$-0.0264,+0.0170$] nats per token (unadjusted permutation $p=0.743226$). The two problems from 2020 enter the overall comparison only. Exam dates do not exclude earlier versions.
+\subsection*{Methods and limits}
+The repository lock (\texttt{5304ef9}) preceded the new observations. The amendment (\texttt{9a946a2}) preceded the recovery. The initial bfloat16 runner accepted errors up to 0.015 nats per token. Six Putnam panels missed the registered $10^{-4}$ threshold. The Qwen3-8B GSM likelihood attempt also failed. We preserved the first outputs and used float32 on local CPU workers for these seven panels. Original runs specified no internet, with independent enforcement not recorded. Recovery blocked network access. Paid API spend was \$0.00.
+
+We bootstrapped templates 10,000 times and used two-sided sign flips with Holm correction within each primary family. The manuscript appendix lists model settings, denominators and sensitivity estimates.
+\href{https://github.com/brando90/MathNet-large-scale-Mathematics-Dataset-for-Machine-Learning/blob/main/experiments/12_gsmsym_accuracy_putnam_transfer_and_3family_audit_start_29Dec2026/results.md}{Results and reproducibility record} $\cdot$
+\href{https://docs.google.com/document/d/1_DgUgqdpSC1Trx12VKFXmt2_DCp7RyLPWgNURRr5Gk4/edit}{Companion document}.

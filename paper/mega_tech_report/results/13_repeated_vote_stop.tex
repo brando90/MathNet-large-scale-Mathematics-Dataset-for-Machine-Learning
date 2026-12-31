@@ -1,0 +1,25 @@
+%% title: Repeated votes and the stopped analysis (12-30-2026)
+%% result-date: 12-30-2026
+%% result-time: 21:32
+%% experiment: 13_blind_adjudication_bounds_start_30Dec2026
+%% headline: Three repeated responses drew inconsistent votes. One majority changed. The analysis stopped before estimation.
+
+\subsection*{Why the first analysis stopped}
+As of 12-30-2026, Study 13 has no sensitivity estimates. We had planned to vary the disputed grades while requiring that repeated copies of a question, reference and response have the same underlying votes. This check failed before estimation. Three initial packet pairs disagreed. All appear in both Qwen3-8B runs. The table records mathematical-correctness votes in order from Gemini, Codex and Grok.
+
+\begin{tabular}{llll}
+\toprule
+Packet IDs & First votes & Second votes & Majority change\\
+\midrule
+0025 and 0119 & 0, 0, 1 & 0, 0, 0 & No\\
+0059 and 0162 & 0, 0, 0 & 0, 0, 1 & No\\
+0050 and 0250 & 1, 1, 0 & 0, 1, 0 & Yes\\
+\bottomrule
+\end{tabular}
+
+Study 12 chose the initial packet with the lowest identifier for each triple. That procedure gives consistent assigned grades across budgets even when the same grader changes its vote. The distinction matters because a repeated answer may appear unanimous when only the first packet is retained.
+
+\subsection*{Provenance}
+The plan at \texttt{06477b3} used existing data. The stop at \texttt{f56856a} preceded the new plan in Study 14. No internet, no new calls, no human judgments, \$0.00 paid spend. This consistency check has no sampling interval or $p$-value.
+
+\href{https://github.com/brando90/MathNet-large-scale-Mathematics-Dataset-for-Machine-Learning/blob/main/experiments/13_blind_adjudication_bounds_start_30Dec2026/results.md}{Study 13 record and reproduction command}.

@@ -1,11 +1,7 @@
 \begin{abstract}
-Original-versus-regeneration accuracy and likelihood gaps on program-generated mathematics benchmarks are widely interpreted as evidence of pretraining data contamination.
-Through a sequential eleven-study methodological audit on MathNet (45 digit-count-matched textbook math and physics generators; seven studies separately pre-registered) and an external replication on GSM-Symbolic (100 GSM8K originals and 300 symbolic regenerations), we show that raw original-versus-regeneration gaps frequently fail to identify memorization.
-First, on MathNet, all seven evaluated open-weight language models assign substantially lower negative log-likelihood (NLL) to original problems than to matched regenerations---including independent-corpus reference models Pythia-6.9B ($-0.3661$ nats/token) and GPT-2-XL ($-0.2665$)---while zero of 45 originals appear verbatim in five Infini-gram corpora or 8.01M OpenWebText documents.
-Second, repairing all 45 isomorphic perturbations (\texttt{ISO\_v2}) and conducting a strictly condition-blinded, content-hash-unified dual-family frontier audit (334 packets, $\kappa=0.769$ on reference match, $\kappa=0.760$ on mathematical correctness) collapses Qwen3-8B's remaining \texttt{ORIG $-$ ISO\_v2} accuracy gap from $+13.33$ [$+4.44, +24.44$] percentage points (pp) to $+2.22$ [$-11.11, +15.61$] pp identically at both 2,048 and 4,096 tokens ($-4.55$ [$-18.18, +9.09$] pp on 22 unanimously clean generators, where \texttt{ORIG $-$ MATCHED} shrinks to $+3.03$ [$+0.00, +7.58$] pp) while uncovering 14/45 unanimously defective or ambiguous legacy references.
-Third, controlled-exposure low-rank adaptation (LoRA) calibration separating MathNet originals from synthetic matched originals quantifies how MathNet's $-0.3996$ nats/token naturalness floor matches four epochs of LoRA exposure ($-0.3614$; paired difference $-0.0382$ [$-0.1172, +0.0421$]) and is only significantly exceeded at eight epochs ($-0.7452$).
-Fourth, on GSM-Symbolic, reference models trained exclusively on pre-GSM8K text---GPT-2-XL (released 2019; question $-0.1748$, Q+A $-0.0931$) and Pythia-6.9B (trained on the 2020 Pile; question $-0.2268$, Q+A $-0.0918$)---exhibit large raw original-versus-regeneration NLL gaps, leaving 0/5 post-2021 target models significantly negative on Q+A reference-subtracted residuals (while revealing question-only and per-character reference sensitivity).
-Credible contamination audits on generator benchmarks therefore require pre-release reference controls, exposure calibration, and audited grading and references.
+A model that solves a published problem more often than its regenerated variants may have seen it in training. Can the gap identify that exposure?
+We examine three mathematical benchmarks. On 45 MathNet generators, changing the grader reduces Qwen3-8B's advantage over renamed problems from $13.33$ to $2.22$ percentage points (95\% interval $-11.11$ to $+15.61$). Two disputed decisions can reverse the remaining advantage at both token limits. On GSM-Symbolic, five solvers answer 374/500 originals and 1,034/1,500 variants correctly, a gap of $5.87$ points ($2.40$ to $9.67$). On 13 Putnam problems from exams that postdate two reference corpora, both older models assign higher average likelihood to the originals.
+Deliberate training exposure produces large gaps, but grading and wording can also change these measurements. We give an audit procedure that separates these sources of uncertainty.
 \end{abstract}
 
 \section{Introduction}
@@ -16,30 +12,9 @@ When a model scores higher or achieves lower negative log-likelihood (NLL) on or
 Yet original problems written by humans and regenerations emitted by a template program differ systematically in numeric magnitudes, canonical variable names, phrasing naturalness, token length, and even reference-answer validity.
 Without isolating these confounds, original-versus-regeneration comparisons risk mistaking surface naturalness or grading artifacts for pretraining recall.
 
-We investigate this identification problem through a sequential eleven-study audit centered on MathNet~\citep{mathnet2017}---a 2017 Python generator library of 128 undergraduate mathematics and physics templates (with Protocols separately committed before evaluation in Studies~02--06, 10, and~11; Appendix~\ref{app:ledger})---and test external generality on GSM-Symbolic~\citep{mirzadeh2024}.
-On MathNet, an initial open-weight evaluation (Study~01) produced striking $+11.3$ to $+27.1$ percentage-point (pp) accuracy gaps favoring originals across five open-weight models, and a digit-count-matched follow-up (Study~05) met its own pre-registered recall criterion on Qwen3-8B and Qwen3-14B.
-Systematic adversarial controls across Studies~06--11 progressively dismantled that naive reading.
+We study MathNet~\citep{mathnet2017}, a library of 128 undergraduate mathematics and physics generators released in 2017. Five open-weight models initially showed original-wording advantages of $+11.3$ to $+27.1$ percentage points (pp). Two Qwen3 models even met our first criterion for recall after we matched the number of digits. Those results motivated the later controls. Appendix~\ref{app:ledger} records which plans preceded data collection and where the evidence changed our design.
 
-Our work makes four methodological contributions:
-\begin{enumerate}
-\item \textbf{Multi-family likelihood--accuracy dissociation on MathNet (Studies~05--10).}
-In single-process same-pass scoring across seven models, all five target LLMs (Qwen3-8B-Base, Qwen3-14B, Llama-3.1-8B-Instruct, DeepSeek-Math-7B-Instruct, Mistral-7B-Instruct-v0.2) and both independent-corpus reference models (Pythia-6.9B, GPT-2-XL) assign $-0.2665$ to $-0.4624$ nats/token lower NLL to MathNet originals than to matched regenerations, despite 0/45 exact full-question copies in five Infini-gram corpora and 8.01M OpenWebText documents.
-Repaired isomorphic variable-renaming perturbations (\texttt{ISO\_v2}, 45/45 validated) account for $21.8$--$31.7\%$ of target NLL gaps, while Pythia-6.9B subtraction shrinks per-token gaps by $79.2$--$98.8\%$ (yet remains reference- and normalization-dependent).
-Meanwhile, pooled non-Qwen accuracy gaps are compatible with zero ($+1.73$ [$-5.43, +9.14$] pp), and Qwen3-14B drops to $+0.00$ [$-8.15, +8.89$] pp under a unified non-thinking prompt.
-
-\item \textbf{Condition-blinded, content-hash-unified dual-family reference and grading audit (Study~11, Arm~11A).}
-Auditing all 45 matched generators independently with two frontier families (Gemini Carbon High and OpenAI Codex GPT-6.3-Astra) flags 14/45 ($31.1\%$) unanimously defective or ambiguous legacy references.
-Across 334 strictly condition-blinded full-response grading packets ($\kappa=0.7689$ on reference equivalence, $\kappa=0.7596$ on mathematical correctness; 0/135 byte-identical contradictions across 2,048- and 4,096-token budgets), Study~10's sole remaining \texttt{ORIG $-$ ISO\_v2} gap on Qwen3-8B ($+13.33$ [$+4.44, +24.44$] pp under \texttt{HYB2\_phi4}) collapses to $+2.22$ [$-11.11, +15.61$] pp identically at both budgets ($-4.55$ [$-18.18, +9.09$] pp on the 22 unanimously valid, non-duplicate generators).
-On all 45 generators, Qwen3-8B \texttt{ORIG $-$ MATCHED} is policy-dependent ($+11.11$ pp under strict intersection vs $+5.19$ [$-4.44, +15.56$] under Codex and $+7.41$ [$-2.96, +18.52$] under union at 4,096 tokens) and shrinks to $+3.03$ [$+0.00, +7.58$] pp on the 22 clean generators.
-
-\item \textbf{Controlled-exposure dose-response calibration (Study~11, Arm~11B).}
-Comparing LoRA fine-tuning doses $E \in \{0,1,2,4,8\}$ epochs on MathNet originals (\texttt{ORIG}) versus synthetic matched originals (\texttt{ORIG\_fresh}) quantifies MathNet's $-0.3996$ nats/token naturalness floor against controlled memorization (Section~\ref{sec:calib}).
-
-\item \textbf{External replication on GSM-Symbolic with pre-GSM8K reference corpora (Study~11, Arm~11C).}
-On 100 original GSM8K problems (released October~2021) paired with 300 GSM-Symbolic regenerations, reference models trained exclusively on pre-GSM8K text---GPT-2-XL (released 2019; question $\Delta\text{NLL}=-0.1748$, Q+A $-0.0931$) and Pythia-6.9B (released 2023, trained on the 2020 Pile; question $-0.2268$, Q+A $-0.0918$)---exhibit large negative raw NLL gaps despite contamination being temporally impossible; 0/5 post-2021 target models show significantly negative Q+A residuals under either reference (per-token or per-character), though question-only subtraction against GPT-2-XL exposes reference and scale sensitivity.
-\end{enumerate}
-
-\noindent Across both benchmarks, our evidence establishes a clear methodological conclusion: \emph{original-versus-regenerated gaps alone cannot identify pretraining memorization}, and even reference-subtracted likelihood diagnostics must be calibrated against reference choice, tokenization scale, and grading validity.
+We first measure what deliberate exposure does to a model's answers. We then hold those answers fixed and ask how few grading decisions could change the sign of a gap. Finally, we test a prediction on GSM-Symbolic and Putnam-AXIOM. If exposure to a particular release were necessary for a likelihood advantage, models trained on earlier text should lack that advantage. We use \emph{naturalness} for the relative likelihood assigned by a reference model. This quantity also depends on length, tokenization and subject matter.
 
 \section{Benchmark Setup and Deliberate-Exposure Positive Controls}
 \label{sec:setup}
@@ -50,7 +25,7 @@ Our census (Study~02; Appendix~\ref{app:legacy}) found 98 of 128 legacy modules 
 Because initial open-weight evaluation on all 98 generators (Study~01; $+11.3$ to $+27.1$ pp gaps) was heavily confounded by smaller original numbers ($81\%$ of originals $\le 10$ vs $26\%$ of regenerations) and differential thinking-mode truncation, Study~05 constructed a digit-count-matched subset of \textbf{45 generators} having at least three regenerations matching the original's count of numbers and per-position integer digit counts (45 originals, 442 matched regenerations; Studies~09--11 evaluate 3 matched items per generator, $n=135$, for accuracy and all 442 for NLL).
 All accuracy and NLL gaps are reported as \texttt{ORIG $-$ comparison}.
 Studies~08--11 (and the Study~05 grader recomputation in Appendix~\ref{app:graders}) use equal-weighted generator-paired percentile bootstraps ($B=10{,}000$, seed~42) unless explicitly labeled ratio-of-sums; historical Studies~01 and~03--07 used $B=2{,}000$ draws.
-All model evaluations ran offline without internet access.
+We specified no internet for evaluation. Earlier runs lack independent enforcement records. We blocked network access during numerical recovery and the new sensitivity analysis. Corpus searches were separate.
 
 \paragraph{Positive controls confirm sensitivity to heavy memorization (Studies~04, 05).}
 Before diagnosing confounds, we verified that original-versus-regeneration gaps cleanly detect deliberate exposure.
@@ -105,21 +80,21 @@ Table~\ref{tab:mathnet_nll} and Figure~\ref{fig:fig1}(a) show four key findings:
 (1)~\emph{Raw NLL gaps are corpus-general:} Pythia-6.9B ($-0.3661$) and GPT-2-XL ($-0.2665$) closely match target-model raw NLL gaps ($-0.3395$ to $-0.4624$), despite 0/45 exact full-question hits across five Infini-gram indexes (Pile-train, Pile-val, RedPajama, Dolma-v1.7, C4-train; 9,825/9,825 valid queries) and 8,013,769 OpenWebText documents (Appendix~\ref{app:exp10_details}).
 (2)~\emph{Surface renaming explains only part of NLL:} \texttt{ORIG $-$ ISO\_v2} is negative on every model (including Pythia $-0.1174$), accounting for $21.8$--$31.7\%$ of target \texttt{ORIG $-$ MATCHED} NLL gaps.
 (3)~\emph{Reference subtraction is reference- and scale-dependent:} subtracting Pythia-6.9B eliminates $79.2$--$98.8\%$ of the per-token gap (4/5 CIs include zero), but subtracting GPT-2-XL leaves 4/5 targets strictly negative ($-0.0731$ to $-0.1959$), and normalizing per character leaves 5/5 targets strictly negative under Pythia-6.9B (Table~\ref{tab:mathnet_nll}).
-(4)~\emph{Accuracy largely vanishes outside Qwen3-8B:} under primary grader \texttt{HYB2\_phi4} (\texttt{S2} else Phi-4), pooled non-Qwen \texttt{ORIG $-$ MATCHED} is $+1.73$ [$-5.43, +9.14$] pp (clean refs $+0.99$ [$-6.42, +8.64$]), and Qwen3-14B drops to $+0.00$ [$-8.15, +8.89$] pp (\texttt{ORIG $-$ ISO\_v2} $-2.22$ [$-11.11, +4.44$] pp).
+(4)~\emph{Accuracy gaps vary by solver:} under primary grader \texttt{HYB2\_phi4} (\texttt{S2} else Phi-4), pooled non-Qwen \texttt{ORIG $-$ MATCHED} is $+1.73$ [$-5.43, +9.14$] pp (clean refs $+0.99$ [$-6.42, +8.64$]), and Qwen3-14B drops to $+0.00$ [$-8.15, +8.89$] pp (\texttt{ORIG $-$ ISO\_v2} $-2.22$ [$-11.11, +4.44$] pp).
 Only Qwen3-8B retained significant \texttt{HYB2\_phi4} gaps in Study~10: $+11.11$ [$+2.22, +20.74$] pp (\texttt{ORIG $-$ MATCHED}) and $+13.33$ [$+4.44, +24.44$] pp (\texttt{ORIG $-$ ISO\_v2}), alongside 7/135 matched length stops (a 4,096-token fallback lacked Phi-4 grades).
 Independent QA noted that Study~10's locked mechanical label (\texttt{naturalness\_and\_\allowbreak surface\_confound\_\allowbreak dominant}) overclaimed through permissive null branches, yielding a post-QA reading of \texttt{mixed\_or\_family\_\allowbreak specific\_signal}---and isolating Qwen3-8B's grading validity as the decisive open question.
 
-\section{Condition-Blinded Reference and Grading Audit (Study 11, Arm 11A)}
+\section{What changes when the grader changes?}
 \label{sec:arm11a}
 
 Inspecting Study~10's Qwen3-8B grades revealed a striking asymmetry: on SymPy-verified rows (\texttt{S2=True}), Qwen3-8B scored 21/45 on \texttt{ORIG} versus 19/45 on \texttt{ISO\_v2} ($+4.44$ pp), whereas on SymPy-abstained rows (\texttt{S2=None}), Phi-4 credited 4/10 \texttt{ORIG} rows versus \textbf{0/15} \texttt{ISO\_v2} rows ($+8.89$ pp---two-thirds of the entire $+13.33$ pp gap), while spot checks had already caught Phi-4 false positives on originals and a last-\verb|\boxed{}| extraction failure on multipart \texttt{ISO\_v2} answers.
 
 \paragraph{Pre-registered blind audit protocol and uniform completion.}
-Before scoring any row, we froze two strictly isolated tasks in Study~11 (\texttt{PROTOCOL.md}\ifanonymous{}, locked prior to evaluation\else{}, commit \texttt{91946d3}\fi) evaluated independently by two frontier model families with web search disabled and no repository context: Gemini Carbon High (\texttt{AGY}) and OpenAI Codex GPT-6.3-Astra (\texttt{CDX}).
+Before scoring any row, we froze two strictly isolated tasks in Study~11 (\texttt{PROTOCOL.md}\ifanonymous{}, locked prior to evaluation\else{}, commit \texttt{91946d3}\fi) evaluated independently by two frontier model families with web search disabled and no repository context: Gemini Carbon High (\texttt{AGY}) and OpenAI Codex (\texttt{CDX}).
 (1)~\emph{Exhaustive reference audit (45/45 generators):} both families audited every original problem--reference pair from first principles into \texttt{VALID}, \texttt{REF\_ERROR}, or \texttt{AMBIGUOUS\_OR\_DUP}.
-(2)~\emph{Condition-blinded full-response grading (334 packets total):} an initial pass of 272 shuffled packets pooled all 84 non-unanimous or SymPy-abstained rows of \texttt{qwen3-8b} (2,048 tokens), all 89 such rows of \texttt{qwen3-14b} (2,048 tokens), all 69 \texttt{S2=None} rows of \texttt{qwen3-8b} \texttt{fallback4096}, plus 30 stratified unanimous (\texttt{S2 == J2}) control rows from \texttt{qwen3-8b} (held strictly separate as a false-consensus diagnostic so unequal condition sampling cannot bias main estimators).
+(2)~\emph{Condition-blinded full-response grading (334 packets total):} an initial pass of 272 shuffled packets pooled all 84 non-unanimous or SymPy-abstained rows of \texttt{qwen3-8b} (2,048 tokens), all 89 such rows of \texttt{qwen3-14b} (2,048 tokens), all 69 \texttt{S2=None} rows of \texttt{qwen3-8b} \texttt{fallback4096}, plus 30 stratified unanimous (\texttt{S2 == J2}) control rows from \texttt{qwen3-8b} (five of these grades also entered the exhaustive reference-error audit in Study~11).
 To guarantee complete coverage across buggy references and uniform grading across budgets, a 62-packet blinded completion pass audited all remaining unaudited rows on all 7 unanimous \texttt{REF\_ERROR} generators across all three runs ($105/105$ rows audited, inclusion probability $1.0$; 5 rows already graded blindly in the initial pass were reused by content hash, while all 30 \texttt{unanimous\_ctrl} packets remain strictly excluded on the 38 non-\texttt{REF\_ERROR} generators) plus 100\% of changed \texttt{fallback4096} \texttt{S2=False} rows (all $\le 5{,}000$ chars; one initial-pass response of $12{,}448$ chars underwent middle truncation in the Codex batch script; Appendix~\ref{app:ledger}).
-All audited grades are keyed by exact SHA-256 of \texttt{(question, reference, response)}, guaranteeing \textbf{0/135 byte-identical contradictions} between the 2,048- and 4,096-token Qwen3-8B runs.
+Matching by question, reference and response gave the same assigned grade for all 135 identical answers across the two Qwen3-8B runs. We check the raw votes separately below.
 Each auditor scored two binary criteria: \texttt{matches\_ref} (equivalent to generator reference) and \texttt{math\_correct} (mathematically and physically correct for the stated question even if the reference is buggy).
 Because this is an \emph{automated} dual-family frontier audit rather than human ground truth, we report each family individually alongside their strict intersection (\texttt{AUDITED\_MATH}/\texttt{REF}), union (\texttt{OR\_MATH}), and \texttt{S2\_STRICT\_MATH} (overriding \texttt{S2} only on \texttt{S2=None} and \texttt{REF\_ERROR} generators) without manual overrides.
 
@@ -129,7 +104,7 @@ Both families \textbf{unanimously flagged 14/45 ($31.1\%$)} generators as defect
 Twenty-two generators were unanimously \texttt{VALID} and non-duplicate.
 
 \begin{table*}[t]
-\caption{Study~11 Arm~11A condition-blinded, content-hash-unified dual-family grading audit (334 packets total; $\kappa=0.7689$ on \texttt{matches\_ref}, $\kappa=0.7596$ on \texttt{math\_correct}; 0/135 byte-identical 2,048/4,096 contradictions; 30-row \texttt{S2 == J2} control diagnostic excluded from estimators). Equal-weighted generator bootstrap 95\% CIs (pp, $B=10{,}000$). \texttt{AUDITED\_CLEAN} restricts to the 22 unanimously valid, non-duplicate generators.}
+\caption{Study~11 Arm~11A condition-blinded, content-hash-unified dual-family grading audit (334 packets total; $\kappa=0.7689$ on \texttt{matches\_ref}, $\kappa=0.7596$ on \texttt{math\_correct}; 0/135 byte-identical 2,048/4,096 contradictions; five control grades reused on reference-error generators). Equal-weighted generator bootstrap 95\% CIs (pp, $B=10{,}000$). \texttt{AUDITED\_CLEAN} restricts to the 22 unanimously valid, non-duplicate generators.}
 \label{tab:arm11a}
 \centering\scriptsize
 \setlength{\tabcolsep}{4pt}
@@ -162,15 +137,37 @@ Run & Grader & ORIG (\%) & ISO\_v2 (\%) & MATCHED (\%) & \texttt{ORIG $-$ MATCHE
 \end{table*}
 
 \paragraph{Blind grading results: \texttt{ORIG $-$ ISO\_v2} collapses and \texttt{ORIG $-$ MATCHED} tracks reference defects.}
-Inter-rater agreement across all 334 blind packets was $91.92\%$ ($\kappa=0.7689$) on \texttt{matches\_ref} and $89.22\%$ ($\kappa=0.7596$) on \texttt{math\_correct} ($91.18\%$ / $\kappa=0.7756$ and $88.60\%$ / $\kappa=0.7487$ on the initial 272); on the excluded 30-row unanimous \texttt{S2 == J2} control diagnostic, both families agreed with \texttt{HYB2\_phi4} on $29/30$ for \texttt{matches\_ref} and $27/30$ for \texttt{math\_correct} (Appendix~\ref{app:exp11a}).
+Inter-rater agreement across all 334 blind packets was $91.92\%$ ($\kappa=0.7689$) on \texttt{matches\_ref} and $89.22\%$ ($\kappa=0.7596$) on \texttt{math\_correct} ($91.18\%$ / $\kappa=0.7756$ and $88.60\%$ / $\kappa=0.7487$ on the initial 272); on the 30-row unanimous \texttt{S2 == J2} control diagnostic, both families agreed with \texttt{HYB2\_phi4} on $29/30$ for \texttt{matches\_ref} and $27/30$ for \texttt{math\_correct} (Appendix~\ref{app:exp11a}).
 Table~\ref{tab:arm11a} establishes three decisive findings:
 (1)~\emph{Qwen3-8B \texttt{ORIG $-$ ISO\_v2} collapses identically at both budgets:} recovering Phi-4 false negatives, last-box extraction misses, and buggy-reference penalties lifts \texttt{ISO\_v2} from $42.22\%$ to $57.78\%$ (\texttt{AUDITED\_MATH}), collapsing \texttt{ORIG $-$ ISO\_v2} from $+13.33$ [$+4.44, +24.44$] pp to $+2.22$ [$-11.11, +15.61$] pp at both 2,048 and 4,096 tokens (identical under \texttt{S2\_STRICT\_MATH}; $+0.00$ under \texttt{CODEX\_MATH}; $+2.22$ under \texttt{AUDITED\_REF} and \texttt{OR\_MATH}; and $-4.55$ [$-18.18, +9.09$] pp on \texttt{AUDITED\_CLEAN}).
 (2)~\emph{Qwen3-8B \texttt{ORIG $-$ MATCHED} is policy-dependent and concentrates in defective generators:} on all 45 generators, strict intersection (\texttt{AUDITED\_MATH} and \texttt{S2\_STRICT\_MATH}) retains $+11.85$ [$+2.96, +22.22$] pp (2,048) and $+11.11$ [$+2.96, +20.74$] pp (4,096), whereas \texttt{CODEX\_MATH} ($+5.19$ [$-4.44, +15.56$]) and \texttt{OR\_MATH} ($+7.41$ [$-2.96, +18.52$]) both cross zero.
-Crucially, restricting to the 22 unanimously valid, non-duplicate generators shrinks \texttt{ORIG $-$ MATCHED} to $+4.55$ [$+0.00, +9.09$] pp (2,048) and $+3.03$ [$+0.00, +7.58$] pp (4,096), while \texttt{ISO\_v2} itself beats \texttt{MATCHED} by $+8.89$ [$-2.96, +20.74$] pp on all 45 generators ($+7.58$ on clean 22), confirming that the residual gap sits in parameter/reference difficulty rather than verbatim original-wording recall.
-(3)~\emph{Qwen3-14B remains null across all aggregators} ($-0.74$ [$-8.89, +7.41$] pp \texttt{O$-$M}, $+4.44$ [$-4.44, +13.33$] pp \texttt{O$-$I} under \texttt{AUDITED\_MATH}).
+Crucially, restricting to the 22 unanimously valid, non-duplicate generators shrinks \texttt{ORIG $-$ MATCHED} to $+4.55$ [$+0.00, +9.09$] pp (2,048) and $+3.03$ [$+0.00, +7.58$] pp (4,096), while \texttt{ISO\_v2} itself beats \texttt{MATCHED} by $+8.89$ [$-2.96, +20.74$] pp on all 45 generators ($+7.58$ on clean 22), consistent with sensitivity to the choice of generators. These comparisons cannot isolate a cause.
+(3)~\emph{Qwen3-14B estimates remain imprecise} ($-0.74$ [$-8.89, +7.41$] pp \texttt{O$-$M}, $+4.44$ [$-4.44, +13.33$] pp \texttt{O$-$I} under \texttt{AUDITED\_MATH}).
 Our pre-registered criterion \texttt{H11A} therefore returns \textbf{\texttt{qwen8b\_gap\_collapses\_under\_audit}}.
 
-\section{Exposure Calibration and External Transfer to GSM-Symbolic (Study 11, Arms 11B--11C)}
+\paragraph{Study~12 adds a third grader.}
+We added Grok to Gemini and Codex and replaced the five overlapping control grades with fresh blind ratings of the same content. None of the 30 diagnostic grades enters this analysis.
+Across 309 non-control packets, Fleiss' $\kappa$ for mathematical correctness was $0.7235$. We used the majority vote on audited rows and retained symbolic scores elsewhere (Appendix~\ref{app:study12}).
+For Qwen3-8B, the original advantage over renamed questions is $+2.22$ points at both budgets. Against matched variants it is $+8.15$ and $+7.41$ points. None of these four tests passes Holm correction. The intervals admit meaningful effects in either direction for the renamed comparison.
+
+% Provenance: Studies 12C and 14, arm12c_summary.json and bounds.json.
+\paragraph{Can two grading decisions change the conclusion?}
+The Qwen3-8B majority gap amounts to one more correct answer on the originals (27/45 versus 26/45). Our first sensitivity analysis stopped at its consistency check. Of 282 distinct question, reference and answer triples, 27 appeared twice. Three pairs received different votes, including one that changed majority. Reusing one grade per triple had hidden this instability.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{fig3_adjudication.pdf}
+\caption{Two sources of uncertainty in Qwen3-8B accuracy. The dot and gray interval summarize majority grading and its 95\% generator bootstrap interval. The other bars give exact ranges on saved responses as disputed grades change (teal) and as eligibility based on reference votes also changes (orange). A positive value favors originals. The matched comparison stays positive under grade changes alone even though its bootstrap interval spans zero.}
+\label{fig:adjudication}
+\end{figure*}
+
+Study~14 locked a new analysis after we observed these conflicts. For each disputed answer, we allow either binary grade and require the same choice at both token limits. All unanimous and symbolic grades stay fixed. Summing the signed contribution of each answer gives exact extrema. A joint search then finds the fewest changes that cross zero at both limits (Appendix~\ref{app:bounds}).
+
+With all votes considered, six decisions affect the renaming comparison. One change can erase the advantage at both limits. Two can reverse it to $-2.22$ points. Using only the packet selected by Study~12 permits a tie but rules out reversal. The difference comes from a repeated answer whose selected packet was unanimous.
+
+For digit-matched regeneration, even the least favorable assignments leave $+2.96$ points at each limit on all 45 generators. That lower bound falls below zero if we also vary which generators qualify based on disputed reference validity (Figure~\ref{fig:adjudication}). The two questions call for different checks. Resolving response grades alone cannot settle whether the underlying questions have reliable references.
+
+\section{Exposure Calibration and External Tests}
 \label{sec:calib}
 
 \begin{figure*}[t]
@@ -219,8 +216,8 @@ $E$ & Target set & Raw $\Delta\text{NLL}$ [95\% CI] & $M^{(\text{Pythia})}$ [95\
 
 \paragraph{Arm 11C: External replication on GSM-Symbolic with pre-GSM8K reference corpora.}
 A natural objection is that MathNet's naturalness confound might be an artifact of 2017 textbook generators rather than modern benchmarks.
-Arm~11C tests this directly on \texttt{apple/GSM-Symbolic}~\citep{mirzadeh2024}, pairing all 100 original GSM8K test problems~\citep{cobbe2021} (released October~2021) with 300 symbolic regenerations (3 deterministic variants per problem, seed~42; matched lengths: $241.4$ vs $243.9$ question characters, $250.0$ vs $256.6$ answer characters).
-Crucially, both reference models were trained exclusively on pre-GSM8K corpora: \textbf{GPT-2-XL} (strictly pre-GSM8K release in 2019, trained on WebText) and \textbf{Pythia-6.9B} (released 2023, trained exclusively on the 2020 Pile corpus), making GSM8K pretraining exposure \emph{temporally impossible}.
+Arm~11C tests this directly on \texttt{apple/GSM-Symbolic}~\citep{mirzadeh2024}, pairing the 100 GSM8K test problems selected for GSM-Symbolic~\citep{cobbe2021} (released October~2021) with 300 symbolic regenerations (3 deterministic variants per problem, seed~42; matched lengths: $241.4$ vs $243.9$ question characters, $250.0$ vs $256.6$ answer characters).
+WebText, used for GPT-2-XL, and the Pile, used for Pythia-6.9B, predate the GSM8K release. This timing rules out access to that release through those corpora. Earlier copies of individual questions or related problems may still have circulated.
 
 \begin{table*}[t]
 \caption{External replication on GSM-Symbolic (Study~11, Arm~11C: 100 original GSM8K problems vs 300 symbolic variants, single-process same-pass bf16 NLL, 95\% generator bootstrap CI, $B=10{,}000$). Pre-GSM8K reference models show large negative raw gaps; 0/5 post-2021 targets are significantly negative on Q+A $M^{(\text{Pythia})}$ or $M^{(\text{GPT-2-XL})}$ (full 4-normalization matrix in Appendix~Table~\ref{tab:app_gsmsym_full}).}
@@ -248,46 +245,61 @@ both pre-GSM8K reference models strongly prefer original GSM8K wordings over GSM
 Inspecting paired items explains why: human-authored GSM8K originals use idiomatic numbers, units, and agreement (``two-thirds water'', ``300g bag of chips'', ``\$2.74'', ``After 1 liter''), whereas symbolic template instantiations introduce unreduced fractions (``2/4 water''), unusual quantity--unit pairings (``375 oz bag of cookies''), rarer currency glyphs (``\texteuro 3.24''), and template agreement slips (``After 3 liter'').
 On Q+A likelihood (both per-token and per-character), \textbf{0/5 post-2021 open-weight target models} show a significantly negative $M^{(\text{Pythia})}$ or $M^{(\text{GPT-2-XL})}$ (Llama-3.1-8B has the largest raw point estimates at $-0.2326$ question and $-0.0977$ Q+A, with Q+A $M^{(\text{Pythia})}=-0.0058$ [$-0.0260, +0.0136$] and $M^{(\text{GPT-2-XL})}=-0.0046$ [$-0.0254, +0.0157$]).
 At the same time, echoing MathNet's reference-sensitivity finding, Appendix~Table~\ref{tab:app_gsmsym_full} shows that question-only subtraction against GPT-2-XL yields a significantly negative per-token residual for 1/5 targets (Llama-3.1-8B: $-0.0577$ [$-0.0910, -0.0246$]) and per-character residuals for 3/5 targets against GPT-2-XL (and 1/5 against Pythia-6.9B: Mistral-7B-v0.2 $-0.0103$ [$-0.0189, -0.0023$]).
-Thus, raw original-versus-regeneration NLL gaps arise robustly from human-versus-template naturalness differences even on flagship modern benchmarks and even when pretraining contamination is temporally impossible, while reference-subtracted residuals still demand multi-reference, multi-normalization reporting.
+The reference corpora predate GSM8K. The preference for originals shows why a likelihood gap alone cannot establish exposure to that release.
+
+\paragraph{Does the accuracy gap survive when the reference prefers the variant?}
+Study~12 uses deterministic numeric grading on the same 100 templates. Across five solvers, accuracy falls from $74.80\%$ to $68.93\%$ ($+5.87$ [$+2.40, +9.67$] points). Only Llama-3.1-8B-Instruct passes Holm correction across models. Its gap falls from $10.67$ to $6.67$ points when the parser can fall back to the last number.
+We then restrict the comparison to pairs where a reference assigns the variant equal or lower NLL. For questions with answers, the gap is $+3.74$ points across 41 Pythia-selected templates and $+4.52$ across 45 GPT-2-XL-selected templates. Neither passes correction. Two of the four marginal intervals exclude zero, so the registered criterion for disappearance also fails.
+None of four likelihood predictors passes correction in a regression on 1,500 paired observations clustered by template. The intervals still allow sizable associations (Appendix~\ref{app:study12}).
+
+% Provenance: Study 12 out/arm12b_summary.json, post_pile_ge2021.
+\paragraph{Does the preference predate the exam?}
+Putnam-AXIOM pairs published competition problems with programmatic variants. We focus on 13 problems from the 2021 and 2023 exams. Both GPT-2-XL and Pythia-6.9B trained on text predating those exams. Each model saw one original and three variant rows per template for scoring.
+
+For questions with answers, original minus variant NLL was $-0.1068$ [$-0.1455, -0.0678$] nats per token for GPT-2-XL and $-0.1510$ [$-0.1993, -0.1042$] for Pythia. Both question-only comparisons also favor originals. All four exact sign-flip tests pass Holm correction. The exam date rules out direct exposure to that exam release through those earlier corpora. It cannot rule out an earlier version of a problem or familiarity with the style of competition mathematics.
+
+Subtracting Pythia's gap from each target model's gap also gives no single direction. Across all 100 templates, Qwen3-8B-Base has a negative residual and Qwen3-14B a positive one after correction. The other three tests are inconclusive. A reference model can reveal a preference shared across models without identifying its origin.
 
 \section{Related Work and Auditing Recommendations}
 \label{sec:related}
 
 \paragraph{Dynamic and functional math benchmarks.}
 GSM-Symbolic~\citep{mirzadeh2024} and Putnam-AXIOM~\citep{putnamaxiom2025} evaluate reasoning robustness by pairing fixed benchmarks with parameterized variants, while GSM1k~\citep{zhang2024careful} collects fresh human-authored grade-school problems to audit GSM8K overfitting.
-Our results complement these works by showing that template regeneration itself introduces systematic likelihood and reference-validity asymmetries: even models trained exclusively on pre-2021 corpora score original GSM8K statements as substantially more likely than GSM-Symbolic variants, and legacy MathNet generators harbor 31.1\% defective or ambiguous references.
+Our results complement these works by showing that template regeneration itself introduces systematic likelihood and reference-validity asymmetries: even models trained exclusively on pre-2021 corpora score original GSM8K statements as substantially more likely than GSM-Symbolic variants, and the two Study~11 auditors flagged 14 of 45 original references as defective or ambiguous.
 
 \paragraph{Contamination and membership inference diagnostics.}
 Prior detection methods rely on low-probability token scores such as Min-K\%~\citep{shi2024detecting}, verbatim extraction~\citep{carlini2021extracting}, benchmark-order permutation tests~\citep{oren2024proving}, or corpus $n$-gram search~\citep{liu2024infinigram}, while \citet{duan2024membership} show that membership inference often fails near random chance due to distribution shift between members and non-members.
-Our cross-benchmark evidence extends this critique directly to generator benchmarks~\citep{sainz2023nlp}: original-versus-regenerated pairs suffer from built-in naturalness shift, and reference subtraction is necessary yet fragile to reference corpus and token-versus-character scaling.
+Our cross-benchmark evidence extends this critique directly to generator benchmarks~\citep{sainz2023nlp}: original-versus-regenerated pairs suffer from built-in naturalness shift, and the result of reference subtraction depends on the reference corpus and the unit of normalization.
 
 \paragraph{Practical audit checklist.}
-Based on Studies~01--11, any claim of pretraining contamination from an original-versus-regeneration gap should satisfy four minimum controls:
-(1)~\emph{Pre-release or independent-corpus reference models} scored in the exact same software pass, reported across both Q+A and question-only splits, per token and per character;
-(2)~\emph{Matched-distribution exposure calibration} (\texttt{ORIG\_fresh} vs \texttt{ORIG}) establishing the naturalness floor relative to minimum detectable exposure;
-(3)~\emph{Uniform, content-hash-consistent condition-blinded grading and reference validity auditing} across equal-weighted generators with zero-truncation token budgets; and
-(4)~\emph{Corpus-overlap screening} alongside transparent publication of pre-registered verdicts, protocol deviations, and post-QA revisions.
+We recommend four checks. First, publish the pairings and compare models trained on earlier text, scoring both questions alone and questions with answers. Report results per token and per character. Second, expose a model to fresh examples in known amounts and measure how much the gap changes. Third, hide the condition from graders, repeat a sample and keep all raw votes. Report how resolving disputes and changing the eligible reference set affect the result. Fourth, check accessible corpora and specify what the search could miss.
+
+% Provenance: Study 11 packets 0059 and 0162, Study 12 initial Grok votes.
+\paragraph{A worked example of the audit.}
+A moving bar bridges two rails in a magnetic field. The question asks for the induced electromotive force. The reference gives $-KuL$ and the response gives $KLu$, explicitly calling it a magnitude. Here $K$ is the magnetic field strength, $u$ the speed and $L$ the rail separation. The distinction is whether the question also requires a sign.
+
+The same grader rejected the first copy because the sign differed, then accepted the second because the magnitude agreed. Both other graders rejected both copies. The majority therefore stayed negative, yet choosing only the first packet makes this look like an undisputed error. The content and the solver output never changed. For this reason our audit asks graders to distinguish agreement with a supplied reference from mathematical correctness.
+
+This single example explains the change in the attainable lower bound. Awarding credit adds one correct renamed answer at both limits and reduces the original advantage by $100/45$ points. Under the selected votes alone, the most adverse remaining choice gives a tie. Allowing this additional decision as well permits a reversal. The example identifies what an independent reviewer must resolve without assuming the sign convention or endorsing either grade.
 
 \section{Limitations and Conclusion}
 \label{sec:limits}
 
 \paragraph{Limitations.}
-First, our MathNet matched core comprises 45 legacy generators heavily skewed toward electricity and magnetism (with 22 unanimously clean after Study~11A), limiting statistical power for small gaps and warranting wider-domain benchmarks.
-Second, all evaluations use open-weight models at temperature~0 with one sample per item; no closed frontier APIs were scored.
-Third, Study~11A is an \emph{automated} condition-blinded dual-family frontier audit (Gemini Carbon High + OpenAI Codex, $\kappa=0.77$), not blinded human adjudication; full per-row outputs are deposited for human verification.
-Fourth, Study~10's non-Qwen \texttt{ORIG $-$ ISO\_v2} contrast mixes hardware runs across Studies~09 and~10, and Arm~11B uses chat-templated LoRA fine-tuning on 45 items (without re-decoding greedy accuracy) rather than full-corpus pretraining.
-Fifth, Arm~11C evaluates likelihood rather than accuracy on GSM-Symbolic, and zero exact hits in queried public corpora cannot rule out paraphrased or private-corpus exposure.
+First, our matched set of 45 legacy generators overrepresents electricity and magnetism. Even the sign of an effect on new generators can be uncertain when a finite-panel bound is positive.
+Second, an automated majority can share a systematic error. The 22 nonduplicate generators all three auditors accept form a selected subset. Agreement does not validate their answers against human judgments.
+Third, Study~10 combines hardware runs, and low-rank adaptation on 45 examples approximates only one form of exposure. The absence of exact corpus hits cannot rule out paraphrases or private training sources.
+Fourth, we sample one greedy response per solver and item in Study~12. The 13 later Putnam templates offer limited precision, and a release date cannot exclude earlier versions of a problem.
 
 \paragraph{Conclusion.}
-Across eleven studies on MathNet and an external replication on GSM-Symbolic, we demonstrate that raw original-versus-regeneration accuracy and likelihood gaps are unreliable indicators of pretraining memorization.
-Naturalness asymmetries between human-written originals and template regenerations produce large negative NLL gaps even in models trained exclusively on pre-2021 corpora for which contamination is temporally impossible, while grading errors, extraction artifacts, token truncation, and broken legacy references can manufacture apparent accuracy gaps that collapse under uniform condition-blinded auditing.
-Pairing functional regeneration with pre-release reference controls, exposure calibration, and audited evaluation pipelines turns fragile contamination claims into testable scientific measurements.
+Regeneration can reveal a reproducible accuracy gap without identifying its cause. Reporting the response, the grading rule and the behavior of models trained on earlier corpora makes this distinction testable.
 
+\clearpage
 \section*{Impact Statement}
 This paper presents methodological work aimed at improving the reliability of data-contamination audits in machine learning benchmarks.
 By demonstrating how naturalness confounds, reference errors, and grading artifacts can produce false-positive memorization signals, our findings help prevent misattribution of benchmark leakage and promote more rigorous, reproducible evaluation practices.
-We foresee no significant negative societal risks from these diagnostic methods.
+A false accusation of training contamination could harm model developers. Conversely, weak tests could miss genuine leakage. We report the limits of each control to discourage either conclusion from a single gap.
 
 \section*{AI Assistance Disclosure}
-Large language model coding and review assistants (including Antigravity/Gemini, OpenAI Codex, Claude Code, and Cursor/Grok across Studies~01--11) were used to implement experiment harnesses, execute automated analyses, perform independent quality-assurance audits, and assist with manuscript drafting and formatting under author supervision.
-All experimental protocols, statistical tests, and numerical claims were verified deterministically against saved machine-readable outputs.
+Large language model coding and review assistants (including Antigravity/Gemini, OpenAI Codex, Claude Code, and Cursor/Grok across Studies~01--14) were used to implement experiment harnesses, execute automated analyses, perform independent quality-assurance audits, and assist with manuscript drafting and formatting under author supervision.
+We provide saved scores, protocol deviations and deterministic checks for the reported tables.

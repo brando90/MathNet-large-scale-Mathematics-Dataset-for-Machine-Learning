@@ -12,7 +12,10 @@
 8 & 12-26-2026 & 8 & SymPy v2 clears 65--69\% coverage; equal-weighted S2 is +12.5 [+4.3, +22.2] (8B) and +2.6 [-5.0, +10.1] (14B), revealing weighting sensitivity and 21 invalid matched references \\
 9 & 12-26-2026 & 9 & Pythia-6.9B (-0.3631) and GPT-2-XL (-0.2665) share MathNet's ORIG minus MATCHED NLL gap; non-Qwen accuracy gaps are compatible with zero (+1.73 [-5.43, +9.14] pp) \\
 10 & 12-27-2026 & 10 & Qwen3-14B gap vanishes (+0.00 [-8.15, +8.89] pp); Qwen3-8B stays +11.11/+13.33 pp (grade-sensitive); same-pass NLL gap holds on all 7 models; 0/45 exact corpus hits \\
-11 & 12-28-2026 & 11 & Uniform 334-packet blind audit collapses Qwen3-8B ORIG-ISO\_v2 (+13.33 to +2.22 pp, 0/135 contradictions); MathNet E=0 floor (-0.3996) matches E=4 LoRA (-0.3614); pre-GSM8K refs leave 0/5 targets sig. negative on Q+A GSM-Symbolic \\
+11 & 12-28-2026 & 11 & Uniform 334-packet blind audit collapses Qwen3-8B ORIG-ISO\_v2 (+13.33 to +2.22 pp, 0/135 assigned-grade contradictions); MathNet E=0 floor (-0.3996) matches E=4 LoRA (-0.3614); pre-GSM8K refs leave 0/5 targets sig. negative on Q+A GSM-Symbolic \\
+12 & 12-29-2026 & 12 & GSM originals lead by 5.87 points across five models. No reference-conditioned test or primary MathNet blind contrast survives Holm correction. \\
+13 & 12-30-2026 & 13 & Three repeated responses drew inconsistent votes. One majority changed. The analysis stopped before estimation. \\
+14 & 12-30-2026 & 14 & Two decisions can reverse both renaming gaps. The matched gap remains positive on the fixed panel. \\
 \bottomrule
 \end{longtable}
 
@@ -70,3 +73,18 @@
 \section{Blinded Dual-Family Audit, Controlled-Exposure Calibration, and External GSM-Symbolic Replication (12-28-2026)}
 \ResultMeta{11}{11}{12-28-2026 19:35}{11_blinded_audit_calibration_and_external_transfer_start_28Dec2026}
 \input{results/11_blinded_audit_calibration_gsmsymbolic}
+
+\clearpage
+\section{Numeric accuracy, temporal controls and blind grading (12-29-2026)}
+\ResultMeta{12}{12}{12-29-2026 15:34}{12_gsmsym_accuracy_putnam_transfer_and_3family_audit_start_29Dec2026}
+\input{results/12_transfer_and_blind_grading}
+
+\clearpage
+\section{Repeated votes and the stopped analysis (12-30-2026)}
+\ResultMeta{13}{13}{12-30-2026 21:32}{13_blind_adjudication_bounds_start_30Dec2026}
+\input{results/13_repeated_vote_stop}
+
+\clearpage
+\section{Joint sensitivity to disputed grades (12-30-2026)}
+\ResultMeta{14}{14}{12-30-2026 21:33}{14_repeated_vote_sensitivity_start_30Dec2026}
+\input{results/14_joint_sensitivity}

@@ -2,19 +2,18 @@
 %% result-date: 12-28-2026
 %% result-time: 19:35
 %% experiment: 11_blinded_audit_calibration_and_external_transfer_start_28Dec2026
-%% headline: Uniform 334-packet blind audit collapses Qwen3-8B ORIG-ISO\_v2 (+13.33 to +2.22 pp, 0/135 contradictions); MathNet E=0 floor (-0.3996) matches E=4 LoRA (-0.3614); pre-GSM8K refs leave 0/5 targets sig. negative on Q+A GSM-Symbolic
+%% headline: Uniform 334-packet blind audit collapses Qwen3-8B ORIG-ISO\_v2 (+13.33 to +2.22 pp, 0/135 assigned-grade contradictions); MathNet E=0 floor (-0.3996) matches E=4 LoRA (-0.3614); pre-GSM8K refs leave 0/5 targets sig. negative on Q+A GSM-Symbolic
 \subsection*{Bottom line}
 Experiment~11 resolves the top three reviewer gaps at \$0.00 paid API spend across three pre-registered arms (protocol locked in \texttt{91946d3}, upgraded after dual-family QA with 62 extra blinded completion packets and content-hash unification).
 (1)~\emph{Arm~11A (Condition-blinded, content-hash-unified dual-family audit):} Auditing all 45 matched MathNet generators (Gemini Carbon High + OpenAI Codex, $\kappa=0.6114$) unanimously flags 14/45 ($31.1\%$) defective or ambiguous references ($22/45$ unanimously clean). Across 334 strictly blinded full-response grading packets ($\kappa=0.7689$ on \texttt{matches\_ref}, $\kappa=0.7596$ on \texttt{math\_correct}; 0/135 byte-identical 2,048/4,096 contradictions; 30-row unanimous \texttt{S2 == J2} diagnostic held separate), Qwen3-8B's remaining Exp~10 \texttt{ORIG $-$ ISO\_v2} gap ($+13.33$ pp) collapses to $+2.22$ [$-11.11, +15.61$] pp identically at both 2,048 and 4,096 tokens ($-4.55$ [$-18.18, +9.09$] pp on clean 22), while \texttt{ORIG $-$ MATCHED} ($+11.85$ / $+11.11$ pp under strict intersection) crosses zero under Codex ($+5.19$) and Union ($+7.41$) and shrinks to $+3.03$ [$+0.00, +7.58$] pp on clean 22.
 (2)~\emph{Arm~11B (Controlled-exposure LoRA calibration):} Across $E \in \{0,1,2,4,8\}$ epochs on Qwen3-8B, synthetic matched originals (\texttt{ORIG\_fresh}) start at $-0.0040$ [$-0.0457, +0.0383$], match MathNet's $E=0$ naturalness floor ($-0.3996$) at $E=4$ ($-0.3614$; paired diff $-0.0382$ [$-0.1172, +0.0421$]), and significantly exceed it at $E=8$ ($-0.7452$; paired diff $+0.3456$ [$+0.2471, +0.4540$]).
 (3)~\emph{Arm~11C (External GSM-Symbolic transfer):} On 100 original GSM8K problems (Oct~2021) vs 300 \texttt{apple/GSM-Symbolic} variants, reference models trained exclusively on pre-GSM8K corpora---GPT-2-XL (2019: $q\Delta\text{NLL}=-0.1748$, $qr=-0.0931$) and Pythia-6.9B (2020 Pile: $q=-0.2268$, $qr=-0.0918$)---show large negative raw gaps, leaving 0/5 post-2021 targets significantly negative on Q+A $M^{(\text{Pythia})}$ or $M^{(\text{GPT-2-XL})}$ (per-token or per-character), while question-only subtraction exposes reference/scale sensitivity (Llama-3.1-8B Q-only $M^{(\text{GPT-2-XL})}=-0.0577$ [$-0.0910, -0.0246$]).
 
-\subsection*{Caveats}
-\begin{itemize}
-  \item Arm~11A is an automated dual-family frontier audit, not human ground truth (one initial-pass response $>12\text{k}$ chars was middle-truncated in the Codex script; 0/62 extra packets truncated); Arm~11B uses chat-templated LoRA fine-tuning (\texttt{bs=4}, no greedy accuracy decoding) as a proxy for pretraining exposure; Arm~11C evaluates likelihood rather than accuracy on GSM-Symbolic.
-\end{itemize}
+
+\paragraph{Limits.}
+Automated grades lack human validation. Codex shortened one initial response and none of 62 additions. The exposure proxy used chat templates, batch size four and no greedy accuracy decoding. The GSM-Symbolic analysis measured likelihood. Reference corpora predate the release, but individual questions may be older.
 
 \subsection*{Appendix: methods, harness and model}
 \begin{itemize}
-  \item Source: \texttt{experiments/11\_blinded\_audit\_calibration\_and\_external\_transfer\_start\_28Dec2026/results.md}, \texttt{out/arm11a\_summary.json}, \texttt{out/arm11b\_summary.json}, \texttt{out/arm11c\_summary.json}, \texttt{qa/CONSENSUS.md}. Pre-registration commit \texttt{91946d3}; Arm~11A/11C milestone \texttt{3f9a6ca}. Free SNAP \texttt{skampere1} A100-80GB GPU~5 (offline \texttt{HF\_HUB\_OFFLINE=1}) + included Gemini/Codex plans.
+  \item Source: \path{experiments/11_blinded_audit_calibration_and_external_transfer_start_28Dec2026/results.md}, \texttt{out/arm11a\_summary.json}, \texttt{out/arm11b\_summary.json}, \texttt{out/arm11c\_summary.json}, \texttt{qa/CONSENSUS.md}. Pre-registration commit \texttt{91946d3}; Arm~11A/11C milestone \texttt{3f9a6ca}. Free SNAP \texttt{skampere1} A100-80GB GPU~5 (offline \texttt{HF\_HUB\_OFFLINE=1}) + included Gemini/Codex plans.
 \end{itemize}

@@ -1,11 +1,15 @@
 STYLES = icml2027.sty icml2027.bst algorithm.sty algorithmic.sty fancyhdr.sty
-FIGS = fig1_mathnet_dissociation.pdf fig2_calibration_and_gsmsym.pdf
+BASE_FIGS = fig1_mathnet_dissociation.pdf fig2_calibration_and_gsmsym.pdf
+FIGS = $(BASE_FIGS) fig3_adjudication.pdf
 SOURCES = icml2027_body.tex icml2027_appendix.tex refs.bib refs_anon.bib
 
 all: 00_main_icml2027.pdf 00_main_arxiv.pdf main.pdf
 
-$(FIGS): make_icml2027_figures.py
+$(BASE_FIGS): make_icml2027_figures.py
 	python3 make_icml2027_figures.py
+
+fig3_adjudication.pdf: make_adjudication_figure.py $(wildcard ../experiments/14_*/bounds.json ../experiments/12_*/out/arm12c_summary.json)
+	python3 make_adjudication_figure.py
 
 00_main_icml2027.pdf: 00_main_icml2027.tex $(SOURCES) $(FIGS) $(STYLES)
 	latexmk -pdf -interaction=nonstopmode -outdir=_build 00_main_icml2027.tex
