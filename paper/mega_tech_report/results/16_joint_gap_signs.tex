@@ -1,0 +1,38 @@
+%% title: Joint reversals of the four accuracy gaps (01-01-2027)
+%% result-date: 01-01-2027
+%% result-time: 13:39
+%% experiment: 16_joint_gap_signs_start_01Jan2027
+%% headline: With unchanged majority grades, all four gaps reverse on 160 of 1,024 eligible reference subsets. No joint reversal is possible on the full panel.
+
+\textbf{Reference selection alone can reverse all four gaps.}
+For Qwen3-8B, the signs below compare original accuracy with renamed accuracy at 2,048 and 4,096 tokens, then with digit-matched accuracy in the same order. A minus sign means the comparison wins. Zero denotes an exact tie.
+
+On all 45 generators the only patterns are \texttt{++++}, \texttt{00++} and \texttt{-{}-{}++}. They require zero, one and two distinct grade changes, respectively. Both matched gaps stay at least $4/135$.
+
+\subsection*{Changing the reference panel}
+Keep the 22 generators with three valid votes. Use any common subset of the ten with one or two valid votes. Omit the duplicate and the 12 with zero valid votes. In 160 of the 1,024 possible subsets all gaps are strictly negative under the majority grades. One witness adds a single optional generator, giving $(-6,-6,-2,-2)/69$.
+
+The table lists every attainable pattern. Changes count distinct disputed grades flipped from majority. Denominators are three times the generator count and range in steps of three at any cost.
+\begin{center}
+\begin{tabular}{lrr@{\hspace{2.5em}}lrr}
+\toprule
+Signs & Changes & Denominators & Signs & Changes & Denominators\\
+\midrule
+\texttt{++++} & 0 & 72--96 & \texttt{-{}-{}-{}0} & 1 & 69--93\\
+\texttt{-{}-{}++} & 0 & 66--96 & \texttt{-{}-{}0+} & 0 & 66--96\\
+\texttt{-{}-{}+-{}} & 0 & 69--93 & \texttt{-{}-{}0-{}} & 0 & 69--93\\
+\texttt{-{}-{}+0} & 1 & 69--96 & \texttt{-{}-{}00} & 1 & 69--96\\
+\texttt{-{}-{}-{}+} & 0 & 69--93 & \texttt{00++} & 0 & 69--96\\
+\texttt{-{}-{}-{}-{}} & 0 & 69--93 & \texttt{000+} & 2 & 75--93\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\textbf{Limits.} These counts describe possible selections. They do not assign probabilities to them or establish reference validity. Shared grading errors or truncation could affect the results. No independent human grades were collected.
+
+\subsection*{Methods and verification}
+We used an anonymous histogram of Study 14 coefficients with one switch per disputed grade across comparisons and budgets. The dynamic program and an independent enumeration agreed on all 1,765 fixed and 3,542 reference-sensitive states and minimum costs. The analysis used standard-library Python with no internet and no new model evaluations. Historical network enforcement was not independently recorded.
+
+\href{https://github.com/brando90/MathNet-large-scale-Mathematics-Dataset-for-Machine-Learning/blob/main/experiments/16_joint_gap_signs_start_01Jan2027/results.md}{Results and reproduction}
+$\cdot$ \href{https://github.com/brando90/MathNet-large-scale-Mathematics-Dataset-for-Machine-Learning/commit/ebd161e375cce8e7de95bbdd9bc0550cee6c0f63}{Source revision}
+$\cdot$ \href{https://docs.google.com/document/d/1_DgUgqdpSC1Trx12VKFXmt2_DCp7RyLPWgNURRr5Gk4/edit}{Project companion}.

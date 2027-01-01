@@ -1,12 +1,14 @@
 {
+  "block_sha256": "315edd4c85a8febf68edd146f52f6adbbaaf0b2f11151a05a3217b2e4db4654d",
   "coordinates": [
     "renamed_2048",
     "renamed_4096",
     "digit_matched_2048",
     "digit_matched_4096"
   ],
-  "evidence": "published_aggregates",
+  "evidence": "published_receipts_and_anonymous_histogram",
   "fixed": {
+    "all_four_negative": false,
     "all_four_negative_minimum_flips": null,
     "marginal_bounds": [
       [
@@ -31,57 +33,145 @@
         "denominators": [
           135
         ],
-        "minimum_flips": 0
+        "minimum_flips": 0,
+        "witness_at_minimum": {
+          "denominator": 135,
+          "numerators": [
+            3,
+            3,
+            11,
+            10
+          ]
+        }
       },
       "--++": {
         "denominators": [
           135
         ],
-        "minimum_flips": 2
+        "minimum_flips": 2,
+        "witness_at_minimum": {
+          "denominator": 135,
+          "numerators": [
+            -3,
+            -3,
+            11,
+            10
+          ]
+        }
       },
       "00++": {
         "denominators": [
           135
         ],
-        "minimum_flips": 1
+        "minimum_flips": 1,
+        "witness_at_minimum": {
+          "denominator": 135,
+          "numerators": [
+            0,
+            0,
+            11,
+            10
+          ]
+        }
       }
     },
+    "state_count": 1765,
     "status": "exact"
   },
+  "majority_panels": {
+    "at_least_two_valid": {
+      "denominator": 87,
+      "numerators": [
+        -6,
+        -6,
+        1,
+        -1
+      ]
+    },
+    "fixed": {
+      "denominator": 135,
+      "numerators": [
+        3,
+        3,
+        11,
+        10
+      ]
+    },
+    "mandatory": {
+      "denominator": 66,
+      "numerators": [
+        -3,
+        -3,
+        0,
+        1
+      ]
+    }
+  },
   "reference_sensitive": {
-    "all_four_negative": "undetermined",
-    "identified_patterns": {
-      "--+-": {
-        "majority_witnesses": [
-          {
-            "denominator": 87,
-            "numerators": [
-              -6,
-              -6,
-              1,
-              -1
-            ],
-            "selection": "at_least_two_valid"
-          }
+    "all_four_negative": true,
+    "all_four_negative_minimum_flips": 0,
+    "majority_reversals": 160,
+    "majority_reversals_by_denominator": {
+      "69": 1,
+      "72": 8,
+      "75": 26,
+      "78": 45,
+      "81": 45,
+      "84": 26,
+      "87": 8,
+      "90": 1
+    },
+    "majority_subsets": 1024,
+    "mandatory_only_patterns": {
+      "--++": {
+        "denominators": [
+          66
         ],
-        "minimum_flips": 0
+        "minimum_flips": 1,
+        "witness_at_minimum": {
+          "denominator": 66,
+          "numerators": [
+            -3,
+            -3,
+            1,
+            1
+          ]
+        }
       },
       "--0+": {
-        "majority_witnesses": [
-          {
-            "denominator": 66,
-            "numerators": [
-              -3,
-              -3,
-              0,
-              1
-            ],
-            "selection": "mandatory"
-          }
+        "denominators": [
+          66
         ],
-        "minimum_flips": 0
+        "minimum_flips": 0,
+        "witness_at_minimum": {
+          "denominator": 66,
+          "numerators": [
+            -3,
+            -3,
+            0,
+            1
+          ]
+        }
       }
     },
+    "marginal_bounds": [
+      [
+        "-1/8",
+        "3/26"
+      ],
+      [
+        "-1/8",
+        "3/26"
+      ],
+      [
+        "-4/75",
+        "5/26"
+      ],
+      [
+        "-1/15",
+        "7/39"
+      ]
+    ],
     "marginal_endpoint_lattice": [
       [
         {
@@ -143,7 +233,289 @@
         }
       ]
     ],
-    "missing": "Anonymous generator-level majority vectors, reference classes and four-coordinate flip vectors over the same distinct grade switches.",
+    "patterns": {
+      "++++": {
+        "denominators": [
+          72,
+          75,
+          78,
+          81,
+          84,
+          87,
+          90,
+          93,
+          96
+        ],
+        "minimum_flips": 0,
+        "witness_at_minimum": {
+          "denominator": 72,
+          "numerators": [
+            3,
+            3,
+            6,
+            7
+          ]
+        }
+      },
+      "--++": {
+        "denominators": [
+          66,
+          69,
+          72,
+          75,
+          78,
+          81,
+          84,
+          87,
+          90,
+          93,
+          96
+        ],
+        "minimum_flips": 0,
+        "witness_at_minimum": {
+          "denominator": 72,
+          "numerators": [
+            -3,
+            -3,
+            1,
+            1
+          ]
+        }
+      },
+      "--+-": {
+        "denominators": [
+          69,
+          72,
+          75,
+          78,
+          81,
+          84,
+          87,
+          90,
+          93
+        ],
+        "minimum_flips": 0,
+        "witness_at_minimum": {
+          "denominator": 75,
+          "numerators": [
+            -6,
+            -6,
+            1,
+            -1
+          ]
+        }
+      },
+      "--+0": {
+        "denominators": [
+          69,
+          72,
+          75,
+          78,
+          81,
+          84,
+          87,
+          90,
+          93,
+          96
+        ],
+        "minimum_flips": 1,
+        "witness_at_minimum": {
+          "denominator": 75,
+          "numerators": [
+            -6,
+            -6,
+            1,
+            0
+          ]
+        }
+      },
+      "---+": {
+        "denominators": [
+          69,
+          72,
+          75,
+          78,
+          81,
+          84,
+          87,
+          90,
+          93
+        ],
+        "minimum_flips": 0,
+        "witness_at_minimum": {
+          "denominator": 69,
+          "numerators": [
+            -3,
+            -3,
+            -1,
+            1
+          ]
+        }
+      },
+      "----": {
+        "denominators": [
+          69,
+          72,
+          75,
+          78,
+          81,
+          84,
+          87,
+          90,
+          93
+        ],
+        "minimum_flips": 0,
+        "witness_at_minimum": {
+          "denominator": 69,
+          "numerators": [
+            -6,
+            -6,
+            -2,
+            -2
+          ]
+        }
+      },
+      "---0": {
+        "denominators": [
+          69,
+          72,
+          75,
+          78,
+          81,
+          84,
+          87,
+          90,
+          93
+        ],
+        "minimum_flips": 1,
+        "witness_at_minimum": {
+          "denominator": 72,
+          "numerators": [
+            -6,
+            -6,
+            -1,
+            0
+          ]
+        }
+      },
+      "--0+": {
+        "denominators": [
+          66,
+          69,
+          72,
+          75,
+          78,
+          81,
+          84,
+          87,
+          90,
+          93,
+          96
+        ],
+        "minimum_flips": 0,
+        "witness_at_minimum": {
+          "denominator": 66,
+          "numerators": [
+            -3,
+            -3,
+            0,
+            1
+          ]
+        }
+      },
+      "--0-": {
+        "denominators": [
+          69,
+          72,
+          75,
+          78,
+          81,
+          84,
+          87,
+          90,
+          93
+        ],
+        "minimum_flips": 0,
+        "witness_at_minimum": {
+          "denominator": 69,
+          "numerators": [
+            -6,
+            -6,
+            0,
+            -1
+          ]
+        }
+      },
+      "--00": {
+        "denominators": [
+          69,
+          72,
+          75,
+          78,
+          81,
+          84,
+          87,
+          90,
+          93,
+          96
+        ],
+        "minimum_flips": 1,
+        "witness_at_minimum": {
+          "denominator": 69,
+          "numerators": [
+            -6,
+            -6,
+            0,
+            0
+          ]
+        }
+      },
+      "00++": {
+        "denominators": [
+          69,
+          72,
+          75,
+          78,
+          81,
+          84,
+          87,
+          90,
+          93,
+          96
+        ],
+        "minimum_flips": 0,
+        "witness_at_minimum": {
+          "denominator": 69,
+          "numerators": [
+            0,
+            0,
+            3,
+            4
+          ]
+        }
+      },
+      "000+": {
+        "denominators": [
+          75,
+          78,
+          81,
+          84,
+          87,
+          90,
+          93
+        ],
+        "minimum_flips": 2,
+        "witness_at_minimum": {
+          "denominator": 75,
+          "numerators": [
+            0,
+            0,
+            0,
+            3
+          ]
+        }
+      }
+    },
     "possible_panel_denominators": [
       66,
       69,
@@ -175,7 +547,14 @@
         17.948718
       ]
     ],
-    "status": "incomplete"
+    "simultaneous_minimum_numerators": [
+      -9,
+      -9,
+      -4,
+      -5
+    ],
+    "state_count": 3542,
+    "status": "exact"
   },
   "source": "ebd161e375cce8e7de95bbdd9bc0550cee6c0f63"
 }

@@ -3,6 +3,7 @@ import argparse
 from collections import Counter
 from dataclasses import dataclass
 from fractions import Fraction
+import hashlib
 from itertools import product
 import json
 from pathlib import Path
@@ -19,6 +20,10 @@ COORDINATES = ["renamed_2048", "renamed_4096", "digit_matched_2048", "digit_matc
 CLASSES = {"mandatory": 22, "optional_one": 3, "optional_two": 7,
            "duplicate": 1, "excluded": 12}
 OPTIONAL = {"optional_one", "optional_two"}
+FIXED_ONLY = {"duplicate", "excluded", "fixed_only"}
+HISTORICAL = Path(__file__).with_name("historical.json")
+# Hash the multiset of coupled blocks, independent of ordering and compression.
+BLOCK_SHA256 = "315edd4c85a8febf68edd146f52f6adbbaaf0b2f11151a05a3217b2e4db4654d"
 ZERO = (0, 0, 0, 0)
 Vector = tuple[int, int, int, int]
 
@@ -57,18 +62,33 @@ def coefficient_vector(values):
 
 
 def parse_aggregate(doc, *, historical):
-    require(isinstance(doc, dict) and set(doc) == {"source", "generators"},
-            "Expected a source and a generators array")
+    require(isinstance(doc, dict), "Expected an aggregate object")
+    pooled = historical and "class_counts" in doc
+    fields = {"source", "generators"}
+    if pooled:
+        fields.add("class_counts")
+        require(doc["class_counts"] == CLASSES and
+                all(type(n) is int for n in doc["class_counts"].values()),
+                "Reference class counts differ from Study 14")
+    require(set(doc) == fields, "Unexpected aggregate fields")
     require(doc["source"] == (SOURCE if historical else "synthetic"), "Wrong aggregate source")
     require(isinstance(doc["generators"], list) and doc["generators"],
             "Expected a nonempty generators array")
+    classes = CLASSES.copy()
+    row_fields = {"reference_class", "majority_units", "flip_vectors"}
+    if pooled:
+        # Duplicate and zero-vote blocks have exactly the same membership in
+        # both panels. The histogram gives their counts, without identifying them.
+        classes["fixed_only"] = classes.pop("duplicate") + classes.pop("excluded")
+        row_fields.add("count")
     generators = []
     for row in doc["generators"]:
-        require(isinstance(row, dict)
-                and set(row) == {"reference_class", "majority_units", "flip_vectors"},
-                "Expected reference_class, majority_units and flip_vectors only")
+        require(isinstance(row, dict) and set(row) == row_fields,
+                "Expected anonymous coefficient fields only")
         status = row["reference_class"]
-        require(isinstance(status, str) and status in CLASSES, "Unknown reference class")
+        require(isinstance(status, str) and status in classes, "Unknown reference class")
+        count = row.get("count", 1)
+        require(type(count) is int and 1 <= count <= classes[status], "Invalid block count")
         majority = coefficient_vector(row["majority_units"])
         flips = row["flip_vectors"]
         require(isinstance(flips, list), "Expected a flip vector array")
@@ -77,9 +97,18 @@ def parse_aggregate(doc, *, historical):
             lo = baseline + sum(min(0, v[i]) for v in vectors)
             hi = baseline + sum(max(0, v[i]) for v in vectors)
             require(-3 <= lo <= hi <= 3, "A generator gap can exceed its three-unit range")
-        generators.append(Generator(status, majority, vectors))
+        block = Generator(status, majority, vectors)
+        for units in grade_states(block):
+            # Both gaps subtract accuracies from a single binary original.
+            # The historical panels also reuse that original across budgets.
+            require(all(units[i] * units[i + 2] >= 0 for i in (0, 1)),
+                    "Contradictory gaps for a shared original within one budget")
+            if historical:
+                require(not min(units) < 0 < max(units),
+                        "Contradictory gaps for a shared original across budgets")
+        generators.extend([block] * count)
     if historical:
-        require(Counter(g.reference_class for g in generators) == CLASSES,
+        require(Counter(g.reference_class for g in generators) == classes,
                 "Reference class counts differ from Study 14")
         require(sum(len(g.flip_vectors) for g in generators) == 29,
                 "Expected 29 distinct grade switches")
@@ -104,7 +133,7 @@ def panel_states(generators, *, reference_sensitive):
     """Map (included generator count, four integer sums) to minimum cost."""
     states = {(0, ZERO): 0}
     for g in generators:
-        if reference_sensitive and g.reference_class in {"duplicate", "excluded"}:
+        if reference_sensitive and g.reference_class in FIXED_ONLY:
             continue
         local = grade_states(g)
         optional = reference_sensitive and g.reference_class in OPTIONAL
@@ -148,7 +177,9 @@ def summarize(states):
             "witness_at_minimum": {"denominator": denominator, "numerators": list(units)},
         }
     return {
+        "state_count": len(states),
         "patterns": patterns,
+        "all_four_negative": "----" in patterns,
         "all_four_negative_minimum_flips": patterns.get("----", {}).get("minimum_flips"),
         "marginal_bounds": bounds,
     }
@@ -235,30 +266,68 @@ def endpoint_lattice(reference_bounds_pp, denominators):
     return resolved
 
 
-def receipt_result(study14, majorities):
-    seen = {}
-    for panel in ("mandatory", "at_least_two_valid"):
-        witness = majorities[panel]
-        pattern = signs(witness["numerators"])
-        seen.setdefault(pattern, {"minimum_flips": 0, "majority_witnesses": []})
-        seen[pattern]["majority_witnesses"].append({"selection": panel, **witness})
+def reference_checks(generators, reference):
+    """Directly count majority witnesses and check a separate sign construction."""
+    required = [g for g in generators if g.reference_class == "mandatory"]
+    optional = [g for g in generators if g.reference_class in OPTIONAL]
+    baseline = tuple(map(sum, zip(*(g.majority_units for g in required))))
+    counts = Counter()
+    for mask in product((False, True), repeat=len(optional)):
+        total = baseline
+        for g, include in zip(optional, mask):
+            if include:
+                total = add(total, g.majority_units)
+        if max(total) < 0:
+            counts[3 * (len(required) + sum(mask))] += 1
+    require(bool(counts) == (reference["all_four_negative_minimum_flips"] == 0),
+            "Direct majority enumeration disagrees with joint optimization")
+
+    # Check that *one* local assignment minimizes all four numerators.
+    # Optional omission contributes zero. Ratio minima can use different panels.
+    minimum = ZERO
+    for g in required + optional:
+        options = set(grade_states(g))
+        if g.reference_class in OPTIONAL:
+            options.add(ZERO)
+        lower = tuple(map(min, zip(*options)))
+        require(lower in options, "Local minima require incompatible choices")
+        minimum = add(minimum, lower)
+    require((max(minimum) < 0) == ("----" in reference["patterns"]),
+            "Joint sign differs from the simultaneous numerator minimum")
+    mandatory = summarize(panel_states(required, reference_sensitive=False))
+    return {
+        "majority_subsets": 2 ** len(optional),
+        "majority_reversals": sum(counts.values()),
+        "majority_reversals_by_denominator": {str(d): n for d, n in counts.items()},
+        "simultaneous_minimum_numerators": list(minimum),
+        "mandatory_only_patterns": mandatory["patterns"],
+    }
+
+
+def receipt_result(study14, majorities, generators=None):
+    if generators is None:
+        generators = parse_aggregate(json.loads(HISTORICAL.read_text()), historical=True)
+    check_design(generators, majorities, study14)
+    fixed = summarize(panel_states(generators, reference_sensitive=False))
+    reference = summarize(panel_states(generators, reference_sensitive=True))
+    check_bounds(fixed, reference, study14)
     denominators = [3 * (study14["mandatory"] + added)
                     for added in range(study14["optional"] + 1)]
     bounds_pp = [study14[kind][cap]["reference_bounds_pp"] for kind, cap in CELLS]
     return {
-        "evidence": "published_aggregates",
+        "evidence": "published_receipts_and_anonymous_histogram",
+        "block_sha256": BLOCK_SHA256,
+        "majority_panels": majorities,
         "source": SOURCE,
         "coordinates": COORDINATES,
-        "fixed": {"status": "exact", **fixed_from_receipt(study14)},
+        "fixed": {"status": "exact", **fixed},
         "reference_sensitive": {
-            "status": "incomplete",
-            "all_four_negative": "undetermined",
-            "identified_patterns": seen,
+            "status": "exact",
+            **reference,
+            **reference_checks(generators, reference),
             "possible_panel_denominators": denominators,
             "published_marginal_bounds_pp": bounds_pp,
             "marginal_endpoint_lattice": endpoint_lattice(bounds_pp, denominators),
-            "missing": "Anonymous generator-level majority vectors, reference classes and "
-                       "four-coordinate flip vectors over the same distinct grade switches.",
         },
     }
 
@@ -284,6 +353,11 @@ def check_design(generators, majorities, study14):
         require(sum(any(v[i] for i in columns) for v in vectors)
                 == study14[kind]["unique_impact_keys"],
                 f"Disputed-grade union differs from Study 14 for {kind}")
+    blocks = sorted(("fixed_only" if g.reference_class in FIXED_ONLY else g.reference_class,
+                     g.majority_units, sorted(g.flip_vectors)) for g in generators)
+    encoded = json.dumps(blocks, separators=(",", ":")).encode()
+    require(hashlib.sha256(encoded).hexdigest() == BLOCK_SHA256,
+            "Coupling differs from the pinned anonymous histogram")
 
 
 def check_bounds(fixed, reference, receipt):
@@ -310,24 +384,20 @@ def main():
         if historical:
             study14 = read_receipt(STUDY14)
             majorities = majority_receipts(read_receipt(STUDY12), study14)
-        if args.aggregate or args.synthetic:
-            generators = parse_aggregate(json.loads((args.aggregate or args.synthetic).read_text()),
-                                         historical=historical)
-            if historical:
-                check_design(generators, majorities, study14)
+            generators = (parse_aggregate(json.loads(args.aggregate.read_text()), historical=True)
+                          if args.aggregate else None)
+            result = receipt_result(study14, majorities, generators)
+        else:
+            generators = parse_aggregate(json.loads(args.synthetic.read_text()), historical=False)
             fixed = summarize(panel_states(generators, reference_sensitive=False))
             reference = summarize(panel_states(generators, reference_sensitive=True))
-            if historical:
-                check_bounds(fixed, reference, study14)
             result = {
-                "evidence": "authorized_aggregates" if historical else "synthetic",
-                "source": SOURCE if historical else "synthetic",
+                "evidence": "synthetic",
+                "source": "synthetic",
                 "coordinates": COORDINATES,
                 "fixed": {"status": "exact", **fixed},
                 "reference_sensitive": {"status": "exact", **reference},
             }
-        else:
-            result = receipt_result(study14, majorities)
         print(json.dumps(result, indent=2, sort_keys=True))
     except (OSError, ValueError, KeyError, subprocess.CalledProcessError) as exc:
         print(f"Study 16 input check failed: {exc}", file=sys.stderr)

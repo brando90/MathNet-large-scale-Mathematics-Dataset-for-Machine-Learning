@@ -80,9 +80,9 @@ What is present, which is the setup and not a result:
 - `lstm_example/char_by_char/train.py` is only a link to an external char-rnn TensorFlow demo. It contains no MathNet run.
 - `lstm_example/word_by_word/` is a word-level language-model skeleton. `originals/ptb_word_lm.py` is the TensorFlow Penn Treebank tutorial and cites Zaremba, Sutskever, and Vinyals, arXiv:1409.2329. The perplexity table in that file is the tutorial's Penn Treebank table. It is not a MathNet measurement.
 
-## Current work, 12-30-2026
+## Current work, 01-01-2027
 
-[Study 16](experiments/16_joint_gap_signs_start_01Jan2027/PROTOCOL.md) tests whether one adjudication can reverse MathNet’s original-wording accuracy gaps against both matched regenerations and renamed questions at both token limits.
+[Study 16](experiments/16_joint_gap_signs_start_01Jan2027/results.md) tested whether one adjudication could reverse Qwen3-8B’s original-wording accuracy gaps against both matched regenerations and renamed questions at both token limits. **All four gaps reverse together on 160 of 1,024 eligible reference subsets with unchanged majority grades.** On all 45 generators, both matched gaps stay positive under every resolution of the 29 disputed grades. This offline sensitivity analysis measures what reference selection can change. It gives no probability that any particular selection is correct.
 
 [Study 15](experiments/15_blinded_adjudication_intake_start_31Dec2026/PROTOCOL.md) checks whether blinded human-review records can be joined consistently before testing whether the original-wording advantage survives independent adjudication and reference eligibility checks.
 
