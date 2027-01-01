@@ -1,0 +1,181 @@
+{
+  "coordinates": [
+    "renamed_2048",
+    "renamed_4096",
+    "digit_matched_2048",
+    "digit_matched_4096"
+  ],
+  "evidence": "published_aggregates",
+  "fixed": {
+    "all_four_negative_minimum_flips": null,
+    "marginal_bounds": [
+      [
+        "-1/45",
+        "1/9"
+      ],
+      [
+        "-1/45",
+        "1/9"
+      ],
+      [
+        "4/135",
+        "26/135"
+      ],
+      [
+        "4/135",
+        "8/45"
+      ]
+    ],
+    "patterns": {
+      "++++": {
+        "denominators": [
+          135
+        ],
+        "minimum_flips": 0
+      },
+      "--++": {
+        "denominators": [
+          135
+        ],
+        "minimum_flips": 2
+      },
+      "00++": {
+        "denominators": [
+          135
+        ],
+        "minimum_flips": 1
+      }
+    },
+    "status": "exact"
+  },
+  "reference_sensitive": {
+    "all_four_negative": "undetermined",
+    "identified_patterns": {
+      "--+-": {
+        "majority_witnesses": [
+          {
+            "denominator": 87,
+            "numerators": [
+              -6,
+              -6,
+              1,
+              -1
+            ],
+            "selection": "at_least_two_valid"
+          }
+        ],
+        "minimum_flips": 0
+      },
+      "--0+": {
+        "majority_witnesses": [
+          {
+            "denominator": 66,
+            "numerators": [
+              -3,
+              -3,
+              0,
+              1
+            ],
+            "selection": "mandatory"
+          }
+        ],
+        "minimum_flips": 0
+      }
+    },
+    "marginal_endpoint_lattice": [
+      [
+        {
+          "denominators": [
+            72,
+            96
+          ],
+          "gap": "-1/8"
+        },
+        {
+          "denominators": [
+            78
+          ],
+          "gap": "3/26"
+        }
+      ],
+      [
+        {
+          "denominators": [
+            72,
+            96
+          ],
+          "gap": "-1/8"
+        },
+        {
+          "denominators": [
+            78
+          ],
+          "gap": "3/26"
+        }
+      ],
+      [
+        {
+          "denominators": [
+            75
+          ],
+          "gap": "-4/75"
+        },
+        {
+          "denominators": [
+            78
+          ],
+          "gap": "5/26"
+        }
+      ],
+      [
+        {
+          "denominators": [
+            75,
+            90
+          ],
+          "gap": "-1/15"
+        },
+        {
+          "denominators": [
+            78
+          ],
+          "gap": "7/39"
+        }
+      ]
+    ],
+    "missing": "Anonymous generator-level majority vectors, reference classes and four-coordinate flip vectors over the same distinct grade switches.",
+    "possible_panel_denominators": [
+      66,
+      69,
+      72,
+      75,
+      78,
+      81,
+      84,
+      87,
+      90,
+      93,
+      96
+    ],
+    "published_marginal_bounds_pp": [
+      [
+        -12.5,
+        11.538462
+      ],
+      [
+        -12.5,
+        11.538462
+      ],
+      [
+        -5.333333,
+        19.230769
+      ],
+      [
+        -6.666667,
+        17.948718
+      ]
+    ],
+    "status": "incomplete"
+  },
+  "source": "ebd161e375cce8e7de95bbdd9bc0550cee6c0f63"
+}

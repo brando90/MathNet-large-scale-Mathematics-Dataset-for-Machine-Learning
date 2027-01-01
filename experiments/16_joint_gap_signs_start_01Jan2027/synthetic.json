@@ -1,0 +1,30 @@
+{
+  "source": "synthetic",
+  "generators": [
+    {
+      "reference_class": "mandatory",
+      "majority_units": [-3, 0, -1, 2],
+      "flip_vectors": [[0, 0, 0, -1], [0, 0, 0, -1]]
+    },
+    {
+      "reference_class": "optional_one",
+      "majority_units": [0, 0, 0, 0],
+      "flip_vectors": [[3, 3, 3, 3]]
+    },
+    {
+      "reference_class": "optional_two",
+      "majority_units": [0, -3, 1, -2],
+      "flip_vectors": [[-3, 0, -3, 0], [0, 3, 0, 0]]
+    },
+    {
+      "reference_class": "duplicate",
+      "majority_units": [3, 3, 3, 3],
+      "flip_vectors": []
+    },
+    {
+      "reference_class": "excluded",
+      "majority_units": [0, 3, -2, 1],
+      "flip_vectors": [[3, 0, 3, 0]]
+    }
+  ]
+}

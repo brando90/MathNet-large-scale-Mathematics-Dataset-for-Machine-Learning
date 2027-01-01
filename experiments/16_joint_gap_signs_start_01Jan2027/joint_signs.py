@@ -1,0 +1,339 @@
+"""Exact four-sign search for Study 16 using anonymous aggregate coefficients."""
+import argparse
+from collections import Counter
+from dataclasses import dataclass
+from fractions import Fraction
+from itertools import product
+import json
+from pathlib import Path
+import subprocess
+import sys
+
+SOURCE = "ebd161e375cce8e7de95bbdd9bc0550cee6c0f63"
+ROOT = Path(__file__).resolve().parents[2]
+STUDY14 = "experiments/14_repeated_vote_sensitivity_start_30Dec2026/bounds.json"
+STUDY12 = ("experiments/12_gsmsym_accuracy_putnam_transfer_and_3family_audit_start_29Dec2026"
+           "/out/arm12c_summary.json")
+CELLS = (("iso", "2048"), ("iso", "4096"), ("matched", "2048"), ("matched", "4096"))
+COORDINATES = ["renamed_2048", "renamed_4096", "digit_matched_2048", "digit_matched_4096"]
+CLASSES = {"mandatory": 22, "optional_one": 3, "optional_two": 7,
+           "duplicate": 1, "excluded": 12}
+OPTIONAL = {"optional_one", "optional_two"}
+ZERO = (0, 0, 0, 0)
+Vector = tuple[int, int, int, int]
+
+
+@dataclass(frozen=True)
+class Generator:
+    reference_class: str
+    majority_units: Vector
+    flip_vectors: tuple[Vector, ...]
+
+
+def require(condition, message):
+    if not condition:
+        raise ValueError(message)
+
+
+def read_receipt(path):
+    data = subprocess.check_output(["git", "show", f"{SOURCE}:{path}"], cwd=ROOT)
+    return json.loads(data)
+
+
+def add(a, b):
+    return tuple(x + y for x, y in zip(a, b))
+
+
+def signs(units):
+    return "".join("+" if value > 0 else "-" if value < 0 else "0" for value in units)
+
+
+def coefficient_vector(values):
+    require(isinstance(values, list) and len(values) == 4
+            and all(type(v) is int and -3 <= v <= 3 for v in values)
+            and all(v % 3 == 0 for v in values[:2]),
+            "Expected four integer generator coefficients, each in its allowed range")
+    return tuple(values)
+
+
+def parse_aggregate(doc, *, historical):
+    require(isinstance(doc, dict) and set(doc) == {"source", "generators"},
+            "Expected a source and a generators array")
+    require(doc["source"] == (SOURCE if historical else "synthetic"), "Wrong aggregate source")
+    require(isinstance(doc["generators"], list) and doc["generators"],
+            "Expected a nonempty generators array")
+    generators = []
+    for row in doc["generators"]:
+        require(isinstance(row, dict)
+                and set(row) == {"reference_class", "majority_units", "flip_vectors"},
+                "Expected reference_class, majority_units and flip_vectors only")
+        status = row["reference_class"]
+        require(isinstance(status, str) and status in CLASSES, "Unknown reference class")
+        majority = coefficient_vector(row["majority_units"])
+        flips = row["flip_vectors"]
+        require(isinstance(flips, list), "Expected a flip vector array")
+        vectors = tuple(map(coefficient_vector, flips))
+        for i, baseline in enumerate(majority):
+            lo = baseline + sum(min(0, v[i]) for v in vectors)
+            hi = baseline + sum(max(0, v[i]) for v in vectors)
+            require(-3 <= lo <= hi <= 3, "A generator gap can exceed its three-unit range")
+        generators.append(Generator(status, majority, vectors))
+    if historical:
+        require(Counter(g.reference_class for g in generators) == CLASSES,
+                "Reference class counts differ from Study 14")
+        require(sum(len(g.flip_vectors) for g in generators) == 29,
+                "Expected 29 distinct grade switches")
+    require(any(g.reference_class == "mandatory" for g in generators),
+            "Reference-sensitive analysis requires a nonempty mandatory panel")
+    return generators
+
+
+def grade_states(g):
+    """One keep/flip choice per distinct grade, retaining the lowest flip cost."""
+    states = {g.majority_units: 0}
+    for effect in g.flip_vectors:
+        updated = states.copy()
+        for units, flips in states.items():
+            changed = add(units, effect)
+            updated[changed] = min(updated.get(changed, flips + 1), flips + 1)
+        states = updated
+    return states
+
+
+def panel_states(generators, *, reference_sensitive):
+    """Map (included generator count, four integer sums) to minimum cost."""
+    states = {(0, ZERO): 0}
+    for g in generators:
+        if reference_sensitive and g.reference_class in {"duplicate", "excluded"}:
+            continue
+        local = grade_states(g)
+        optional = reference_sensitive and g.reference_class in OPTIONAL
+        updated = states.copy() if optional else {}
+        for (n, units), cost in states.items():
+            for contribution, flips in local.items():
+                key = (n + 1, add(units, contribution))
+                candidate = cost + flips
+                updated[key] = min(updated.get(key, candidate), candidate)
+        states = updated
+    return states
+
+
+def summarize(states):
+    """Aggregate exact states to sign minima, attainable denominators and bounds."""
+    by_sign = {}
+    bounds_by_size = {}
+    for (n, units), flips in states.items():
+        denominator = 3 * n
+        sign = signs(units)
+        if sign not in by_sign:
+            by_sign[sign] = (set(), (flips, denominator, units))
+        denominators, witness = by_sign[sign]
+        denominators.add(denominator)
+        by_sign[sign] = (denominators, min(witness, (flips, denominator, units)))
+        if n not in bounds_by_size:
+            bounds_by_size[n] = (list(units), list(units))
+        lower, upper = bounds_by_size[n]
+        for i, value in enumerate(units):
+            lower[i], upper[i] = min(lower[i], value), max(upper[i], value)
+    bounds = []
+    for i in range(4):
+        lo = min(Fraction(lower[i], 3 * n) for n, (lower, _) in bounds_by_size.items())
+        hi = max(Fraction(upper[i], 3 * n) for n, (_, upper) in bounds_by_size.items())
+        bounds.append([str(lo), str(hi)])
+    patterns = {}
+    for sign, (denominators, (flips, denominator, units)) in sorted(by_sign.items()):
+        patterns[sign] = {
+            "minimum_flips": flips,
+            "denominators": sorted(denominators),
+            "witness_at_minimum": {"denominator": denominator, "numerators": list(units)},
+        }
+    return {
+        "patterns": patterns,
+        "all_four_negative_minimum_flips": patterns.get("----", {}).get("minimum_flips"),
+        "marginal_bounds": bounds,
+    }
+
+
+def majority_receipts(study12, study14):
+    """Read only the published count triples for the three relevant panels."""
+    panels = {"fixed": "MAJ3_BLIND_MATH", "mandatory": "MAJ3_CLEAN_UNAN3",
+              "at_least_two_valid": "MAJ3_CLEAN_2OF3"}
+    result = {}
+    for panel, key in panels.items():
+        units = []
+        n = {"fixed": study14["generators"], "mandatory": study14["mandatory"],
+             "at_least_two_valid": 29}[panel]
+        for contrast, cap in CELLS:
+            groups = study12["runs"][f"qwen3_8b_{cap}"]["metrics"]
+            metric = groups[key]
+            require(metric["attempted"] == [n, n, 3 * n] and metric["n_gens"] == n,
+                    f"Study 12C denominator differs for {panel}")
+            if panel == "fixed":
+                require(metric["correct"] == study14["counts"][cap]["correct"],
+                        "Study 12C and Study 14 majority counts differ")
+            orig, iso, matched = metric["correct"]
+            units.append(3 * (orig - iso) if contrast == "iso" else 3 * orig - matched)
+        result[panel] = {"denominator": 3 * n, "numerators": units}
+    return result
+
+
+def fixed_from_receipt(receipt):
+    """Identify the fixed signs from Study 14 without loading row-level data."""
+    renamed = receipt["iso"]
+    cells = [renamed[cap] for _, cap in CELLS[:2]]
+    require(cells[0] == cells[1], "Renaming budgets differ")
+    baseline = cells[0]["majority_units"]
+    lo, hi = cells[0]["bounds_units"]
+    # Nonzero effects are multiples of three. If the width is exactly
+    # three times the support size, all nonzero effects have magnitude three.
+    n = renamed["unique_impact_keys"]
+    require(cells[0]["disputed_keys"] == n and hi - lo == 3 * n
+            and baseline % 3 == 0 and (baseline - lo) % 3 == 0,
+            "The receipt does not establish a common support of unit-sized effects")
+    negative_keys = (baseline - lo) // 3
+    require(0 < negative_keys <= n and lo < 0 and baseline == 3
+            and renamed["negative"] == {"flips": negative_keys, "witness_units": [lo, lo]},
+            "The receipt does not establish shared negative effects")
+    # Achieving both lower endpoints with exactly that many flips proves
+    # the negative supports coincide. The positive supports are complements.
+    require(all(receipt["matched"][cap]["bounds_units"][0] > 0 for _, cap in CELLS[2:]),
+            "The receipt does not establish a positive matched floor")
+    costs = {}
+    for flags in product((0, 1), repeat=n):
+        flips = sum(flags)
+        total = baseline + 3 * (flips - 2 * sum(flags[:negative_keys]))
+        pattern = signs((total, total, 1, 1))
+        costs[pattern] = min(costs.get(pattern, flips), flips)
+    denominator = receipt["denominator"]
+    return {
+        "patterns": {sign: {"minimum_flips": cost, "denominators": [denominator]}
+                     for sign, cost in sorted(costs.items())},
+        "all_four_negative_minimum_flips": costs.get("----"),
+        "marginal_bounds": [
+            [str(Fraction(v, denominator)) for v in receipt[kind][cap]["bounds_units"]]
+            for kind, cap in CELLS
+        ],
+    }
+
+
+def endpoint_lattice(reference_bounds_pp, denominators):
+    """Recover endpoint fractions and compatible denominators from rounded values."""
+    resolved = []
+    for (kind, _), limits in zip(CELLS, reference_bounds_pp):
+        step = 3 if kind == "iso" else 1
+        ends = []
+        for target in limits:
+            matches = [
+                (Fraction(units, d), d)
+                for d in denominators for units in range(-d, d + 1, step)
+                if round(float(Fraction(units, d) * 100), 6) == target
+            ]
+            require(len({value for value, _ in matches}) == 1,
+                    "Published marginal endpoint does not identify one fraction")
+            ends.append({"gap": str(matches[0][0]), "denominators": [d for _, d in matches]})
+        resolved.append(ends)
+    return resolved
+
+
+def receipt_result(study14, majorities):
+    seen = {}
+    for panel in ("mandatory", "at_least_two_valid"):
+        witness = majorities[panel]
+        pattern = signs(witness["numerators"])
+        seen.setdefault(pattern, {"minimum_flips": 0, "majority_witnesses": []})
+        seen[pattern]["majority_witnesses"].append({"selection": panel, **witness})
+    denominators = [3 * (study14["mandatory"] + added)
+                    for added in range(study14["optional"] + 1)]
+    bounds_pp = [study14[kind][cap]["reference_bounds_pp"] for kind, cap in CELLS]
+    return {
+        "evidence": "published_aggregates",
+        "source": SOURCE,
+        "coordinates": COORDINATES,
+        "fixed": {"status": "exact", **fixed_from_receipt(study14)},
+        "reference_sensitive": {
+            "status": "incomplete",
+            "all_four_negative": "undetermined",
+            "identified_patterns": seen,
+            "possible_panel_denominators": denominators,
+            "published_marginal_bounds_pp": bounds_pp,
+            "marginal_endpoint_lattice": endpoint_lattice(bounds_pp, denominators),
+            "missing": "Anonymous generator-level majority vectors, reference classes and "
+                       "four-coordinate flip vectors over the same distinct grade switches.",
+        },
+    }
+
+
+def check_design(generators, majorities, study14):
+    panels = {
+        "fixed": generators,
+        "mandatory": [g for g in generators if g.reference_class == "mandatory"],
+        "at_least_two_valid": [
+            g for g in generators if g.reference_class in {"mandatory", "optional_two"}
+        ],
+    }
+    for panel, rows in panels.items():
+        totals = [sum(g.majority_units[i] for g in rows) for i in range(4)]
+        expected = majorities[panel]
+        require(3 * len(rows) == expected["denominator"] and totals == expected["numerators"],
+                f"Majority differs from receipts for {panel}")
+    vectors = [v for g in generators for v in g.flip_vectors]
+    for i, (kind, cap) in enumerate(CELLS):
+        require(sum(v[i] != 0 for v in vectors) == study14[kind][cap]["disputed_keys"],
+                f"Disputed-grade support differs from Study 14 for {kind} at {cap}")
+    for kind, columns in (("iso", (0, 1)), ("matched", (2, 3))):
+        require(sum(any(v[i] for i in columns) for v in vectors)
+                == study14[kind]["unique_impact_keys"],
+                f"Disputed-grade union differs from Study 14 for {kind}")
+
+
+def check_bounds(fixed, reference, receipt):
+    expected = fixed_from_receipt(receipt)
+    require(fixed["marginal_bounds"] == expected["marginal_bounds"],
+            "Fixed marginal bounds differ from Study 14")
+    observed = {k: {f: v[f] for f in ("minimum_flips", "denominators")}
+                for k, v in fixed["patterns"].items()}
+    require(observed == expected["patterns"], "Fixed joint result differs from the receipt proof")
+    for (kind, cap), row in zip(CELLS, reference["marginal_bounds"]):
+        pp = [round(float(Fraction(value) * 100), 6) for value in row]
+        require(pp == receipt[kind][cap]["reference_bounds_pp"],
+                "Reference-sensitive bounds differ from Study 14")
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    inputs = parser.add_mutually_exclusive_group()
+    inputs.add_argument("--aggregate", type=Path, help="Authorized historical aggregate JSON")
+    inputs.add_argument("--synthetic", type=Path, help="Synthetic aggregate JSON")
+    args = parser.parse_args()
+    try:
+        historical = args.synthetic is None
+        if historical:
+            study14 = read_receipt(STUDY14)
+            majorities = majority_receipts(read_receipt(STUDY12), study14)
+        if args.aggregate or args.synthetic:
+            generators = parse_aggregate(json.loads((args.aggregate or args.synthetic).read_text()),
+                                         historical=historical)
+            if historical:
+                check_design(generators, majorities, study14)
+            fixed = summarize(panel_states(generators, reference_sensitive=False))
+            reference = summarize(panel_states(generators, reference_sensitive=True))
+            if historical:
+                check_bounds(fixed, reference, study14)
+            result = {
+                "evidence": "authorized_aggregates" if historical else "synthetic",
+                "source": SOURCE if historical else "synthetic",
+                "coordinates": COORDINATES,
+                "fixed": {"status": "exact", **fixed},
+                "reference_sensitive": {"status": "exact", **reference},
+            }
+        else:
+            result = receipt_result(study14, majorities)
+        print(json.dumps(result, indent=2, sort_keys=True))
+    except (OSError, ValueError, KeyError, subprocess.CalledProcessError) as exc:
+        print(f"Study 16 input check failed: {exc}", file=sys.stderr)
+        return 2
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
